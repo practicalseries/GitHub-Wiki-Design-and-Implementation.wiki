@@ -12,7 +12,11 @@
         <td align="center"><!-- NEXT PAGE -->
                 <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-controller-software-and-structure" alt="Next page" title="Next page">
                 <img height="30px" src="https://psop.uk/wi-r"></a></td>
-</tr></table><!-- END OF NAVIGATION BAR -->
+</tr>
+<tr><!-- END OF PAGE -->
+        <td colspan="5" align="center"><a href="#idend"><strong>🔽 Downloads</strong></a></td>
+</tr>
+</table><!-- END OF NAVIGATION BAR -->
 
 <!-- PAGE REFERENCES FOR LINKS
 https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/
@@ -26,10 +30,6 @@ Licence
 92-Markdown,-GitHub-Markdown-and-HTML
 99-Template
 -->
-
-<table align="center"><tr><!-- END OF PAGE -->
-        <td><sup><a href="#idend"><strong>🔽 Downloads</strong></a></sup></td>
-</tr></table>
 
 <!--- COLOPHON -->
 <p align="center"><strong>&thinsp;The PracticalSeries of Publications&nbsp;&mdash;&nbsp;Copyright &copy; 2024 Michael Gledhill&emsp;&ensp;</strong></p>
