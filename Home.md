@@ -19,7 +19,7 @@ GitHub Wikis have some nice features: there is a sidebar (literally an area to t
 
 That said, GitHub Wikis are not perfect, there are hoops to jump through to make things work as you want (one of the main things is using a folder structure to allow individual Wiki pages to have their own individual sidebars and footers).
 
-Many of these *“features”* are not well documented (certainly not within the GitHub documentation itself) and a lot of digging is required to find the required work arounds.
+Many of these *“features”* are not well documented (certainly not within the GitHub documentation itself) and a lot of digging is required to find the necessary work arounds.
 
 This guide addresses these issues and is intended to be a complete guide to producing good GitHub Wiki documentation. 
 
