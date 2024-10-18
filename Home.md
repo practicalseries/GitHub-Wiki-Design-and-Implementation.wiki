@@ -153,7 +153,7 @@ The following table summarises the basic scope of this Wiki:
   <tr>
     <th> </th>
     <th> </th>
-    <th align="left"><sup>Table Home.1 &mdash; Scope of this repository</sup></th>
+    <th align="left"><sup>&emsp;Table Home.1 &mdash; Scope of this repository</sup></th>
   </tr>
 </table>
 
