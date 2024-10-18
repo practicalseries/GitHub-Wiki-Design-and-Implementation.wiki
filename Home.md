@@ -29,7 +29,7 @@ There are lots of tips and tricks that are widely used (and some that aren’t s
 
 The following table summarises the basic scope of this Wiki:
 
-<table align="center">
+<table align="center"><!-- LIST TABLE START -->
   <tr><!-- MAIN LIST (numbered) -->
     <td>&emsp;</td>
     <td colspan="2">
@@ -154,9 +154,7 @@ The following table summarises the basic scope of this Wiki:
     <th> </th>
     <th align="left"><sup>&emsp;&#8202;Table Home.1 &mdash; Scope of this repository</sup></th>
   </tr>
-</table>
-
-
+</table><!-- LIST TABLE END -->
 
 The main pages of this Wiki cover all these items *(in quite some detail)*, the Appendices at the end of the Wiki hold various reference tables that contain summaries, cheat sheets, templates and examples that you may find useful.
 
