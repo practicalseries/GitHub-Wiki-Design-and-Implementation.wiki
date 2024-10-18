@@ -28,7 +28,7 @@ Licence
 -->
 
 <table align="center"><tr><!-- END OF PAGE -->
-        <td><a href="#idend"><strong>🔽 Downloads</strong></a></td>
+        <td><sup><a href="#idend"><strong>🔽 Downloads</strong></a></sup></td>
 </tr></table>
 
 <!--- COLOPHON -->
