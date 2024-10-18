@@ -15,7 +15,7 @@ All GitHub repositories can have an associated Wiki. The Wiki is designed to be 
 
 GitHub Wikis *(as they are called)* are written using the same Markdown language used for the `README.md` file and other repository information files *(this is usually true, other formats can be used, but Markdown is by far the most common)*.
 
-GitHub Wikis have some nice features: there is a sidebar (literally an area to the right-hand side of the main content that can hold a custom table of contents and navigation area), a footer (an area at the bottom of each page that can hold copyright and colophonic information), GitHub provides an expandable Pages index area that lists all the pages in the Wiki (in a bit of a clunky way) and the whole thing uses the GitHub Flavoured Markdown that is common to all repository Markdown files.
+GitHub Wikis have some nice features: there is a sidebar (literally an area to the right-hand side of the main content that can hold a custom table of contents and navigation area), a footer (an area at the bottom of each page that can hold copyright and colophonic information), GitHub provides an expandable Pages index area that lists all the pages in the Wiki *(in a bit of a clunky way)* and the whole thing uses the GitHub Flavoured Markdown that is common to all repository Markdown files.
 
 That said, GitHub Wikis are not perfect, there are hoops to jump through to make things work as you want (one of the main things is using a folder structure to allow individual Wiki pages to have their own individual sidebars and footers).
 
