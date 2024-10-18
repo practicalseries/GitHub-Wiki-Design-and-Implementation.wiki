@@ -48,9 +48,7 @@ The following table summarises the basic scope of this Wiki:
     </td>
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
-    <td colspan="2">
-    &emsp;&emsp;&emsp;&numsp;&nbsp;
-    </td>
+    <td colspan="2">&emsp;&emsp;&emsp;&numsp;&nbsp;</td>
     <td>
       <ul>
         <li>&emsp;Body text</li>
@@ -153,8 +151,8 @@ The following table summarises the basic scope of this Wiki:
   </tr><!-- END OF MAIN LIST -->
     
   <tr>
-    <th><sup>&hairsp;</sup></th>
-    <th><sup>&hairsp;</sup></th>
+    <th> </th>
+    <th> </th>
     <th align="left"><sup>Table Home.1 &mdash; Scope of this repository</sup></th>
   </tr>
 </table>
