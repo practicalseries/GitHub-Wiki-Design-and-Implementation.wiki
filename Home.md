@@ -165,9 +165,7 @@ Where there are lists of some aspect of the Wiki (HTML escape codes for example)
 
 There is also a pdf version of the Wiki that you can download and use. It’s available here:
 
-    ———  ———
-
-&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf?bxno=1436" download>PDF &mdash;&mdash;&mdash; click to download</a>
+&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf?bxno=1436" download>PDF &mdash; click to download 🚧🚧🚧 pdf under construction</a>
 
 
 
