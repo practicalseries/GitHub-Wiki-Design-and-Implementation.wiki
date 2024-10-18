@@ -48,7 +48,7 @@ The following table summarises the basic scope of this Wiki:
     </td>
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
-    <td colspan="2">&emsp;&emsp;&emsp;&#8200;&nbsp;</td>
+    <td colspan="2">&emsp;&emsp;&emsp;&#8199;&nbsp;</td>
     <td>
       <ul>
         <li>&emsp;Body text</li>
@@ -76,7 +76,7 @@ The following table summarises the basic scope of this Wiki:
     </td>
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
-    <td colspan="2">&emsp;&emsp;&emsp;&nbsp;&nbsp;</td>
+    <td colspan="2">&emsp;&emsp;&emsp;&#8199;&nbsp;</td>
     <td>
       <ul>
         <li>&emsp;Emojis</li>
@@ -102,7 +102,7 @@ The following table summarises the basic scope of this Wiki:
     </td>
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
-    <td colspan="2">&emsp;&emsp;&emsp;&nbsp;&nbsp;</td>
+    <td colspan="2">&emsp;&emsp;&emsp;&#8199;&nbsp;</td>
     <td>
       <ul>
         <li>&emsp;Names and IDs</li>
@@ -127,7 +127,7 @@ The following table summarises the basic scope of this Wiki:
     </td>
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
-    <td colspan="2">&emsp;&emsp;&emsp;&nbsp;&nbsp;</td>
+    <td colspan="2">&emsp;&emsp;&emsp;&#8199;&nbsp;</td>
     <td>
       <ul>
         <li>&emsp;Individual Sidebars and footers for each page</li>
