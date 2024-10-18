@@ -27,6 +27,10 @@ Licence
 99-Template
 -->
 
+<table align="center"><tr><!-- END OF PAGE -->
+        <td><a href="#idend"><strong>🔽 Downloads</strong></a></td>
+</tr></table>
+
 <!--- COLOPHON -->
 <p align="center"><strong>&thinsp;The PracticalSeries of Publications&nbsp;&mdash;&nbsp;Copyright &copy; 2024 Michael Gledhill&emsp;&ensp;</strong></p>
 
