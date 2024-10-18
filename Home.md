@@ -157,17 +157,19 @@ The following table summarises the basic scope of this Wiki:
   </tr>
 </table>
 
-The main pages of this Wiki cover all these items (in quite some detail), the Appendices at the end of the Wiki hold various reference tables that contain summaries, cheat sheets, templates and examples that you may find useful.
+<br>
+
+The main pages of this Wiki cover all these items *(in quite some detail)*, the Appendices at the end of the Wiki hold various reference tables that contain summaries, cheat sheets, templates and examples that you may find useful.
 
 Everything in this Wiki is available to you, dear reader, under the MIT licence, even the documentation in the Wiki itself — feel free clone the Wiki and use or reproduce any parts the you may find worthwhile. 
 
-Where there are lists of some aspect of the Wiki (HTML escape codes for example) I’ve attached a link to an Excel spread sheet that contains the information in a more manageable format. These spread sheets are available to you too.
+Where there are lists of some aspect of the Wiki *(HTML escape codes for example)* I’ve attached a link to an Excel spread sheet that contains the information in a more manageable format. These spread sheets are available to you too.
 
 There is also a pdf version of the Wiki that you can download and use. It’s available here:
 
 &emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf?bxno=1436" download>PDF &mdash; click to download 🚧🚧🚧 pdf under construction</a>
 
-
+terst *fsdfs* sdfsdf
 
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
