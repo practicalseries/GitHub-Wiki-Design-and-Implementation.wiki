@@ -157,7 +157,6 @@ The following table summarises the basic scope of this Wiki:
   </tr>
 </table>
 
-<br>
 
 The main pages of this Wiki cover all these items *(in quite some detail)*, the Appendices at the end of the Wiki hold various reference tables that contain summaries, cheat sheets, templates and examples that you may find useful.
 
@@ -169,7 +168,6 @@ There is also a pdf version of the Wiki that you can download and use. It’s av
 
 &emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf?bxno=1436" download>PDF &mdash; click to download 🚧🚧🚧 pdf under construction</a>
 
-terst *fsdfs* sdfsdf
 
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
