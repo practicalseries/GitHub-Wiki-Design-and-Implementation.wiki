@@ -48,7 +48,7 @@ The following table summarises the basic scope of this Wiki:
     </td>
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
-    <td colspan="2">&emsp;&emsp;&emsp;&puncsp;&nbsp;</td>
+    <td colspan="2">&emsp;&emsp;&emsp;&#8200;&nbsp;</td>
     <td>
       <ul>
         <li>&emsp;Body text</li>
