@@ -121,7 +121,7 @@ The following table summarises the basic scope of this Wiki:
     <td colspan="2">
       <ol start="12"><!-- Main list (numbered) -->
         <li>&emsp;&emsp;Differences between Wiki pages and standard GitHub Markdown pages</li>
-        <li>&emsp;&emsp;PracticalSeries conventions &mdash How to make the Wiki look good:</li>
+        <li>&emsp;&emsp;PracticalSeries conventions &mdash; How to make the Wiki look good:</li>
       </ol>
     </td>
   </tr><!-- END OF MAIN LIST -->
