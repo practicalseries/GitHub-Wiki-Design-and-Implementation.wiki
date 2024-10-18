@@ -12,11 +12,7 @@
         <td align="center"><!-- NEXT PAGE -->
                 <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-controller-software-and-structure" alt="Next page" title="Next page">
                 <img height="30px" src="https://psop.uk/wi-r"></a></td>
-</tr>
-<tr><!-- END OF PAGE -->
-        <td colspan="5" align="center"><a href="#idend"><strong>🔽 Downloads</strong></a></td>
-</tr>
-</table><!-- END OF NAVIGATION BAR -->
+</tr></table><!-- END OF NAVIGATION BAR -->
 
 <!-- PAGE REFERENCES FOR LINKS
 https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/
