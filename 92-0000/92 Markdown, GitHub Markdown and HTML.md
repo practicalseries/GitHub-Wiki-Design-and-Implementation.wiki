@@ -1,7 +1,7 @@
 <a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
 
 <!-- PAL LOGO AND WEB ID START-->
-<img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/ps-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
+<img width="896px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/ps-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9200--djb-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
@@ -92,7 +92,7 @@ Markdown is written in a plain text file with the extension ```.md```. Markdown 
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/92-0000/02-images/fig-92-01.png?bxno=1514" alt="A Markdown file"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/92-0000/02-images/fig-92-01.png?bxno=1514" alt="A Markdown file"></td></tr>
 <tr><td align="center"><em>Figure 92.1 &mdash; A Markdown file</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->

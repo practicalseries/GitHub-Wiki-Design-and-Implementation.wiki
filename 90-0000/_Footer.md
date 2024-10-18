@@ -1,23 +1,23 @@
 <table align="center"><tr><!-- NAVIGATION BAR -->
         <td align="center"><!-- PREVIOUS PAGE -->
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02.02-Execution-of-Controller-software">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02.02-Execution-of-Controller-software">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center"><!-- PREVIOUS CHAPTER -->
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-Controller-software-and-structure">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-Controller-software-and-structure">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><!-- HOME -->
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><!-- NEXT CHAPTER -->
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Imposing-a-folder-structure-on-a-Wiki">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-Imposing-a-folder-structure-on-a-Wiki">
                 <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center"><!-- NEXT PAGE -->
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/90.05-Basic-components-of-a-Wiki">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90.05-Basic-components-of-a-Wiki">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table>
 
 <!-- PAGE REFERENCES FOR LINKS
-https://github.com/practicalseries/PS2001-pal-software/wiki/
+https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/
 Home
 CaseNotes
 Licence

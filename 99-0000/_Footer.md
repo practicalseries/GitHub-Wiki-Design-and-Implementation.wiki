@@ -1,12 +1,12 @@
 <table><tr><!-- NAVIGATION BAR -->
         <td align="center"><!-- PREVIOUS PAGE -->
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Basic-components-of-a-Wiki">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-Basic-components-of-a-Wiki">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center"><!-- PREVIOUS CHAPTER -->
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-Basic-components-of-a-Wiki">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-Basic-components-of-a-Wiki">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><!-- HOME -->
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><!-- NEXT CHAPTER -->
                 <img height="30px" src="https://psop.uk/wi-b"></td>
@@ -15,7 +15,7 @@
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <!-- PAGE REFERENCES FOR LINKS
-https://github.com/practicalseries/PS2001-pal-software/wiki/
+https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/
 Home
 CaseNotes
 Licence

@@ -6,7 +6,7 @@
         <td align="center"><!-- PREVIOUS CHAPTER -->
                 <img height="30px" src="https://psop.uk/wi-b"></td>
         <td align="center"><!-- HOME -->
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><!-- NEXT CHAPTER -->
                 <img height="30px" src="https://psop.uk/wi-b"></td>
@@ -15,7 +15,7 @@
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <!-- PAGE REFERENCES FOR LINKS
-https://github.com/practicalseries/PS2001-pal-software/wiki/
+https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/
 Home
 CaseNotes
 Licence
@@ -28,10 +28,10 @@ Licence
 -->
 
 <!-- CASENOTES -->
-&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/CaseNotes">Casenotes</a>
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/CaseNotes">Casenotes</a>
 
 <details open><!-- LICENCE -->
-<summary>&emsp;&ensp;&nbsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/licence">The licences and other details</a>
+<summary>&emsp;&ensp;&nbsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/licence">The licences and other details</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp; [The Licence](licence#the-licence)<br>
@@ -44,7 +44,7 @@ Licence
 </details>
 
 <details><!-- SECTION 01 -->
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/Home">1.&emsp;Introducing the PAL</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/Home">1.&emsp;Introducing the PAL</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&thinsp;[1.1. &emsp;&hairsp; &hairsp; The approach taken](home#11the-approach-taken)<br>
@@ -60,7 +60,7 @@ Licence
 </details>
 
 <details><!-- SECTION 02 -->
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-controller-software-and-structure">2.&emsp;The controller software and structure</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-controller-software-and-structure">2.&emsp;The controller software and structure</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&thinsp;[2.1. &emsp;&hairsp; &hairsp; Internal structure of the Controllers](02-controller-software-and-structure#21internal-structure-of-the-controllers)<br>
@@ -79,7 +79,7 @@ Licence
 </details>
 
 <details><!-- SECTION 90 -->
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/90-How-to-build-a-GitHub-Wiki">90.&nbsp;&thinsp;How to build a GitHub Wiki</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90-How-to-build-a-GitHub-Wiki">90.&nbsp;&thinsp;How to build a GitHub Wiki</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;What are GitHub Wiki pages?](90-How-to-build-a-GitHub-Wiki#901what-are-github-wiki-pages)<br>
@@ -97,7 +97,7 @@ Licence
 </details>
 
 <details><!-- SECTION 91 -->
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/91-imposing-a-folder-structure-on-a-wiki">91.&nbsp;&thinsp;Imposing a folder structure on a Wiki</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-imposing-a-folder-structure-on-a-wiki">91.&nbsp;&thinsp;Imposing a folder structure on a Wiki</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;The default arrangement](91-imposing-a-folder-structure-on-a-wiki#911the-default-arrangement)<br>
@@ -110,7 +110,7 @@ Licence
 </details>
 
 <details><!-- SECTION 92 -->
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/92-Markdown,-GitHub-Markdown-and-HTML">92.&nbsp;&thinsp;Markdown, GitHub Markdown and HTML</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/92-Markdown,-GitHub-Markdown-and-HTML">92.&nbsp;&thinsp;Markdown, GitHub Markdown and HTML</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[A note by the Author](92-Markdown,-GitHub-Markdown-and-HTML#a-note-by-the-author)<br>
@@ -129,7 +129,7 @@ Licence
 </details>
 
 <details><!-- SECTION 99 -->
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/99-Template">99.&nbsp;&thinsp;Template</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-Template">99.&nbsp;&thinsp;Template</a>
 </summary>
 </details>
 

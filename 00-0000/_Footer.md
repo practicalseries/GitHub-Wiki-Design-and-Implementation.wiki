@@ -4,7 +4,7 @@
         <td align="center"><!-- PREVIOUS CHAPTER -->
                 <img height="30px" src="https://psop.uk/wi-b"></td>
         <td align="center"><!-- HOME -->
-                <a class="hlink" href="https://github.com/practicalseries/PS2001-pal-software/wiki">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><!-- NEXT CHAPTER -->
                 <img height="30px" src="https://psop.uk/wi-b"></td>
@@ -13,7 +13,7 @@
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <!-- PAGE REFERENCES FOR LINKS
-https://github.com/practicalseries/PS2001-pal-software/wiki/
+https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/
 Home
 CaseNotes
 Licence

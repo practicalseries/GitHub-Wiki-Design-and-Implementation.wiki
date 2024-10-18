@@ -1,7 +1,7 @@
 <a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
 
 <!-- PAL LOGO AND WEB ID START-->
-<img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/ps-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
+<img width="896px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/ps-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-A--00--djd-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
@@ -15,7 +15,7 @@ ALternatively, there is a full list of emojis in a single table arranged by Unic
 
 All the data in these tables is available as an Excel spread sheet *(for convenience)*. Download it here:
 
-&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/PS2001-pal-software/wiki/B-0000/04-data/emoji_data.xlsx" download>Emoji data spread sheet — click to download</a>
+&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/B-0000/04-data/emoji_data.xlsx" download>Emoji data spread sheet — click to download</a>
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
@@ -92,7 +92,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 <tr valign="top">
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Face smiling](#face-smiling)<br>
@@ -112,7 +112,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Emotion](#emotion)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and body</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#people-and-body">People and body</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hand fingers open](#hand-fingers-open)<br>
@@ -133,13 +133,13 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Person symbol](#person-symbol)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#component">Component</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hair-Style](#hair-style)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Animal mammal](#animal-mammal)<br>
@@ -152,7 +152,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Plant other](#plant-other)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Food fruit](#food-fruit)<br>
@@ -167,7 +167,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 </td>
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Place map](#place-map)<br>
@@ -183,7 +183,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Sky and Weather](#sky-and-weather)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">Activities</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#activities">Activities</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Event](#event)<br>
@@ -193,7 +193,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Objects">Objects</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Clothing](#clothing)<br>
@@ -216,7 +216,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Other Object](#other-object)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Symbols">Symbols</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
@@ -235,7 +235,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Geometric](#geometric)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Flags">Flags</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Country flag](#Country-flag)<br>
@@ -497,7 +497,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 <tr valign="top">
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Face smiling](#face-smiling)<br>
@@ -517,7 +517,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Emotion](#emotion)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and body</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#people-and-body">People and body</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hand fingers open](#hand-fingers-open)<br>
@@ -538,13 +538,13 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Person symbol](#person-symbol)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#component">Component</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hair-Style](#hair-style)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Animal mammal](#animal-mammal)<br>
@@ -557,7 +557,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Plant other](#plant-other)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Food fruit](#food-fruit)<br>
@@ -572,7 +572,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 </td>
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Place map](#place-map)<br>
@@ -588,7 +588,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Sky and Weather](#sky-and-weather)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">Activities</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#activities">Activities</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Event](#event)<br>
@@ -598,7 +598,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Objects">Objects</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Clothing](#clothing)<br>
@@ -621,7 +621,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Other Object](#other-object)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Symbols">Symbols</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
@@ -640,7 +640,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Geometric](#geometric)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Flags">Flags</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Country flag](#Country-flag)<br>
@@ -1125,7 +1125,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 <tr valign="top">
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Face smiling](#face-smiling)<br>
@@ -1145,7 +1145,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Emotion](#emotion)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and body</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#people-and-body">People and body</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hand fingers open](#hand-fingers-open)<br>
@@ -1166,13 +1166,13 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Person symbol](#person-symbol)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#component">Component</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hair-Style](#hair-style)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Animal mammal](#animal-mammal)<br>
@@ -1185,7 +1185,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Plant other](#plant-other)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Food fruit](#food-fruit)<br>
@@ -1200,7 +1200,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 </td>
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Place map](#place-map)<br>
@@ -1216,7 +1216,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Sky and Weather](#sky-and-weather)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">Activities</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#activities">Activities</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Event](#event)<br>
@@ -1226,7 +1226,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Objects">Objects</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Clothing](#clothing)<br>
@@ -1249,7 +1249,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Other Object](#other-object)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Symbols">Symbols</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
@@ -1268,7 +1268,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Geometric](#geometric)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Flags">Flags</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Country flag](#Country-flag)<br>
@@ -1296,7 +1296,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 <tr valign="top">
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Face smiling](#face-smiling)<br>
@@ -1316,7 +1316,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Emotion](#emotion)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and body</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#people-and-body">People and body</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hand fingers open](#hand-fingers-open)<br>
@@ -1337,13 +1337,13 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Person symbol](#person-symbol)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#component">Component</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hair-Style](#hair-style)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Animal mammal](#animal-mammal)<br>
@@ -1356,7 +1356,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Plant other](#plant-other)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Food fruit](#food-fruit)<br>
@@ -1371,7 +1371,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 </td>
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Place map](#place-map)<br>
@@ -1387,7 +1387,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Sky and Weather](#sky-and-weather)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">Activities</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#activities">Activities</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Event](#event)<br>
@@ -1397,7 +1397,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Objects">Objects</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Clothing](#clothing)<br>
@@ -1420,7 +1420,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Other Object](#other-object)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Symbols">Symbols</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
@@ -1439,7 +1439,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Geometric](#geometric)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Flags">Flags</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Country flag](#Country-flag)<br>
@@ -1656,7 +1656,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 <tr valign="top">
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Face smiling](#face-smiling)<br>
@@ -1676,7 +1676,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Emotion](#emotion)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and body</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#people-and-body">People and body</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hand fingers open](#hand-fingers-open)<br>
@@ -1697,13 +1697,13 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Person symbol](#person-symbol)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#component">Component</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hair-Style](#hair-style)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Animal mammal](#animal-mammal)<br>
@@ -1716,7 +1716,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Plant other](#plant-other)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Food fruit](#food-fruit)<br>
@@ -1731,7 +1731,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 </td>
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Place map](#place-map)<br>
@@ -1747,7 +1747,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Sky and Weather](#sky-and-weather)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">Activities</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#activities">Activities</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Event](#event)<br>
@@ -1757,7 +1757,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Objects">Objects</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Clothing](#clothing)<br>
@@ -1780,7 +1780,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Other Object](#other-object)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Symbols">Symbols</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
@@ -1799,7 +1799,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Geometric](#geometric)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Flags">Flags</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Country flag](#Country-flag)<br>
@@ -1984,7 +1984,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 <tr valign="top">
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Face smiling](#face-smiling)<br>
@@ -2004,7 +2004,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Emotion](#emotion)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and body</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#people-and-body">People and body</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hand fingers open](#hand-fingers-open)<br>
@@ -2025,13 +2025,13 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Person symbol](#person-symbol)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#component">Component</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hair-Style](#hair-style)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Animal mammal](#animal-mammal)<br>
@@ -2044,7 +2044,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Plant other](#plant-other)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Food fruit](#food-fruit)<br>
@@ -2059,7 +2059,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 </td>
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Place map](#place-map)<br>
@@ -2075,7 +2075,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Sky and Weather](#sky-and-weather)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">Activities</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#activities">Activities</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Event](#event)<br>
@@ -2085,7 +2085,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Objects">Objects</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Clothing](#clothing)<br>
@@ -2108,7 +2108,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Other Object](#other-object)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Symbols">Symbols</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
@@ -2127,7 +2127,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Geometric](#geometric)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Flags">Flags</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Country flag](#Country-flag)<br>
@@ -2419,7 +2419,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 <tr valign="top">
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Face smiling](#face-smiling)<br>
@@ -2439,7 +2439,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Emotion](#emotion)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and body</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#people-and-body">People and body</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hand fingers open](#hand-fingers-open)<br>
@@ -2460,13 +2460,13 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Person symbol](#person-symbol)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#component">Component</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hair-Style](#hair-style)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Animal mammal](#animal-mammal)<br>
@@ -2479,7 +2479,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Plant other](#plant-other)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Food fruit](#food-fruit)<br>
@@ -2494,7 +2494,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 </td>
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Place map](#place-map)<br>
@@ -2510,7 +2510,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Sky and Weather](#sky-and-weather)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">Activities</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#activities">Activities</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Event](#event)<br>
@@ -2520,7 +2520,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Objects">Objects</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Clothing](#clothing)<br>
@@ -2543,7 +2543,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Other Object](#other-object)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Symbols">Symbols</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
@@ -2562,7 +2562,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Geometric](#geometric)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Flags">Flags</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Country flag](#Country-flag)<br>
@@ -2691,7 +2691,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 <tr valign="top">
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Face smiling](#face-smiling)<br>
@@ -2711,7 +2711,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Emotion](#emotion)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and body</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#people-and-body">People and body</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hand fingers open](#hand-fingers-open)<br>
@@ -2732,13 +2732,13 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Person symbol](#person-symbol)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#component">Component</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hair-Style](#hair-style)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Animal mammal](#animal-mammal)<br>
@@ -2751,7 +2751,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Plant other](#plant-other)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Food fruit](#food-fruit)<br>
@@ -2766,7 +2766,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 </td>
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Place map](#place-map)<br>
@@ -2782,7 +2782,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Sky and Weather](#sky-and-weather)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">Activities</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#activities">Activities</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Event](#event)<br>
@@ -2792,7 +2792,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Objects">Objects</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Clothing](#clothing)<br>
@@ -2815,7 +2815,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Other Object](#other-object)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Symbols">Symbols</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
@@ -2834,7 +2834,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Geometric](#geometric)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Flags">Flags</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Country flag](#Country-flag)<br>
@@ -3207,7 +3207,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 <tr valign="top">
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Face smiling](#face-smiling)<br>
@@ -3227,7 +3227,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Emotion](#emotion)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and body</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#people-and-body">People and body</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hand fingers open](#hand-fingers-open)<br>
@@ -3248,13 +3248,13 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Person symbol](#person-symbol)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#component">Component</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hair-Style](#hair-style)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Animal mammal](#animal-mammal)<br>
@@ -3267,7 +3267,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Plant other](#plant-other)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Food fruit](#food-fruit)<br>
@@ -3282,7 +3282,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 </td>
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Place map](#place-map)<br>
@@ -3298,7 +3298,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Sky and Weather](#sky-and-weather)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">Activities</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#activities">Activities</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Event](#event)<br>
@@ -3308,7 +3308,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Objects">Objects</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Clothing](#clothing)<br>
@@ -3331,7 +3331,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Other Object](#other-object)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Symbols">Symbols</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
@@ -3350,7 +3350,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Geometric](#geometric)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Flags">Flags</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Country flag](#Country-flag)<br>
@@ -3663,7 +3663,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 <tr valign="top">
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Face smiling](#face-smiling)<br>
@@ -3683,7 +3683,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Emotion](#emotion)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and body</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#people-and-body">People and body</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hand fingers open](#hand-fingers-open)<br>
@@ -3704,13 +3704,13 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Person symbol](#person-symbol)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#component">Component</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hair-Style](#hair-style)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Animal mammal](#animal-mammal)<br>
@@ -3723,7 +3723,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Plant other](#plant-other)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Food fruit](#food-fruit)<br>
@@ -3738,7 +3738,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 </td>
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Place map](#place-map)<br>
@@ -3754,7 +3754,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Sky and Weather](#sky-and-weather)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">Activities</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#activities">Activities</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Event](#event)<br>
@@ -3764,7 +3764,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Objects">Objects</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Clothing](#clothing)<br>
@@ -3787,7 +3787,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Other Object](#other-object)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Symbols">Symbols</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
@@ -3806,7 +3806,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Geometric](#geometric)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Flags">Flags</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Country flag](#Country-flag)<br>
@@ -4111,7 +4111,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 <tr valign="top">
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#smileys-and-emotion">Smileys and emotion</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Face smiling](#face-smiling)<br>
@@ -4131,7 +4131,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Emotion](#emotion)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#people-and-body">People and body</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#people-and-body">People and body</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hand fingers open](#hand-fingers-open)<br>
@@ -4152,13 +4152,13 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Person symbol](#person-symbol)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#component">Component</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#component">Component</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Hair-Style](#hair-style)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#animals-and-nature">Animals and nature</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Animal mammal](#animal-mammal)<br>
@@ -4171,7 +4171,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp; [Plant other](#plant-other)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#food-and-drink">Food and drink</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp; [Food fruit](#food-fruit)<br>
@@ -4186,7 +4186,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 </td>
 <td>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#travel-and-places">Travel and places</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Place map](#place-map)<br>
@@ -4202,7 +4202,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Sky and Weather](#sky-and-weather)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#activities">Activities</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#activities">Activities</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Event](#event)<br>
@@ -4212,7 +4212,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Arts-And-Crafts](#arts-and-crafts)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Objects">Objects</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Objects">Objects</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Clothing](#clothing)<br>
@@ -4235,7 +4235,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Other Object](#other-object)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Symbols">Symbols</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Symbols">Symbols</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Transport-Sign](#transport-sign)<br>
@@ -4254,7 +4254,7 @@ The emojis are split into the following (Unicode Consortium)categories:
 &emsp;&ensp;  [Geometric](#geometric)<br>
 </details>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/App-B-Emoji-list#Flags">Flags</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/App-B-Emoji-list#Flags">Flags</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;  [Country flag](#Country-flag)<br>

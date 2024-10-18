@@ -1,5 +1,5 @@
 ###### $${\color{white}Top}$$
-<img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/ps-logo-github-wiki.svg?bxno=1439" alt="PAL Logo showing Wiki Documentation heading">
+<img width="896px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/ps-logo-github-wiki.svg?bxno=1439" alt="PAL Logo showing Wiki Documentation heading">
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9900-djd--blue.svg"></p>
 
 
@@ -41,9 +41,9 @@
     <tr>
       <td  style="vertical-align: top;">
 
-&emsp;&emsp;&ensp;&thinsp;[Casenotes](https://github.com/practicalseries/PS2001-pal-software/wiki/CaseNotes)<br>
+&emsp;&emsp;&ensp;&thinsp;[Casenotes](https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/CaseNotes)<br>
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/Home">1.&emsp;Introducing the PAL</a></summary>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/Home">1.&emsp;Introducing the PAL</a></summary>
 
 &emsp;&emsp;&ensp; [1.1. &emsp; &nbsp;The approach taken](#11the-approach-taken)<br>
 &emsp;&emsp;&ensp; [1.1.1 &emsp;The structure of the software](#111-the-structure-of-the-software)<br>
@@ -63,7 +63,7 @@
         <td  style="vertical-align: top;">
 
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/02-controller-software-and-structure">2.&emsp;The controller software and structure</a></summary>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-controller-software-and-structure">2.&emsp;The controller software and structure</a></summary>
 
 &emsp;&emsp;&ensp; [2.1. &emsp; &nbsp;Internal structure of the Controllers](02-controller-software-and-structure#21internal-structure-of-the-controllers)<br>
 &emsp;&emsp;&ensp; [2.1.1 &emsp;Programmable blocks](02-controller-software-and-structure#211programmable-blocks)<br>
@@ -72,7 +72,7 @@
 </details>
 
 
-[99.&emsp;&ensp;Template](https://github.com/practicalseries/PS2001-pal-software/wiki/99-Template)<br>
+[99.&emsp;&ensp;Template](https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-Template)<br>
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
         </td>    
@@ -83,7 +83,7 @@
     <tr>
         <td align="left">
 
-&emsp;&emsp;&ensp;&thinsp;[Casenotes](https://github.com/practicalseries/PS2001-pal-software/wiki/CaseNotes)<br><br>
+&emsp;&emsp;&ensp;&thinsp;[Casenotes](https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/CaseNotes)<br><br>
 [1.&emsp;&emsp;Introducing the PAL](#1introducing-the-pal)<br>
 &emsp;&emsp;&ensp; [1.1. &emsp; &nbsp;The approach taken](#11the-approach-taken)<br>
 &emsp;&emsp;&ensp; [1.1.1 &emsp;The structure of the software](#111-the-structure-of-the-software)<br>
@@ -105,7 +105,7 @@
 &emsp;&emsp;&ensp; [2.1. &emsp; &nbsp;Internal structure of the Controllers](02-controller-software-and-structure#21internal-structure-of-the-controllers)<br>
 &emsp;&emsp;&ensp; [2.1.1 &emsp;Programmable blocks](02-controller-software-and-structure#211programmable-blocks)<br>
 
-[99.&emsp;&ensp;Template](https://github.com/practicalseries/PS2001-pal-software/wiki/99-Template)<br>
+[99.&emsp;&ensp;Template](https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-Template)<br>
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
         </td>    
@@ -571,11 +571,11 @@ Click the button below to download the PracticalSeries PAL Software library:
 
 
 
-&emsp;&emsp;&ensp;&thinsp;[Casenotes](https://github.com/practicalseries/PS2001-pal-software/wiki/CaseNotes)
+&emsp;&emsp;&ensp;&thinsp;[Casenotes](https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/CaseNotes)
 
 
 <details>
-<summary><a href="https://github.com/practicalseries/PS2001-pal-software/wiki/Home#1introducing-the-pal">1.&emsp;Introducing the PAL</a></summary>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/Home#1introducing-the-pal">1.&emsp;Introducing the PAL</a></summary>
 
 &emsp;&emsp;&ensp; [1.1. &emsp; &nbsp;The approach taken](#11the-approach-taken)<br>
 &emsp;&emsp;&ensp; [1.1.1 &emsp;The structure of the software](#111-the-structure-of-the-software)<br>
@@ -587,7 +587,7 @@ Click the button below to download the PracticalSeries PAL Software library:
 
 </details>
 
-[99.&emsp;&ensp;Template](https://github.com/practicalseries/PS2001-pal-software/wiki/99-Template)
+[99.&emsp;&ensp;Template](https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-Template)
 <br>
 
 **[:arrow_up: Top](#colorwhitetop)**

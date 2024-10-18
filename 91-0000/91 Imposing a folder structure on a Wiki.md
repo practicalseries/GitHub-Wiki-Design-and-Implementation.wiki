@@ -1,7 +1,7 @@
 <a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
 
 <!-- PAL LOGO AND WEB ID START-->
-<img width="896px" src="https://github.com/practicalseries/PS2001-pal-software/wiki/ps-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
+<img width="896px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/ps-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9100--diy-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
@@ -23,31 +23,31 @@ By default, any page created by GitHub in a Wiki will be in the repository folde
 
 In the case of the PAL Software Wiki, it is in:
 
-&emsp;&emsp;&emsp;<!--- Enter URL-->https://github.com/practicalseries/PS2001-pal-software/wiki
+&emsp;&emsp;&emsp;<!--- Enter URL-->https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki
 
 Entering the above link in a web browser will take you to the Home page of the PAL Software Wiki:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-01.png?bxno=1513" alt="The PAL Software Wiki home page"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-01.png?bxno=1513" alt="The PAL Software Wiki home page"></td></tr>
 <tr><td align="center"><em>Figure 91.1 &mdash; The PAL Software Wiki home page</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
 In actuality, the link should be:
 
-&emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/wiki/home
+&emsp;&emsp;&emsp;https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/home
 
 Or more properly still:
 
-&emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/wiki/home.md
+&emsp;&emsp;&emsp;https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/home.md
 
 > [!NOTE]  
 > All of these work (the reason it is not necessary to use the home addition or the file extension is that the GitHub Wiki server know that if no page is specified, it will default to the home page. This is similar to a website not having to specify index.html in their base URL).
 
 To link to another page, the name of the page must be included:
 
-&emsp;&emsp;&emsp;https://github.com/practicalseries/PS2001-pal-software/wiki/99-Template
+&emsp;&emsp;&emsp;https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-Template
 
 The above will link to the template page **(note, if any spaces are in the name they must be replaced with a dash)**
 
@@ -55,7 +55,7 @@ If all the Wiki pages were built using GitHub and if that Wiki repository were c
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-02.png?bxno=1513" alt="The default GitHub arrangement for a Wiki"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-02.png?bxno=1513" alt="The default GitHub arrangement for a Wiki"></td></tr>
 <tr><td align="center"><em>Figure 91.2 &mdash; The default GitHub arrangement for a Wiki</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -90,7 +90,7 @@ All the other pages (including this one) are in their own subfolder. This page (
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-03.png?bxno=1513" alt="Wiki page subdirectory"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-03.png?bxno=1513" alt="Wiki page subdirectory"></td></tr>
 <tr><td align="center"><em>Figure 91.3 &mdash; Wiki page subdirectory</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -103,7 +103,7 @@ All pages within the PAL Software Wiki are given chapter, section and division n
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-04.png?bxno=1513" alt="Chapter, section and division numbering"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-04.png?bxno=1513" alt="Chapter, section and division numbering"></td></tr>
 <tr><td align="center"><em>Figure 91.4 &mdash; Chapter, section and division numbering</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -139,7 +139,7 @@ a new page can start with a new Division, but only when absolutely necessary
 
 4. Never start a new Wiki page in the middle of body text (it must always be at a Chapter, Section or Division break)
 
-To give some indication, the PAL Software Wiki page (https://github.com/practicalseries/PS2001-pal-software/wiki) has the whole of Chapter 1 (Introducing the PAL) on a single Wiki page (the Home page).
+To give some indication, the PAL Software Wiki page (https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki) has the whole of Chapter 1 (Introducing the PAL) on a single Wiki page (the Home page).
 
 The second PAL Software Wiki page has the start of Chapter 2 (The Controller software and structure) all the way down to Division 2.1.4 (Block numbering and quantities).
 
@@ -178,7 +178,7 @@ There are two things of importance when naming pages, the first is that GitHub a
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-05.png?bxno=1513" alt="Page name displayed at top of a Wiki page"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-05.png?bxno=1513" alt="Page name displayed at top of a Wiki page"></td></tr>
 <tr><td align="center"><em>Figure 91.5 &mdash; Page name displayed at top of a Wiki page</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -201,7 +201,7 @@ Would appear in the Pages area as:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-03.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-03.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
 <tr><td align="center"><em>Figure 91.3 &mdash; Pages listed in the wrong order</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -215,7 +215,7 @@ To get round this problem Chapter, Section and Division number must always be tw
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-04.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-04.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
 <tr><td align="center"><em>Figure 91.4 &mdash; Pages listed in the right order</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -251,7 +251,7 @@ For the example shown in Figure 91.7, the repository would have the following fi
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-08.png?bxno=1513" alt="Page naming conventions in a folder structure"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-08.png?bxno=1513" alt="Page naming conventions in a folder structure"></td></tr>
 <tr><td align="center"><em>Figure 91.8 &mdash; Page naming conventions in a folder structure</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -262,7 +262,7 @@ The folder structures and files for the PAL Software Wiki are shown below (as of
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-09.png?bxno=1513" alt="PAL Software Wiki folder structure"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-09.png?bxno=1513" alt="PAL Software Wiki folder structure"></td></tr>
 <tr><td align="center"><em>Figure 91.9 &mdash; PAL Software Wiki folder structure</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -277,7 +277,7 @@ Images and data for a particular page are stored in two separate folders within 
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-10.png?bxno=1513" alt="Storing images and data"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-10.png?bxno=1513" alt="Storing images and data"></td></tr>
 <tr><td align="center"><em>Figure 91.10 &mdash; Storing images and data</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
@@ -307,7 +307,7 @@ It can be seen here:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/PS2001-pal-software/wiki/91-0000/02-images/fig-91-11.png?bxno=1513" alt="Individual sidebars and footers for different pages"></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-11.png?bxno=1513" alt="Individual sidebars and footers for different pages"></td></tr>
 <tr><td align="center"><em>Figure 91.11 &mdash; Individual sidebars and footers for different pages</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
