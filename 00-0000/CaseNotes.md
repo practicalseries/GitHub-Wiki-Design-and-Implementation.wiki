@@ -30,7 +30,7 @@ Points for consideration:
 <table align="center"><!-- LIST TABLE START -->
 
   <tr><!-- MAIN LIST (numbered) -->
-    <td colspan="2">
+    <td colspan="2">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>
         ⭕&emsp;&emsp;Wiki constraints
     </td>
   </tr><!-- END OF MAIN LIST -->
