@@ -1,20 +1,20 @@
-### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-0200-808080.svg"></p>
+### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-9100-808080.svg"></p>
 
 <table align="center"><tr><!-- NAVIGATION BAR -->
         <td align="center"><!-- PREVIOUS PAGE -->
-                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90.05-Basic-components-of-a-Wiki"><!-- PREVIOUS CHAPTER -->
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
-        <td align="center"><!-- PREVIOUS CHAPTER -->
-                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki">
+        <td align="center">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90-How-to-build-a-GitHub-Wiki">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><!-- HOME -->
                 <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><!-- NEXT CHAPTER -->
-                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90-How-to-build-a-GitHub-Wiki">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-template">
                 <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center"><!-- NEXT PAGE -->
-                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02.02-execution-of-controller-software">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-template">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
@@ -63,7 +63,7 @@ Licence
 &emsp;&emsp;&thinsp;[1.4. &emsp;&hairsp; &hairsp; Assumptions and limitations](home#14assumptions-and-limitations)<br>
 </details>
 
-<details open><!-- SECTION 02 -->
+<details><!-- SECTION 02 -->
 <summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-controller-software-and-structure">2.&emsp;The controller software and structure</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -101,7 +101,7 @@ Licence
 </details>
 
 <details><!-- SECTION 91 -->
-<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-imposing-a-folder-structure-on-a-wiki">91.&nbsp;&thinsp;Imposing a folder structure on a Wiki</a>
+<summary open><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-imposing-a-folder-structure-on-a-wiki">91.&nbsp;&thinsp;Imposing a folder structure on a Wiki</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;The default arrangement](91-imposing-a-folder-structure-on-a-wiki#911the-default-arrangement)<br>
