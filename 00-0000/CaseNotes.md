@@ -36,7 +36,7 @@ Points for consideration:
     </td>
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
-    <td colspan="2">&emsp;&emsp;&emsp;&emsp;&emsp;</td>
+    <td colspan="2">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td>
     <td>
         ⭕&emsp;&emsp;5000 files max
     </td>
@@ -50,7 +50,7 @@ Points for consideration:
     </td>
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
-    <td colspan="2">&emsp;&emsp;&emsp;&emsp;&emsp;</td>
+    <td colspan="2">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td>
     <td>
         ✅&emsp;&emsp;Restrictions to editing<br>
         ⭕&emsp;&emsp;Number of stars
