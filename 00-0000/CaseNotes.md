@@ -18,9 +18,11 @@ Chester &mdash; October 2024
 
 <hr><!-- CASE NOTE START -->
 
-## <img height="25px" src="https://img.shields.io/badge/Date-2024--10--21-BF504D.svg"><img width="100px" src="https://psop.uk/wi-s">ENGINEER'S LOG &emsp;&mdash;&emsp;0001
+## <img height="25px" src="https://img.shields.io/badge/Date-2024--10--21-BF504D.svg"><img width="100px" src="https://psop.uk/wi-s">General points and observations
 
 **Open list &mdash; Points for consideration:**
+
+> The date abovereflects the latest point at which the list was modified.
 
 
 <table align="center"><!-- LIST TABLE START -->
@@ -64,8 +66,25 @@ Chester &mdash; October 2024
 <hr />
 <br><!-- CASE NOTE END -->
 
+<hr><!-- CASE NOTE START -->
+
+## <img height="25px" src="https://img.shields.io/badge/Date-2024--10--21-00B050.svg"><img width="100px" src="https://psop.uk/wi-s">ENGINEER'S LOG &emsp;&mdash;&emsp;ENTRY 0001
+
+Casenotes created, open list of items to include in Wiki created. This list will remain up to date at the top of the Casenotes page. 
+
+
+**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
+<hr />
+<br><!-- CASE NOTE END -->
+
+
 <!--
-## 00xx &mdash; ENGINEER'S LOG &emsp;&emsp; &emsp;&emsp; <img height="25px" src="https://img.shields.io/badge/Date-2024--06--02-00B050.svg">
+## <img height="25px" src="https://img.shields.io/badge/Date-2024--10--21-BF504D.svg"><img width="100px" src="https://psop.uk/wi-s">ENGINEER'S LOG &emsp;&mdash;&emsp;0001
+
+## <img height="25px" src="https://img.shields.io/badge/Date-2024--10--21-00B050.svg"><img width="100px" src="https://psop.uk/wi-s">ENGINEER'S LOG &emsp;&mdash;&emsp;0001
+
+
 | Branch             | Associated Commits
 | ------------------ | -----------------------------------------------------
 | **master** | <img  eight="20px" src="https://img.shields.io/badge/Dev-D0017-000000.svg">
