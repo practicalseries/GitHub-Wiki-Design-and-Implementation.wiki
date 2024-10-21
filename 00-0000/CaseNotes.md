@@ -29,7 +29,7 @@ Chester &mdash; October 2024
 
 
 <table align="center"><!-- LIST TABLE START -->
-<tr><th colspan="2 align="left">Points</th><th align="left">Observations</th></tr>
+<tr><th colspan="2" align="left">Points</th><th align="left">Observations</th></tr>
   <tr><!-- MAIN LIST (numbered) -->
     <td colspan="2">
         ⭕&emsp;&emsp;Wiki constraints
