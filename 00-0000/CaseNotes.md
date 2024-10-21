@@ -43,13 +43,13 @@ Points for consideration:
 
   <tr><!-- MAIN LIST (numbered) -->
     <td colspan="2">
-        ✅&emsp;&emsp;Search indexing
+        ⭕&emsp;&emsp;Search indexing
     </td>
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
     <td>&emsp;&ensp;</td>
     <td>
-        ✅&emsp;&emsp;Restrictions to editing<br>
+        ⭕&emsp;&emsp;Restrictions to editing<br>
         ⭕&emsp;&emsp;Number of stars
     </td>
 
