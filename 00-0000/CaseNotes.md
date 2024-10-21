@@ -30,18 +30,17 @@ Points for consideration:
 <table align="center"><!-- LIST TABLE START -->
 
   <tr><!-- MAIN LIST (numbered) -->
-    <td>&emsp;</td>
     <td colspan="2">
         ⭕&emsp;&emsp;Wiki constraints
     </td>
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
-    <td colspan="2">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;</td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;</td>
     <td>
         ⭕&emsp;&emsp;5000 files max
     </td>
   </tr><!-- END OF SUBLIST -->
-
+</table>
  
   <tr><!-- MAIN LIST (numbered) -->
     <td>&emsp;</td>
