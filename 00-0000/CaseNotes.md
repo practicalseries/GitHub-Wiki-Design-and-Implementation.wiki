@@ -218,29 +218,6 @@ Chester &mdash; October 2024
   </tr><!-- TABLE CAPTION END -->
 </table>
 
-
-
-[whatever]:  <tr><!-- MAIN LIST (numbered) -->
-    <td colspan="2"><strong>
-                    ⭕&emsp;&emsp;MainEntry
-    </strong></td>
-    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
-  </tr><!-- END OF MAIN LIST -->
-  <tr><!-- SUBLIST -->
-    <td>&emsp;&ensp;</td>
-    <td>
-                            ⭕&emsp;&emsp;SubEntry<br>
-                            ⭕&emsp;&emsp;SubEntry<br>
-                            ⭕&emsp;&emsp;SubEntry<br>
-                            ⭕&emsp;&emsp;SubEntry<br>
-                            ⭕&emsp;&emsp;SubEntry<br>
-    </td>
-    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
-  </tr><!-- END OF SUBLIST -->
-
-
-
-
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 <hr />
@@ -285,4 +262,24 @@ Casenotes created, open list of items to include in Wiki created. This list will
 &emsp;<img height="15px" src="https://psop.uk/wi-bt">&emsp;Main list box ticked<br>
 &emsp;&emsp;&emsp;<img height="15px" src="https://psop.uk/wi-ct">&emsp;Sub list box open<br>
 ⭕✅
+
+  <tr>
+    <td colspan="2"><strong>
+                    ⭕&emsp;&emsp;MainEntry
+    </strong></td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td>
+  </tr>
+  <tr>
+    <td>&emsp;&ensp;</td>
+    <td>
+                            ⭕&emsp;&emsp;SubEntry<br>
+                            ⭕&emsp;&emsp;SubEntry<br>
+                            ⭕&emsp;&emsp;SubEntry<br>
+                            ⭕&emsp;&emsp;SubEntry<br>
+                            ⭕&emsp;&emsp;SubEntry<br>
+    </td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td>
+  </tr>
+
+
 -->
