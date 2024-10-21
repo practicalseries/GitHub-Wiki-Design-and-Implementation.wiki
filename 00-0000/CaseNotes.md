@@ -72,14 +72,16 @@ Points for consideration:
 </table><!-- LIST TABLE END -->
 
 
-
+<table align="center"><!-- LIST TABLE START -->
+<tr><td>
 &emsp;<img height="15px" src="https://psop.uk/wi-bo">&emsp;Main list box open<br>
 &emsp;&emsp;&emsp;<img height="15px" src="https://psop.uk/wi-co">&emsp;Sub list box open<br>
-
+</td></tr>
+<tr><td>
 &emsp;<img height="15px" src="https://psop.uk/wi-bt">&emsp;Main list box ticked<br>
 &emsp;&emsp;&emsp;<img height="15px" src="https://psop.uk/wi-ct">&emsp;Sub list box open<br>
-
-
+</td></tr>
+</table>
 
 
 
@@ -116,4 +118,12 @@ Points for consideration:
 - [x] Retest/reissue FC02001
 - [ ] Write FC18002 AQ Scale SMDS
 - [x] FC02001 &mdash; change out of range calculation to be based on scaled range rather than raw range (SMDS updated too) <img height="20px" src="https://img.shields.io/badge/-D0017A--000--106-BF504D.svg">
+
+
+&emsp;<img height="15px" src="https://psop.uk/wi-bo">&emsp;Main list box open<br>
+&emsp;&emsp;&emsp;<img height="15px" src="https://psop.uk/wi-co">&emsp;Sub list box open<br>
+
+&emsp;<img height="15px" src="https://psop.uk/wi-bt">&emsp;Main list box ticked<br>
+&emsp;&emsp;&emsp;<img height="15px" src="https://psop.uk/wi-ct">&emsp;Sub list box open<br>
+
 -->
