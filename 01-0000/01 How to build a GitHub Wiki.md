@@ -182,10 +182,3 @@ This is now a cloned copy of the Wiki on a local machine.
 <a name="idend"></a><!-- END OF PAGE IDENTIFIER -->
 
 
-
-- [1.      How to build a GitHub Wiki](#1how-to-build-a-github-wiki)
-  - [1.1.       What are GitHub Wiki pages?](#11what-are-github-wiki-pages)
-  - [1.2.       Understanding the Wiki pages](#12understanding-the-wiki-pages)
-  - [1.3.       Creating a Wiki for a repository](#13creating-a-wiki-for-a-repository)
-  - [1.4.     Cloning a Wiki to a local machine](#14cloning-a-wiki-to-a-local-machine)
-

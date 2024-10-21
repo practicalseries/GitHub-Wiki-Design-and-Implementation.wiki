@@ -54,10 +54,10 @@ Licence
 &emsp;&emsp;&thinsp;[1.5. &emsp;&hairsp; &hairsp; Basic components of a Wiki](01.05-Basic-components-of-a-Wiki#15basic-components-of-a-wiki-page)<br>
 &emsp;&emsp;&thinsp;[1.5.1 &ensp;&nbsp;&nbsp;&puncsp;Title bar and revision](01.05-Basic-components-of-a-Wiki#151title-bar-and-revision)<br>
 &emsp;&emsp;&thinsp;[1.5.2 &ensp;&nbsp;&nbsp;&puncsp;Contents area](01.05-Basic-components-of-a-Wiki#152contents-area)<br>
-&emsp;&emsp;&thinsp;[1.5.3 &ensp;&nbsp;&nbsp;&puncsp;Listing pages in the order you want](01.05-Basic-components-of-a-Wiki#0153listing-pages-in-the-order-you-want)<br>
-&emsp;&emsp;&thinsp;[1.6. &emsp;&hairsp; &hairsp; Sidebars and footers](01.05-Basic-components-of-a-Wiki#016sidebars-and-footers)<br>
+&emsp;&emsp;&thinsp;[1.5.3 &ensp;&nbsp;&nbsp;&puncsp;Listing pages in the order you want](01.05-Basic-components-of-a-Wiki#153listing-pages-in-the-order-you-want)<br>
+&emsp;&emsp;&thinsp;[1.6. &emsp;&hairsp; &hairsp; Sidebars and footers](01.05-Basic-components-of-a-Wiki#16sidebars-and-footers)<br>
 &emsp;&emsp;&thinsp;[1.6.1 &ensp;&nbsp;&nbsp;&puncsp;What are sidebars and footers?](01.05-Basic-components-of-a-Wiki#161what-are-sidebars-and-footers)<br>
-&emsp;&emsp;&thinsp;[1.6.2 &ensp;&nbsp;&nbsp;&puncsp;Create a sidebar or footer in GitHub](01.05-Basic-components-of-a-Wiki#0162create-a-sidebar-or-footer-in-github)<br>
+&emsp;&emsp;&thinsp;[1.6.2 &ensp;&nbsp;&nbsp;&puncsp;Create a sidebar or footer in GitHub](01.05-Basic-components-of-a-Wiki#162create-a-sidebar-or-footer-in-github)<br>
 &emsp;&emsp;&thinsp;[1.6.3 &ensp;&nbsp;&nbsp;&puncsp;Create a sidebar or footer locally](01.05-Basic-components-of-a-Wiki#163create-a-sidebar-or-footer-locally)<br>
 </details>
 
