@@ -33,7 +33,7 @@ Points for consideration:
     <td>&emsp;</td>
     <td colspan="2">
       <ol start="1">
-        <li>&emsp;&emsp;Wiki constraings</li>
+        <li>&emsp;&emsp;Wiki constraints</li>
       </ol>
     </td>
   </tr><!-- END OF MAIN LIST -->
