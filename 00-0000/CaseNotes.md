@@ -30,7 +30,7 @@ Points for consideration:
 <table align="center"><!-- LIST TABLE START -->
 
   <tr><!-- MAIN LIST (numbered) -->
-    <td colspan="2">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>
+    <td colspan="2">
         ⭕&emsp;&emsp;Wiki constraints
     </td>
   </tr><!-- END OF MAIN LIST -->
@@ -40,6 +40,23 @@ Points for consideration:
         ⭕&emsp;&emsp;5000 files max
     </td>
   </tr><!-- END OF SUBLIST -->
+
+  <tr><!-- MAIN LIST (numbered) -->
+    <td colspan="2">
+        ✅&emsp;&emsp;Search indexing
+    </td>
+  </tr><!-- END OF MAIN LIST -->
+  <tr><!-- SUBLIST -->
+    <td>&emsp;&ensp;</td>
+    <td>
+        ✅&emsp;&emsp;Restrictions to editing<br>
+        ⭕&emsp;&emsp;Number of stars
+    </td>
+
+  <tr><!-- TABLE CAPTION START -->
+    <th align="left"><sup>Additionl points &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</sup></th>
+  </tr><!-- TABLE CAPTION END -->
+
 </table>
  
   <tr><!-- MAIN LIST (numbered) -->
@@ -56,13 +73,7 @@ Points for consideration:
     </td>
   </tr><!-- END OF SUBLIST -->
     
-  <tr><!-- TABLE CAPTION START -->
-    <th> </th>
-    <th> </th>
-    <th align="left"><sup>&emsp;&#8202;Table 1 &mdash; Scope of this repository</sup></th>
-  </tr><!-- TABLE CAPTION END -->
 </table><!-- LIST TABLE END -->
-
 
 <table align="center"><!-- LIST TABLE START -->
 <tr><td>
