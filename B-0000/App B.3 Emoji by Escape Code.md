@@ -1,7 +1,7 @@
 <a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
 
 <!-- PAL LOGO AND WEB ID START-->
-<img width="896px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/ps-logo-github-wiki.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
+<img width="896px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/ps-github-wiki-logo.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-B--01--djd-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
