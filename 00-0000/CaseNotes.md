@@ -22,7 +22,7 @@ Chester &mdash; October 2024
 
 **Open list &mdash; Points for consideration:**
 
-> The date abovereflects the latest point at which the list was modified.
+> The date above reflects the latest point at which the list was modified.
 
 
 <table align="center"><!-- LIST TABLE START -->
