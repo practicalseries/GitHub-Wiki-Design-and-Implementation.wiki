@@ -26,40 +26,220 @@ Chester &mdash; October 2024
 
 
 <table align="center"><!-- LIST TABLE START -->
-<tr><th colspan="2" align="left">&emsp;&emsp;&emsp;&nbsp;Points</th><th align="left">Observations</th></tr>
+  <tr><th colspan="2" align="left">&emsp;&emsp;&emsp;&nbsp;Points</th><th align="left">Observations</th></tr>
+
   <tr><!-- MAIN LIST (numbered) -->
-    <td colspan="2">
-        ⭕&emsp;&emsp;Wiki constraints
-    </td>
-    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- COMMENT -->
+    <td colspan="2"><strong>
+                    ⭕&emsp;&emsp;General points
+    </strong></td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
     <td>&emsp;&ensp;</td>
     <td>
-        ⭕&emsp;&emsp;5000 files max
+                            ⭕&emsp;&emsp;<code>construction.txt</code> file and usage<br>
+                            ⭕&emsp;&emsp;Comments within Markdown
     </td>
-    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- COMMENT -->
- </tr><!-- END OF SUBLIST -->
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF SUBLIST -->
 
   <tr><!-- MAIN LIST (numbered) -->
-    <td colspan="2">
-        ⭕&emsp;&emsp;Search indexing
-    </td>
-    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- COMMENT -->
-</tr><!-- END OF MAIN LIST -->
+    <td colspan="2"><strong>
+                    ⭕&emsp;&emsp;Wiki structures
+    </strong></td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
     <td>&emsp;&ensp;</td>
     <td>
-        ⭕&emsp;&emsp;Restrictions to editing<br>
-        ⭕&emsp;&emsp;Number of stars
-        <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- COMMENT -->
-</td>
+                            ⭕&emsp;&emsp;Creating a Wiki for a repository<br>
+                            ⭕&emsp;&emsp;Cloning a Wiki to a local machine<br>
+                            ⭕&emsp;&emsp;Understanding how Wiki pages are stored and structured<br>
+                            ⭕&emsp;&emsp;Basic concepts of a Wiki page<br>
+                            ⭕&emsp;&emsp;Sidebars and footers<br>
+                            ⭕&emsp;&emsp;Imposing a folder structure on a Wiki<br>
+                            ⭕&emsp;&emsp;Creating different sidebars and footers for individual pages<br>
+    </td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF SUBLIST -->
+
+
+  <tr><!-- MAIN LIST (numbered) -->
+    <td colspan="2"><strong>
+                    ⭕&emsp;&emsp;Basic markdown
+    </strong></td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF MAIN LIST -->
+  <tr><!-- SUBLIST -->
+    <td>&emsp;&ensp;</td>
+    <td>
+                            ⭕&emsp;&emsp;Body text<br>
+                            ⭕&emsp;&emsp;Paragraphs<br>
+                            ⭕&emsp;&emsp;Line breaks<br>
+                            ⭕&emsp;&emsp;Horizontal lines<br>
+                            ⭕&emsp;&emsp;Emphasis bold<br>
+                            ⭕&emsp;&emsp;Emphasis italic<br>
+                            ⭕&emsp;&emsp;Emphasis underlining<br>
+                            ⭕&emsp;&emsp;Emphasis strikethrough<br>
+                            ⭕&emsp;&emsp;Lists unnumbered<br>
+                            ⭕&emsp;&emsp;Lists numbered (ordered)<br>
+                            ⭕&emsp;&emsp;Lists nested<br>
+                            ⭕&emsp;&emsp;Lists nested combinations<br>
+                            ⭕&emsp;&emsp;Block quotes<br>
+                            ⭕&emsp;&emsp;Headings<br>
+                            ⭕&emsp;&emsp;Images<br>
+                            ⭕&emsp;&emsp;Links<br>
+                            ⭕&emsp;&emsp;Escape characters<br>
+                            ⭕&emsp;&emsp;Special space characters<br>
+                            ⭕&emsp;&emsp;Using image width as a spacer<br>
+                            ⭕&emsp;&emsp;Differences between Wiki Markdown and GitHub md files<br>
+    </td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF SUBLIST -->
+
+  <tr><!-- MAIN LIST (numbered) -->
+    <td colspan="2"><strong>
+                    ⭕&emsp;&emsp;Extended markdown
+    </strong></td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF MAIN LIST -->
+  <tr><!-- SUBLIST -->
+    <td>&emsp;&ensp;</td>
+    <td>
+                            ⭕&emsp;&emsp;Link to headings<br>
+                            ⭕&emsp;&emsp;Link by reference<br>
+                            ⭕&emsp;&emsp;Tables (Markdown)<br>
+                            ⭕&emsp;&emsp;Task lists<br>
+                            ⭕&emsp;&emsp;Emojis<br>
+                            ⭕&emsp;&emsp;Footnotes and alerts<br>
+                            ⭕&emsp;&emsp;Making footnotes work on Wiki pages<br>
+                            ⭕&emsp;&emsp;Code fragments<br>
+                            ⭕&emsp;&emsp;Code fragments with syntax highlights<br>
+                            ⭕&emsp;&emsp;Framed code highlights<br>
+                            ⭕&emsp;&emsp;Built in diagrams (Mermaid)<br>
+    </td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF SUBLIST -->
+
+  <tr><!-- MAIN LIST (numbered) -->
+    <td colspan="2"><strong>
+                    ⭕&emsp;&emsp;Markdown & HTML
+    </strong></td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF MAIN LIST -->
+  <tr><!-- SUBLIST -->
+    <td>&emsp;&ensp;</td>
+    <td>
+                            ⭕&emsp;&emsp;HTML sanitisation<br>
+                            ⭕&emsp;&emsp;Permited and prescribed tags/attributes<br>
+                            ⭕&emsp;&emsp;Escape codes and sequences<br>
+                            ⭕&emsp;&emsp;Names and IDs<br>
+                            ⭕&emsp;&emsp;Tables (HTML)<br>
+                            ⭕&emsp;&emsp;Tables vertical alignment<br>
+                            ⭕&emsp;&emsp;Collapsable content<br>
+                            ⭕&emsp;&emsp;Advanced table of contents<br>
+                            ⭕&emsp;&emsp;Links with HTML<br>
+                            ⭕&emsp;&emsp;Images with HTML<br>
+                            ⭕&emsp;&emsp;Buttons<br>
+                            ⭕&emsp;&emsp;Navigation bars<br>
+    </td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF SUBLIST -->
+
+  <tr><!-- MAIN LIST (numbered) -->
+    <td colspan="2"><strong>
+                    ⭕&emsp;&emsp;Wiki constraints
+    </strong></td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF MAIN LIST -->
+  <tr><!-- SUBLIST -->
+    <td>&emsp;&ensp;</td>
+    <td>
+                            ⭕&emsp;&emsp;5000 files max
+    </td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF SUBLIST -->
+
+  <tr><!-- MAIN LIST (numbered) -->
+    <td colspan="2"><strong>
+                    ⭕&emsp;&emsp;Search indexing
+    </strong></td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF MAIN LIST -->
+  <tr><!-- SUBLIST -->
+    <td>&emsp;&ensp;</td>
+    <td>
+                            ⭕&emsp;&emsp;Restrictions to editing<br>
+    </td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF SUBLIST -->
+
+  <tr><!-- MAIN LIST (numbered) -->
+    <td colspan="2"><strong>
+                    ⭕&emsp;&emsp;Conventions, tips and tricks
+    </strong></td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF MAIN LIST -->
+  <tr><!-- SUBLIST -->
+    <td>&emsp;&ensp;</td>
+    <td>
+                            ⭕&emsp;&emsp;Practical Series conventions<br>
+                            ⭕&emsp;&emsp;Sidebars and footers contents and structure<br>
+                            ⭕&emsp;&emsp;Managing sidebars and footers<br>
+                            ⭕&emsp;&emsp;Conventions for folders, image storage and data storage<br>
+                            ⭕&emsp;&emsp;IO Badges and placeholders<br>
+                            ⭕&emsp;&emsp;Links to top, bottom and other points on a page<br>
+    </td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF SUBLIST -->
+
+  <tr><!-- MAIN LIST (numbered) -->
+    <td colspan="2"><strong>
+                    ⭕&emsp;&emsp;Managing a Wiki
+    </strong></td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF MAIN LIST -->
+  <tr><!-- SUBLIST -->
+    <td>&emsp;&ensp;</td>
+    <td>
+                            ⭕&emsp;&emsp;Revision control<br>
+                            ⭕&emsp;&emsp;History<br>
+                            ⭕&emsp;&emsp;Managing commits<br>
+                            ⭕&emsp;&emsp;rebase a Wiki<br>
+    </td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF SUBLIST -->
+
+
 
   <tr><!-- TABLE CAPTION START -->
     <th> </th>
     <th colspan="2" align="left"><sup>Table&emsp;&emsp;Open list &mdash; Points for consideration</sup>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</th>
   </tr><!-- TABLE CAPTION END -->
 </table>
+
+
+
+[whatever]:  <tr><!-- MAIN LIST (numbered) -->
+    <td colspan="2"><strong>
+                    ⭕&emsp;&emsp;MainEntry
+    </strong></td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF MAIN LIST -->
+  <tr><!-- SUBLIST -->
+    <td>&emsp;&ensp;</td>
+    <td>
+                            ⭕&emsp;&emsp;SubEntry<br>
+                            ⭕&emsp;&emsp;SubEntry<br>
+                            ⭕&emsp;&emsp;SubEntry<br>
+                            ⭕&emsp;&emsp;SubEntry<br>
+                            ⭕&emsp;&emsp;SubEntry<br>
+    </td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF SUBLIST -->
+
+
+
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
