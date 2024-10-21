@@ -5,7 +5,7 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9200--djb-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-# 92.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->Markdown, GitHub Markdown and HTML
+# 3.&emsp;&emsp;&emsp;<!-- H1 -->Markdown, GitHub Markdown and HTML
 
 This section and those following cover the standard markdown and GitHub Flavoured Markdown (GFM) formatting techniques available within Wiki pages. It also covers the use of Hypertext Markup Language (HTML) within Wiki pages. 
 
@@ -67,7 +67,7 @@ I haven’t used this yet, I don’t know enough about the SVG content language,
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 
-## 92.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;<!-- H2 -->An overview of Markdown
+## 3.1.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->An overview of Markdown
 
 Markdown is a lightweight Markup language< *(It’s a bit stupid I know, Markdown, Markup… I blame the Linux people.)*.
 
@@ -86,7 +86,7 @@ Markdown is not generally application specific; it is designed to be platform in
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 
-## 92.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->How Markdown works
+## 3.2.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->How Markdown works
 
 Markdown is written in a plain text file with the extension ```.md```. Markdown files are normally created in a text editor (in my case this is Microsoft’s Visual Studio Code or more commonly just VS Code). The following is an extract of the Markdown file for this page:
 
@@ -118,13 +118,13 @@ GitHub helps the writing process (on its website), by allowing the written ```.m
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-## 92.3.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Markdown flavours
+## 3.3.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->Markdown flavours
 
 Virtually every implementation of Markdown uses a slightly different version, each with its own features and variations. These are referred to as *“flavours”* of Markdown *(I know, the terminology is awful)*.
 
 In the case of GitHub, the only thing we need to know about is GitHub Flavoured Markdown.
 
-### 92.3.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!-- H3 -->GitHub Flavoured Markdown (GFM)
+### 3.3.1&emsp;&emsp;&emsp;&ensp;&nbsp;&puncsp;&hairsp;<!-- H3 -->GitHub Flavoured Markdown (GFM)
 
 There is a common set of rules for basic Markdown, these include adding headings, images, links, emphasis &c. These are called the **basic Markdown syntax**.
 
@@ -136,7 +136,7 @@ The following sections give an explanation of each.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-## 92.4.&emsp;&emsp;&puncsp;&nbsp;&thinsp;&thinsp;<!-- H2 -->HTML and Markdown
+## 3.4.&ensp;&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->HTML and Markdown
 
 The fact the Markdown is rendered into HTML, and the fact that Markdown by itself is lacking in certain areas, probably explains why most Markdown processors allow *certain* elements of HTML to be used directly in the Markdown text.
 
@@ -154,7 +154,7 @@ It seems to me that using HTML in Markdown is frowned upon; I see the point: Mar
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 92.4.1&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;&puncsp;<!-- H3 -->HTML with GitHub Markdown
+### 3.4.1&emsp;&emsp;&emsp;&ensp;&puncsp;&puncsp;&hairsp;<!-- H3 -->HTML with GitHub Markdown
 
 GitHub tolerates HTML in its Wiki pages *(I think reluctantly)*. It is however, quite strict about what it will allow. It does not, for example (and much to many people’s annoyance), allow the ```<style>``` tag, it thinks it is dangerous: *“not allowed for security reasons”*. It’s annoying because the style tag give access to a lot of useful things like text alignment. It also means it’s practically impossible to change font colour.
 
@@ -310,7 +310,7 @@ width<br>
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-## 92.5.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->PracticalSeries Markdown
+## 3.5.&ensp;&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->PracticalSeries Markdown
 
 I haven’t invented my own Mardown *“flavour”*, but I have discovered various workarounds and techniques that give consistency and a visual style to the PracticalSeries Wiki pages, things like the link to the top of the page that appears at the end of each section:
 

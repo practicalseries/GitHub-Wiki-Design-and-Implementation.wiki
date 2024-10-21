@@ -5,7 +5,7 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9100--diy-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-# 91.&emsp;&emsp;&nbsp;&thinsp;&hairsp;<!--H1-->Imposing a folder structure on a Wiki
+# 2.&emsp;&emsp;&emsp;<!-- H1 -->Imposing a folder structure on a Wiki
 
 It is perfectly possible to impose a folder structure on a GitHub Wiki, but it is not possible to do so within GitHub itself. It must be done in a local repository (I use VS Code as my editor) and the folders then pushed back to GitHub.
 
@@ -15,7 +15,7 @@ The big advantage to using a folder structure is that it allows different sideba
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br><!-- No blank line below -->                               <!-- LINK TO TOP END -->
-## 91.1.&emsp;&emsp;&ensp;&ensp;&puncsp;<!--H2-->The default arrangement
+## 2.1.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->The default arrangement
 
 By default, any page created by GitHub in a Wiki will be in the repository folder:
 
@@ -64,7 +64,7 @@ Managing the repository locally gives much more flexibility to the structure of 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br><!-- No blank line below -->                               <!-- LINK TO TOP END -->
-## 91.2.&emsp;&emsp;&ensp;&ensp;&puncsp;<!--H2-->A practical Wiki folder structure
+## 2.2.&ensp;&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->A practical Wiki folder structure
 
 The default arrangement may be enough for small Wikis, but it is not sufficient for more complex Wikis like the PracticalSeries (PS) Wiki repositories, these contain quite comprehensive sets of documentation and need a little more sophistication. This sophistication is achieved by storing each Wiki page in its own subfolder.
 
@@ -97,7 +97,7 @@ All the other pages (including this one) are in their own subfolder. This page (
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 91.2.1&emsp;&emsp;&ensp;&nbsp;&ensp;&puncsp;&thinsp;<!--H3-->Page Numbering in the Wiki structure
+### 2.2.1&emsp;&emsp;&emsp;&ensp;&nbsp;&puncsp;&hairsp;<!-- H3 -->Page Numbering in the Wiki structure
 
 All pages within the PAL Software Wiki are given chapter, section and division numbers (with the exception of the Home page, the CaseNotes page and the Licence page — all of which are covered in section xxx), the following diagram shows the folder and file structure for the first two chapters of the PAL Software Wiki:
 
@@ -116,7 +116,7 @@ Thus, ```2.1.3  Built-in system blocks``` is **Division 3**, of **Section 1** in
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 91.2.2&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!--H3-->Rules for page numbering
+### 2.2.2&emsp;&emsp;&emsp;&emsp;<!-- H3 -->Rules for page numbering
 
 The rules for how Chapters, Sections and Divisions are split into Wiki pages is fairly arbitrary and generally depends on the resultant length of the Wiki page.
 
@@ -147,7 +147,7 @@ The third page starts at Section 2.2 (Execution of Controller software) and cont
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 91.2.3&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!--H3-->Subfolder names for Wiki pages
+### 2.2.3&emsp;&emsp;&emsp;&emsp;<!-- H3 -->Subfolder names for Wiki pages
 
 Each PS Wiki page is stored in its own subfolder. The subfolder is simply a number in the format:
 	```Cc-SsDd```
@@ -172,7 +172,7 @@ If a page were to start at a Division, say Chapter 11, Section 12, Division 15; 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 91.2.4&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;&puncsp;<!--H3-->Page names for Wiki pages
+### 2.2.4&emsp;&emsp;&emsp;&emsp;<!-- H3 -->Page names for Wiki pages
 
 There are two things of importance when naming pages, the first is that GitHub always displays the page filename name at the top of the Wiki page:
 
@@ -271,7 +271,7 @@ Again the page files are shown in orange, the individual subfolders in white and
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### 91.2.5&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&puncsp;<!--H3-->Storing images and other data
+### 2.2.5&emsp;&emsp;&emsp;&emsp;<!-- H3 -->Storing images and other data
 
 Images and data for a particular page are stored in two separate folders within the subfolder for a particular page, this can be seen here:
 
@@ -297,7 +297,7 @@ The ```04-data``` folder is to store any other type of file that may be linked t
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br><!-- No blank line below -->                               <!-- LINK TO TOP END -->
-## 91.3.&emsp;&emsp;&ensp;&ensp;&puncsp;<!--H2-->Different sidebars and footers for Wiki pages
+## 2.3.&ensp;&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Different sidebars and footers for Wiki pages
 
 It was mentioned earlier (section 91.2) that the PS Wiki pages require the ability for each Wiki page to have its own sidebar and footer (rather than using the default sidebar and footer created using GitHub). It turns out that it is remarkably easy, the only problem being that it has to be done on a local machine and then pushed to GitHub. It can’t be done via the GitHub directly.
 

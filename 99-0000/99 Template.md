@@ -226,7 +226,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus l
 ## 0.0.&ensp;&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
 ## B.2.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
 ## B.1.&ensp;&emsp;&emsp;&ensp;&emsp14;&emsp13;<!-- H2 -->Heading 1.1 (Section)█
-## 1.1.&ensp;&emsp;&emsp;&ensp;&emsp13;&emsp13;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
 ## 1.4.&ensp;&emsp;&emsp;&emsp;&hairsp;<!-- H2 -->Heading 1.1 (Section)█
 ## 1.7.&ensp;&emsp;&ensp;&nbsp;&puncsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
 ## 4.4.&ensp;&emsp;&ensp;&nbsp;&thinsp;&ensp;&nbsp;&thinsp;<!-- H2 -->Heading 1.1 (Section)█
@@ -259,6 +258,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam quis faucibus l
 
 **[:arrow_up: Top](#colorwhitetop)**
 <br><br>
+### 0.0.0&emsp;&emsp;&emsp;&emsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
+### 0.0.4&emsp;&emsp;&emsp;&emsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
 ### 1.1.1&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;&hairsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
 ### 1.1.2&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&puncsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
 ### 1.1.4&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&nbsp;<!-- H3 -->Heading 1.1.1 (Subsection)█
