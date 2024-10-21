@@ -16,10 +16,8 @@ This Case Notes file was created on October 21<sup>st</sup>, 2024.
 Michael Gledhill
 Chester &mdash; October 2024
 
-<hr>
-<br>
+<hr><!-- CASE NOTE START -->
 
-<!-- CASE NOTE START -->
 ## <img height="25px" src="https://img.shields.io/badge/Date-2024--10--21-BF504D.svg"><img width="100px" src="https://psop.uk/wi-s">ENGINEER'S LOG &emsp;&mdash;&emsp;0001
 
 **Open list &mdash; Points for consideration:**
