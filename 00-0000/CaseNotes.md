@@ -22,8 +22,7 @@ Chester &mdash; October 2024
 
 
 <!-- CASE NOTE START -->
-## 0001 &mdash; ENGINEER'S LOG
-<p align="right"><img height="15px" src="https://img.shields.io/badge/Date-2024--10--21-BF504D.svg"></P>
+## 0001 &mdash; ENGINEER'S LOG <p align="right"><img height="15px" src="https://img.shields.io/badge/Date-2024--10--21-BF504D.svg"></P>
 
 Points for consideration:
 
