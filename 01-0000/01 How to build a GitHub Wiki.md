@@ -180,8 +180,12 @@ This is now a cloned copy of the Wiki on a local machine.
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
 <a name="idend"></a><!-- END OF PAGE IDENTIFIER -->
-- [90.    How to build a GitHub Wiki](#90how-to-build-a-github-wiki)
-  - [90.1.       What are GitHub Wiki pages?](#901what-are-github-wiki-pages)
-  - [90.2.       Understanding the Wiki pages](#902understanding-the-wiki-pages)
-  - [90.3.       Creating a Wiki for a repository](#903creating-a-wiki-for-a-repository)
-  - [90.4.      Cloning a Wiki to a local machine](#904cloning-a-wiki-to-a-local-machine)
+
+
+
+- [1.      How to build a GitHub Wiki](#1how-to-build-a-github-wiki)
+  - [1.1.       What are GitHub Wiki pages?](#11what-are-github-wiki-pages)
+  - [1.2.       Understanding the Wiki pages](#12understanding-the-wiki-pages)
+  - [1.3.       Creating a Wiki for a repository](#13creating-a-wiki-for-a-repository)
+  - [1.4.     Cloning a Wiki to a local machine](#14cloning-a-wiki-to-a-local-machine)
+
