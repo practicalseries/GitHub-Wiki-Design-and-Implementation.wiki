@@ -73,10 +73,10 @@ Points for consideration:
 
 
 
-&emsp;<img height="15px" src="https://psop.uk/wi-bo">&emsp;&emsp;Main list box open
-&emsp;&emsp;&emsp;&emsp;<img height="15px" src="https://psop.uk/wi-co">&emsp;&emsp;Sub list box open
+&emsp;<img height="15px" src="https://psop.uk/wi-bo">&emsp;&emsp;Main list box open<br>
+&emsp;&emsp;&emsp;&emsp;<img height="15px" src="https://psop.uk/wi-co">&emsp;&emsp;Sub list box open<br>
 
-&emsp;<img height="15px" src="https://psop.uk/wi-bt">&emsp;&emsp;Main list box ticked
+&emsp;<img height="15px" src="https://psop.uk/wi-bt">&emsp;&emsp;Main list box ticked<br>
 
 
 
