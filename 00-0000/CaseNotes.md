@@ -19,9 +19,11 @@ Chester &mdash; October 2024
 <hr>
 <br>
 
+- [The Engineer's Casenotes](#the-engineers-casenotes)
+  - [ENGINEER'S LOG  — 0001](#engineers-log-0001)
 
 <!-- CASE NOTE START -->
-## <img height="25px" src="https://img.shields.io/badge/Date-2024--10--21-BF504D.svg"><img width="100px" src="https://psop.uk/wi-s">0001 &mdash; ENGINEER'S LOG
+## <img height="25px" src="https://img.shields.io/badge/Date-2024--10--21-BF504D.svg"><img width="100px" src="https://psop.uk/wi-s">ENGINEER'S LOG &emsp;&mdash;&emsp;0001
 
 Points for consideration:
 
