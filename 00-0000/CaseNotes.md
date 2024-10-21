@@ -92,6 +92,7 @@ Chester &mdash; October 2024
                             ⭕&emsp;&emsp;Escape characters<br>
                             ⭕&emsp;&emsp;Special space characters<br>
                             ⭕&emsp;&emsp;Using image width as a spacer<br>
+                            ⭕&emsp;&emsp;Image spacer in Headings<br>
                             ⭕&emsp;&emsp;Differences between Wiki Markdown and GitHub md files<br>
     </td>
     <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
