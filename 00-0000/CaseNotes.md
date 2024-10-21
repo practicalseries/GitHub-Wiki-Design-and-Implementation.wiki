@@ -32,35 +32,28 @@ Points for consideration:
   <tr><!-- MAIN LIST (numbered) -->
     <td>&emsp;</td>
     <td colspan="2">
-      <ol start="1">
-        <li>&emsp;&emsp;Wiki constraints</li>
-      </ol>
+        ⭕&emsp;&emsp;Wiki constraints
     </td>
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
     <td colspan="2">&emsp;&emsp;&emsp;&emsp;</td>
     <td>
-      <ul>
-        <li>&emsp;&emsp;5000 files max</li>
-      </ul>
+        ⭕&emsp;&emsp;5000 files max
     </td>
   </tr><!-- END OF SUBLIST -->
 
+ 
   <tr><!-- MAIN LIST (numbered) -->
     <td>&emsp;</td>
     <td colspan="2">
-      <ol start="2">
-        <li>&emsp;&emsp;Search indexing</li>
-      </ol>
+        ✅&emsp;&emsp;Search indexing
     </td>
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
     <td colspan="2">&emsp;&emsp;&emsp;&emsp;</td>
     <td>
-      <ul>
-        <li>&emsp;&emsp;Restrictions to editing</li>
-        <li>&emsp;&emsp;Number of stars</li>
-      </ul>
+        ✅&emsp;&emsp;Restrictions to editing
+        ⭕&emsp;&emsp;Number of stars
     </td>
   </tr><!-- END OF SUBLIST -->
     
@@ -79,7 +72,7 @@ Points for consideration:
 </td></tr>
 <tr><td>
 &emsp;✅&emsp;Main list box ticked<br>
-&emsp;&emsp;&emsp;✅&emsp;Sub list box open<br>
+&emsp;&emsp;&emsp;<img height="15px" src="https://psop.uk/wi-ct">&emsp;Sub list box open<br>
 </td></tr>
 </table>
 
