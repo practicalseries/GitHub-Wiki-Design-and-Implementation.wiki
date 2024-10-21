@@ -74,17 +74,17 @@ Points for consideration:
 
 <table align="center"><!-- LIST TABLE START -->
 <tr><td>
-&emsp;<img height="15px" src="https://psop.uk/wi-bo">&emsp;Main list box open<br>
-&emsp;&emsp;&emsp;<img height="15px" src="https://psop.uk/wi-co">&emsp;Sub list box open<br>
+&emsp;⭕&emsp;Main list box open<br>
+&emsp;&emsp;&emsp;⭕&emsp;Sub list box open<br>
 </td></tr>
 <tr><td>
-&emsp;<img height="15px" src="https://psop.uk/wi-bt">&emsp;Main list box ticked<br>
-&emsp;&emsp;&emsp;<img height="15px" src="https://psop.uk/wi-ct">&emsp;Sub list box open<br>
+&emsp;✅&emsp;Main list box ticked<br>
+&emsp;&emsp;&emsp;✅&emsp;Sub list box open<br>
 </td></tr>
 </table>
 
 
-
+⭕✅
 
 
 
