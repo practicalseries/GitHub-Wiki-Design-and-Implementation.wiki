@@ -20,9 +20,8 @@ Chester &mdash; October 2024
 <br>
 
 
-
 <!-- CASE NOTE START -->
-## <img height="15px" src="https://img.shields.io/badge/Date-2024--10--21-BF504D.svg">&emsp;&emsp;&emsp;&emsp;0001 &mdash; ENGINEER'S LOG
+## <img height="25px" src="https://img.shields.io/badge/Date-2024--10--21-BF504D.svg"><img width="100px" src="https://psop.uk/wi-s">0001 &mdash; ENGINEER'S LOG
 
 Points for consideration:
 
