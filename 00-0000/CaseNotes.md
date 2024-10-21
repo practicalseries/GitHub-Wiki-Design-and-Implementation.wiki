@@ -54,7 +54,7 @@ Points for consideration:
     </td>
 
   <tr><!-- TABLE CAPTION START -->
-    <th></th>
+    <th>&emsp;&ensp;</th>
     <th align="left"><sup>Table Additionl points &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</sup></th>
   </tr><!-- TABLE CAPTION END -->
 
