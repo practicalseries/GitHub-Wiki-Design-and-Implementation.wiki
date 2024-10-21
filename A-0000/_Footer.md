@@ -3,7 +3,7 @@
                 <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90.05-Basic-components-of-a-Wiki"><!-- PREVIOUS CHAPTER -->
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center">
-                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90-How-to-build-a-GitHub-Wiki">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-How-to-build-a-GitHub-Wiki">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><!-- HOME -->
                 <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki">
@@ -23,9 +23,9 @@ CaseNotes
 Licence
 02-Controller-software-and-structure
 02.02-Execution-of-Controller-software
-90-How-to-build-a-GitHub-Wiki
-91-Imposing-a-folder-structure-on-a-Wiki
-92-Markdown,-GitHub-Markdown-and-HTML
+01-How-to-build-a-GitHub-Wiki
+02-Imposing-a-folder-structure-on-a-Wiki
+03-Markdown,-GitHub-Markdown-and-HTML
 99-Template
 -->
 

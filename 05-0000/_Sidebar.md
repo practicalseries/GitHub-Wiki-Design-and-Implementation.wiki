@@ -5,7 +5,7 @@
                 <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90.05-Basic-components-of-a-Wiki">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center"><!-- PREVIOUS CHAPTER -->
-                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90-How-to-build-a-GitHub-Wiki">
+                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-How-to-build-a-GitHub-Wiki">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><!-- HOME -->
                 <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki">
@@ -25,9 +25,9 @@ CaseNotes
 Licence
 02-Controller-software-and-structure
 02.02-Execution-of-Controller-software
-90-How-to-build-a-GitHub-Wiki
-91-Imposing-a-folder-structure-on-a-Wiki
-92-Markdown,-GitHub-Markdown-and-HTML
+01-How-to-build-a-GitHub-Wiki
+02-Imposing-a-folder-structure-on-a-Wiki
+03-Markdown,-GitHub-Markdown-and-HTML
 92.02-Basic-Markdown-and-syntax
 99-Template
 -->
@@ -84,13 +84,13 @@ Licence
 </details>
 
 <details><!-- SECTION 90 -->
-<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90-How-to-build-a-GitHub-Wiki">90.&nbsp;&thinsp;How to build a GitHub Wiki</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-How-to-build-a-GitHub-Wiki">90.&nbsp;&thinsp;How to build a GitHub Wiki</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;What are GitHub Wiki pages?](90-How-to-build-a-GitHub-Wiki#901what-are-github-wiki-pages)<br>
-&emsp;&emsp;&thinsp;[90.2. &emsp;&hairsp;&hairsp;Understanding the Wiki pages](90-How-to-build-a-GitHub-Wiki#902understanding-the-wiki-pages)<br>
-&emsp;&emsp;&thinsp;[90.3. &emsp;&hairsp;&hairsp;Creating a Wiki for a repository](90-How-to-build-a-GitHub-Wiki#903creating-a-wiki-for-a-repository)<br>
-&emsp;&emsp;&thinsp;[90.4. &emsp;&hairsp;&hairsp;Cloning a Wiki to a local machine](90-How-to-build-a-GitHub-Wiki#904cloning-a-wiki-to-a-local-machine)<br>
+&emsp;&emsp;&thinsp;[90.1. &emsp;&hairsp;&hairsp;What are GitHub Wiki pages?](01-How-to-build-a-GitHub-Wiki#901what-are-github-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[90.2. &emsp;&hairsp;&hairsp;Understanding the Wiki pages](01-How-to-build-a-GitHub-Wiki#902understanding-the-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[90.3. &emsp;&hairsp;&hairsp;Creating a Wiki for a repository](01-How-to-build-a-GitHub-Wiki#903creating-a-wiki-for-a-repository)<br>
+&emsp;&emsp;&thinsp;[90.4. &emsp;&hairsp;&hairsp;Cloning a Wiki to a local machine](01-How-to-build-a-GitHub-Wiki#904cloning-a-wiki-to-a-local-machine)<br>
 &emsp;&emsp;&thinsp;[90.5. &emsp;&hairsp;&hairsp;Basic components of a Wiki](90.05-Basic-components-of-a-Wiki#905basic-components-of-a-wiki-page)<br>
 &emsp;&emsp;&thinsp;[90.5.1 &ensp;&thinsp;Title bar and revision](90.05-Basic-components-of-a-Wiki#9051title-bar-and-revision)<br>
 &emsp;&emsp;&thinsp;[90.5.2 &ensp;&thinsp;Contents area](90.05-Basic-components-of-a-Wiki#9052contents-area)<br>
@@ -102,29 +102,29 @@ Licence
 </details>
 
 <details><!-- SECTION 91 -->
-<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-imposing-a-folder-structure-on-a-wiki">91.&nbsp;&thinsp;Imposing a folder structure on a Wiki</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-imposing-a-folder-structure-on-a-wiki">91.&nbsp;&thinsp;Imposing a folder structure on a Wiki</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;The default arrangement](91-imposing-a-folder-structure-on-a-wiki#911the-default-arrangement)<br>
-&emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;A practical Wiki folder structure](91-imposing-a-folder-structure-on-a-wiki#912a-practical-wiki-folder-structure)<br>
-&emsp;&emsp;&thinsp;[91.2.1 &ensp;&thinsp;Page Numbering in the Wiki](91-imposing-a-folder-structure-on-a-wiki#9121page-numbering-in-the-wiki-structure)<br>
-&emsp;&emsp;&thinsp;[91.2.2 &ensp;&thinsp;Rules for page numbering](91-imposing-a-folder-structure-on-a-wiki#9122rules-for-page-numbering)<br>
-&emsp;&emsp;&thinsp;[91.2.2 &ensp;&thinsp;Subfolder names for Wiki pages](91-imposing-a-folder-structure-on-a-wiki#9123subfolder-names-for-wiki-pages)<br>
-&emsp;&emsp;&thinsp;[91.2.3 &ensp;&thinsp;Page names for Wiki pages](91-imposing-a-folder-structure-on-a-wiki#9124page-names-for-wiki-pages)<br>
-&emsp;&emsp;&thinsp;[91.2.4 &ensp;&thinsp;Storing images and other data](91-imposing-a-folder-structure-on-a-wiki#9125storing-images-and-other-data)<br>
+&emsp;&emsp;&thinsp;[91.1. &emsp;&hairsp;&hairsp;The default arrangement](02-imposing-a-folder-structure-on-a-wiki#911the-default-arrangement)<br>
+&emsp;&emsp;&thinsp;[91.2. &emsp;&hairsp;&hairsp;A practical Wiki folder structure](02-imposing-a-folder-structure-on-a-wiki#912a-practical-wiki-folder-structure)<br>
+&emsp;&emsp;&thinsp;[91.2.1 &ensp;&thinsp;Page Numbering in the Wiki](02-imposing-a-folder-structure-on-a-wiki#9121page-numbering-in-the-wiki-structure)<br>
+&emsp;&emsp;&thinsp;[91.2.2 &ensp;&thinsp;Rules for page numbering](02-imposing-a-folder-structure-on-a-wiki#9122rules-for-page-numbering)<br>
+&emsp;&emsp;&thinsp;[91.2.2 &ensp;&thinsp;Subfolder names for Wiki pages](02-imposing-a-folder-structure-on-a-wiki#9123subfolder-names-for-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[91.2.3 &ensp;&thinsp;Page names for Wiki pages](02-imposing-a-folder-structure-on-a-wiki#9124page-names-for-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[91.2.4 &ensp;&thinsp;Storing images and other data](02-imposing-a-folder-structure-on-a-wiki#9125storing-images-and-other-data)<br>
 </details>
 
 <details open><!-- SECTION 92 -->
-<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/92-Markdown,-GitHub-Markdown-and-HTML">92.&nbsp;&thinsp;Markdown, GitHub Markdown and HTML</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/03-Markdown,-GitHub-Markdown-and-HTML">92.&nbsp;&thinsp;Markdown, GitHub Markdown and HTML</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[A note by the Author](92-Markdown,-GitHub-Markdown-and-HTML)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Some useful Markdown sites](92-Markdown,-GitHub-Markdown-and-HTML#some-useful-markdown-sites)<br>
-&emsp;&emsp;&thinsp;[92.1. &emsp;&hairsp;&hairsp;An overview of Markdown](92-Markdown,-GitHub-Markdown-and-HTML#921an-overview-of-markdown)<br>
-&emsp;&emsp;&thinsp;[92.1.1 &ensp;&thinsp;How Markdown works](92-Markdown,-GitHub-Markdown-and-HTML#9211how-markdown-works)<br>
-&emsp;&emsp;&thinsp;[92.1.2 &ensp;&thinsp;Markdown flavours](92-Markdown,-GitHub-Markdown-and-HTML#9212markdown-flavours)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GitHub Flavoured Markdown (GFM)](92-Markdown,-GitHub-Markdown-and-HTML#github-flavoured-markdown-gfm)<br>
-&emsp;&emsp;&thinsp;[92.1.3 &ensp;&thinsp;PracticalSeries Markdown](92-Markdown,-GitHub-Markdown-and-HTML#9213practicalseries-markdown)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[A note by the Author](03-Markdown,-GitHub-Markdown-and-HTML)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Some useful Markdown sites](03-Markdown,-GitHub-Markdown-and-HTML#some-useful-markdown-sites)<br>
+&emsp;&emsp;&thinsp;[92.1. &emsp;&hairsp;&hairsp;An overview of Markdown](03-Markdown,-GitHub-Markdown-and-HTML#921an-overview-of-markdown)<br>
+&emsp;&emsp;&thinsp;[92.1.1 &ensp;&thinsp;How Markdown works](03-Markdown,-GitHub-Markdown-and-HTML#9211how-markdown-works)<br>
+&emsp;&emsp;&thinsp;[92.1.2 &ensp;&thinsp;Markdown flavours](03-Markdown,-GitHub-Markdown-and-HTML#9212markdown-flavours)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[GitHub Flavoured Markdown (GFM)](03-Markdown,-GitHub-Markdown-and-HTML#github-flavoured-markdown-gfm)<br>
+&emsp;&emsp;&thinsp;[92.1.3 &ensp;&thinsp;PracticalSeries Markdown](03-Markdown,-GitHub-Markdown-and-HTML#9213practicalseries-markdown)<br>
 &emsp;&emsp;&thinsp;[92.2. &emsp;&hairsp;&hairsp;Basic Markdown and syntax](92.02-Basic-Markdown-and-syntax#922basic-markdown-and-syntax)<br>
 &emsp;&emsp;&thinsp;[92.2.1 &ensp;&thinsp;Body text and fonts](92.02-Basic-Markdown-and-syntax#9221body-text-and-fonts)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp; &hairsp;&thinsp;&thinsp;[Body text responsive design](92.02-Basic-Markdown-and-syntax#body-text-responsive-design)<br>

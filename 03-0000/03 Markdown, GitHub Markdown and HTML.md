@@ -92,8 +92,8 @@ Markdown is written in a plain text file with the extension ```.md```. Markdown 
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/92-0000/02-images/fig-92-01.png?bxno=1514" alt="A Markdown file"></td></tr>
-<tr><td align="center"><em>Figure 92.1 &mdash; A Markdown file</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/03-0000/02-images/fig-03-01.png?bxno=1514" alt="A Markdown file"></td></tr>
+<tr><td align="center"><em>Figure 3.1 &mdash; A Markdown file</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -108,7 +108,7 @@ B --> C{<br>HTML<br><br>}
 C --> D[<br>Rendered output<br>in a browser<br><br>]
 ```
 <table align="center"><!-- IMAGE CAPTION -->
-<tr><td align="center"><em>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Figure 92.2 &mdash; A visual representation of the Markdown process&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</em></td></tr>
+<tr><td align="center"><em>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;Figure 3.2 &mdash; A visual representation of the Markdown process&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE CAPTION END-->
 
@@ -192,7 +192,7 @@ The tags that GitHub specifically does not allow (**BLACKLIST**) are:
     &lt;video&gt;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>
     &lt;xmp&gt;<br>
 </td>
-<tr><td colspan="4" align="center"><em>Table 92.1 &mdash; GitHub Markdown <strong>BLACKLISTED</strong> HTML tags</em></td></tr>
+<tr><td colspan="4" align="center"><em>Table 3.1 &mdash; GitHub Markdown <strong>BLACKLISTED</strong> HTML tags</em></td></tr>
 </tr></table>
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -210,7 +210,7 @@ The tags that GitHub specifically supports (**WHITELIST**) are (by tag type):
 <tr><td valign="top">Tables:</td><td valign="top">&lt;table&gt;&ensp;&lt;thead&gt;&ensp;&lt;tbody&gt;&ensp;&lt;tfoot&gt;&ensp;&lt;tr&gt;&ensp;&lt;td&gt;&ensp;&lt;th&gt;</td></tr>
 <tr><td valign="top">Text (block):</td><td valign="top">&lt;p&gt;&ensp;&lt;div&gt;&ensp;&lt;blockquote&gt;&ensp;&lt;details&gt;&ensp;&lt;summary&gt;&ensp;&lt;pre&gt;</td></tr>
 <tr><td valign="top">Text (inline):</td><td valign="top">&lt;b&gt;&ensp;&lt;i&gt;&ensp;&lt;strong&gt;&ensp;&lt;em&gt;&ensp;&lt;code&gt;&ensp;&lt;ins&gt;&ensp;&lt;u&gt;&ensp;&lt;del&gt;&ensp;&lt;s&gt;&ensp;&lt;sup&gt;&ensp;&lt;sub&gt;&ensp;&lt;samp&gt;&ensp;&lt;q&gt;&ensp;&lt;var&gt;</td></tr>
-<tr><td colspan="2" align="center"><em>Table 92.2 &mdash; GitHub Markdown <strong>WHITELISTED</strong> HTML tags</em></td></tr>
+<tr><td colspan="2" align="center"><em>Table 3.2 &mdash; GitHub Markdown <strong>WHITELISTED</strong> HTML tags</em></td></tr>
 </tr></table>
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -305,7 +305,7 @@ value<br>
 vspace<br>
 width<br>
 </td>
-<tr><td colspan="4" align="center"><em>Table 92.3 &mdash; GitHub Markdown <strong>WHITELISTED</strong> HTML attributes</em></td></tr>
+<tr><td colspan="4" align="center"><em>Table 3.3 &mdash; GitHub Markdown <strong>WHITELISTED</strong> HTML attributes</em></td></tr>
 </tr></table>
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->

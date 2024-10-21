@@ -29,8 +29,8 @@ Entering the above link in a web browser will take you to the Home page of the P
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-01.png?bxno=1513" alt="The PAL Software Wiki home page"></td></tr>
-<tr><td align="center"><em>Figure 91.1 &mdash; The PAL Software Wiki home page</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-0000/02-images/fig-02-01.png?bxno=1513" alt="The PAL Software Wiki home page"></td></tr>
+<tr><td align="center"><em>Figure 2.1 &mdash; The PAL Software Wiki home page</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -55,8 +55,8 @@ If all the Wiki pages were built using GitHub and if that Wiki repository were c
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-02.png?bxno=1513" alt="The default GitHub arrangement for a Wiki"></td></tr>
-<tr><td align="center"><em>Figure 91.2 &mdash; The default GitHub arrangement for a Wiki</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-0000/02-images/fig-02-02.png?bxno=1513" alt="The default GitHub arrangement for a Wiki"></td></tr>
+<tr><td align="center"><em>Figure 2.2 &mdash; The default GitHub arrangement for a Wiki</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -86,12 +86,12 @@ The PAL Software Wiki only has the Home page, a common logo image and the home p
 
 * ```_Footer.md```
 
-All the other pages (including this one) are in their own subfolder. This page (```91 Imposing a folder structure on a Wiki.md```), for example, is in the folder ```91-0000 ```, it can be seen here in VS Code:
+All the other pages (including this one) are in their own subfolder. This page (```91 Imposing a folder structure on a Wiki.md```), for example, is in the folder ```02-0000 ```, it can be seen here in VS Code:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-03.png?bxno=1513" alt="Wiki page subdirectory"></td></tr>
-<tr><td align="center"><em>Figure 91.3 &mdash; Wiki page subdirectory</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-0000/02-images/fig-02-03.png?bxno=1513" alt="Wiki page subdirectory"></td></tr>
+<tr><td align="center"><em>Figure 2.3 &mdash; Wiki page subdirectory</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -103,8 +103,8 @@ All pages within the PAL Software Wiki are given chapter, section and division n
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-04.png?bxno=1513" alt="Chapter, section and division numbering"></td></tr>
-<tr><td align="center"><em>Figure 91.4 &mdash; Chapter, section and division numbering</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-0000/02-images/fig-02-04.png?bxno=1513" alt="Chapter, section and division numbering"></td></tr>
+<tr><td align="center"><em>Figure 2.4 &mdash; Chapter, section and division numbering</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -178,8 +178,8 @@ There are two things of importance when naming pages, the first is that GitHub a
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-05.png?bxno=1513" alt="Page name displayed at top of a Wiki page"></td></tr>
-<tr><td align="center"><em>Figure 91.5 &mdash; Page name displayed at top of a Wiki page</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-0000/02-images/fig-02-05.png?bxno=1513" alt="Page name displayed at top of a Wiki page"></td></tr>
+<tr><td align="center"><em>Figure 2.5 &mdash; Page name displayed at top of a Wiki page</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -187,7 +187,7 @@ The second point is that the page filename is also listed in the GitHub generate
 
 The first point isn’t particularly serious, but the name should match the first heading on the page (in this case Execution of Controller software).
 
-The second point is slightly more problematic, the order of the pages in the Pages area is determined by GitHub and it lists the pages in alphanumeric order (based on the ASCII table https://www.ascii-code.com/ order of characters). This was covered briefly in [Section 91.2](91-Basic-components-of-a-Wiki#912contents-area), but is explained more fully here:
+The second point is slightly more problematic, the order of the pages in the Pages area is determined by GitHub and it lists the pages in alphanumeric order (based on the ASCII table https://www.ascii-code.com/ order of characters). This was covered briefly in [Section 91.2](02-Basic-components-of-a-Wiki#912contents-area), but is explained more fully here:
 
 If pages were numbered directly with Chapter, Section and Division then the following pages:
 
@@ -201,8 +201,8 @@ Would appear in the Pages area as:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-03.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
-<tr><td align="center"><em>Figure 91.3 &mdash; Pages listed in the wrong order</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-0000/02-images/fig-02-03.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><em>Figure 2.3 &mdash; Pages listed in the wrong order</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -215,8 +215,8 @@ To get round this problem Chapter, Section and Division number must always be tw
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-04.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
-<tr><td align="center"><em>Figure 91.4 &mdash; Pages listed in the right order</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-0000/02-images/fig-02-04.png?bxno=1513" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><em>Figure 2.4 &mdash; Pages listed in the right order</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -246,13 +246,13 @@ The rules are thus:
 
 4. The title text (the ```.md``` filename) must be correctly capitalised (this is how GitHub will generate the title).
 
-For the example shown in Figure 91.7, the repository would have the following files:
+For the example shown in Figure 2.7, the repository would have the following files:
 
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-08.png?bxno=1513" alt="Page naming conventions in a folder structure"></td></tr>
-<tr><td align="center"><em>Figure 91.8 &mdash; Page naming conventions in a folder structure</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-0000/02-images/fig-02-08.png?bxno=1513" alt="Page naming conventions in a folder structure"></td></tr>
+<tr><td align="center"><em>Figure 2.8 &mdash; Page naming conventions in a folder structure</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -262,8 +262,8 @@ The folder structures and files for the PAL Software Wiki are shown below (as of
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-09.png?bxno=1513" alt="PAL Software Wiki folder structure"></td></tr>
-<tr><td align="center"><em>Figure 91.9 &mdash; PAL Software Wiki folder structure</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-0000/02-images/fig-02-09.png?bxno=1513" alt="PAL Software Wiki folder structure"></td></tr>
+<tr><td align="center"><em>Figure 2.9 &mdash; PAL Software Wiki folder structure</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -277,8 +277,8 @@ Images and data for a particular page are stored in two separate folders within 
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-10.png?bxno=1513" alt="Storing images and data"></td></tr>
-<tr><td align="center"><em>Figure 91.10 &mdash; Storing images and data</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-0000/02-images/fig-02-10.png?bxno=1513" alt="Storing images and data"></td></tr>
+<tr><td align="center"><em>Figure 2.10 &mdash; Storing images and data</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -290,7 +290,7 @@ And any data files (there are none yet) are stored in
 
 &emsp;&emsp;&emsp;```04-data```
 
-It can be seen in Figure 90.22 that there are three ```.png``` images stored for the page:
+It can be seen in Figure 1.22 that there are three ```.png``` images stored for the page:
 &emsp;&emsp;&emsp;```02.02 Execution of Controller software.md```
 
 The ```04-data``` folder is to store any other type of file that may be linked to a particular page *(say a pdf file that is not stored anywhere else)*.
@@ -307,8 +307,8 @@ It can be seen here:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE START-->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/91-0000/02-images/fig-91-11.png?bxno=1513" alt="Individual sidebars and footers for different pages"></td></tr>
-<tr><td align="center"><em>Figure 91.11 &mdash; Individual sidebars and footers for different pages</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/02-0000/02-images/fig-02-11.png?bxno=1513" alt="Individual sidebars and footers for different pages"></td></tr>
+<tr><td align="center"><em>Figure 2.11 &mdash; Individual sidebars and footers for different pages</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 

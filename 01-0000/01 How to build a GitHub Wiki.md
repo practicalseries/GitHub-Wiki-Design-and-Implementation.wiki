@@ -5,7 +5,7 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-9000--djd-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-# 90.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->How to build a GitHub Wiki
+# 1.&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H1 -->How to build a GitHub Wiki
 
 This page originally started life as a template page, a set of examples that I could quickly access and copy to the more relevant Wiki pages in this repository.
 
@@ -33,7 +33,7 @@ The upshot of all this is that what started as a simple template page has become
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-## 90.1.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;<!-- H2 -->What are GitHub Wiki pages?
+## 1.1.&ensp;&emsp;&emsp;&ensp;&emsp13;&emsp13;&hairsp;<!-- H2 -->What are GitHub Wiki pages?
 
 GitHub Wikis *(as they are called)* are simply a set of pages where the documentation for a repository can be stored.
 
@@ -46,8 +46,8 @@ Every repository in GitHub can have Wiki pages, it’s a built-in function of Gi
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90-0000/02-images/fig-90-01.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
-<tr><td align="center"><em>Figure 90.1 &mdash; Accessing a Wiki</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/02-images/fig-01-01.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><em>Figure 1.1 &mdash; Accessing a Wiki</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -57,8 +57,8 @@ To disable the Wiki option for a repository, click **Settings** (point 2 in the 
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90-0000/02-images/fig-90-02.png?bxno=0944" alt="Disabling a Wiki">
-<tr><td align="center"><em>Figure 90.2 &mdash; Disabling a Wiki</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/02-images/fig-01-02.png?bxno=0944" alt="Disabling a Wiki">
+<tr><td align="center"><em>Figure 1.2 &mdash; Disabling a Wiki</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -68,7 +68,7 @@ To disable the Wiki option for a repository, click **Settings** (point 2 in the 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-## 90.2.&emsp;&emsp;&nbsp;&thinsp;&hairsp;&thinsp;&hairsp;<!-- H2 -->Understanding the Wiki pages
+## 1.2.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->Understanding the Wiki pages
 
 The way the Wiki pages work and the way they link to a repository takes a bit of getting used to. In its simplest form a GitHub Wiki document is just a markdown file (just like ```readme.md```) that lives in a separate area of a GitHub repository. In practice (and this can be slightly hard to grasp) it doesn’t actually get stored in the main repository (although it has the same start to its URL). For example, the ``readme.md`` file in the PS2001-PAL Software repository has the following URL:
 
@@ -86,14 +86,14 @@ The Wiki pages are in fact a repository in their own right, they are associated 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-## 90.3.&emsp;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;<!-- H2 -->Creating a Wiki for a repository
+## 1.3.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H2 -->Creating a Wiki for a repository
 
 This bit is easy, in the main repository, click the Wiki link at the top:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90-0000/02-images/fig-90-03.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
-<tr><td align="center"><em>Figure 90.3 &mdash; Creating a Wiki</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/02-images/fig-01-03.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><em>Figure 1.3 &mdash; Creating a Wiki</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -101,8 +101,8 @@ This opens the create first page screen:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90-0000/02-images/fig-90-04.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
-<tr><td align="center"><em>Figure 90.4 &mdash; Create the first page</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/02-images/fig-01-04.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><em>Figure 1.4 &mdash; Create the first page</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -112,8 +112,8 @@ This creates the main page of the Wiki; this page is always called ```Home``` (i
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90-0000/02-images/fig-90-05.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
-<tr><td align="center"><em>Figure 90.5 &mdash; Home page</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/02-images/fig-01-05.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><em>Figure 1.5 &mdash; Home page</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -136,15 +136,15 @@ To create the page, click **Save page** and that’s it, clicking the Wiki link 
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90-0000/02-images/fig-90-06.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
-<tr><td align="center"><em>Figure 90.6 &mdash; The newly created Wiki</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/02-images/fig-01-06.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><em>Figure 1.6 &mdash; The newly created Wiki</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 
-## 90.4.&emsp;&emsp;&puncsp;&nbsp;&thinsp;&thinsp;<!-- H2 -->Cloning a Wiki to a local machine
+## 1.4.&ensp;&emsp;&emsp;&emsp;&hairsp;<!-- H2 -->Cloning a Wiki to a local machine
 
 The Wiki repository can be opened locally on a machine using the “**clone this wiki locally**” link on any Wiki page, clicking the link copies the wiki link to the clipboard, in this case it is:
 
@@ -162,8 +162,8 @@ To make a local copy of this repository using VS Code:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90-0000/02-images/fig-90-07.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
-<tr><td align="center"><em>Figure 90.7 &mdash; Clone a local copy of a Wiki</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/02-images/fig-01-07.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><em>Figure 1.7 &mdash; Clone a local copy of a Wiki</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -171,8 +171,8 @@ To make a local copy of this repository using VS Code:
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90-0000/02-images/fig-90-08.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
-<tr><td align="center"><em>Figure 90.8 &mdash; A local copy of the Wiki</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/02-images/fig-01-08.png?bxno=0936" alt="Accessing a Wiki"></td></tr>
+<tr><td align="center"><em>Figure 1.8 &mdash; A local copy of the Wiki</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 

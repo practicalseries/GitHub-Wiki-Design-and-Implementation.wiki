@@ -22,7 +22,7 @@ Body text in Markdown is whatever text is on a line that is not formatted by som
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
 <tr><td>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum.</td></tr>
-<tr><td align="center"><em>Figure 93.1 &mdash; Body text on a GitHub Wiki page</em></td></tr>
+<tr><td align="center"><em>Figure 4.1 &mdash; Body text on a GitHub Wiki page</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -34,8 +34,8 @@ The font colour is a dark grey colour (not black), it is in fact the RGB colour 
 
 <br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/93-0000/02-images/fig-92-04.png?bxno=1202" alt="A Markdown file"></td></tr>
-<tr><td align="center"><em>Figure 93.2 &mdash; Body text font colour</em></td></tr>
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/04-0000/02-images/fig-03-04.png?bxno=1202" alt="A Markdown file"></td></tr>
+<tr><td align="center"><em>Figure 4.2 &mdash; Body text font colour</em></td></tr>
 </table>
 <br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
 
@@ -72,7 +72,7 @@ Taking the first 29 lines of the above extract (these are complete lines and end
         <td align="left">Lowercase alphabets: </td>
         <td align="left">5.4</td>
 </tr><tr>
-<td colspan="2" align="center"><em>Table 93.1 &mdash; GitHub body text metrics</em></td>
+<td colspan="2" align="center"><em>Table 4.1 &mdash; GitHub body text metrics</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 By most publishing standards, these figures are way too high, the lines are too long for comfortable reading.
@@ -113,7 +113,7 @@ There is no difference between body text in sidebars and in footers they are exa
         <td align="left">&lt;p&gt;In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.&lt;/p&gt;</td>
         <td align="left">In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 93.2 &mdash; Body text example</em></td>
+<td colspan="3" align="center"><em>Table 4.2 &mdash; Body text example</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -143,7 +143,7 @@ Markup does not allow for the alignment of body text (it is always left justifie
         <td align="left">Font: Segoe UI<br>Colour: <code>rgb(31, 35, 40) #1F2328</code><br>Font size: 16px<br>Line spacing: 24px (150%)<br>Underlined: No</td>
         <td align="left">Font: Segoe UI<br>Colour: <code>rgb(31, 35, 40) #1F2328</code><br><strong>Font size: 12px<br>Line spacing: 18px (150%)</strong><br>Underlined: No</td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 93.3 &mdash; Body text properties</em></td>
+<td colspan="3" align="center"><em>Table 4.3 &mdash; Body text properties</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -165,7 +165,7 @@ Within Markdown, paragraphs have to be separated by a blank line, the following 
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1<br>2<br>3&nbsp;&nbsp;&nbsp;Paragraph 2</td>
         <td align="left"><p>Paragraph 1</p><p>Paragraph 2</p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.3 &mdash; Separate paragraphs</em></td>
+<td colspan="2" align="center"><em>Figure 4.3 &mdash; Separate paragraphs</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- DOUBLE FIGURE TABLE END-->
 
 Leaving out the blank line between paragraphs, causes the paragraphs to merge together:
@@ -177,7 +177,7 @@ Leaving out the blank line between paragraphs, causes the paragraphs to merge to
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1<br>2&nbsp;&nbsp;&nbsp;Paragraph 2</td>
         <td align="left"><p>Paragraph 1Paragraph 2</p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.4 &mdash; Not separate paragraphs</em></td>
+<td colspan="2" align="center"><em>Figure 4.4 &mdash; Not separate paragraphs</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- DOUBLE FIGURE TABLE END-->
 
 In the second example, GitHub effectively ignores the physical line break after Paragraph 1 (the actual line break cause by hitting the enter key). 
@@ -199,7 +199,7 @@ To force a line break, use ```<br>``` at the end of the line where the break is 
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1&lt;br&gt;<br>2&nbsp;&nbsp;&nbsp;Paragraph 2<br>3<br>4&nbsp;&nbsp;&nbsp;Paragraph 3&lt;br&gt;Paragraph 4</td>
         <td align="left"><p>Paragraph 1<br>Paragraph 2<br><br>Paragraph 3<br>Paragraph 4</p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.5 &mdash; Forced line breaks</em></td>
+<td colspan="2" align="center"><em>Figure 4.5 &mdash; Forced line breaks</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -220,7 +220,7 @@ It is hard to see two spaces at the end of a line (they don’t show up in most 
         <td align="left">1&nbsp;&nbsp;&nbsp;Paragraph 1∘∘<br>2&nbsp;&nbsp;&nbsp;Paragraph 2</td>
         <td align="left"><p>Paragraph 1<br>Paragraph 2</p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.6 &mdash; Trailing space line breaks</em></td>
+<td colspan="2" align="center"><em>Figure 4.6 &mdash; Trailing space line breaks</em></td>
 </tr><tr>
 <td colspan="2" align="right">∘&emsp;<em>indicates a space</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
@@ -247,13 +247,13 @@ It is hard to see two spaces at the end of a line (they don’t show up in most 
         <td align="left">&lt;p&gt;Lorem.&lt;/p&gt;&lt;p&gt;Consectetur elit.&lt;/p&gt;</td>
         <td align="left">Lorem ipsum.<br><br>Consectetur elit.</td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 93.4 &mdash; Paragraph examples</em></td>
+<td colspan="3" align="center"><em>Table 4.4 &mdash; Paragraph examples</em></td>
 </tr><tr>
         <td align="left">Lorem ipsum.&lt;br&gt;Consectetur elit.</td>
         <td align="left">&lt;p&gt;Lorem ipsum.&lt;br&gt;Consectetur<br> elit.&lt;/p&gt;</td>
         <td align="left">Lorem ipsum.<br>Consectetur elit.</td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 93.5 &mdash; Line break examples</em></td>
+<td colspan="3" align="center"><em>Table 4.5 &mdash; Line break examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -272,7 +272,7 @@ Any text can be made bold by surrounding it with two asterisks (\*\*) i.e.
         <td align="left">The next word is in **bold**</td>
         <td align="left"><p>The next word is in <strong>bold</strong></p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.7 &mdash; Bold text</em></td>
+<td colspan="2" align="center"><em>Figure 4.7 &mdash; Bold text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Bold can carry over between lines:
@@ -284,7 +284,7 @@ Bold can carry over between lines:
         <td align="left">This is not in bold **the rest of the line is in bold<br><br>And so is this.**</td>
         <td align="left"><p>This is not in bold <strong>the rest of the line is in bold<br><br>And so is this.</strong></p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.8 &mdash; Bold text</em></td>
+<td colspan="2" align="center"><em>Figure 4.8 &mdash; Bold text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 A double underscore can be used in exactly the same way
@@ -296,7 +296,7 @@ A double underscore can be used in exactly the same way
         <td align="left">The next word is in __bold__</td>
         <td align="left"><p>The next word is in <strong>bold</strong></p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.9 &mdash; Bold text</em></td>
+<td colspan="2" align="center"><em>Figure 4.9 &mdash; Bold text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 > [!CAUTION]<!-- CAUTION ALERT, BLANK LINE ABOVE -->
@@ -330,7 +330,7 @@ The use of two underscore characters for bold in the middle of a word is misinte
         <td align="left">&lt;p&gt;Lorem.&lt;strong&gt;ipsum dolor sit&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;<br>&lt;strong&gt;Consectetur&lt;/strong&gt; elit.&lt;/p&gt;</td>
         <td align="left"><p>Lorem <strong>ipsum dolor sit </strong></p><p><strong> Consectetur</strong> elit.</p></td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 93.6 &mdash; Bold text examples</em></td>
+<td colspan="3" align="center"><em>Table 4.6 &mdash; Bold text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -349,7 +349,7 @@ Any text can be made italic by surrounding it with a single asterisk (\*) i.e.
         <td align="left">The next word is in *italics*</td>
         <td align="left"><p>The next word is in <em>italics</em></p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.10 &mdash; italic text</em></td>
+<td colspan="2" align="center"><em>Figure 4.10 &mdash; italic text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Italics can carry over between lines:
@@ -361,7 +361,7 @@ Italics can carry over between lines:
         <td align="left">This is not in italics *the rest of the line is in italics<br><br>And so is this.*</td>
         <td align="left"><p>This is not in italics <em>the rest of the line is in italics<br><br>And so is this.</em></p></td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 93.11 &mdash; italic text</em></td>
+<td  colspan="2" align="center"><em>Figure 4.11 &mdash; italic text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 A single underscore can be used in exactly the same way
@@ -373,7 +373,7 @@ A single underscore can be used in exactly the same way
         <td align="left">The next word is in _italics_</td>
         <td align="left"><p>The next word is in <em>italics</em></p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.12 &mdash; italic text</em></td>
+<td colspan="2" align="center"><em>Figure 4.12 &mdash; italic text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 > [!CAUTION]<!-- CAUTION ALERT, BLANK LINE ABOVE -->
@@ -406,7 +406,7 @@ The use of underscore characters for italics in the middle of a word is misinter
         <td align="left">&lt;p&gt;Lorem.&lt;strong&gt;ipsum dolor sit&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;<br>&lt;strong&gt;Consectetur&lt;/strong&gt; elit.&lt;/p&gt;</td>
         <td align="left"><p>Lorem <strong>ipsum dolor sit </strong></p><p><strong> Consectetur</strong> elit.</p></td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 93.7 &mdash; Bold text examples</em></td>
+<td colspan="3" align="center"><em>Table 4.7 &mdash; Bold text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -425,7 +425,7 @@ Any text can be made both bold and italic by surrounding it with three asterisks
         <td align="left">This is both ***bold and italic***</td>
         <td align="left"><p>This is both <strong><em>bold and italci</em></strong></p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.13 &mdash; Bold and italic text</em></td>
+<td colspan="2" align="center"><em>Figure 4.13 &mdash; Bold and italic text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Bold and Italic text can carry over between lines:
@@ -437,7 +437,7 @@ Bold and Italic text can carry over between lines:
         <td align="left">This is normal ***the rest of the line is in bold and italics<br><br>And so is this.***</td>
         <td align="left"><p>This is normal <strong><em>the rest of the line is in bold and italics</em><br><br>And so is this.</strong></p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.14 &mdash; Bold and italic text</em></td>
+<td colspan="2" align="center"><em>Figure 4.14 &mdash; Bold and italic text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Three underscores can be used in exactly the same way
@@ -449,7 +449,7 @@ Three underscores can be used in exactly the same way
         <td align="left">This is both ___bold and italic__</td>
         <td align="left"><p>This is both <strong>bold and italic</strong></p></td>
 </tr><tr>
-<td colspan="2" align="center"><em>Figure 93.15 &mdash; Bold text</em></td>
+<td colspan="2" align="center"><em>Figure 4.15 &mdash; Bold text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 > [!CAUTION]<!-- CAUTION ALERT, BLANK LINE ABOVE -->
@@ -483,7 +483,7 @@ The use of underscore characters in the middle of a word is misinterpreted by so
         <td align="left">&lt;p&gt;Lorem.&lt;strong&gt;&lt;em&gt;ipsum dolor sit&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;<br>&lt;strong&gt;&lt;em&gt;Consectetur&lt;/em&gt;&lt;/strong&gt; elit.&lt;/p&gt;</td>
         <td align="left"><p>Lorem <strong>ipsum dolor sit </strong></p><p><strong> Consectetur</strong> elit.</p></td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 93.8 &mdash; Bold and italic text examples</em></td>
+<td colspan="3" align="center"><em>Table 4.8 &mdash; Bold and italic text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -502,7 +502,7 @@ There is no direct support for underlining text in Markdown (nothing with asteri
         <td align="left">The next word is &lt;u&gt;underlined&lt;/u&gt;</td>
         <td align="left"><p>The next word is <u>underlined</u></p></td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 93.16 &mdash; Underlined text</em></td>
+<td  colspan="2" align="center"><em>Figure 4.16 &mdash; Underlined text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Unlike bold and italics, underlining cannot carry over between lines. Each line must be underlined individually
@@ -514,7 +514,7 @@ Unlike bold and italics, underlining cannot carry over between lines. Each line 
         <td align="left">This is not underlined &lt;u&gt;the rest of the line is&lt;/u&gt;<br><br>&lt;u&gt;And so is this.&lt;/u&gt;</td>
         <td align="left"><p>This is not underlined <u>the rest of the line is</u><br><br><u>And so is this.</u></p></td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 93.17 &mdash; Underlined text</em></td>
+<td  colspan="2" align="center"><em>Figure 4.17 &mdash; Underlined text</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -538,7 +538,7 @@ Unlike bold and italics, underlining cannot carry over between lines. Each line 
         <td align="left">&lt;p&gt;Lorem.&lt;u&gt;ipsum&lt;/u&gt; dolor sit&lt;/p&gt;</td>
         <td align="left">Lorem <u>ipsum</u> dolor sit</td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 93.9 &mdash; Underlined text examples</em></td>
+<td colspan="3" align="center"><em>Table 4.9 &mdash; Underlined text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -556,7 +556,7 @@ Any text can be struck through by surrounding it with a double tilde (\~\~) i.e.
         <td align="left">The next word has been ~~struck through~~</td>
         <td align="left"><p>The next word is <s>struck through</s></p></td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 93.18 &mdash; Strikethrough</em></td>
+<td  colspan="2" align="center"><em>Figure 4.18 &mdash; Strikethrough</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 Unlike bold and italics, strikethrough cannot carry over between lines. Each line must be struck through individually
@@ -568,7 +568,7 @@ Unlike bold and italics, strikethrough cannot carry over between lines. Each lin
         <td align="left">This is not struck through ~~the rest of the line is~~;<br><br>~~And so is this.~~</td>
         <td align="left"><p>This is not struck through <s>the rest of the line is</s><br><br><s>And so is this.</s></p></td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 93.19 &mdash; Strikethrough</em></td>
+<td  colspan="2" align="center"><em>Figure 4.19 &mdash; Strikethrough</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -591,7 +591,7 @@ Unlike bold and italics, strikethrough cannot carry over between lines. Each lin
         <td align="left">&lt;p&gt;Lorem.&lt;s&gt;ipsum&lt;/s&gt; dolor sit&lt;/p&gt;</td>
         <td align="left">Lorem <s>ipsum</s> dolor sit</td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 93.10 &mdash; Strikethrough text examples</em></td>
+<td colspan="3" align="center"><em>Table 4.10 &mdash; Strikethrough text examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -617,7 +617,7 @@ The following are all horizontal rules
 ***<br><br>---<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<br>___<br><br>&lt;hr&gt;</td>
         <td align="center" valign="top"><hr><br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td>
 </tr><tr>
-<td  colspan="2" align="center"><em>Figure 93.20 &mdash; Horizontal rule</em></td>
+<td  colspan="2" align="center"><em>Figure 4.20 &mdash; Horizontal rule</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 This is what it looks like on a Wiki page (below):
@@ -644,7 +644,7 @@ This is what it looks like on a Wiki page (below):
         <td align="center" valign="top">&lt;hr&gt;<br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td>
         <td align="center" valign="top"><hr><br>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td>
 </tr><tr>
-<td colspan="3" align="center"><em>Table 93.11 &mdash; Horizontal rule examples</em></td>
+<td colspan="3" align="center"><em>Table 4.11 &mdash; Horizontal rule examples</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -751,7 +751,7 @@ The following characters can all be “escaped” by placing a backslash before 
                             <td align="center"><p>\|</p></td>
                         </tr>
 <tr>
-<td colspan="3" align="center"><em>Table 93.12 &mdash; Markdown escape characters</em></td>
+<td colspan="3" align="center"><em>Table 4.12 &mdash; Markdown escape characters</em></td>
 </tr></table>
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
@@ -800,7 +800,7 @@ There are several of these reserved characters in HTML:
                             <td align="left"><p>&amp;apos;</p></td>
                         </tr>
 <tr>
-<td colspan="4" align="center"><em>Table 93.13 &mdash; HTML reserved characters</em></td>
+<td colspan="4" align="center"><em>Table 4.13 &mdash; HTML reserved characters</em></td>
 </tr></table>
 
 HTML provides two mechanisms for getting around this problem, the first is a series of escape sequences *(sometimes called symbol codes)* that start with an ampersand (&) followed by a meaningful group of characters *(well, meaningful in a way, some require a degree of interpretation)* and ending with a semicolon (;&zwj;). For example, the escape sequence for a less than symbol (<) is ```&lt;```
@@ -1583,7 +1583,7 @@ The following table gives a list of common escape sequence and escape codes:
                             <td align="center">&amp;#0937;</td>
                         </tr>
 <!-- Caption -->        <tr>
-                            <td colspan="8">Table 93.14 &mdash; HTML common escape sequences and codes</td>
+                            <td colspan="8">Table 4.14 &mdash; HTML common escape sequences and codes</td>
                         </tr>
 </table>
 
@@ -1619,7 +1619,7 @@ Markdown (and GitHub Markdown) ignore multiple spaces. In the following example,
                             <td align="center">Test          Test</td>
                         </tr>
 <tr>
-<td colspan="2" align="center"><em>Table 93.15 &mdash; Markdown ignores multiple consecutive spaces</em></td>
+<td colspan="2" align="center"><em>Table 4.15 &mdash; Markdown ignores multiple consecutive spaces</em></td>
 </tr><tr>
 <td colspan="2" align="right">∘&emsp;<em>indicates a space</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
@@ -1637,7 +1637,7 @@ This is the same example with five non-breaking spaces between the two words “
                             <td align="center">Test&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Test</td>
                         </tr>
 <tr>
-<td colspan="2" align="center"><em>Table 93.16 &mdash; Markdown does not ignore multiple consecutive non-breaking spaces</em></td>
+<td colspan="2" align="center"><em>Table 4.16 &mdash; Markdown does not ignore multiple consecutive non-breaking spaces</em></td>
 </tr><tr>
 <td colspan="2" align="right">∘&emsp;<em>indicates a space</em></td>
 </tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
@@ -1708,7 +1708,7 @@ Markdown supports several such space characters; this is a full list — the spa
                             <td align="center"><p>&amp;hairsp;</p></td>
                         </tr>
 <tr>
-<td colspan="8" align="center"><em>Table 93.17 &mdash; Differnt spaces and relative widths</em></td>
+<td colspan="8" align="center"><em>Table 4.17 &mdash; Differnt spaces and relative widths</em></td>
 </tr></table>
 
 > The column containing four consecutive spaces (of each type) is included to amplify the differences in size between the differnet types of spaces. The space types are listed in order of diminishing width.
@@ -1835,7 +1835,7 @@ The following tables give the width in pixels of each different type of space ch
                             <td align="center"><p>2.00</p></td>
                         </tr>
 <tr>
-<td colspan="8" align="center"><em>Table 93.18 &mdash; Space widths (in pixels) for the main page</em></td>
+<td colspan="8" align="center"><em>Table 4.18 &mdash; Space widths (in pixels) for the main page</em></td>
 </tr></table>
 
 <table align="center">
@@ -1953,7 +1953,7 @@ The following tables give the width in pixels of each different type of space ch
                             <td align="center"><p>7.80</p></td>
                         </tr>
 <tr>
-<td colspan="8" align="center"><em>Table 93.19 &mdash; Space widths (in pixels) for the sidebars and footers</em></td>
+<td colspan="8" align="center"><em>Table 4.19 &mdash; Space widths (in pixels) for the sidebars and footers</em></td>
 </tr></table>
 
 > All widths are measured using the Edge browser with page maginification set to 100% on a monitor set to its native resolution (2560 × 1440px).
@@ -1970,12 +1970,12 @@ Emojis and emoticons are pictograms that can be embedded in text to convey some 
 Engineer have only one rule for using emojis:<br><br>
 <strong>DON’T EVER!</strong>
 </p></td>
-<td valign="top" align="center"><img height="200px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/93-0000/02-images/sgsmiley.png?bxno=1202"></td>
+<td valign="top" align="center"><img height="200px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/04-0000/02-images/sgsmiley.png?bxno=1202"></td>
 </tr>
 </table>
 
 
-<img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/93-0000/02-images/fig-92-04.png?bxno=1202" alt="A Markdown file">
+<img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/04-0000/02-images/fig-03-04.png?bxno=1202" alt="A Markdown file">
 
 
 & ampersand
