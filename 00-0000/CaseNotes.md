@@ -25,7 +25,7 @@ Chester &mdash; October 2024
 <!-- CASE NOTE START -->
 ## <img height="25px" src="https://img.shields.io/badge/Date-2024--10--21-BF504D.svg"><img width="100px" src="https://psop.uk/wi-s">ENGINEER'S LOG &emsp;&mdash;&emsp;0001
 
-Points for consideration:
+**Open list &mdash; Points for consideration:**
 
 
 <table align="center"><!-- LIST TABLE START -->
@@ -34,29 +34,33 @@ Points for consideration:
     <td colspan="2">
         ⭕&emsp;&emsp;Wiki constraints
     </td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- COMMENT -->
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
     <td>&emsp;&ensp;</td>
     <td>
         ⭕&emsp;&emsp;5000 files max
     </td>
-  </tr><!-- END OF SUBLIST -->
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- COMMENT -->
+ </tr><!-- END OF SUBLIST -->
 
   <tr><!-- MAIN LIST (numbered) -->
     <td colspan="2">
         ⭕&emsp;&emsp;Search indexing
     </td>
-  </tr><!-- END OF MAIN LIST -->
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- COMMENT -->
+</tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
     <td>&emsp;&ensp;</td>
     <td>
         ⭕&emsp;&emsp;Restrictions to editing<br>
         ⭕&emsp;&emsp;Number of stars
-    </td>
+        <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- COMMENT -->
+</td>
 
   <tr><!-- TABLE CAPTION START -->
     <th> </th>
-    <th align="left"><sup>Table Additionl points</sup>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</th>
+    <th colspan="2" align="left"><sup>Table Additionl points</sup>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</th>
   </tr><!-- TABLE CAPTION END -->
 </table>
 
