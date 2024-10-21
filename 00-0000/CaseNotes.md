@@ -221,7 +221,6 @@ Chester &mdash; October 2024
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-<hr />
 <br><!-- CASE NOTE END -->
 
 <hr><!-- CASE NOTE START -->
