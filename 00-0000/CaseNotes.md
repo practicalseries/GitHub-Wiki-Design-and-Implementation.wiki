@@ -60,7 +60,7 @@ Chester &mdash; October 2024
 
   <tr><!-- TABLE CAPTION START -->
     <th> </th>
-    <th colspan="2" align="left"><sup>Table&emsp;&emsp;Open list &mdash; Points for consideration</sup></th>
+    <th colspan="2" align="left"><sup>Table&emsp;&emsp;Open list &mdash; Points for consideration</sup>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</th>
   </tr><!-- TABLE CAPTION END -->
 </table>
 
