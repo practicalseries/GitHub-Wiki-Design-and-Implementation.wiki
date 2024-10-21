@@ -35,7 +35,7 @@ Points for consideration:
     </td>
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
-    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;</td>
+    <td>&emsp;&ensp;</td>
     <td>
         ⭕&emsp;&emsp;5000 files max
     </td>
