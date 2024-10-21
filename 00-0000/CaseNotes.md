@@ -58,50 +58,6 @@ Points for consideration:
     <th align="left"><sup>Table Additionl points</sup>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</th>
   </tr><!-- TABLE CAPTION END -->
 
-</table>
- 
-  <tr><!-- MAIN LIST (numbered) -->
-    <td>&emsp;</td>
-    <td colspan="2">
-        ✅&emsp;&emsp;Search indexing
-    </td>
-  </tr><!-- END OF MAIN LIST -->
-  <tr><!-- SUBLIST -->
-    <td colspan="2">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;</td>
-    <td>
-        ✅&emsp;&emsp;Restrictions to editing<br>
-        ⭕&emsp;&emsp;Number of stars
-    </td>
-  </tr><!-- END OF SUBLIST -->
-    
-</table><!-- LIST TABLE END -->
-
-<table align="center"><!-- LIST TABLE START -->
-<tr><td>
-&emsp;⭕&emsp;Main list box open<br>
-&emsp;&emsp;&emsp;⭕&emsp;Sub list box open<br>
-</td></tr>
-<tr><td>
-&emsp;✅&emsp;Main list box ticked<br>
-&emsp;&emsp;&emsp;<img height="15px" src="https://psop.uk/wi-ct">&emsp;Sub list box open<br>
-</td></tr>
-</table>
-
-
-⭕✅
-
-
-
-
-
-
-
-1. Add enumerated "STATUS" variable (reflecting opened, closing, starting &c.) to all device types to allow GraphicIO objects to interact better
-
-- [x] Retest/reissue FC02001
-- [ ] Write FC18002 AQ Scale SMDS
-- [x] FC02001 &mdash; change out of range calculation to be based on scaled range rather than raw range (SMDS updated too) <img height="20px" src="https://img.shields.io/badge/-D0017A--000--106-BF504D.svg">
-
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
@@ -129,5 +85,5 @@ Points for consideration:
 
 &emsp;<img height="15px" src="https://psop.uk/wi-bt">&emsp;Main list box ticked<br>
 &emsp;&emsp;&emsp;<img height="15px" src="https://psop.uk/wi-ct">&emsp;Sub list box open<br>
-
+⭕✅
 -->
