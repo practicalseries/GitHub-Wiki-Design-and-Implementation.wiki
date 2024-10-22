@@ -252,7 +252,7 @@ This is a [hover text][id1] example.
 
 TOOLTIP HTML
 
-<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki" title="HOME PAGE">Link to Home page</a>
+<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki" title="<h3>HOME PAGE</h3>">Link to Home page</a>
 
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
