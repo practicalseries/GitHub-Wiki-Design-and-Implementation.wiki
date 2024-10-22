@@ -250,6 +250,11 @@ TOOTLTIP
 [id1]: ## "<h3>Heading hover text</h3><br>Normal text"
 This is a [hover text][id1] example.
 
+TOOLTIP HTML
+
+<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki" title="HOME PAGE">Link to Home page</a>
+
+
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
 <hr />
