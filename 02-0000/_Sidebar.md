@@ -31,8 +31,12 @@ Licence
 99-Template
 -->
 
+<!-- HOME -->
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/">Home</a>
+
 <!-- CASENOTES -->
 &emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/CaseNotes">Casenotes</a>
+
 
 <details><!-- LICENCE -->
 <summary>&emsp;&ensp;&nbsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/licence">The licences and other details</a>
