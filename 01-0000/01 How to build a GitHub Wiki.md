@@ -5,7 +5,7 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-0100--dju-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-# 1.&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H1 -->How to build a GitHub Wiki
+# 1.&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H1 -->Introducing the GitHub Wiki
 
 This page originally started life as a template page, a set of examples that I could quickly access and copy to the more relevant Wiki pages in this repository.
 

@@ -23,7 +23,7 @@ CaseNotes
 Licence
 02-Controller-software-and-structure
 02.02-Execution-of-Controller-software
-01-How-to-build-a-GitHub-Wiki
+01-Introducing-the-GitHub-Wiki
 02-Imposing-a-folder-structure-on-a-Wiki
 03-Markdown,-GitHub-Markdown-and-HTML
 99-Template

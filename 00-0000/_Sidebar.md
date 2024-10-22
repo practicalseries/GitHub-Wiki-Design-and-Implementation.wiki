@@ -21,7 +21,7 @@ CaseNotes
 Licence
 02-Controller-software-and-structure
 02.02-Execution-of-Controller-software
-01-How-to-build-a-GitHub-Wiki
+01-Introducing-the-GitHub-Wiki
 02-Imposing-a-folder-structure-on-a-Wiki
 03-Markdown,-GitHub-Markdown-and-HTML
 99-Template
@@ -44,13 +44,13 @@ Licence
 </details>
 
 <details><!-- SECTION 01 -->
-<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-How-to-build-a-GitHub-Wiki">1.&emsp;How to build a GitHub Wiki</a>
+<summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-Introducing-the-GitHub-Wiki">1.&emsp;Introducing the GitHub Wiki</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&thinsp;[1.1. &emsp;&hairsp; &hairsp; What are GitHub Wiki pages?](01-How-to-build-a-GitHub-Wiki#11what-are-github-wiki-pages)<br>
-&emsp;&emsp;&thinsp;[1.2. &emsp;&hairsp; &hairsp; Understanding the Wiki pages](01-How-to-build-a-GitHub-Wiki#12understanding-the-wiki-pages)<br>
-&emsp;&emsp;&thinsp;[1.3. &emsp;&hairsp; &hairsp; Creating a Wiki for a repository](01-How-to-build-a-GitHub-Wiki#13creating-a-wiki-for-a-repository)<br>
-&emsp;&emsp;&thinsp;[1.4. &emsp;&hairsp; &hairsp; Cloning a Wiki to a local machine](01-How-to-build-a-GitHub-Wiki#14cloning-a-wiki-to-a-local-machine)<br>
+&emsp;&emsp;&thinsp;[1.1. &emsp;&hairsp; &hairsp; What are GitHub Wiki pages?](01-Introducing-the-GitHub-Wiki#11what-are-github-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[1.2. &emsp;&hairsp; &hairsp; Understanding the Wiki pages](01-Introducing-the-GitHub-Wiki#12understanding-the-wiki-pages)<br>
+&emsp;&emsp;&thinsp;[1.3. &emsp;&hairsp; &hairsp; Creating a Wiki for a repository](01-Introducing-the-GitHub-Wiki#13creating-a-wiki-for-a-repository)<br>
+&emsp;&emsp;&thinsp;[1.4. &emsp;&hairsp; &hairsp; Cloning a Wiki to a local machine](01-Introducing-the-GitHub-Wiki#14cloning-a-wiki-to-a-local-machine)<br>
 &emsp;&emsp;&thinsp;[1.5. &emsp;&hairsp; &hairsp; Basic components of a Wiki](01.05-Basic-components-of-a-Wiki#15basic-components-of-a-wiki-page)<br>
 &emsp;&emsp;&thinsp;[1.5.1 &ensp;&nbsp;&nbsp;&puncsp;Title bar and revision](01.05-Basic-components-of-a-Wiki#151title-bar-and-revision)<br>
 &emsp;&emsp;&thinsp;[1.5.2 &ensp;&nbsp;&nbsp;&puncsp;Contents area](01.05-Basic-components-of-a-Wiki#152contents-area)<br>
