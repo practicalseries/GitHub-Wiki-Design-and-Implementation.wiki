@@ -143,6 +143,7 @@ Chester &mdash; October 2024
                             ⭕&emsp;&emsp;Images with HTML<br>
                             ⭕&emsp;&emsp;Buttons<br>
                             ⭕&emsp;&emsp;Navigation bars<br>
+                            ⭕&emsp;&emsp;Tootltips for links<br>
     </td>
     <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
   </tr><!-- END OF SUBLIST -->
@@ -211,7 +212,20 @@ Chester &mdash; October 2024
     <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
   </tr><!-- END OF SUBLIST -->
 
-
+  <tr><!-- MAIN LIST (numbered) -->
+    <td colspan="2"><strong>
+                    ⭕&emsp;&emsp;Appendix content
+    </strong></td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF MAIN LIST -->
+  <tr><!-- SUBLIST -->
+    <td>&emsp;&ensp;</td>
+    <td>
+                            ⭕&emsp;&emsp;Wiki settings<br>
+                            ⭕&emsp;&emsp;Cheat sheet<br>
+    </td>
+    <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
+  </tr><!-- END OF SUBLIST -->
 
   <tr><!-- TABLE CAPTION START -->
     <th> </th>
@@ -229,6 +243,12 @@ Chester &mdash; October 2024
 
 Casenotes created, open list of items to include in Wiki created. This list will remain up to date at the top of the Casenotes page. 
 
+
+
+TOOTLTIP
+
+[id1]: ## "your hover text"
+This is a [hover text][id1] example.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
