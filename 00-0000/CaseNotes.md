@@ -247,7 +247,7 @@ Casenotes created, open list of items to include in Wiki created. This list will
 
 TOOTLTIP
 
-[id1]: ## "your hover text"
+[id1]: ## "<h3>Heading hover text</h3><br>Normal text"
 This is a [hover text][id1] example.
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
