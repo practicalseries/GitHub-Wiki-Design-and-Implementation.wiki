@@ -1,0 +1,61 @@
+🚧 Wiki construction — initial development
+
+Emoji site: https://gist.github.com/rxaviers/7360908
+https://github.com/Fantantonio/Emoji-List-Unicode
+
+<table align="center"><!-- LIST TABLE START -->
+
+  <tr><!-- MAIN LIST (numbered) -->
+    <td>&emsp;</td>
+    <td colspan="2">
+      <ol start="1">
+        <li>&emsp;&emsp;MainPoint</li>
+      </ol>
+    </td>
+  </tr><!-- END OF MAIN LIST -->
+  <tr><!-- SUBLIST -->
+    <td colspan="2">&emsp;&emsp;&emsp;&emsp;</td>
+    <td>
+      <ul>
+        <li>&emsp;&emsp;SubPoint</li>
+      </ul>
+    </td>
+  </tr><!-- END OF SUBLIST -->
+
+  <tr><!-- MAIN LIST (numbered) -->
+    <td>&emsp;</td>
+    <td colspan="2">
+      <ol start="1">
+        <li>&emsp;&emsp;MainPoint</li>
+      </ol>
+    </td>
+  </tr><!-- END OF MAIN LIST -->
+  <tr><!-- SUBLIST -->
+    <td colspan="2">&emsp;&emsp;&emsp;&emsp;</td>
+    <td>
+      <ul>
+        <li>&emsp;&emsp;SubPoint</li>
+      </ul>
+    </td>
+  </tr><!-- END OF SUBLIST -->
+    
+  <tr><!-- TABLE CAPTION START -->
+    <th> </th>
+    <th> </th>
+    <th align="left"><sup>&emsp;&#8202;Table Home.1 &mdash; Scope of this repository</sup></th>
+  </tr><!-- TABLE CAPTION END -->
+</table><!-- LIST TABLE END -->
+
+
+
+U+26AB medium black circle
+
+
+U+22C5 DOT OPERATOR (⋅)
+U+2219 BULLET OPERATOR (∙)
+U+1F784 BLACK SLIGHTLY SMALL CIRCLE (🞄)
+U+2022 BULLET (•)
+U+2981 Z NOTATION SPOT (⦁)
+U+26AB MEDIUM BLACK CIRCLE (⚫︎)
+U+25CF BLACK CIRCLE (●)
+U+2B24 BLACK LARGE CIRCLE (⬤)
