@@ -1,4 +1,4 @@
-### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<img height="15px" src="https://img.shields.io/badge/loc-Home-808080.svg"></p>
+### Wiki contents<img width="107" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image"><!-- LOCATION BADGE --><img height="15px" src="https://img.shields.io/badge/loc-cc--ssdd-808080">
 
 <table align="center"><tr><!-- NAVIGATION BAR -->
         <td align="center"><!-- PREVIOUS PAGE -->
@@ -6,14 +6,14 @@
         <td align="center"><!-- PREVIOUS CHAPTER -->
                 <img height="30px" src="https://psop.uk/wi-b"></td>
         <td align="center"><!-- HOME -->
-                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki">
+                <a class="hlink" href="home">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><!-- NEXT CHAPTER -->
-                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-Introducing-the-GitHub-Wiki" alt="Next chapter" title="Next chapter">
-                <img height="30px" src="https://psop.uk/wi-d"></a></td>
+                <a class="hlink" href="01-introducing-the-github-wiki">
+                <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center"><!-- NEXT PAGE -->
-                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-Introducing-the-GitHub-Wiki" alt="Next page" title="Next page">
-                <img height="30px" src="https://psop.uk/wi-r"></a></td>
+                <a class="hlink" href="01-introducing-the-github-wiki">
+                <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <!-- PAGE REFERENCES FOR LINKS
@@ -21,7 +21,7 @@ https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/
 Home
 CaseNotes
 Licence
-01-Introducing-the-GitHub-Wiki
+01-introducing-the-github-wiki
 02-Cloning-a-Wiki
 03-Imposing-a-folder-structure-on-a-Wiki
 04-Different-sidebars-and-footers-for-Wiki-pages

@@ -2,33 +2,49 @@
 
 <table align="center"><tr><!-- NAVIGATION BAR -->
         <td align="center"><!-- PREVIOUS PAGE -->
-                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/90.05-Basic-components-of-a-Wiki">
+                <a class="hlink" href="home">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center"><!-- PREVIOUS CHAPTER -->
-                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-Introducing-the-GitHub-Wiki">
+                <a class="hlink" href="home">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><!-- HOME -->
-                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki">
+                <a class="hlink" href="home">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><!-- NEXT CHAPTER -->
-                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-template">
+                <a class="hlink" href="home">
                 <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center"><!-- NEXT PAGE -->
-                <a class="hlink" href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-template">
+                <a class="hlink" href="home">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
+<table align="center"><tr><!-- NAVIGATION BAR WITH BLANK ENTRIES-->
+        <td align="center"><!-- PREVIOUS PAGE -->
+                <img height="30px" src="https://psop.uk/wi-b"></td>
+        <td align="center"><!-- PREVIOUS CHAPTER -->
+                <img height="30px" src="https://psop.uk/wi-b"></td>
+        <td align="center"><!-- HOME -->
+                <a class="hlink" href="home">
+                <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
+        <td align="center"><!-- NEXT CHAPTER -->
+                <img height="30px" src="https://psop.uk/wi-b"></td>
+        <td align="center"><!-- NEXT PAGE -->
+                <img height="30px" src="https://psop.uk/wi-b"></td>
+</tr></table><!-- END OF NAVIGATION BAR -->
+
+
+
+
 <!-- PAGE REFERENCES FOR LINKS
 https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/
-Home
-CaseNotes
-Licence
-02-Controller-software-and-structure
-02.02-Execution-of-Controller-software
-01-Introducing-the-GitHub-Wiki
-02-Imposing-a-folder-structure-on-a-Wiki
-03-Markdown,-GitHub-Markdown-and-HTML
-99-Template
+home
+casenotes
+licence
+01-introducing-the-github-wiki
+02-imposing-a-folder-structure-on-a-wiki
+03-markdown,-github-markdown-and-html
+99-template
+
 -->
 
 <!-- [SECTION_NAME]   UNNUMBERED, NO COLLAPSE -->
