@@ -532,6 +532,12 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 #   🟥🟥🟥🟥🟥                 LINKS
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
+This is a link to <a href="page#f-cc-01">Figure cc.1</a>.
+
+This is a link to <a href="page#t-cc-01">Table cc.1</a>.
+
+This is a link to <a href="casenotes#l-00-02">List cc.1</a>.
+
 
 &emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://docs.github.com/en/enterprise-cloud@latest
 
