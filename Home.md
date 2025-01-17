@@ -138,7 +138,7 @@ Chester — January 2025
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                      -->
 <br>                        <!-- END OF SECTION - PADDING           (BLANK LINE BELOW) -->
 
-**<ins>Footnotes:&emsp;&emsp;&emsp;&emsp;&emsp;</ins>**
+**<ins><sup>Footnotes:</sup>&emsp;&emsp;&emsp;&emsp;&emsp;</ins>**
 
 > [!NOTE]<!-- FOOTNOTE CONTENT -->
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;The GitHub documentation is located here:
