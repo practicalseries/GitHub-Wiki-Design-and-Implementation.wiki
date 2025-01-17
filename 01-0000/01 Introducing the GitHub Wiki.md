@@ -19,7 +19,7 @@ GitHub introduced Wikis in 2008 and they are available to every repository on Gi
 GitHub Wikis are individual to each repository and are designed to host the detailed documentation for that repository. The idea being that the documentation that lives in the repository (usually the `README.md` file) is generally used as a short introduction to the repository, explaining the purpose of the repository and providing a quick guide to how it should be used, what its requirements are and other basic information.
 Or, as GitHub put it:
 
-$\\begin{vmatrix}
+$\begin{vmatrix}
 1 & 2 & 3\\
 a & b & c
 \end{vmatrix}
