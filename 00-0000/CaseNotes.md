@@ -18,7 +18,7 @@ Chester &mdash; October 2024
 
 <hr><!-- CASE NOTE START -->
 
-## <img height="25px" src="https://img.shields.io/badge/Date-2025--01--07-BF504D.svg"><img width="100px" src="https://psop.uk/wi-s">General points and observations
+## <img height="25px" src="https://img.shields.io/badge/Date-2025--01--17-BF504D.svg"><img width="100px" src="https://psop.uk/wi-s">General points and observations
 
 **Open list &mdash; Points for consideration:**
 
@@ -41,8 +41,7 @@ Chester &mdash; October 2024
                             ✅&emsp;&emsp;Comments within Markdown<br>
                             ✅&emsp;&emsp;Gitkeep<br>
                             ✅&emsp;&emsp;Readme.md does not suppoort &lt;u&gt; only &lt;ins&gt;(but &lt;s&gt; works)<br>
-                            ⭕&emsp;&emsp;GitHub docs Markdown files https://github.com/github/docs/tree/main/content<br>
-                            ⭕&emsp;&emsp;keyboard shortcuts<br>
+                            ✅&emsp;&emsp;GitHub docs Markdown files https://github.com/github/docs/tree/main/content<br>
                             ✅&emsp;&emsp;Relative paths to files<br>
                             ✅&emsp;&emsp;When to use - or %20 in filenames with spaces<br>
                             ✅&emsp;&emsp;downloading a <code>.md</code> file<br>
@@ -180,21 +179,21 @@ Chester &mdash; October 2024
 
   <tr><!-- MAIN LIST (numbered) -->
     <td colspan="2"><strong>
-                    ⭕&emsp;&emsp;Search indexing
+                    ✅&emsp;&emsp;Search indexing
     </strong></td>
     <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
     <td>&emsp;&ensp;</td>
     <td>
-                            ⭕&emsp;&emsp;Restrictions to editing<br>
+                            ✅&emsp;&emsp;Restrictions to editing<br>
     </td>
     <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
   </tr><!-- END OF SUBLIST -->
 
   <tr><!-- MAIN LIST (numbered) -->
     <td colspan="2"><strong>
-                    ⭕&emsp;&emsp;Conventions, tips and tricks
+                    ✅&emsp;&emsp;Conventions, tips and tricks
     </strong></td>
     <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
   </tr><!-- END OF MAIN LIST -->
@@ -214,17 +213,17 @@ Chester &mdash; October 2024
 
   <tr><!-- MAIN LIST (numbered) -->
     <td colspan="2"><strong>
-                    ⭕&emsp;&emsp;Managing a Wiki
+                    ✅&emsp;&emsp;Managing a Wiki
     </strong></td>
     <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
   </tr><!-- END OF MAIN LIST -->
   <tr><!-- SUBLIST -->
     <td>&emsp;&ensp;</td>
     <td>
-                            ⭕&emsp;&emsp;Revision control<br>
+                            ✅&emsp;&emsp;Revision control<br>
                             ✅&emsp;&emsp;History<br>
-                            ⭕&emsp;&emsp;Managing commits<br>
-                            ⭕&emsp;&emsp;rebase a Wiki<br>
+                            ✅&emsp;&emsp;Managing commits<br>
+                            ✅&emsp;&emsp;rebase a Wiki<br>
     </td>
     <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
   </tr><!-- END OF SUBLIST -->
@@ -238,8 +237,8 @@ Chester &mdash; October 2024
   <tr><!-- SUBLIST -->
     <td>&emsp;&ensp;</td>
     <td>
-                            ⭕&emsp;&emsp;Wiki settings<br>
                             ⭕&emsp;&emsp;Cheat sheet<br>
+                            ⭕&emsp;&emsp;keyboard shortcuts<br>
     </td>
     <td>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;</td><!-- OBSERVATIONS -->
   </tr><!-- END OF SUBLIST -->
