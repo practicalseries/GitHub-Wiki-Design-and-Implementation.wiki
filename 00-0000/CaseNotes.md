@@ -2,7 +2,7 @@
 
 <!-- PAL LOGO AND WEB ID START-->
 <img width="896px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/ps-github-wiki-logo.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-00CN--djE-blue.svg"></p>
+<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-0000--eaq-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
 # <!--       🟥H1🟥-->Engineer's Casenotes
@@ -25,7 +25,7 @@ Chester &mdash; October 2024
 **Open list &mdash; Points for consideration:**
 
 > [!NOTE]
-> <sup>The date above reflects the latest point at which the list was modified.</sup>
+> The date above reflects the latest point at which the list was modified.
 
 
 <br><br><br>
