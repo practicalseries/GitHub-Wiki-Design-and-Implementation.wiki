@@ -20,7 +20,7 @@ GitHub Wikis are individual to each repository and are designed to host the deta
 Or, as GitHub put it:
 
 ```math
-\color{#0969DA} \LARGE ℹ \scriptscriptstyle 
+\color{#0969DA} \LARGE ℹ \normalsize 
 \begin{vmatrix}
 A\ README\ should\ contain\ only\ the\ necessary\ information\ for\ developers\ to\ get\ started\\
 using\ and\ contributing\ to\ your\ project.\ Longer\ documentation\ is\ best\ suited\ for\ Wikis.\ \
