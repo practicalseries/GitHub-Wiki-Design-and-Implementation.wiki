@@ -51,7 +51,7 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 #   🟥🟥🟥🟥🟥                TABLES
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-<table name="t-04-06" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
+<table name="t-cc-01" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th align="left">Character</th>
                         <th align="left">Name</th>
@@ -73,12 +73,12 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
                         <td align="center">\*</td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="3" align="center"><sup>
-<!-- CAPTION TEXT -->   Table 4.6 &mdash; Markdown escape characters
+<!-- CAPTION TEXT -->   Table cc.1 &mdash; Markdown escape characters
                     </sup></th></tr>
 </table>
 <br clear="all">                     <!-- TABLE END     (BLANK LINE BELOW) -->
 
-This is a link to <a href="#t-04-06">Table 4.6</a>.
+This is a link to <a href="#t-cc-01">Table cc.1</a>.
 
 
 <br><br><br>
@@ -90,16 +90,16 @@ This is a link to <a href="#t-04-06">Table 4.6</a>.
 
 ## 🟥 Single figure
 
-<table name="f-16-20" align="center"><!-- FIGURE START   (BLANK LINE ABOVE) -->
+<table name="f-cc-01" align="center"><!-- FIGURE START   (BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- FIGURE -->         <img width="400" src="./16-0000/02-images/fig-16-20.png" alt="Matilda">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 16.20 &mdash; Matilda the saluki
+<!-- CAPTION TEXT -->   Figure cc.1 &mdash; Matilda the saluki
                     </sup></th></tr>
 </table>                             <!-- FIGURE END     (BLANK LINE BELOW) -->
 
-This is a link to <a href="#f-16-20">Figure 16.20</a>.
+This is a link to <a href="#f-cc-01">Figure cc.1</a>.
 
 
 <br>
@@ -108,26 +108,26 @@ This is a link to <a href="#f-16-20">Figure 16.20</a>.
 
 <table align="center"><!-- DBL FIGURE START   (BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr>
-<!-- FIGURE 1 ID -->    <td name="f-16-21">
+<!-- FIGURE 1 ID -->    <td name="f-cc-02">
 <!-- FIGURE 1 IMAGE --> <img width="400" src="./16-0000/02-images/fig-16-21.png" alt="Puppy">
                         </td>
-<!-- FIGURE 2 ID -->    <td name="f-16-22">
+<!-- FIGURE 2 ID -->    <td name="f-cc-03">
 <!-- FIGURE 2 IMAGE --> <img width="400" src="./16-0000/02-images/fig-16-22.png" alt="Adult">
                         </td>
                     </tr>
 <!-- CAPTION -->    <tr>
                         <th align="center"><sup>
-<!-- CAPTION TEXT 1 --> Figure 16.21 &mdash; Matilda the puppy
+<!-- CAPTION TEXT 1 --> Figure cc.2 &mdash; Matilda the puppy
                         </sup></th>
                         <th align="center"><sup>
-<!-- CAPTION TEXT 2 --> Figure 16.22 &mdash; Matilda the adult
+<!-- CAPTION TEXT 2 --> Figure cc.3 &mdash; Matilda the adult
                         </sup></th>
                     </tr>
 </table>                             <!-- DBL FIGURE END     (BLANK LINE BELOW) -->
 
 
-This is a link to <a href="#f-16-21">Figure 16.21</a>.
-This is a link to <a href="#f-16-22">Figure 16.22</a>.
+This is a link to <a href="#f-cc-02">Figure cc.2</a>.
+This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 
 <br><br><br>
@@ -400,7 +400,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 <!-- END OF SUBLIST --></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="300"><sup>&#8202;
-<!-- CAPTION TEXT -->List cc.08 &mdash; Task list
+<!-- CAPTION TEXT -->List cc.09 &mdash; Task list
                        </sup></th></tr>
 </table>                             <!-- TASK LIST END   (BLANK LINE BELOW) -->
 
@@ -493,7 +493,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 
 ## 🟥 Standard formulae
 
-<table name="e-16-01" align="center"><!-- FORMULAE START   (BLANK LINE ABOVE) -->
+<table name="e-cc-01" align="center"><!-- FORMULAE START   (BLANK LINE ABOVE) -->
 <tr><td><!-- START OF FORMULAE BELOW (BLANK LINE BELOW) -->
 
 ```math
@@ -503,7 +503,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 </td></tr><!-- END OF FORMULAE (BLANK LINE ABOVE) --> 
 <!-- CAPTION -->     <tr>
                        <th align="center" width="400"><sup>
-<!-- CAPTION TEXT --> Equation 16.1 &mdash; General quadratic equation
+<!-- CAPTION TEXT --> Equation cc.1 &mdash; General quadratic equation
                        </sup></th></tr>
 </table>                             <!-- FORMULAE END   (BLANK LINE BELOW) -->
 
@@ -511,13 +511,13 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 
 ## 🟥 Alternate formulae
 
-<table name="e-16-01" align="center"><!-- CODE BLOCK END   (BLANK LINE ABOVE) -->
+<table name="e-cc-02" align="center"><!-- CODE BLOCK END   (BLANK LINE ABOVE) -->
 <tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
 
 ```math
 x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 ```
-</td><th width="60"><sup>(16.2)</sup></th></tr><!-- EQUATION NUMBER -->
+</td><th width="60"><sup>(cc.2)</sup></th></tr><!-- EQUATION NUMBER -->
 </td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
 <!-- CAPTION -->     <tr>
                        <th align="center" width="400" colspan="2"><sup>
@@ -580,5 +580,3 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a
 <br><br>             <!-- END OF PAGE - PADDING   (NO BLANK LINE ABOVE) -->
 <hr>                 <!-- END OF PAGE - SEPARATING LINE                 -->
 <a name="idend "></a><!-- END OF PAGE – MARKER                          -->
-
-
