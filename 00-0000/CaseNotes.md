@@ -27,9 +27,10 @@ Chester &mdash; October 2024
 
 <table name="l-00-01" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
-✅&emsp;&emsp;General points<br>
+⭕&emsp;&emsp;General points<br>
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
+  ⭕&emsp;&emsp;Use of PSOP.UK shortlinks<br>
   ✅&emsp;&emsp;Comments within Markdown<br>
   ✅&emsp;&emsp;Gitkeep<br>
   ✅&emsp;&emsp;eadme.md does not suppoort &lt;u&gt; only &lt;ins&gt;(but &lt;s&gt; works)<br>
