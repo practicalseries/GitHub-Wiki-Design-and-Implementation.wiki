@@ -9,7 +9,7 @@ GitHub introduced Wikis in 2008 and they are available to every repository on Gi
 
 <table name="f-01-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="800" src="./01-0000/02-images/figm-01-01.png" alt="Accessing a Wiki">
+<!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-01.png" alt="Accessing a Wiki">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.1 &mdash; Accessing a Wiki
