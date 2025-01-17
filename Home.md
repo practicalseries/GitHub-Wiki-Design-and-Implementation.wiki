@@ -1,11 +1,39 @@
-<a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
-
-<!-- PAL LOGO AND WEB ID START-->
-<img width="896px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/ps-github-wiki-logo.svg?bxno=2121" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-Home--djr-blue.svg"></p>
-<!-- PAL LOGO AND WEB ID END-->
+<!-- TOP OF PAGE - MARKER     --><a name="idtop"></a>
+<!-- TOP OF PAGE - LOGO IMAGE --><img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading">
+<!-- TOP OF PAGE - WEB ID     --><p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-Home--eaq-blue"></p>  
 
 # <!-- H1 -->GitHub Wiki — Design and Implementation 
+
+These Wiki pages are designed to be a full guide to developing and implementing a GitHub Wiki documentation project.
+
+It originally started as a template that stored a set of GitHub Wiki page examples that I could quickly access and copy to the other Wiki pages in a repository.
+
+In doing so, I realised that there are various techniques *(some might call them hacks)* to get around the limitations of GitHub Flavoured Markdown (GFM), I also realised that while many features of Wikis are documented by GitHub<a name="rn-01" href="#fn-01">, the explanations in the GitHub documentation don’t always cover everything (or at least the explanations can be hard to find) and you end up looking around all sorts of websites to find the information.
+
+The upshot of all this is that what started as a simple template page has become a bit of a guide for producing GitHub Wiki files. I hope you find it useful.
+
+The full guide can be found in its own repository within GitHub it can be found by following the link below:
+
+
+
+> [!NOTE]<!-- FOOTNOTE CONTENT -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;The GitHub documentation is located here:
+> 
+> &emsp;&emsp;&emsp;<!--- ENTER URL -->https://docs.github.com/en/enterprise-cloud@latest
+> 
+> Select [Get started](https://docs.github.com/en/enterprise-cloud@latest/get-started) and then [Writing on GitHub](https://docs.github.com/en/enterprise-cloud@latest/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github).
+> 
+> There is also a style guide for GitHub documents (this is GitHub’s own style guide for its own documentation), and it has some useful tips and conventions:
+>
+> &emsp;&emsp;&emsp;<!--- ENTER URL -->https://docs.github.com/en/contributing
+> <a href="#rn-01">↩</a>
+
+
+
+
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥             OLD STUFF
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 These Wiki pages are designed to be a full guide to developing and implementing a GitHub Wiki documentation project.
 
