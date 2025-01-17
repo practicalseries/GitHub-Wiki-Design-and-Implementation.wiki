@@ -1,6 +1,19 @@
 <!-- TOP OF PAGE - MARKER     --><a name="idtop"></a>
 <!-- TOP OF PAGE - LOGO IMAGE --><img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading">
-<!-- TOP OF PAGE - WEB ID     --><p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-ccss--eai-blue"></p>            
+<!-- TOP OF PAGE - WEB ID     --><p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-ccss--eai-blue"></p>  
+
+<!--***************************************************************************
+<!--💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠
+
+PRACTICALSERIES: Practical Series of Publications by Michael Gledhill
+                 Published in the United Kingdom
+
+                 Email: mg@practicalseries.com
+                 Web:   www.practicalseries.com⛔⚠🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧🟨🟩🟦⬜🔶🔷💠
+
+*******************************************************************************-->
+
+
 
 # 1<!--          H1 --><img width="105" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
 # 20<!--         H1 --><img width="083" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
@@ -30,23 +43,6 @@
 ### B.1.10<!--   H3 --><img width="070" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
 ### C.11.4<!--   H3 --><img width="069" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
 ### D.18.21<!--  H3 --><img width="058" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-
-
-# 00.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->Heading
-
-
-
-# 0.&emsp;&emsp;&emsp;<!-- H1 -->HeadingText1
-# 1.&emsp;&emsp;&ensp;&puncsp;&thinsp;&thinsp;<!-- H1 -->HeadingText1
-# 4.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H1 -->HeadingText1
-# 7.&emsp;&emsp;&ensp;&nbsp;&puncsp;<!-- H1 -->HeadingText1
-# 20.&emsp;&emsp;&puncsp;&thinsp;<!-- H1 -->HeadingText1
-# 21.&emsp;&emsp;&nbsp;&thinsp;&hairsp;<!-- H1 -->HeadingText1
-# 24.&emsp;&ensp;&nbsp;&thinsp;&thinsp;&puncsp;<!-- H1 -->HeadingText1
-# 27.&emsp;&ensp;&nbsp;&puncsp;&puncsp;&thinsp;<!-- H1 -->HeadingText1
-# A.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H1 -->HeadingText1
-# B.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H1 -->HeadingText1
-
 
 
 <table name="t-04-06" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
