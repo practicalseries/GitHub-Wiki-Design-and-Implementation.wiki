@@ -1,6 +1,7 @@
-<!-- TOP OF PAGE - MARKER     --><a name="idtop"></a>
-<!-- TOP OF PAGE - LOGO IMAGE --><img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading">
-<!-- TOP OF PAGE - WEB ID     --><p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-Home--eaq-blue"></p>  
+<a name="idtop"></a><!-- TOP OF PAGE - MARKER     -->
+
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- TOP OF PAGE - LOGO IMAGE -->
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-Home--eaq-blue"></p><!-- TOP OF PAGE - WEB ID     --> 
 
 # <!--       🟥H1🟥-->GitHub Wiki — Design and Implementation 
 
