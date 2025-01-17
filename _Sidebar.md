@@ -31,7 +31,7 @@ licence
 <summary>&emsp;&ensp;&nbsp;<a href="home"><!-- HEAD -->Home</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[GitHub Wiki — Design and Implementation](home#github-wiki--design-and-implementation)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The GitHub Wiki](home#github-wiki--design-and-implementation)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What does this guide cover?](home#what-does-this-guide-cover)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author](home#a-note-by-the-author)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Heading](home#heading)<br>
@@ -39,14 +39,10 @@ licence
 </details><!--               🟩🟩🟩 -->
 
 
-- [GitHub Wiki — Design and Implementation](#github-wiki--design-and-implementation)
-- [What does this guide cover?](#what-does-this-guide-cover)
-- [A note by the Author](#a-note-by-the-author)
-
-
 <!--          CASENOTES      🟢🟢🟢 UNNUMBERED, NO COLLAPSE -->
 &emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="casenotes">CaseNotes</a>
 <!--                         🟩🟩🟩 -->
+
 
 <details><!-- LICENCE        🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->-->
 <summary>&emsp;&ensp;&nbsp;<a href="licence">The licences and other details</a>
