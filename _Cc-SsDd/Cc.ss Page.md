@@ -17,34 +17,34 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 #   🟥🟥🟥🟥🟥              HEADINGS
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-# 1<!--         🟥H1🟥--><img width="105" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
-# 20<!--        🟥H1🟥--><img width="083" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
+# 1<!--         🟥H1🟥--><img width="105" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_1
+# 20<!--        🟥H1🟥--><img width="083" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_1
 
-## 1.1<!--      🟥H2🟥--><img width="094" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
-## 2.20<!--     🟥H2🟥--><img width="073" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
-## 12.5<!--     🟥H2🟥--><img width="077" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
-## 13.21<!--    🟥H2🟥--><img width="067" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
+## 1.1<!--      🟥H2🟥--><img width="094" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_2
+## 2.20<!--     🟥H2🟥--><img width="073" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_2
+## 12.5<!--     🟥H2🟥--><img width="077" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_2
+## 13.21<!--    🟥H2🟥--><img width="067" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_2
 
-### 1.1.1<!--   🟥H3🟥--><img width="085" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### 2.1.10<!--  🟥H3🟥--><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### 3.11.4<!--  🟥H3🟥--><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### 12.1.2<!--  🟥H3🟥--><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### 12.13.5<!-- 🟥H3🟥--><img width="060" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### 14.18.21<!--🟥H3🟥--><img width="052" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
+### 1.1.1<!--   🟥H3🟥--><img width="085" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_3
+### 2.1.10<!--  🟥H3🟥--><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_3
+### 3.11.4<!--  🟥H3🟥--><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_3
+### 12.1.2<!--  🟥H3🟥--><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_3
+### 12.13.5<!-- 🟥H3🟥--><img width="060" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_3
+### 14.18.21<!--🟥H3🟥--><img width="052" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_3
 
-#### <!--       🟥H4🟥 --><img width="120" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 4 
+#### <!--       🟥H4🟥--><img width="120" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_4 
 #### <!--       🟥H4🟥-->Heading level 4
 
 
-# A<!--         🟥H1🟥--><img width="097" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
+# A<!--         🟥H1🟥--><img width="097" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_1
 
-## A.1<!--      🟥H2🟥--><img width="087" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
-## B.20<!--     🟥H2🟥--><img width="072" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
+## A.1<!--      🟥H2🟥--><img width="087" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_2
+## B.20<!--     🟥H2🟥--><img width="072" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_2
 
-### A.1.1<!--   🟥H3🟥--><img width="080" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### B.1.10<!--  🟥H3🟥--><img width="070" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### C.11.4<!--  🟥H3🟥--><img width="069" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### D.18.21<!-- 🟥H3🟥--><img width="058" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
+### A.1.1<!--   🟥H3🟥--><img width="080" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_3
+### B.1.10<!--  🟥H3🟥--><img width="070" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_3
+### C.11.4<!--  🟥H3🟥--><img width="069" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_3
+### D.18.21<!-- 🟥H3🟥--><img width="058" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading_level_3
 
 
 <br><br><br>
@@ -96,7 +96,7 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
 <!-- FIGURE -->         <img width="400" src="./16-0000/02-images/fig-16-20.png" alt="Matilda">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure cc.1 &mdash; Matilda the saluki
+<!-- CAPTION TEXT -->   Figure cc.1 &mdash; Matilda
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -118,10 +118,10 @@ This is a link to <a href="#f-cc-01">Figure cc.1</a>.
                     </tr>
 <!-- CAPTION -->    <tr>
                         <th align="center"><sup>
-<!-- CAPTION TEXT 1 --> Figure cc.2 &mdash; Matilda the puppy
+<!-- CAPTION TEXT 1 --> Figure cc.2 &mdash; Matilda1
                         </sup></th>
                         <th align="center"><sup>
-<!-- CAPTION TEXT 2 --> Figure cc.3 &mdash; Matilda the adult
+<!-- CAPTION TEXT 2 --> Figure cc.3 &mdash; Matilda2
                         </sup></th>
                     </tr>
 </table>                             <!-- DBL FIGURE END🔼🔼(BLANK LINE BELOW) -->
@@ -613,6 +613,6 @@ Text with a footnote<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><
 
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Quisque tempus dui lacus, sed imperdiet lectus tincidunt sed. In non placerat neque. Fusce id aliquam nibh, tempor efficitur diam. Nam tristique venenatis sem, eu pellentesque odio eleifend vel.
-<br><br>             <!-- END OF PAGE - PADDING🔽🔽(NO BLANK LINE ABOVE) -->
-<hr>                 <!-- END OF PAGE - SEPARATING LINE                   -->
-<a name="idend"></a><!-- END OF PAGE – MARKER  🔼🔼                      -->
+<br><br>            <!-- END OF PAGE - PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                <!-- END OF PAGE - SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – MARKER 🔼🔼                      -->
