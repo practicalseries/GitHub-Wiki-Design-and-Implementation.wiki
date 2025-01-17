@@ -11,7 +11,11 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
                                                                           -->
 
 
-<!--💠💠💠💠💠 HEADINGS 💠💠💠💠💠-->
+<br><br><br>
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥              HEADINGS
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+
 # 1<!--          H1 --><img width="105" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
 # 20<!--         H1 --><img width="083" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
 
@@ -42,6 +46,7 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 ### D.18.21<!--  H3 --><img width="058" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
 
 
+<br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥                TABLES
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
@@ -76,6 +81,7 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 This is a link to <a href="#t-04-06">Table 4.6</a>.
 
 
+<br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥               FIGURES
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
@@ -91,6 +97,8 @@ This is a link to <a href="#t-04-06">Table 4.6</a>.
 
 This is a link to <a href="#f-16-20">Figure 16.20</a>.
 
+
+<br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥        DOUBLE FIGURES
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
@@ -119,11 +127,12 @@ This is a link to <a href="#f-16-21">Figure 16.21</a>.
 This is a link to <a href="#f-16-22">Figure 16.22</a>.
 
 
-
+<br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥                 LISTS
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
+<br>
 ## 🟥 Basic unordered list
 
 <table name="l-cc-01" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
@@ -140,7 +149,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
                        </sup></th></tr>
 </table>                                <!-- LIST END   (BLANK LINE BELOW) -->
 
-
+<br>
 ## 🟥 Basic ordered list
 
 <table name="l-cc-02" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
@@ -157,7 +166,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
                        </sup></th></tr>
 </table>                                <!-- LIST END   (BLANK LINE BELOW) -->
 
-
+<br>
 ## 🟥 Basic (2-column) staged mixed list using GitHub OL and UL
 
 <table name="l-cc-03" align="center">  <!-- LIST START   (BLANK LINE ABOVE) -->
@@ -187,7 +196,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
                           </sup></th></tr>
 </table>                               <!-- LIST END   (BLANK LINE BELOW) -->
 
-
+<br>
 ## 🟥 Advanced (3-column) staged mixed list using GitHub OL and UL
 
 <table name="l-cc-04" align="center">  <!-- LIST START   (BLANK LINE ABOVE) -->
@@ -220,7 +229,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
                           </sup></th></tr>
 </table>                               <!-- LIST END   (BLANK LINE BELOW) -->
 
-
+<br>
 ## 🟥 Indexed list - 20 numbers only
 
 <table name="l-cc-05" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
@@ -252,7 +261,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
                           </sup></th></tr>
 </table>                                <!-- LIST END   (BLANK LINE BELOW) -->
 
-
+<br>
 ## 🟥 Reversed Indexed list - 10 numbers only
 
 <table name="l-cc-06" align="center"><!-- LIST START   (BLANK LINE ABOVE) -->
@@ -274,7 +283,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
                     </sup></th></tr>
 </table>                             <!-- LIST END   (BLANK LINE BELOW) -->
 
-
+<br>
 ## 🟥 Staged, indexed mixed list
 
 <table name="l-cc-07" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
@@ -318,7 +327,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
                            </sup></th></tr>
 </table>                              <!-- LIST END   (BLANK LINE BELOW) -->
 
-
+<br>
 ## 🟥 Staged, reversed, indexed mixed list
 
 <table name="l-cc-08" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
@@ -359,7 +368,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 #   🟥🟥🟥🟥🟥            TASK LISTS
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-
+<br>
 ## 🟥 Basic task list
 
 <table name="l-cc-09" align="center"><!-- TASK LIST START   (BLANK LINE ABOVE) ⭕✅-->
@@ -383,7 +392,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
                        </sup></th></tr>
 </table>                             <!-- TASK LIST END   (BLANK LINE BELOW) -->
 
-
+<br>
 ## 🟥 Enhanced task list
 
 <table name="l-cc-10" align="center"><!-- TASK LIST START   (BLANK LINE ABOVE) ⭕✅-->
@@ -425,6 +434,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                             <!-- TASK LIST END   (BLANK LINE BELOW) -->
 
 
+<br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥         CODE FRAGMENT
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
@@ -461,11 +471,12 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                             <!-- CODE BLOCK END   (BLANK LINE BELOW) -->
 
 
+<br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥              FORMULAE
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-
+<br>
 ## 🟥 Standard formulae
 
 <table name="e-16-01" align="center"><!-- FORMULAE START   (BLANK LINE ABOVE) -->
@@ -482,7 +493,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
                        </sup></th></tr>
 </table>                             <!-- FORMULAE END   (BLANK LINE BELOW) -->
 
-
+<br>
 ## 🟥 Alternate formulae
 
 <table name="e-16-01" align="center"><!-- CODE BLOCK END   (BLANK LINE ABOVE) -->
@@ -500,6 +511,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 </table>                             <!-- CODE BLOCK END   (BLANK LINE BELOW) -->
 
 
+<br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥                 LINKS
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
@@ -508,6 +520,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 &emsp;&emsp;&emsp;<!--- ENTER URL -->https://docs.github.com/en/enterprise-cloud@latest
 
 
+<br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥               BUTTONS
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
@@ -516,6 +529,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf"><img height="30" src="https://img.shields.io/badge/Download_the_pdf_document-1F883D"></a>
 
 
+<br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥        END OF SECTION
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
@@ -528,6 +542,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a
 <br>                        <!-- END OF SECTION - PADDING           (BLANK LINE BELOW) -->
 
 
+<br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥              FOOTNOTE
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
@@ -540,7 +555,7 @@ Text with a footnote<a name="rn-01" href="#fn-01"><!-- FOOTNOTE LINK--><sup>💠
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;This is the footnote itself. The number at the start of the footnote and the reverse arrow link at the end both navigate back to the footnote indictor point.<a href="#rn-01">↩</a>
 
 
-
+<br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥           END OF PAGE
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
