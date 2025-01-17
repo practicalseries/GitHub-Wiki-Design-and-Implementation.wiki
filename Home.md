@@ -104,7 +104,7 @@ It covers the following topics:
 <li>&emsp;&emsp;<!-- TEXT -->Appendices of HTML escape codes, emojis and character</li>
 <!-- END OF MAIN LIST --> </ol></td></tr>
 <!-- CAPTION -->          <tr><th width="50"></th><th width="52"></th><!-- SPACERS -->
-<!-- LIST WIDTH -->         <th align="left" width="400"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="600"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 1 &mdash; Scope of this Wiki
                           </sup></th></tr>
 </table>                               <!-- LIST END   (BLANK LINE BELOW) -->
