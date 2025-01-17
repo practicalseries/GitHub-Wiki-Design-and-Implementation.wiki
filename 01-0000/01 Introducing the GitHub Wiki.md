@@ -31,6 +31,20 @@ using\ and\ contributing\ to\ your\ project.\ Longer\ documentation\ is\ best\ s
 
 It would certainly be possible to fully document a repository by adding further document files into the repository itself *(there is nothing to stop you doing so)*, a repository will accommodate as many Markdown files (`.md` files) as you like. **It is not, however, good practice to do this**.
 
+By keeping the full documentation files within the repository, it means that every change to the documentation becomes a change to the repository itself *(with all the required commits and comments)*. If the documentation is extensive (it may for example be an instruction manual or complete tutorial for the software within the project), and was contained within the main repository, there could be as many commits and branches for the documentation as there are for the software project itself.
+
+**It is better to keep the project documentation separate from the repository software**. By doing so, changes to the software within the main repository and the maintenance of the documentation associated with the repository do not interfere with each other.
+
+This is the purpose of the GitHub Wiki. The Wiki is attached to a particular repository, but changes to the Wiki do not add commits or changes to the repository itself. 
+
+**Think of the Wiki as a document package (a set of pages) that accompany a particular repository**.
+
+
+
+
+
+
+
 <br><br>            <!-- END OF PAGE - PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – MARKER 🔼🔼                      -->
