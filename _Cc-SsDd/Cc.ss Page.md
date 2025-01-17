@@ -532,12 +532,39 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 #   🟥🟥🟥🟥🟥                 LINKS
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
+## 🟥 Links on current page
+
+This is a link to <a href="#f-cc-01">Figure cc.1</a>.
+
+This is a link to <a href="#t-cc-01">Table cc.1</a>.
+
+This is a link to <a href="#l-00-01">List cc.1</a>.
+
+This is a link to <a href="#c-00-01">Code fragment cc.1</a>.
+
+This is a link to <a href="#e-00-01">Equation cc.1</a>.
+
+This is a link to <a href="#heading">Section cc.ss.dd</a>.
+
+This is a placeholder link (for a section/item that does not yet exist) to <a href="#idxxx">item cc.ss.dd</a>.
+
+## 🟥 Links on a different page
+
 This is a link to <a href="page#f-cc-01">Figure cc.1</a>.
 
 This is a link to <a href="page#t-cc-01">Table cc.1</a>.
 
-This is a link to <a href="casenotes#l-00-02">List cc.1</a>.
+This is a link to <a href="page#l-00-01">List cc.1</a>.
 
+This is a link to <a href="page#c-00-01">Code fragment cc.1</a>.
+
+This is a link to <a href="page#e-00-01">Equation cc.1</a>.
+
+This is a link to <a href="page#heading">Section cc.ss.dd</a>.
+
+This is a placeholder link (for a section/item that does not yet exist) to <a href="pagennn#idxxx">item cc.ss.dd</a>.
+
+## 🟥 Offsite direct link
 
 &emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://docs.github.com/en/enterprise-cloud@latest
 
