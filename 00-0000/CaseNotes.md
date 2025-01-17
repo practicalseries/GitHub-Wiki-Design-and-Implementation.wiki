@@ -168,15 +168,15 @@ Chester &mdash; October 2024
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## <!--       🟥H2🟥--><img height="25px" src="https://img.shields.io/badge/Date-2022--01--17-BF504D"><img width="100" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">ENTRY 0002
+## <!--       🟥H2🟥--><img height="25px" src="https://img.shields.io/badge/Date-2022--01--17-00B050"><img width="100" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">ENTRY 0002
 
-Wiki page reset to initial state for rebuild with template elements
+Wiki pages reset to initial state for rebuild with template elements
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## <!--       🟥H2🟥--><img height="25px" src="https://img.shields.io/badge/Date-2024--10--21-BF504D"><img width="100" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">ENTRY 0001
+## <!--       🟥H2🟥--><img height="25px" src="https://img.shields.io/badge/Date-2024--10--21-00B050"><img width="100" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">ENTRY 0001
 
 <table name="l-00-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- UNORD LIST -->   <tr><td><ul>
