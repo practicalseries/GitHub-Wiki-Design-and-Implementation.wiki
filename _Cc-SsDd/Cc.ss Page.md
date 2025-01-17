@@ -2,19 +2,16 @@
 <!-- TOP OF PAGE - LOGO IMAGE --><img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading">
 <!-- TOP OF PAGE - WEB ID     --><p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-ccss--eaq-blue"></p>  
 
-<!--***************************************************************************
-💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠
+<!-- PRACTICALSERIES COMMENT FIELD
+💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠
 
-PRACTICALSERIES: Practical Series of Publications by Michael Gledhill
-                 Published in the United Kingdom
+USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧🟨🟩🟦⬜🔶🔷💠
 
-                 Email: mg@practicalseries.com
-                 Web:   www.practicalseries.com⛔⚠🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧🟨🟩🟦⬜🔶🔷💠
-
-*******************************************************************************-->
+💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠
+                                                                          -->
 
 
-
+<!--💠💠💠💠💠 HEADINGS 💠💠💠💠💠-->
 # 1<!--          H1 --><img width="105" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
 # 20<!--         H1 --><img width="083" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
 
@@ -44,6 +41,10 @@ PRACTICALSERIES: Practical Series of Publications by Michael Gledhill
 ### C.11.4<!--   H3 --><img width="069" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
 ### D.18.21<!--  H3 --><img width="058" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
 
+
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥                TABLES
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 <table name="t-04-06" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
@@ -75,7 +76,9 @@ PRACTICALSERIES: Practical Series of Publications by Michael Gledhill
 This is a link to <a href="#t-04-06">Table 4.6</a>.
 
 
-
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥               FIGURES
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 <table name="f-16-20" align="center"><!-- FIGURE START   (BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
@@ -86,11 +89,11 @@ This is a link to <a href="#t-04-06">Table 4.6</a>.
                     </sup></th></tr>
 </table>                             <!-- FIGURE END     (BLANK LINE BELOW) -->
 
-
 This is a link to <a href="#f-16-20">Figure 16.20</a>.
 
-
-
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥        DOUBLE FIGURES
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 <table align="center"><!-- DBL FIGURE START   (BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr>
@@ -113,13 +116,13 @@ This is a link to <a href="#f-16-20">Figure 16.20</a>.
 
 
 This is a link to <a href="#f-16-21">Figure 16.21</a>.
-
 This is a link to <a href="#f-16-22">Figure 16.22</a>.
 
 
 
-# List forms
-
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥                 LISTS
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 ## Basic unordered list
 
