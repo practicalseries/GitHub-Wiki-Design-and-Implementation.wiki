@@ -22,7 +22,7 @@ Or, as GitHub put it:
 ```math
 \color{#0969DA}
 \begin{vmatrix}
-\text{A\ README\ should\ contain\ only\ the\ necessary\ information\ for\ developers\ to\ get\ started}\\
+A\ README\ should\ contain\ only\ the\ necessary\ information\ for\ developers\ to\ get\ started\\
 using\ and\ contributing\ to\ your\ project.\ Longer\ documentation\ is\ best suited\ for\ Wikis\ \ \ \ \
 \end{vmatrix}
 ```
