@@ -86,6 +86,10 @@ This is a link to <a href="#t-04-06">Table 4.6</a>.
 #   🟥🟥🟥🟥🟥               FIGURES
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
+<br>
+
+## 🟥 Single figure
+
 <table name="f-16-20" align="center"><!-- FIGURE START   (BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- FIGURE -->         <img width="400" src="./16-0000/02-images/fig-16-20.png" alt="Matilda">
@@ -98,10 +102,9 @@ This is a link to <a href="#t-04-06">Table 4.6</a>.
 This is a link to <a href="#f-16-20">Figure 16.20</a>.
 
 
-<br><br><br>
-<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
-#   🟥🟥🟥🟥🟥        DOUBLE FIGURES
-<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+<br>
+
+## 🟥 Double figure
 
 <table align="center"><!-- DBL FIGURE START   (BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr>
