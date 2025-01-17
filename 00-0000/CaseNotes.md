@@ -135,7 +135,7 @@ Chester &mdash; October 2024
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
   ✅&emsp;&emsp;Practical Series conventions<br>
-  ✅&emsp;&emsp;Numbers and point characters  ❶ ❷ ❸ ❹ ❺ ❻ ❼ ❽ ❾ ❿ &mdash; ⬤ ● ⚫︎ ⬤<br>
+  ✅&emsp;&emsp;Numbers and point characters  ❶ ❷ ❸ ❹ ❺ ❻ ❼ ❽ ❾ ❿ &mdash; ● ⚫︎ ⬤<br>
   ✅&emsp;&emsp;Sidebars and footers contents and structure<br>
   ✅&emsp;&emsp;Managing sidebars and footers<br>
   ✅&emsp;&emsp;Conventions for folders, image storage and data storage<br>
