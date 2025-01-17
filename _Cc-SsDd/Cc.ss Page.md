@@ -124,7 +124,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 #   🟥🟥🟥🟥🟥                 LISTS
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-### Basic unordered list
+## 🟥 Basic unordered list
 
 <table name="l-cc-01" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
 <!-- UNORD LIST -->   <tr><td><ul>
@@ -141,7 +141,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                                <!-- LIST END   (BLANK LINE BELOW) -->
 
 
-## Basic ordered list
+## 🟥 Basic ordered list
 
 <table name="l-cc-02" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
 <!-- ORD LIST -->     <tr><td><ol>
@@ -158,7 +158,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                                <!-- LIST END   (BLANK LINE BELOW) -->
 
 
-## Basic (2-column) staged mixed list using GitHub OL and UL
+## 🟥 Basic (2-column) staged mixed list using GitHub OL and UL
 
 <table name="l-cc-03" align="center">  <!-- LIST START   (BLANK LINE ABOVE) -->
 <!-- MAIN LIST - START --><tr><td colspan="2"><ol start="1">
@@ -188,7 +188,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                               <!-- LIST END   (BLANK LINE BELOW) -->
 
 
-## Advanced (3-column) staged mixed list using GitHub OL and UL
+## 🟥 Advanced (3-column) staged mixed list using GitHub OL and UL
 
 <table name="l-cc-04" align="center">  <!-- LIST START   (BLANK LINE ABOVE) -->
 <!-- MAIN LIST - START --><tr><td></td><!-- first cell is empty (spacer) -->
@@ -221,8 +221,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                               <!-- LIST END   (BLANK LINE BELOW) -->
 
 
-
-## Indexed list - 20 numbers only
+## 🟥 Indexed list - 20 numbers only
 
 <table name="l-cc-05" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
 <!-- INDEXED LIST -->      <tr><td>
@@ -253,7 +252,8 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
                           </sup></th></tr>
 </table>                                <!-- LIST END   (BLANK LINE BELOW) -->
 
-## Reversed Indexed list - 10 numbers only
+
+## 🟥 Reversed Indexed list - 10 numbers only
 
 <table name="l-cc-06" align="center"><!-- LIST START   (BLANK LINE ABOVE) -->
 <!-- INDEXED LIST --> <tr><td>
@@ -275,8 +275,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                             <!-- LIST END   (BLANK LINE BELOW) -->
 
 
-
-## Staged, indexed mixed list
+## 🟥 Staged, indexed mixed list
 
 <table name="l-cc-07" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
 <!-- MAIN LIST - START --><tr><td colspan="2">
@@ -320,8 +319,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                              <!-- LIST END   (BLANK LINE BELOW) -->
 
 
-
-## Staged, reversed, indexed mixed list
+## 🟥 Staged, reversed, indexed mixed list
 
 <table name="l-cc-08" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
 <!-- MAIN LIST - START --><tr><td colspan="2">
@@ -357,7 +355,12 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 
 
 
-## Task list
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥            TASK LISTS
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+
+
+## 🟥 Basic task list
 
 <table name="l-cc-09" align="center"><!-- TASK LIST START   (BLANK LINE ABOVE) ⭕✅-->
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
@@ -381,7 +384,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                             <!-- TASK LIST END   (BLANK LINE BELOW) -->
 
 
-## Enhanced task list
+## 🟥 Enhanced task list
 
 <table name="l-cc-10" align="center"><!-- TASK LIST START   (BLANK LINE ABOVE) ⭕✅-->
 <tr><th width="52"></th><th align="left" width="300">Points and subpoints</th><th align="left" width="300">Observations</th></tr>
@@ -422,7 +425,9 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                             <!-- TASK LIST END   (BLANK LINE BELOW) -->
 
 
-# Code fragment
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥         CODE FRAGMENT
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 <table name="c-cc-01" align="center"><!-- CODE BLOCK START   (BLANK LINE ABOVE) -->
 <!-- Filename --><th align="right"><code>FILENAME.ext</code></th>
@@ -456,9 +461,12 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                             <!-- CODE BLOCK END   (BLANK LINE BELOW) -->
 
 
-# formulae
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥              FORMULAE
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-## Standard formulae
+
+## 🟥 Standard formulae
 
 <table name="e-16-01" align="center"><!-- FORMULAE START   (BLANK LINE ABOVE) -->
 <tr><td><!-- START OF FORMULAE BELOW (BLANK LINE BELOW) -->
@@ -475,7 +483,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 </table>                             <!-- FORMULAE END   (BLANK LINE BELOW) -->
 
 
-## Alternate formulae
+## 🟥 Alternate formulae
 
 <table name="e-16-01" align="center"><!-- CODE BLOCK END   (BLANK LINE ABOVE) -->
 <tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
@@ -492,83 +500,51 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 </table>                             <!-- CODE BLOCK END   (BLANK LINE BELOW) -->
 
 
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥                 LINKS
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+
+
+&emsp;&emsp;&emsp;<!--- ENTER URL -->https://docs.github.com/en/enterprise-cloud@latest
+
+
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥               BUTTONS
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+
+
+<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf"><img height="30" src="https://img.shields.io/badge/Download_the_pdf_document-1F883D"></a>
+
+
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥        END OF SECTION
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Quisque tempus dui lacus, sed imperdiet lectus tincidunt sed. In non placerat neque. Fusce id aliquam nibh, tempor efficitur diam. Nam tristique venenatis sem, eu pellentesque odio eleifend vel.
 
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP       (LEAVE BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                            -->
-<br>                        <!-- END OF SECTION - PADDING           (LEAVE BLANK LINE BELOW) -->
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP       (BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                      -->
+<br>                        <!-- END OF SECTION - PADDING           (BLANK LINE BELOW) -->
 
-p;&emsp;&puncsp;&thinsp;&thinsp;&thinsp;&puncsp;<!-- H2 -->Heading
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Quisque tempus dui lacus, sed imperdiet lectus tincidunt sed. In non placerat neque. Fusce id aliquam nibh, tempor efficitur diam. Nam tristique venenatis sem, eu pellentesque odio eleifend vel.
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥              FOOTNOTE
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP       (LEAVE BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                            -->
-<br>                        <!-- END OF SECTION - PADDING           (LEAVE BLANK LINE BELOW) -->
 
-### 00.1.1&emsp;&emsp;&ensp;&nbsp;&ensp;&puncsp;&thinsp;<!--H3-->Heading
+Text with a footnote<a name="rn-01" href="#fn-01"><!-- FOOTNOTE LINK--><sup>💠1</sup></a> reference. The link navigates to the footnote. The footnote id: `fn-xx-xx` and rteturn id`rn-xx-xx` must have the same xx-xx numbers.
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Quisque tempus dui lacus, sed imperdiet lectus tincidunt sed. In non placerat neque. Fusce id aliquam nibh, tempor efficitur diam. Nam tristique venenatis sem, eu pellentesque odio eleifend vel.
 
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP       (LEAVE BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                            -->
-<br>                        <!-- END OF SECTION - PADDING           (LEAVE BLANK LINE BELOW) -->
-
-#### <!-- H4 -->Heading
-
-Lorem<sup>1</sup> ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Quisque tempus dui lacus, sed imperdiet lectus tincidunt sed. In non placerat neque. Fusce id aliquam nibh, tempor efficitur diam. Nam tristique venenatis sem, eu pellentesque odio eleifend vel.
-
-<br><!-- Leave blank line above -->        <!-- IMAGE TABLE -->
-<table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/03-0000/02-images/fig-03-01.png?bxno=1514" alt="A Markdown file"></td></tr>
-<tr><td align="center"><em>Figure 3.1 &mdash; A Markdown file</em></td></tr>
-</table>
-<br><!-- Leave blank line below -->        <!-- IMAGE TABLE END-->
-
-<table align="center"><tr><!-- Leave blank line above -->        <!-- TABLE -->
-        <th align="center">NUMBER RANGE</th>
-        <th align="center">FC/FB USAGE</th>
-        <th align="center">ABBREVIATION</th>
-        <th align="center">DB/UDT USAGE</th>
-</tr><tr>
-        <td align="center">00001-19999</td>
-        <td align="center">Standard modules</td>
-        <td align="center">Std</td>
-        <td align="center">Static data storage</td>
-</tr><tr>
-        <td align="center">20001-39999</td>
-        <td align="center">Application modules</td>
-        <td align="center">App</td>
-        <td align="center">Dynamic data storage</td>
-</tr><tr>
-        <td align="center">40001-59999</td>
-        <td align="center">Template modules (application)</td>
-        <td align="center">Temp</td>
-        <td align="center">N/A</td>
-</tr><tr>
-        <td align="center">60001-60999</td>
-        <td align="center">Template modules (interrupts)</td>
-        <td align="center">Temp</td>
-        <td align="center">N/A</td>
-</tr><tr>
-        <td align="center">61001-65535</td>
-        <td align="center">Document modules</td>
-        <td align="center">Doc</td>
-        <td align="center">N/A</td>
-</tr><tr>
-<td colspan="4" align="center"><em>Table 2.4 &mdash; Block and number allocations for the PAL</em></td>
-</tr></table><!-- Leave blank line below -->        <!-- TABLE END-->
-
-&emsp;&emsp;&emsp;<!--- Enter URL -->https://www.markdownguide.org/
-
-&emsp;&emsp;&emsp;<!--- Fragment -->`<p align="right">Align text to the right</p>`
+> [!NOTE]<!-- FOOTNOTE CONTENT -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;This is the footnote itself. The number at the start of the footnote and the reverse arrow link at the end both navigate back to the footnote indictor point.<a href="#rn-01">↩</a>
 
 
 
-> [!NOTE]<!-- NOTE ALERT -->
-> <sup>1</sup>&emsp;Note text.
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥           END OF PAGE
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Quisque tempus dui lacus, sed imperdiet lectus tincidunt sed. In non placerat neque. Fusce id aliquam nibh, tempor efficitur diam. Nam tristique venenatis sem, eu pellentesque odio eleifend vel.
 <br><br>             <!-- END OF PAGE - PADDING   (NO BLANK LINE ABOVE) -->
