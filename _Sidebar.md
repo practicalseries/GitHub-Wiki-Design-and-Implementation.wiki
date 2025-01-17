@@ -1,4 +1,4 @@
-### Wiki contents<img width="107" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image"><!-- LOCATION BADGE --><img height="15px" src="https://img.shields.io/badge/loc-root-808080">
+### Wiki contents<img width="125" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image"><!-- LOCATION BADGE --><img height="15px" src="https://img.shields.io/badge/loc-root-808080">
 
 <table align="center"><tr><!-- NAVIGATION BAR -->
         <td align="center"><!-- PREVIOUS PAGE -->
