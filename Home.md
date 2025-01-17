@@ -4,7 +4,7 @@
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-Home--eaq-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
 
-# <!--       🟥H1🟥-->GitHub Wiki — Design and Implementation 
+# <!--       🟥H1🟥-->GitHub Wiki &mdash; Design and Implementation 
 
 These Wiki pages are designed to be a full guide to developing and implementing a GitHub Wiki documentation project.
 
@@ -166,3 +166,8 @@ Chester — January 2025
 <br><br>             <!-- END OF PAGE - PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                 <!-- END OF PAGE - SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – MARKER  🔼🔼                      -->
+
+- [GitHub Wiki — Design and Implementation](#github-wiki--design-and-implementation)
+- [What does this guide cover?](#what-does-this-guide-cover)
+- [A note by the Author](#a-note-by-the-author)
+

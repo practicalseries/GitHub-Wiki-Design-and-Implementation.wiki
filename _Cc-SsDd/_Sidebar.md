@@ -33,6 +33,12 @@
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 
+<!-- PRACTICALSERIES COMMENT FIELD
+💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠
+
+USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧🟨🟩🟦⬜🔶🔷💠
+
+💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠
 
 
 <!-- PAGE REFERENCES FOR LINKS
@@ -47,10 +53,11 @@ licence
 
 -->
 
-<!-- [SECTION_NAME]   UNNUMBERED, NO COLLAPSE -->
+<!--          [SECTION_NAME] 🟢🟢🟢 UNNUMBERED, NO COLLAPSE -->
 &emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="./page"><!-- HEAD -->Heading_Unnumbered_noCollapse</a>
+<!--                         🟩🟩🟩 -->
 
-<details><!-- [SECTION_NAME]   UNNUMBERED, COLLAPSIBLE -->
+<details><!-- [SECTION_NAME] 🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
 <summary>&emsp;&ensp;&nbsp;<a href="./page"><!-- HEAD -->Heading_Unnumbered_Collapsible</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -59,9 +66,9 @@ licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Heading](page#heading)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Heading](page#heading)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Heading](page#heading)<br>
-</details>
+</details><!--               🟩🟩🟩 -->
 
-<details><!-- [SECTION_NAME]   SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details><!-- [SECTION_NAME] 🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./page">0<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Heading_Chap_1_Digit</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -71,9 +78,9 @@ licence
 &emsp;&ensp;&hairsp;[0.00.0&emsp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
 &emsp;&ensp;&hairsp;[0.00.00&ensp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
-</details>
+</details><!--               🟩🟩🟩 --
 
-<details><!-- [SECTION_NAME]   SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<details><!-- [SECTION_NAME] 🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
 <summary><a href="./page">00<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Heading_Chap_2_Digit</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -83,16 +90,16 @@ licence
 &emsp;&ensp;&hairsp;[00.00.0&ensp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
 &emsp;&ensp;&hairsp;[00.00.00&ensp;Heading](page#heading)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
-</details>
+</details><!--               🟩🟩🟩 --
 
 <!-- APPENDICES -->
 <hr><!-- SEPARATOR -->
-<details><!-- APPENDICES TOP LEVEL COLLAPSE -->
+<details><!-- APPENDICES TOP 🔴🔴🔴 LEVEL COLLAPSE -->
 <summary><a href="./page"><!-- APP TOP LEVEL -->Appendices</a>
 </summary>
 <br><!-- BLANK LINE BELOW -->
 
-<details><!-- [APP_NAME]   SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./page">A<!-- NUM -->&ensp;&nbsp;&nbsp;&#8202;<!-- HEAD -->Heading_App_Digit_A_C_R_V</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -102,9 +109,9 @@ licence
 &emsp;&ensp;&hairsp;[A.00.0&emsp;&nbsp;&thinsp;HeadingDiv](page#heading)<br>
 &emsp;&ensp;&hairsp;[A.00.00&ensp;&nbsp;&thinsp;HeadingDiv](page#heading)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
-</details>
+</details><!--               🟨🟨🟨 -->
 
-<details><!-- [SECTION_NAME]   SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./page">B<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Heading_App_Digit_B_K_P_S_T_X_Y_Z</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -114,9 +121,9 @@ licence
 &emsp;&ensp;&hairsp;[B.00.0&emsp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
 &emsp;&ensp;&hairsp;[B.00.00&ensp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
-</details>
+</details><!--               🟨🟨🟨 -->
 
-<details><!-- [SECTION_NAME]   SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./page">D<!-- NUM -->&ensp;&nbsp;&nbsp;<!-- HEAD -->Heading_App_Digit_D_G_H_N_O_Q_U</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -128,7 +135,7 @@ licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
 </details>
 
-<details><!-- [SECTION_NAME]   SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./page">E<!-- NUM -->&ensp;&nbsp;&nbsp;&nbsp;<!-- HEAD -->Heading_App_Digit_E_F_L</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -138,10 +145,10 @@ licence
 &emsp;&ensp;&hairsp;[E.00.0&emsp;&nbsp;&thinsp;&hairsp;HeadingDiv](page#heading)<br>
 &emsp;&ensp;&hairsp;[E.00.00&ensp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
-</details>
+</details><!--               🟨🟨🟨 -->
 
 
-<details><!-- [SECTION_NAME]   SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./page">I<!-- NUM -->&ensp;&nbsp;&ensp;&nbsp;<!-- HEAD -->Heading_App_Digit_I</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -151,9 +158,9 @@ licence
 &emsp;&ensp;&hairsp;[I.00.0&emsp;&nbsp;&nbsp;&thinsp;&hairsp;HeadingDiv](page#heading)<br>
 &emsp;&ensp;&hairsp;[I.00.00&emsp;&thinsp;&hairsp;HeadingDiv](page#heading)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
-</details>
+</details><!--               🟨🟨🟨 -->
 
-<details><!-- [SECTION_NAME]   SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./page">J<!-- NUM -->&ensp;&nbsp;&ensp;&thinsp;<!-- HEAD -->Heading_App_Digit_I</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -163,9 +170,9 @@ licence
 &emsp;&ensp;&hairsp;[J.00.0&emsp;&nbsp;&nbsp;&hairsp;&hairsp;HeadingDiv](page#heading)<br>
 &emsp;&ensp;&hairsp;[J.00.00&emsp;&hairsp;&hairsp;HeadingDiv](page#heading)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
-</details>
+</details><!--               🟨🟨🟨 -->
 
-<details><!-- [SECTION_NAME]   SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details><!-- [[APP_NAME]    🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./page">M<!-- NUM -->&ensp;&nbsp;&#8202;<!-- HEAD -->Heading_App_Digit_M</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -175,9 +182,9 @@ licence
 &emsp;&ensp;&hairsp;[M.00.0&emsp;&emsp14;HeadingDiv](page#heading)<br>
 &emsp;&ensp;&hairsp;[M.00.00&ensp;&thinsp;HeadingDiv](page#heading)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
-</details>
+</details><!--               🟨🟨🟨 -->
 
-<details><!-- [SECTION_NAME]   SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./page">W<!-- NUM -->&ensp;&nbsp;&#8202;<!-- HEAD -->Heading_App_Digit_W</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -187,9 +194,9 @@ licence
 &emsp;&ensp;&hairsp;[W.00.0&emsp;&thinsp;HeadingDiv](page#heading)<br>
 &emsp;&ensp;&hairsp;[W.00.00&ensp;&hairsp;HeadingDiv](page#heading)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
-</details>
+</details><!--               🟨🟨🟨 -->
 
-</details><!-- APPENDICES TOP LEVEL COLLAPSE -->
+</details><!-- APPENDICES TOP🟥🟥🟥 LEVEL COLLAPSE -->
 
 
 <table align="center"><tr><!-- END OF PAGE -->

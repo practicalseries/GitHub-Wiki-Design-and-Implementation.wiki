@@ -18,28 +18,31 @@
 
 <!-- PAGE REFERENCES FOR LINKS
 https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/
-Home
-CaseNotes
-Licence
+home
+casenotes
+licence
 01-introducing-the-github-wiki
-02-Cloning-a-Wiki
-03-Imposing-a-folder-structure-on-a-Wiki
-04-Different-sidebars-and-footers-for-Wiki-pages
-05-Markdown,-GitHub-Markdown-and-HTML
-06-Basic-Markdown-and-text-formatting
-06.09-Markdown-lists
-99-Template
-App-A-HTML-escape-characters
-App-B-Emoji-list
-App-B.03-Emoji-by-Unicode
-App-C-Segoe-Character-Set
-App-C.02-Segoe-Character-Set
-App-C.03-Segoe-Character-Set
-App-C.04-Segoe-Character-Set
+02-imposing-a-folder-structure-on-a-wiki
+03-markdown,-github-markdown-and-html
+99-template
 -->
 
-<!-- HOME -->
-&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/">Home</a>
+<details><!-- HOME           🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
+<summary>&emsp;&ensp;&nbsp;<a href="./home"><!-- HEAD -->Heading_Unnumbered_Collapsible</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[GitHub Wiki — Design and Implementation](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What does this guide cover?](page#what-does-this-guide-cover)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author](page#a-note-by-the-author)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Heading](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Heading](page#heading)<br>
+</details><!--               🟩🟩🟩 -->
+
+
+- [GitHub Wiki — Design and Implementation](#github-wiki--design-and-implementation)
+- [What does this guide cover?](#what-does-this-guide-cover)
+- [A note by the Author](#a-note-by-the-author)
+
 
 <!-- CASENOTES -->
 &emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/CaseNotes">Casenotes</a>
