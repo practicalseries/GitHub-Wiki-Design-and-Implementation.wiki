@@ -166,8 +166,3 @@ Chester — January 2025
 <br><br>             <!-- END OF PAGE - PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                 <!-- END OF PAGE - SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – MARKER  🔼🔼                      -->
-
-- [GitHub Wiki — Design and Implementation](#github-wiki--design-and-implementation)
-- [What does this guide cover?](#what-does-this-guide-cover)
-- [A note by the Author](#a-note-by-the-author)
-
