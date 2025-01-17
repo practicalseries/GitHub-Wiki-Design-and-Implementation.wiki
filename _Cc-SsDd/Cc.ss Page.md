@@ -16,34 +16,34 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 #   🟥🟥🟥🟥🟥              HEADINGS
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-# 1<!--          H1 --><img width="105" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
-# 20<!--         H1 --><img width="083" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
+# 1<!--         🟥H1🟥--><img width="105" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
+# 20<!--        🟥H1🟥--><img width="083" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
 
-## 1.1<!--       H2 --><img width="094" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
-## 2.20<!--      H2 --><img width="073" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
-## 12.5<!--      H2 --><img width="077" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
-## 13.21<!--     H2 --><img width="067" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
+## 1.1<!--      🟥H2🟥--><img width="094" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
+## 2.20<!--     🟥H2🟥--><img width="073" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
+## 12.5<!--     🟥H2🟥--><img width="077" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
+## 13.21<!--    🟥H2🟥--><img width="067" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
 
-### 1.1.1<!--    H3 --><img width="085" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### 2.1.10<!--   H3 --><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### 3.11.4<!--   H3 --><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### 12.1.2<!--   H3 --><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### 12.13.5<!--  H3 --><img width="060" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### 14.18.21<!-- H3 --><img width="052" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
+### 1.1.1<!--   🟥H3🟥--><img width="085" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
+### 2.1.10<!--  🟥H3🟥--><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
+### 3.11.4<!--  🟥H3🟥--><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
+### 12.1.2<!--  🟥H3🟥--><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
+### 12.13.5<!-- 🟥H3🟥--><img width="060" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
+### 14.18.21<!--🟥H3🟥--><img width="052" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
 
-#### <!--        H4 --><img width="120" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 4 
-#### <!--        H4 -->Heading level 4
+#### <!--       🟥H4🟥 --><img width="120" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 4 
+#### <!--       🟥H4🟥-->Heading level 4
 
 
-# A<!--          H1 --><img width="097" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
+# A<!--         🟥H1🟥--><img width="097" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 1
 
-## A.1<!--       H2 --><img width="087" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
-## B.20<!--      H2 --><img width="072" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
+## A.1<!--      🟥H2🟥--><img width="087" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
+## B.20<!--     🟥H2🟥--><img width="072" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 2
 
-### A.1.1<!--    H3 --><img width="080" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### B.1.10<!--   H3 --><img width="070" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### C.11.4<!--   H3 --><img width="069" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
-### D.18.21<!--  H3 --><img width="058" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
+### A.1.1<!--   🟥H3🟥--><img width="080" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
+### B.1.10<!--  🟥H3🟥--><img width="070" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
+### C.11.4<!--  🟥H3🟥--><img width="069" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
+### D.18.21<!-- 🟥H3🟥--><img width="058" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Heading level 3
 
 
 <br><br><br>
@@ -51,7 +51,7 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 #   🟥🟥🟥🟥🟥                TABLES
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-<table name="t-cc-01" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
+<table name="t-cc-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th align="left">Character</th>
                         <th align="left">Name</th>
@@ -76,7 +76,7 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 <!-- CAPTION TEXT -->   Table cc.1 &mdash; Markdown escape characters
                     </sup></th></tr>
 </table>
-<br clear="all">                     <!-- TABLE END     (BLANK LINE BELOW) -->
+<br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 This is a link to <a href="#t-cc-01">Table cc.1</a>.
 
@@ -90,14 +90,14 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
 
 ## 🟥 Single figure
 
-<table name="f-cc-01" align="center"><!-- FIGURE START   (BLANK LINE ABOVE) -->
+<table name="f-cc-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- FIGURE -->         <img width="400" src="./16-0000/02-images/fig-16-20.png" alt="Matilda">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure cc.1 &mdash; Matilda the saluki
                     </sup></th></tr>
-</table>                             <!-- FIGURE END     (BLANK LINE BELOW) -->
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 This is a link to <a href="#f-cc-01">Figure cc.1</a>.
 
@@ -106,7 +106,7 @@ This is a link to <a href="#f-cc-01">Figure cc.1</a>.
 
 ## 🟥 Double figure
 
-<table align="center"><!-- DBL FIGURE START   (BLANK LINE ABOVE) -->
+<table align="center"><!-- DBL FIGURE START             🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr>
 <!-- FIGURE 1 ID -->    <td name="f-cc-02">
 <!-- FIGURE 1 IMAGE --> <img width="400" src="./16-0000/02-images/fig-16-21.png" alt="Puppy">
@@ -123,7 +123,7 @@ This is a link to <a href="#f-cc-01">Figure cc.1</a>.
 <!-- CAPTION TEXT 2 --> Figure cc.3 &mdash; Matilda the adult
                         </sup></th>
                     </tr>
-</table>                             <!-- DBL FIGURE END     (BLANK LINE BELOW) -->
+</table>                             <!-- DBL FIGURE END🔼🔼(BLANK LINE BELOW) -->
 
 
 This is a link to <a href="#f-cc-02">Figure cc.2</a>.
@@ -139,7 +139,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Basic unordered list
 
-<table name="l-cc-01" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
+<table name="l-cc-01" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- UNORD LIST -->   <tr><td><ul>
 <li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
 <li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
@@ -151,13 +151,13 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
 <!-- CAPTION TEXT -->List cc.1 &mdash; Basic unordered list
                        </sup></th></tr>
-</table>                                <!-- LIST END   (BLANK LINE BELOW) -->
+</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 <br>
 
 ## 🟥 Basic ordered list
 
-<table name="l-cc-02" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
+<table name="l-cc-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- ORD LIST -->     <tr><td><ol>
 <li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
 <li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
@@ -169,13 +169,13 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
 <!-- CAPTION TEXT -->List cc.2 &mdash; Basic ordered list
                        </sup></th></tr>
-</table>                                <!-- LIST END   (BLANK LINE BELOW) -->
+</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 <br>
 
 ## 🟥 Basic (2-column) staged mixed list using GitHub OL and UL
 
-<table name="l-cc-03" align="center">  <!-- LIST START   (BLANK LINE ABOVE) -->
+<table name="l-cc-03" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- MAIN LIST - START --><tr><td colspan="2"><ol start="1">
 <li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
 <li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
@@ -200,13 +200,13 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- LIST WIDTH -->         <th align="left" width="400"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List cc.3 &mdash; Basic staged, mixed list OL, UL
                           </sup></th></tr>
-</table>                               <!-- LIST END   (BLANK LINE BELOW) -->
+</table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 <br>
 
 ## 🟥 Advanced (3-column) staged mixed list using GitHub OL and UL
 
-<table name="l-cc-04" align="center">  <!-- LIST START   (BLANK LINE ABOVE) -->
+<table name="l-cc-04" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- MAIN LIST - START --><tr><td></td><!-- first cell is empty (spacer) -->
 <!-- MAIN LIST - NUMBER --> <td colspan="2"><ol start="1">
 <li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
@@ -234,13 +234,13 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- LIST WIDTH -->         <th align="left" width="400"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List cc.4 &mdash; Advanced staged, mixed list OL, UL
                           </sup></th></tr>
-</table>                               <!-- LIST END   (BLANK LINE BELOW) -->
+</table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 <br>
 
 ## 🟥 Indexed list - 20 numbers only
 
-<table name="l-cc-05" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
+<table name="l-cc-05" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- INDEXED LIST -->      <tr><td>
 &emsp;&#x2460;<!-- 1  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
 &emsp;&#x2461;<!-- 2  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
@@ -267,13 +267,13 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- LIST WIDTH -->         <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
 <!-- CAPTION TEXT -->List cc.5 &mdash; Indexed list
                           </sup></th></tr>
-</table>                                <!-- LIST END   (BLANK LINE BELOW) -->
+</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 <br>
 
 ## 🟥 Reversed Indexed list - 10 numbers only
 
-<table name="l-cc-06" align="center"><!-- LIST START   (BLANK LINE ABOVE) -->
+<table name="l-cc-06" align="center"><!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- INDEXED LIST --> <tr><td>
 &emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
 &emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
@@ -290,13 +290,13 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- LIST WIDTH -->            <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>&thinsp;
 <!-- CAPTION TEXT -->List 1.6 &mdash; Reversed, indexed list
                     </sup></th></tr>
-</table>                             <!-- LIST END   (BLANK LINE BELOW) -->
+</table>                             <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 <br>
 
 ## 🟥 Staged, indexed mixed list
 
-<table name="l-cc-07" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
+<table name="l-cc-07" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- MAIN LIST - START --><tr><td colspan="2">
 &emsp;&#x2460;<!-- 1  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
 &emsp;&#x2461;<!-- 2  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
@@ -335,13 +335,13 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- LIST WIDTH -->         <th align="left" width="300"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List cc.7 &mdash; Indexed, mixed list
                            </sup></th></tr>
-</table>                              <!-- LIST END   (BLANK LINE BELOW) -->
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 <br>
 
 ## 🟥 Staged, reversed, indexed mixed list
 
-<table name="l-cc-08" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
+<table name="l-cc-08" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- MAIN LIST - START --><tr><td colspan="2">
 &emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
 &emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
@@ -370,8 +370,8 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- LIST WIDTH -->         <th align="left" width="300"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List cc.8 &mdash; Reverse indexed, mixed list
                            </sup></th></tr>
-</table>                              <!-- LIST END   (BLANK LINE BELOW) -->
-                            <!-- LIST END   (BLANK LINE BELOW) -->
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
 
 
 
@@ -383,7 +383,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Basic task list
 
-<table name="l-cc-09" align="center"><!-- TASK LIST START   (BLANK LINE ABOVE) ⭕✅-->
+<table name="l-cc-09" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
 ⭕&emsp;&emsp;MainPoint<br>
 ✅&emsp;&emsp;MainPoint<br>
@@ -402,13 +402,13 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- LIST WIDTH -->         <th align="left" width="300"><sup>&#8202;
 <!-- CAPTION TEXT -->List cc.09 &mdash; Task list
                        </sup></th></tr>
-</table>                             <!-- TASK LIST END   (BLANK LINE BELOW) -->
+</table>                             <!-- TASK LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 <br>
 
 ## 🟥 Enhanced task list
 
-<table name="l-cc-10" align="center"><!-- TASK LIST START   (BLANK LINE ABOVE) ⭕✅-->
+<table name="l-cc-10" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
 <tr><th width="52"></th><th align="left" width="300">Points and subpoints</th><th align="left" width="300">Observations</th></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
 ⭕&emsp;&emsp;MainPoint<br>
@@ -444,7 +444,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
                        <th align="left" colspan="2"><sup>&#8202;
 <!-- CAPTION TEXT -->List cc.10 &mdash; Enhanced task list
                        </sup></th></tr>
-</table>                             <!-- TASK LIST END   (BLANK LINE BELOW) -->
+</table>                             <!-- TASK LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 
 <br><br><br>
@@ -452,7 +452,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 #   🟥🟥🟥🟥🟥         CODE FRAGMENT
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-<table name="c-cc-01" align="center"><!-- CODE BLOCK START   (BLANK LINE ABOVE) -->
+<table name="c-cc-01" align="center"><!-- CODE BLOCK START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Filename --><th align="right"><code>FILENAME.ext</code></th>
 <tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
 
@@ -481,7 +481,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
                        <th align="center" width="200"><sup>
 <!-- CAPTION TEXT -->Code cc.1 &mdash; HTML code fragment
                        </sup></th></tr>
-</table>                             <!-- CODE BLOCK END   (BLANK LINE BELOW) -->
+</table>                             <!-- CODE BLOCK END  🔼🔼(BLANK LINE BELOW) -->
 
 
 <br><br><br>
@@ -493,7 +493,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Standard formulae
 
-<table name="e-cc-01" align="center"><!-- FORMULAE START   (BLANK LINE ABOVE) -->
+<table name="e-cc-01" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td><!-- START OF FORMULAE BELOW (BLANK LINE BELOW) -->
 
 ```math
@@ -505,13 +505,13 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
                        <th align="center" width="400"><sup>
 <!-- CAPTION TEXT --> Equation cc.1 &mdash; General quadratic equation
                        </sup></th></tr>
-</table>                             <!-- FORMULAE END   (BLANK LINE BELOW) -->
+</table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
 
 <br>
 
 ## 🟥 Alternate formulae
 
-<table name="e-cc-02" align="center"><!-- CODE BLOCK END   (BLANK LINE ABOVE) -->
+<table name="e-cc-02" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
 
 ```math
@@ -523,7 +523,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
                        <th align="center" width="400" colspan="2"><sup>
 <!-- CAPTION TEXT --> General quadratic equation
                        </sup></th></tr>
-</table>                             <!-- CODE BLOCK END   (BLANK LINE BELOW) -->
+</table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 <br><br><br>
@@ -532,7 +532,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 
-&emsp;&emsp;&emsp;<!--- ENTER URL -->https://docs.github.com/en/enterprise-cloud@latest
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://docs.github.com/en/enterprise-cloud@latest
 
 
 <br><br><br>
@@ -552,9 +552,9 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Quisque tempus dui lacus, sed imperdiet lectus tincidunt sed. In non placerat neque. Fusce id aliquam nibh, tempor efficitur diam. Nam tristique venenatis sem, eu pellentesque odio eleifend vel.
 
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP       (BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                      -->
-<br>                        <!-- END OF SECTION - PADDING           (BLANK LINE BELOW) -->
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
 
 <br><br><br>
@@ -563,12 +563,12 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 
-Text with a footnote<a name="rn-01" href="#fn-01"><!-- FOOTNOTE LINK--><sup>💠1</sup></a> reference. The link navigates to the footnote. The footnote id: `fn-xx-xx` and rteturn id`rn-xx-xx` must have the same xx-xx numbers.
+Text with a footnote<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a> reference. The link navigates to the footnote. The footnote id: `fn-xx-xx` and rteturn id`rn-xx-xx` must have the same xx-xx numbers.
 
 
-<a name="idfn" href="#idfn">Footnotes:<!-- FOOTNOTE TITLE -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
+<a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 
-> [!NOTE]<!-- FOOTNOTE CONTENT -->
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;This is the footnote itself. The number at the start of the footnote and the reverse arrow link at the end both navigate back to the footnote indictor point.<a href="#rn-01">↩</a>
 
 
@@ -579,6 +579,6 @@ Text with a footnote<a name="rn-01" href="#fn-01"><!-- FOOTNOTE LINK--><sup>💠
 
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Quisque tempus dui lacus, sed imperdiet lectus tincidunt sed. In non placerat neque. Fusce id aliquam nibh, tempor efficitur diam. Nam tristique venenatis sem, eu pellentesque odio eleifend vel.
-<br><br>             <!-- END OF PAGE - PADDING   (NO BLANK LINE ABOVE) -->
-<hr>                 <!-- END OF PAGE - SEPARATING LINE                 -->
-<a name="idend"></a><!-- END OF PAGE – MARKER                          -->
+<br><br>             <!-- END OF PAGE - PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                 <!-- END OF PAGE - SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – MARKER  🔼🔼                      -->

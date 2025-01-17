@@ -2,7 +2,7 @@
 <!-- TOP OF PAGE - LOGO IMAGE --><img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading">
 <!-- TOP OF PAGE - WEB ID     --><p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-Home--eaq-blue"></p>  
 
-# <!--🟥🟥H1🟥🟥-->GitHub Wiki — Design and Implementation 
+# <!--       🟥H1🟥-->GitHub Wiki — Design and Implementation 
 
 These Wiki pages are designed to be a full guide to developing and implementing a GitHub Wiki documentation project.
 
@@ -17,18 +17,18 @@ There is also a pdf version of the Wiki that you can download and use. It’s av
 <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf" download><img height="30" src="https://img.shields.io/badge/Download_the_pdf_document-1F883D"></a>
 
 
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP       (BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                      -->
-<br>                        <!-- END OF SECTION - PADDING           (BLANK LINE BELOW) -->
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-# <!--🟥🟥H1🟥🟥-->What does this guide cover?
+# <!--       🟥H1🟥-->What does this guide cover?
 
 This guide covers pretty much everything you need to know about creating and manag-ing a GitHub Wiki for a repository.
 
 It goes from the very basics of creating a page from scratch to the more complicated arrangement of a folder structure, independent sidebars and footers for each page and on to the vagaries of Git Flavoured Markdown, the use of HTML and the various techniques and workarounds that are required to make Wiki pages look good and respond properly.
 It covers the following topics:
 
-<table name="l-00-01" align="center">  <!-- LIST START   (BLANK LINE ABOVE) -->
+<table name="l-00-01" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- MAIN LIST - START --><tr><td></td><!-- first cell is empty (spacer) -->
 <!-- MAIN LIST - NUMBER --> <td colspan="2"><ol start="1">
 <li>&emsp;&emsp;<!-- TEXT -->Creating a Wiki for a repository</li>
@@ -107,13 +107,13 @@ It covers the following topics:
 <!-- LIST WIDTH -->         <th align="left" width="600"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 1 &mdash; Scope of this Wiki
                           </sup></th></tr>
-</table>                               <!-- LIST END   (BLANK LINE BELOW) -->
+</table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP       (BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                      -->
-<br>                        <!-- END OF SECTION - PADDING           (BLANK LINE BELOW) -->
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-# <!--🟥🟥H1🟥🟥-->A note by the Author
+# <!--       🟥H1🟥-->A note by the Author
 
 GitHub Wiki pages are generally written in Markdown (like repository `README.md` files).
 
@@ -134,14 +134,14 @@ In a later section I’ve put together a series of conventions, examples and tem
 Michael Gledhill
 Chester — January 2025
 
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP       (BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                      -->
-<br>                        <!-- END OF SECTION - PADDING           (BLANK LINE BELOW) -->
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
 
-<a name="idfn" href="#idfn">Footnotes:<!-- FOOTNOTE TITLE -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
+<a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 
-> [!NOTE]<!-- FOOTNOTE CONTENT -->
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;The GitHub documentation is located here:
 > 
 > &emsp;&emsp;&emsp;<!--- ENTER URL -->https://docs.github.com/en/enterprise-cloud@latest
@@ -159,8 +159,8 @@ Chester — January 2025
 
 <br><br>
 
-> [!NOTE]<!-- FOOTNOTE CONTENT -->
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-02" href="#rn-02"><sup>💠2</sup></a>&emsp;**Syntactic sugar**: a horrible expression that refers to features of a programming language that makes the code easier to read. I suppose along the lines of *“It sweetens the deal”*.<a href="#rn-02">↩</a>
-<br><br>             <!-- END OF PAGE - PADDING   (NO BLANK LINE ABOVE) -->
-<hr>                 <!-- END OF PAGE - SEPARATING LINE                 -->
-<a name="idend"></a><!-- END OF PAGE – MARKER                          -->
+<br><br>             <!-- END OF PAGE - PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                 <!-- END OF PAGE - SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – MARKER  🔼🔼                      -->
