@@ -139,7 +139,7 @@ Chester — January 2025
 <br>                        <!-- END OF SECTION - PADDING           (BLANK LINE BELOW) -->
 
 
-<a name="idfn">Footnotes:&emsp;&emsp;&emsp;&emsp;&emsp;</a>
+<a name="idfn" href="#">Footnotes:&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 
 > [!NOTE]<!-- FOOTNOTE CONTENT -->
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;The GitHub documentation is located here:
