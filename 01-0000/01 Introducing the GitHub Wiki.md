@@ -21,7 +21,7 @@ Or, as GitHub put it:
 
 $$
 \begin{vmatrix}
-A\, README should contain only the necessary information for\\
+A\ README should contain only the necessary information for\\
 a
 \end{vmatrix}
 $$
