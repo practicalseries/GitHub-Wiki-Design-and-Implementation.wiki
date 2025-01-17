@@ -161,7 +161,7 @@ Chester &mdash; October 2024
   ⭕&emsp;&emsp;keyboard shortcuts<br>
 <!-- END OF SUBLIST --></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="600"><sup>&#8202;
+<!-- LIST WIDTH -->         <th align="left" width="700"><sup>&#8202;
 <!-- CAPTION TEXT -->List 1 &mdash; Points and points for consideration
                        </sup></th></tr>
 </table>                             <!-- TASK LIST END  🔼🔼(BLANK LINE BELOW) -->
