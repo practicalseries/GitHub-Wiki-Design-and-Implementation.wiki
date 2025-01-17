@@ -566,6 +566,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a
 Text with a footnote<a name="rn-01" href="#fn-01"><!-- FOOTNOTE LINK--><sup>💠1</sup></a> reference. The link navigates to the footnote. The footnote id: `fn-xx-xx` and rteturn id`rn-xx-xx` must have the same xx-xx numbers.
 
 
+<a name="idfn" href="#idfn">Footnotes:<!-- FOOTNOTE TITLE -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
+
 > [!NOTE]<!-- FOOTNOTE CONTENT -->
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;This is the footnote itself. The number at the start of the footnote and the reverse arrow link at the end both navigate back to the footnote indictor point.<a href="#rn-01">↩</a>
 
