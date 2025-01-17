@@ -1,21 +1,21 @@
-<a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
+<a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
 
-<!-- PAL LOGO AND WEB ID START-->
-<img width="896px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/ps-github-wiki-logo.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-00LI--djc-blue.svg"></p>
-<!-- PAL LOGO AND WEB ID END-->
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0000--eaq-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
-# <!-- H1 -->The licences and other details
+# <!--       🟥H1🟥-->The licences and other details
 
 I've made this repository and all it contains available under the MIT licence, this is fairly common for GitHub repositories. The licence itself is reproduced below (it is also available in the `licence.md` file of the main repository), to complement the licence, I've also added some notes about why I chose this licence and what alternatives were available — it may be of interest to those of a pedantic persuasion.
 
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-## The Licence
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## <!--       🟥H2🟥-->The Licence
 
 The software and all its associated documentation is made available under the MIT licence given in full below:
 
----
+<hr>
 
 **MIT Licence**
 
@@ -27,7 +27,7 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
----
+<hr>
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
 <br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
