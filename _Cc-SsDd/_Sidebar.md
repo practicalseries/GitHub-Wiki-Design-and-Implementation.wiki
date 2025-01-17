@@ -60,8 +60,14 @@ licence
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The GitHub Wiki](home#github-wiki--design-and-implementation)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What does this guide cover?](home#what-does-this-guide-cover)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author](#homea-note-by-the-author)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author](ho,e#a-note-by-the-author)<br>
 </details><!--               🟩🟩🟩 -->
+
+
+<!--          [CASENOTES]    🟢🟢🟢 UNNUMBERED, NO COLLAPSE -->
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="casenotes"><!-- HEAD -->CaseNotes</a>
+<!--                         🟩🟩🟩 -->
+
 
 
 

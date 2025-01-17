@@ -1,4 +1,4 @@
-### Wiki contents&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&thinsp;&hairsp;&puncsp;<img height="15px" src="https://img.shields.io/badge/loc-0000-808080.svg"></p>
+### Wiki contents<img width="107" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image"><!-- LOCATION BADGE --><img height="15px" src="https://img.shields.io/badge/loc-00--0000-808080">
 
 <table align="center"><tr><!-- NAVIGATION BAR -->
         <td align="center"><!-- PREVIOUS PAGE -->
@@ -16,31 +16,28 @@
 
 <!-- PAGE REFERENCES FOR LINKS
 https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/
-Home
-CaseNotes
-Licence
-01-Introducing-the-GitHub-Wiki
-02-Cloning-a-Wiki
-03-Imposing-a-folder-structure-on-a-Wiki
-04-Different-sidebars-and-footers-for-Wiki-pages
-05-Markdown,-GitHub-Markdown-and-HTML
-06-Basic-Markdown-and-text-formatting
-06.09-Markdown-lists
-99-Template
-App-A-HTML-escape-characters
-App-B-Emoji-list
-App-B.03-Emoji-by-Unicode
-App-C-Segoe-Character-Set
-App-C.02-Segoe-Character-Set
-App-C.03-Segoe-Character-Set
-App-C.03-Segoe-Character-Set
+home
+casenotes
+licence
+01-introducing-the-github-wiki
+02-imposing-a-folder-structure-on-a-wiki
+03-markdown,-github-markdown-and-html
+99-template
 -->
 
-<!-- HOME -->
-&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/">Home</a>
+<details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
+<summary>&emsp;&ensp;&nbsp;<a href="home"><!-- HEAD -->Home</a>
+</summary><!-- BLANK LINE BELOW -->
 
-<!-- CASENOTES -->
-&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/CaseNotes">Casenotes</a>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The GitHub Wiki](home#github-wiki--design-and-implementation)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What does this guide cover?](home#what-does-this-guide-cover)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author](#homea-note-by-the-author)<br>
+</details><!--               🟩🟩🟩 -->
+
+
+<!--          [CASENOTES]    🟢🟢🟢 UNNUMBERED, NO COLLAPSE -->
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="casenotes"><!-- HEAD -->CaseNotes</a>
+<!--                         🟩🟩🟩 -->
 
 
 <details><!-- LICENCE -->
