@@ -27,7 +27,7 @@ licence
 99-template
 -->
 
-<details><!-- HOME           🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
+<details open><!-- HOME           🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
 <summary>&emsp;&ensp;&nbsp;<a href="home"><!-- HEAD -->Home</a>
 </summary><!-- BLANK LINE BELOW -->
 
