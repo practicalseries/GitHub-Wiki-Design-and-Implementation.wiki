@@ -41,7 +41,7 @@ licence
 
 
 <details ><!-- LICENCE       🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
-<summary>&emsp;&ensp;&nbsp;<a href="licence"><!-- HEAD -->Home</a>
+<summary>&emsp;&ensp;&nbsp;<a href="licence"><!-- HEAD -->Licence</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The licences and other details](licence#the-licences-and-other-details)<br>
