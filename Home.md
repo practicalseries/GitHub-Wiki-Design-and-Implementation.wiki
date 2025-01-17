@@ -151,6 +151,9 @@ Chester — January 2025
 > There is also a style guide for GitHub documents (this is GitHub’s own style guide for its own documentation), and it has some useful tips and conventions:
 >
 > &emsp;&emsp;&emsp;<!--- ENTER URL -->https://docs.github.com/en/contributing
+>
+> As an aside, the GitHub documentation is actually a repository in it's own right (it can be useful to see how GitHub do things). You can find it here:
+> (https://github.com/github/docs/tree/main/content)
 > <a href="#rn-01">↩</a>
 
 <br><br>
