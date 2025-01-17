@@ -21,8 +21,8 @@ Or, as GitHub put it:
 
 $$
 \begin{vmatrix}
-1 & 2 & 3\\
-a & b & c
+1\\
+a
 \end{vmatrix}
 $$
 
