@@ -184,7 +184,7 @@ Wiki pages reset to initial state for rebuild with template elements
 <!-- END OF LIST -->  </ul></td></tr>
 <!-- CAPTION -->      <tr>
 <!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
-<!-- CAPTION TEXT -->List 2 &mdash; CaseNotes entry 0001
+<!-- CAPTION TEXT -->CaseNotes entry 0001
                        </sup></th></tr>
 </table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
