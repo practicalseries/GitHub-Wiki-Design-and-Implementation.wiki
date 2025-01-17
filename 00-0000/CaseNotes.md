@@ -149,7 +149,6 @@ Chester &mdash; October 2024
   ✅&emsp;&emsp;Managing commits<br>
   ✅&emsp;&emsp;rebase a Wiki<br>
   ⭕&emsp;&emsp;<code>construction.txt</code> file and usage<br>
->
 <!-- END OF SUBLIST --></td></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
 ⭕&emsp;&emsp;Appendix content<br>
