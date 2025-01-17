@@ -27,12 +27,9 @@ using\ and\ contributing\ to\ your\ project.\ Longer\ documentation\ is\ best su
 \end{vmatrix}
 ```
 
+<br>
 
-> A README should contain only the necessary information for developers to get started using and contributing to your project. Longer documentation is best suited for Wikis.
-
-text{A README should contain only the necessary information for}\\
-\text{developers to get started using and contributing to your project. Longer documentation is best suited for Wikis}
-
+It would certainly be possible to fully document a repository by adding further document files into the repository itself *(there is nothing to stop you doing so)*, a repository will accommodate as many Markdown files (`.md` files) as you like. **It is not, however, good practice to do this**.
 
 <br><br>            <!-- END OF PAGE - PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - SEPARATING LINE                   -->
