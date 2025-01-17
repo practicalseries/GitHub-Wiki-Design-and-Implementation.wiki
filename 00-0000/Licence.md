@@ -11,7 +11,7 @@ I've made this repository and all it contains available under the MIT licence, t
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## <!--       🟥H2🟥-->The Licence
+## <!--      🟥H2🟥-->The Licence
 
 The software and all its associated documentation is made available under the MIT licence given in full below:
 
@@ -19,7 +19,7 @@ The software and all its associated documentation is made available under the MI
 
 **MIT Licence**
 
-© 2020 Michael Gledhill
+© 2025 Michael Gledhill
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
@@ -31,7 +31,7 @@ THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR I
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## <!--       🟥H2🟥-->Why did I choose the MIT Licence?
+## <!--      🟥H2🟥-->Why did I choose the MIT Licence?
 
 Well, it turns out I’m not an expert on software licences. 
 
@@ -59,15 +59,19 @@ MIT, Apache and BSD licences are all of the permissive variety; GPL and LGPL are
 
 *So what does this all mean?* Well let’s have a look:
 
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### <!-- H3 -->Permissive licences
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### <!--     🟥H3🟥-->Permissive licences
 
 Permissive licences are what most people think of when they think about open source software. These licences are easy to comply with; essentially, a person or organisation simply has to reproduce the licence and copyright notice whenever they use the code. If they’ve done this, they may do as they wish with the code, including selling it.
 
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### <!-- H3 -->Copyleft licence
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### <!--     🟥H3🟥-->Copyleft licence
 
 *Copyleft* (as opposed to copyright), this is a made up word; these licences are sometimes called reciprocal licences. Broadly these licences provide an arrangement where software may be used, modified and distributed freely (just like permissive licences); but only on the condition that anything that uses the software or is derived from it is bound by the same conditions (unlike permissive licences).
 
@@ -79,9 +83,11 @@ It’s even worse, if you already have an existing software project (it could be
 
 The LGPL (lesser GPL) has been introduce to address this particular problem (although bizarrely, the FSF website seems to discourage its use, see [here](https://www.gnu.org/licenses/why-not-lgpl.en.html)); the LPGL allows the use of library software in proprietary programmes (programmes for which you can charge).
 
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### <!-- H3 -->Limiting liabilities
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### <!--     🟥H3🟥-->Limiting liabilities
 
 The other thing for me to consider, is the question of liability. I do not want to be liable for any problem you may encounter when using this software.
 
@@ -93,9 +99,11 @@ Both the permissive licences and the copyleft licences have terms within them th
 
 All the above licences provide this type of protection against liability.
 
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-## <!-- H2 -->Which licence to use?
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## <!--      🟥H2🟥-->Which licence to use?
 
 Ok, let’s start with the ones I’m not going to use and why.
 
@@ -119,13 +127,15 @@ Basically, you can do what you like with the code, if, and only if, you reproduc
 
 Oh, yes, the final point: __don’t sue me if it all goes tits up__.
 
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-## <!-- H2 -->A note on spelling: licence or license
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## <!--      🟥H2🟥-->A note on spelling: licence or license
 
 Licence or license? I’m English so I think licen**ce** is a noun and licen**se** is a verb: James Bond is licen**se**d to kill, so he has a killing licen**ce**. Americans, use license as both the noun and the verb *(of course they do)*. 
 
 Generally, I use the proper English spelling throughout the documentation in this project; I differ only when I’m using a literal explanation of something on a screen, or something being installed &c. and it’s important to clearly show exactly what the user will see.
-<br><br><!--END OF PAGE PADDING -->
-<hr><!-- BOTTOM LINE (END OF PAGE) -->
-<a name="idend"></a><!-- END OF PAGE IDENTIFIER -->
+<br><br>             <!-- END OF PAGE - PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                 <!-- END OF PAGE - SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – MARKER  🔼🔼                      -->
