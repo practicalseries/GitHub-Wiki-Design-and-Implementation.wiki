@@ -134,10 +134,11 @@ In a later section I’ve put together a series of conventions, examples and tem
 Michael Gledhill
 Chester — January 2025
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP       (BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                      -->
+<br>                        <!-- END OF SECTION - PADDING           (BLANK LINE BELOW) -->
 
-
-<br><br>
-<hr>                 <!-- HORIZONTAL LINE (FOOTNOTE SEPARATOR) -->
+**<ins>Footnotes:&emsp&emsp&emsp&emsp&emsp</ins>**
 
 > [!NOTE]<!-- FOOTNOTE CONTENT -->
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;The GitHub documentation is located here:
