@@ -5,7 +5,7 @@
 <p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-00CN--djE-blue.svg"></p>
 <!-- PAL LOGO AND WEB ID END-->
 
-# The <!-- H1 -->Engineer's Casenotes
+# <!--       🟥H1🟥-->Engineer's Casenotes
 
 These case notes are intended as a brief list of observations and points for current and upcoming items within the [Wiki Design and Implemetation repository](https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation). In short: notes to myself, a sort of *aide-memoire* of things I need to do (or at least think about).
 
@@ -16,7 +16,34 @@ This Case Notes file was created on October 21<sup>st</sup>, 2024.
 Michael Gledhill
 Chester &mdash; October 2024
 
-<hr><!-- CASE NOTE START -->
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## <!--       🟥H2🟥--><img height="25px" src="https://img.shields.io/badge/Date-2025--01--17-BF504D.svg"><img width="100" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">General points and observations
+
+**Open list &mdash; Points for consideration:**
+
+> [!NOTE]
+> <sup>The date above reflects the latest point at which the list was modified.</sup>
+
+
+<br><br><br>
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥             OLD STUFF
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+
+
+These case notes are intended as a brief list of observations and points for current and upcoming items within the [Wiki Design and Implemetation repository](https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation). In short: notes to myself, a sort of *aide-memoire* of things I need to do (or at least think about).
+
+It is written in the form of an engineering log book in reverse chronological order (most recent at the top). I know that GitHub provides similar facilities: issues, milestones, actions &c. all of which have their uses. I just wanted something that was a bit more free-flowing and less official. I also wanted something that I could modify regularly and keep up to date without having multiple commits in the main repository for what were essentially just notes and lists of things to do.
+
+This Case Notes file was created on October 21<sup>st</sup>, 2024.
+
+Michael Gledhill
+Chester &mdash; October 2024
+
+<hr><!-- CASENOTE START -->
 
 ## <img height="25px" src="https://img.shields.io/badge/Date-2025--01--17-BF504D.svg"><img width="100px" src="https://psop.uk/wi-s">General points and observations
 

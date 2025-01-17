@@ -134,7 +134,7 @@ The whole thing is a bit of a mess and is actually quite badly documented. It’
 In a later section I’ve put together a series of conventions, examples and templates that I use on the PracticalSeries Wikis these conventions cover most of the things you will want to do within Wiki pages.
 
 Michael Gledhill
-Chester — January 2025
+Chester &mdash; January 2025
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
