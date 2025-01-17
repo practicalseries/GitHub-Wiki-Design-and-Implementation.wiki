@@ -510,7 +510,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 
 <br>
 
-## 🟥 Alternate formulae 
+## 🟥 Alternate formulae
 
 <table name="e-cc-02" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
