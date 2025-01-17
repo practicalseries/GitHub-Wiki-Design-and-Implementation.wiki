@@ -133,6 +133,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 <br>
+
 ## 🟥 Basic unordered list
 
 <table name="l-cc-01" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
@@ -150,6 +151,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                                <!-- LIST END   (BLANK LINE BELOW) -->
 
 <br>
+
 ## 🟥 Basic ordered list
 
 <table name="l-cc-02" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
@@ -167,6 +169,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                                <!-- LIST END   (BLANK LINE BELOW) -->
 
 <br>
+
 ## 🟥 Basic (2-column) staged mixed list using GitHub OL and UL
 
 <table name="l-cc-03" align="center">  <!-- LIST START   (BLANK LINE ABOVE) -->
@@ -197,6 +200,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                               <!-- LIST END   (BLANK LINE BELOW) -->
 
 <br>
+
 ## 🟥 Advanced (3-column) staged mixed list using GitHub OL and UL
 
 <table name="l-cc-04" align="center">  <!-- LIST START   (BLANK LINE ABOVE) -->
@@ -230,6 +234,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                               <!-- LIST END   (BLANK LINE BELOW) -->
 
 <br>
+
 ## 🟥 Indexed list - 20 numbers only
 
 <table name="l-cc-05" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
@@ -262,6 +267,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                                <!-- LIST END   (BLANK LINE BELOW) -->
 
 <br>
+
 ## 🟥 Reversed Indexed list - 10 numbers only
 
 <table name="l-cc-06" align="center"><!-- LIST START   (BLANK LINE ABOVE) -->
@@ -284,6 +290,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                             <!-- LIST END   (BLANK LINE BELOW) -->
 
 <br>
+
 ## 🟥 Staged, indexed mixed list
 
 <table name="l-cc-07" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
@@ -328,6 +335,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                              <!-- LIST END   (BLANK LINE BELOW) -->
 
 <br>
+
 ## 🟥 Staged, reversed, indexed mixed list
 
 <table name="l-cc-08" align="center">   <!-- LIST START   (BLANK LINE ABOVE) -->
@@ -369,6 +377,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 <br>
+
 ## 🟥 Basic task list
 
 <table name="l-cc-09" align="center"><!-- TASK LIST START   (BLANK LINE ABOVE) ⭕✅-->
@@ -393,6 +402,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 </table>                             <!-- TASK LIST END   (BLANK LINE BELOW) -->
 
 <br>
+
 ## 🟥 Enhanced task list
 
 <table name="l-cc-10" align="center"><!-- TASK LIST START   (BLANK LINE ABOVE) ⭕✅-->
@@ -477,6 +487,7 @@ This is a link to <a href="#f-16-22">Figure 16.22</a>.
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 <br>
+
 ## 🟥 Standard formulae
 
 <table name="e-16-01" align="center"><!-- FORMULAE START   (BLANK LINE ABOVE) -->
@@ -494,6 +505,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 </table>                             <!-- FORMULAE END   (BLANK LINE BELOW) -->
 
 <br>
+
 ## 🟥 Alternate formulae
 
 <table name="e-16-01" align="center"><!-- CODE BLOCK END   (BLANK LINE ABOVE) -->
