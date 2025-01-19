@@ -580,6 +580,14 @@ This is a placeholder link (for a section/item that does not yet exist) to <a hr
 
 <br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥               COLOURS
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+
+Inline ${\color{blue}\text{READ.me}}$ Colouring (enclose in ${...}$)
+
+
+<br><br><br>
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥        END OF SECTION
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
