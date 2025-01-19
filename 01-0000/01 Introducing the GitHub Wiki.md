@@ -46,7 +46,7 @@ This is the purpose of the GitHub Wiki. The Wiki is attached to a particular rep
 ## 1.1<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">What are GitHub Wiki pages?
 
 GitHub Wikis are simply a set of pages where the documentation for a repository can be stored.
-GitHub Wiki pages are constructed using the same Markdown language used in `README.md` files (more or less, there are some minor differences ).
+GitHub Wiki pages are constructed using the same Markdown language used in $${\color{red}READ}$$ `README.md` files (more or less, there are some minor differences ).
 
 Every repository in GitHub can have Wiki pages, it’s a built-in function of GitHub. The Wiki option appears in the top bar of the repository, point 1 in the figure below:
 
