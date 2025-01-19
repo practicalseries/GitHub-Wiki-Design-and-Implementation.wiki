@@ -65,12 +65,10 @@ To disable the Wiki option for a repository, click ${\large \color{#1F883D}\text
 
 
 ```math
-\documentclass{article}
 \usepackage{amsmath}
 \usepackage{bm}
 \begin{document}
 \[ \boldsymbol{g} \qquad \bm{g} \]
-\end{document}
 ```
 
 
