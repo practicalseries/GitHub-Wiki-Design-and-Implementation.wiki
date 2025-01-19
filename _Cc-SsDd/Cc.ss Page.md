@@ -585,6 +585,8 @@ This is a placeholder link (for a section/item that does not yet exist) to <a hr
 
 Inline ${\color{blue}\text{READ.me}}$ Colouring (enclose in ${...}$)
 
+${\large \color{#1F883D}\text{MenuCommands}}$
+
 
 <br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
