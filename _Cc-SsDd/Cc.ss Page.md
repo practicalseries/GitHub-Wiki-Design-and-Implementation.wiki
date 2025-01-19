@@ -623,3 +623,9 @@ Text with a footnote<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><
 <br><br>            <!-- END OF PAGE - PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – MARKER 🔼🔼                      -->
+
+
+
+<img height="18" src="https://img.shields.io/badge/Settings-blue">
+
+https://img.shields.io/badge/Download_the_pdf_document-1F883D
