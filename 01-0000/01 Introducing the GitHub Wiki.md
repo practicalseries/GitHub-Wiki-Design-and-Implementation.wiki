@@ -61,9 +61,27 @@ Every repository in GitHub can have Wiki pages, it’s a built-in function of Gi
 
 Wiki pages are enabled for a new repository by default, but can be disabled if required.
 
-To disable the Wiki option for a repository, click Settings (point &#x2461 in the figure above), select General in the left-hand menu bar and then in the Features area (main section) untick the Wikis box:
+To disable the Wiki option for a repository, click Settings (point &#x2461; in the figure above), select General in the left-hand menu bar and then in the Features area (main section) untick the Wikis box:
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<hr><!-- FOOTNOTE SEPARATOR -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->

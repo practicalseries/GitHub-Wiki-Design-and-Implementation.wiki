@@ -605,7 +605,7 @@ Inline ${\color{blue}\text{READ.me}}$ Colouring (enclose in ${...}$)
 
 Text with a footnote<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a> reference. The link navigates to the footnote. The footnote id: `fn-xx-xx` and rteturn id`rn-xx-xx` must have the same xx-xx numbers.
 
-
+<hr><!-- FOOTNOTE SEPARATOR -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
