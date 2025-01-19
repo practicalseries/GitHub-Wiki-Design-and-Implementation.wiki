@@ -65,7 +65,7 @@ To disable the Wiki option for a repository, click ${\large \color{#C00000}\over
 
 
 ```math
-\widebar{abc}
+\overbar{abc}
 ```
 
 
