@@ -3,7 +3,7 @@
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0100--eaq-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
-# 1<!--         🟥H1🟥--><img width="105" height="1" src="00-0000/02-images/wi-spacer.png" alt="Spacing image">Introducing the GitHub Wiki
+# 1<!--         🟥H1🟥--><img width="105" height="1" src="https://psop.uk/wi-s" alt="Spacing image">Introducing the GitHub Wiki
 
 GitHub introduced Wikis in 2008 and they are available to every repository on GitHub (both public and private) and are accessed by clicking the Wiki button in the main navigation bar of the repository:
 
