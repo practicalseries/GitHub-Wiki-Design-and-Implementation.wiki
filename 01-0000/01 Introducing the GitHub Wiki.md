@@ -61,7 +61,7 @@ Every repository in GitHub can have Wiki pages, it’s a built-in function of Gi
 
 Wiki pages are enabled for a new repository by default, but can be disabled if required.
 
-To disable the Wiki option for a repository, click ${\large \colorbox{#C00000}{test}\text{Settings}}$ (point &#x2461; in the figure above), select <img height="12" src="https://img.shields.io/badge/General-blue?style=flat-square
+To disable the Wiki option for a repository, click ${\large \color{#C00000}\text{Settings}}$ (point &#x2461; in the figure above), select <img height="14" src="https://img.shields.io/badge/General-blue?style=flat-square
 "> in the left-hand menu bar and then in the Features area (main section) untick the Wikis box:
 
 
