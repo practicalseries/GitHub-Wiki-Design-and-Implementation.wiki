@@ -1,7 +1,7 @@
 <a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
 
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
-<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0100--eaq-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0100--eas-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
 # 1<!--         🟥H1🟥--><img width="105" height="1" src="https://psop.uk/wi-s" alt="Spacer">Introducing the GitHub Wiki
 
