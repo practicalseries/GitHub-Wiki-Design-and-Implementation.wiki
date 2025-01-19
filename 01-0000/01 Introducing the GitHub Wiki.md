@@ -39,6 +39,11 @@ This is the purpose of the GitHub Wiki. The Wiki is attached to a particular rep
 
 **Think of the Wiki as a document package (a set of pages) that accompany a particular repository**.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 1.1<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">What are GitHub Wiki pages?
 
 
 

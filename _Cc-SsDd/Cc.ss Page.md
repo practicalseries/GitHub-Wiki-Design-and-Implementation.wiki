@@ -584,8 +584,6 @@ This is a placeholder link (for a section/item that does not yet exist) to <a hr
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Quisque tempus dui lacus, sed imperdiet lectus tincidunt sed. In non placerat neque. Fusce id aliquam nibh, tempor efficitur diam. Nam tristique venenatis sem, eu pellentesque odio eleifend vel.
-
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
@@ -612,7 +610,6 @@ Text with a footnote<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Quisque tempus dui lacus, sed imperdiet lectus tincidunt sed. In non placerat neque. Fusce id aliquam nibh, tempor efficitur diam. Nam tristique venenatis sem, eu pellentesque odio eleifend vel.
 <br><br>            <!-- END OF PAGE - PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – MARKER 🔼🔼                      -->
