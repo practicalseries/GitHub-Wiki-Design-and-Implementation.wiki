@@ -46,7 +46,7 @@ This is the purpose of the GitHub Wiki. The Wiki is attached to a particular rep
 ## 1.1<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">What are GitHub Wiki pages?
 
 GitHub Wikis are simply a set of pages where the documentation for a repository can be stored.
-GitHub Wiki pages are constructed using the same Markdown language used in  `README.md` files (more or less, there are some minor differences ).
+GitHub Wiki pages are constructed using the same Markdown language used in  `README.md` files (more or less, there are some minor differences<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a>).
 
 Every repository in GitHub can have Wiki pages, it’s a built-in function of GitHub. The Wiki option appears in the top bar of the repository, point 1 in the figure below:
 
@@ -59,9 +59,15 @@ Every repository in GitHub can have Wiki pages, it’s a built-in function of Gi
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+Wiki pages are enabled for a new repository by default, but can be disabled if required.
+
+To disable the Wiki option for a repository, click Settings (point &#x2461 in the figure above), select General in the left-hand menu bar and then in the Features area (main section) untick the Wikis box:
 
 
+<a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->I’m not sure why there are differences, it seems a bit arbitrary. The main difference is that the `[^1]:` footnote format available in `README.md` files is not supported in Wikis. I document the differences I find in <a href="pagennn#idxxx">section 5.6</a>..<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
 
 <br><br>            <!-- END OF PAGE - PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - SEPARATING LINE                   -->

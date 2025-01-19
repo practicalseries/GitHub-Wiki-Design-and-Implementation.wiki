@@ -27,136 +27,136 @@ Chester &mdash; October 2024
 
 <table name="l-00-01" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
-⭕&emsp;&emsp;General points<br>
+⭕&emsp;&emsp;<!-- TEXT -->General points<br>
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
-  ⭕&emsp;&emsp;Use of PSOP.UK shortlinks<br>
-  ✅&emsp;&emsp;Comments within Markdown<br>
-  ✅&emsp;&emsp;Gitkeep<br>
-  ✅&emsp;&emsp;eadme.md does not suppoort &lt;u&gt; only &lt;ins&gt;(but &lt;s&gt; works)<br>
-  ✅&emsp;&emsp;GitHub docs Markdown files https://github.com/github/docs/tree/main/content<br>
-  ✅&emsp;&emsp;Relative paths to files<br>
-  ✅&emsp;&emsp;When to use - or %20 in filenames with spaces<br>
-  ✅&emsp;&emsp;downloading a <code>.md</code> file<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Use of PSOP.UK shortlinks<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Comments within Markdown<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Gitkeep<br>
+  ✅&emsp;&emsp;<!-- TEXT -->eadme.md does not suppoort &lt;u&gt; only &lt;ins&gt;(but &lt;s&gt; works)<br>
+  ✅&emsp;&emsp;<!-- TEXT -->GitHub docs Markdown files https://github.com/github/docs/tree/main/content<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Relative paths to files<br>
+  ✅&emsp;&emsp;<!-- TEXT -->When to use - or %20 in filenames with spaces<br>
+  ✅&emsp;&emsp;<!-- TEXT -->downloading a <code>.md</code> file<br>
  <!-- END OF SUBLIST --></td></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
-✅&emsp;&emsp;Wiki structures<br>
+✅&emsp;&emsp;<!-- TEXT -->Wiki structures<br>
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
-  ✅&emsp;&emsp;Creating a Wiki for a repository<br>
-  ✅&emsp;&emsp;Cloning a Wiki to a local machine<br>
-  ✅&emsp;&emsp;Setting up VS Code to push changes<br>
-  ✅&emsp;&emsp;Understanding how Wiki pages are stored and structured<br>
-  ✅&emsp;&emsp;Basic concepts of a Wiki page<br>
-  ✅&emsp;&emsp;Sidebars and footers<br>
-  ✅&emsp;&emsp;Imposing a folder structure on a Wiki<br>
-  ✅&emsp;&emsp;Creating different sidebars and footers for individual pages<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Creating a Wiki for a repository<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Cloning a Wiki to a local machine<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Setting up VS Code to push changes<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Understanding how Wiki pages are stored and structured<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Basic concepts of a Wiki page<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Sidebars and footers<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Imposing a folder structure on a Wiki<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Creating different sidebars and footers for individual pages<br>
 <!-- END OF SUBLIST --></td></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
-✅&emsp;&emsp;MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
-  ✅&emsp;&emsp;Body text<br>
-  ✅&emsp;&emsp;Tab character converts body text to code fragment<br>
-  ✅&emsp;&emsp;Paragraphs<br>
-  ✅&emsp;&emsp;Line breaks<br>
-  ✅&emsp;&emsp;Horizontal lines<br>
-  ✅&emsp;&emsp;Emphasis bold<br>
-  ✅&emsp;&emsp;Emphasis italic<br>
-  ✅&emsp;&emsp;Emphasis underlining<br>
-  ✅&emsp;&emsp;Emphasis strikethrough<br>
-  ✅&emsp;&emsp;Subscript and superscript<br>
-  ✅&emsp;&emsp;Lists unnumbered<br>
-  ✅&emsp;&emsp;Lists numbered (ordered)<br>
-  ✅&emsp;&emsp;Lists nested<br>
-  ✅&emsp;&emsp;Lists nested combinations<br>
-  ✅&emsp;&emsp;Block quotes<br>
-  ✅&emsp;&emsp;Headings<br>
-  ✅&emsp;&emsp;Images<br>
-  ✅&emsp;&emsp;Links<br>
-  ✅&emsp;&emsp;Escape characters<br>
-  ✅&emsp;&emsp;Special space characters<br>
-  ✅&emsp;&emsp;HTML restrictions for space character names<br>
-  ✅&emsp;&emsp;Image spacer in Headings<br>
-  ✅&emsp;&emsp;Differences between Wiki Markdown and GitHub md files<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Body text<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Tab character converts body text to code fragment<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Paragraphs<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Line breaks<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Horizontal lines<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Emphasis bold<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Emphasis italic<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Emphasis underlining<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Emphasis strikethrough<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subscript and superscript<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Lists unnumbered<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Lists numbered (ordered)<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Lists nested<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Lists nested combinations<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Block quotes<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Headings<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Images<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Links<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Escape characters<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Special space characters<br>
+  ✅&emsp;&emsp;<!-- TEXT -->HTML restrictions for space character names<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Image spacer in Headings<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Differences between Wiki Markdown and GitHub md files<br>
 <!-- END OF SUBLIST --></td></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
-✅&emsp;&emsp;Extended markdown<br>
+✅&emsp;&emsp;<!-- TEXT -->Extended markdown<br>
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
-  ✅&emsp;&emsp;Link to headings<br>
-  ✅&emsp;&emsp;Link by reference<br>
-  ✅&emsp;&emsp;Tables (Markdown)<br>
-  ✅&emsp;&emsp;Task lists<br>
-  ✅&emsp;&emsp;Emojis<br>
-  ✅&emsp;&emsp;Alerts<br>
-  ✅&emsp;&emsp;Footnotes<br>
-  ✅&emsp;&emsp;Making footnotes work on Wiki pages<br>
-  ✅&emsp;&emsp;Code fragments<br>
-  ✅&emsp;&emsp;Code fragments with syntax highlights<br>
-  ✅&emsp;&emsp;Framed code highlights<br>
-  ✅&emsp;&emsp;LaTex and Tex coloured fonts<br>
-  ✅&emsp;&emsp;MathJax and formulae<br>
-  ✅&emsp;&emsp;Built in diagrams (Mermaid)<br>
-  ✅&emsp;&emsp;Built in diagrams (GeoJSON/TopoJSON)<br>
-  ✅&emsp;&emsp;Built in 3D models (ASCII STL)<br>
-  ✅&emsp;&emsp;Image refresh (?bxno=xxxx)<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Link to headings<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Link by reference<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Tables (Markdown)<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Task lists<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Emojis<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Alerts<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Footnotes<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Making footnotes work on Wiki pages<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Code fragments<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Code fragments with syntax highlights<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Framed code highlights<br>
+  ✅&emsp;&emsp;<!-- TEXT -->LaTex and Tex coloured fonts<br>
+  ✅&emsp;&emsp;<!-- TEXT -->MathJax and formulae<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Built in diagrams (Mermaid)<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Built in diagrams (GeoJSON/TopoJSON)<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Built in 3D models (ASCII STL)<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Image refresh (?bxno=xxxx)<br>
 <!-- END OF SUBLIST --></td></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
-✅&emsp;&emsp;Markdown & HTML<br>
+✅&emsp;&emsp;<!-- TEXT -->Markdown & HTML<br>
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
-  ✅&emsp;&emsp;HTML sanitisation<br>
-  ✅&emsp;&emsp;Permited and prescribed tags/attributes<br>
-  ✅&emsp;&emsp;Names and anchor points<br>
-  ✅&emsp;&emsp;Tables (HTML)<br>
-  ✅&emsp;&emsp;Tables vertical alignment<br>
-  ✅&emsp;&emsp;Table widths and borders<br>
-  ✅&emsp;&emsp;Collapsable content<br>
-  ✅&emsp;&emsp;Advanced table of contents<br>
-  ✅&emsp;&emsp;Links with HTML<br>
-  ✅&emsp;&emsp;Images with HTML<br>
-  ✅&emsp;&emsp;Buttons<br>
-  ✅&emsp;&emsp;Navigation bars<br>
-  ✅&emsp;&emsp;Tootltips for links<br>
+  ✅&emsp;&emsp;<!-- TEXT -->HTML sanitisation<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Permited and prescribed tags/attributes<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Names and anchor points<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Tables (HTML)<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Tables vertical alignment<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Table widths and borders<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Collapsable content<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Advanced table of contents<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Links with HTML<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Images with HTML<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Buttons<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Navigation bars<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Tootltips for links<br>
 >
 <!-- END OF SUBLIST --></td></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
-✅&emsp;&emsp;Wiki constraints<br>
+✅&emsp;&emsp;<!-- TEXT -->Wiki constraints<br>
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
-  ✅&emsp;&emsp;Max page length 484,044 characters<br>
-  ✅&emsp;&emsp;5000 files max<br>
-  ✅&emsp;&emsp;File sizes<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Max page length 484,044 characters<br>
+  ✅&emsp;&emsp;<!-- TEXT -->5000 files max<br>
+  ✅&emsp;&emsp;<!-- TEXT -->File sizes<br>
 <!-- END OF SUBLIST --></td></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
-✅&emsp;&emsp;Conventions, tips and tricks<br>
+✅&emsp;&emsp;<!-- TEXT -->Conventions, tips and tricks<br>
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
-  ✅&emsp;&emsp;Practical Series conventions<br>
-  ✅&emsp;&emsp;Numbers and point characters  ❶ ❷ ❸ ❹ ❺ ❻ ❼ ❽ ❾ ❿ &mdash; ● ⚫︎ ⬤<br>
-  ✅&emsp;&emsp;Sidebars and footers contents and structure<br>
-  ✅&emsp;&emsp;Managing sidebars and footers<br>
-  ✅&emsp;&emsp;Conventions for folders, image storage and data storage<br>
-  ✅&emsp;&emsp;IO Badges and placeholders<br>
-  ✅&emsp;&emsp;Links to top, bottom and other points on a page<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Practical Series conventions<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Numbers and point characters  ❶ ❷ ❸ ❹ ❺ ❻ ❼ ❽ ❾ ❿ &mdash; ● ⚫︎ ⬤<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Sidebars and footers contents and structure<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Managing sidebars and footers<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Conventions for folders, image storage and data storage<br>
+  ✅&emsp;&emsp;<!-- TEXT -->IO Badges and placeholders<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Links to top, bottom and other points on a page<br>
 <!-- END OF SUBLIST --></td></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
-⭕&emsp;&emsp;Managing a Wiki<br>
+⭕&emsp;&emsp;<!-- TEXT -->Managing a Wiki<br>
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
-  ✅&emsp;&emsp;Revision control<br>
-  ✅&emsp;&emsp;History<br>
-  ✅&emsp;&emsp;Managing commits<br>
-  ✅&emsp;&emsp;Rebase a Wiki<br>
-  ⭕&emsp;&emsp;<code>construction.txt</code> file and usage<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Revision control<br>
+  ✅&emsp;&emsp;<!-- TEXT -->History<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Managing commits<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Rebase a Wiki<br>
+  ⭕&emsp;&emsp;<!-- TEXT --><code>construction.txt</code> file and usage<br>
 <!-- END OF SUBLIST --></td></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
-⭕&emsp;&emsp;Appendix content<br>
+⭕&emsp;&emsp;<!-- TEXT -->Appendix content<br>
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
-  ⭕&emsp;&emsp;Cheat sheet<br>
-  ⭕&emsp;&emsp;keyboard shortcuts<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Cheat sheet<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->keyboard shortcuts<br>
 <!-- END OF SUBLIST --></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="700"><sup>&#8202;

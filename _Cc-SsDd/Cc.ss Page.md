@@ -386,18 +386,18 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 <table name="l-cc-09" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
-⭕&emsp;&emsp;MainPoint<br>
-✅&emsp;&emsp;MainPoint<br>
-⭕&emsp;&emsp;MainPoint<br>
-✅&emsp;&emsp;MainPoint<br>
-⭕&emsp;&emsp;MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
-  ✅&emsp;&emsp;Subpoint<br>
-  ⭕&emsp;&emsp;Subpoint<br>
-  ✅&emsp;&emsp;Subpoint<br>
-  ⭕&emsp;&emsp;Subpoint<br>
-  ✅&emsp;&emsp;Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
 <!-- END OF SUBLIST --></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="300"><sup>&#8202;
@@ -412,11 +412,11 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <table name="l-cc-10" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
 <tr><th width="52"></th><th align="left" width="300">Points and subpoints</th><th align="left" width="300">Observations</th></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
-⭕&emsp;&emsp;MainPoint<br>
-✅&emsp;&emsp;MainPoint<br>
-⭕&emsp;&emsp;MainPoint<br>
-✅&emsp;&emsp;MainPoint<br>
-⭕&emsp;&emsp;MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
 <!-- END OF POINTS -->   </th>
 <!-- OBSERVATIONS -->    <td>
     Observation<br>
@@ -427,11 +427,11 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- END OF OBS -->      </td>
 <!-- END OF MAIN -->   </tr>
 <!-- SUBLIST -->       <tr><td></td><td>
-  ✅&emsp;&emsp;Subpoint<br>
-  ⭕&emsp;&emsp;Subpoint<br>
-  ✅&emsp;&emsp;Subpoint<br>
-  ⭕&emsp;&emsp;Subpoint<br>
-  ✅&emsp;&emsp;Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
 <!-- END OF SUBLIST --></td></td>
 <!-- OBSERVATIONS -->  <td>
     Observation<br>
@@ -609,7 +609,7 @@ Text with a footnote<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
-> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;This is the footnote itself. The number at the start of the footnote and the reverse arrow link at the end both navigate back to the footnote indictor point.<a href="#rn-01">↩</a>
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->This is the footnote itself. The number at the start of the footnote and the reverse arrow link at the end both navigate back to the footnote indictor point.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
 
 
 <br><br><br>
