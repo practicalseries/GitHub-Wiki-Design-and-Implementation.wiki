@@ -238,16 +238,42 @@ It renders like this:
 <!-- CAPTION TEXT -->   Figure 1.10 &mdash; The new Wiki Page
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 1.3.3<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Editing a Wiki page
+
+Editing a Wiki page is exactly the same process, just click the ${\large \color{#00B050}\langle\text{Edit}\rangle}$ button. This leads to an edit page that is very similar to the create new page screen:
+
+<table name="f-01-11" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-11.png" alt="Edit a Page">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 1.11 &mdash; Edit a Wiki Page
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+The only differences being the options to Delete the page and to see the Page history. The page history is covered in the next section (section 1.4.1).
+
+Again, if changes are made, the changes are made permanent by clicking the Save button.
+
+As before the Edit message area can be used to enter a message explaining the changes (this message will be visible when looking at the page history). It is not compulsory to enter an edit message, if you don’t GitHub will create one for you (in this case “Updated 01 Introduction”).
 
 
 
-<hr><!-- FOOTNOTE SEPARATOR -->
+
+
+
+
+
+<hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 <br><br><br>
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->I’m not sure why there are differences, it seems a bit arbitrary. The main difference is that the `[^1]:` footnote format available in `README.md` files is not supported in Wikis. I document the differences I find in <a href="pagennn#idxxx">section 5.6</a>..<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
 
-<br><br>            <!-- END OF PAGE - PADDING🔽🔽(NO BLANK LINE ABOVE) -->
-<hr>                <!-- END OF PAGE - SEPARATING LINE                   -->
-<a name="idend"></a><!-- END OF PAGE – MARKER 🔼🔼                      -->
+<br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->

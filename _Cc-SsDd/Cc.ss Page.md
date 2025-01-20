@@ -22,6 +22,7 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 
 ## 1.1<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
 ## 1.2<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
+## 1.4<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
 ## 2.20<!--     🟥H2🟥--><img width="073" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
 ## 12.5<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
 ## 13.21<!--    🟥H2🟥--><img width="067" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
@@ -29,6 +30,7 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 ### 1.1.1<!--   🟥H3🟥--><img width="085" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 1.2.1<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 1.2.2<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
+### 1.4.1<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 2.1.10<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 3.11.4<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 12.1.2<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
@@ -611,9 +613,7 @@ This is a placeholder link (for a section/item that does not yet exist) to <a hr
 #   🟥🟥🟥🟥🟥               COLOURS
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-Inline ${\color{blue}\text{READ.me}}$ Colouring (enclose in ${...}$)
-
-${\large \color{#1F883D}\text{MenuCommands}}$
+${\color{1F883D}\text{Text}}$ Inline Colouring (enclose in ${...}$)
 
 ${\large \color{#00B050}\langle\text{menuCommand}\rangle}$ Menu command
 
@@ -640,7 +640,7 @@ ${\large \color{#446FBD}\text{pageName}}$ Page ID
 
 Text with a footnote<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a> reference. The link navigates to the footnote. The footnote id: `fn-xx-xx` and rteturn id`rn-xx-xx` must have the same xx-xx numbers.
 
-<hr><!-- FOOTNOTE SEPARATOR -->
+<hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 <br><br><br>
 
@@ -654,10 +654,9 @@ Text with a footnote<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 
-<br><br>            <!-- END OF PAGE - PADDING🔽🔽(NO BLANK LINE ABOVE) -->
-<hr>                <!-- END OF PAGE - SEPARATING LINE                   -->
-<a name="idend"></a><!-- END OF PAGE – MARKER 🔼🔼                      -->
-
+<br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
 
 
 <img height="18" src="https://img.shields.io/badge/Settings-blue">
