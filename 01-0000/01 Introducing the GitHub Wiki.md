@@ -367,11 +367,11 @@ Firstly, lets access the `README.md` file (by clicking on it in the file list, h
 
 The URL the browser is looking at is:
 
-&emsp;&emsp;&nbsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/TestRepo/blob/master/README.md
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/TestRepo/blob/master/README.md
 
 This is a standard format for every repository, it is made up as follows:
 
-&emsp;&emsp;&emsp; ${\large \color{#7030A0}\text{https:/}\text{/github.com/}\color{#ED7D31}\text{[UserName]}\color{#446FBD}\text{/}\color{#ED7D31}\text{[RepositoryName]}\color{#446FBD}\text{/}\color{#c00000}\text{blob}\color{#446FBD}\text{/}\color{#00B050}\text{[BranchName]}\color{#446FBD}\text{/}\color{#00B050}\text{[FolderPath]}\color{#446FBD}\text{/}\color{#00B050}\text{[FileName]}}$
+&emsp;&emsp;&nbsp; ${\large \color{#7030A0}\text{https:/}\text{/github.com/}\color{#ED7D31}\text{[UserName]}\color{#446FBD}\text{/}\color{#ED7D31}\text{[RepositoryName]}\color{#446FBD}\text{/}\color{#c00000}\text{blob}\color{#446FBD}\text{/}\color{#00B050}\text{[BranchName]}\color{#446FBD}\text{/}\color{#00B050}\text{[FolderPath]}\color{#446FBD}\text{/}\color{#00B050}\text{[FileName]}}$
 
 The important thing here is *(the surprisingly named)* /blob/ folder *(I think GitHub could have come up with a better name than “blob”)*.
 
