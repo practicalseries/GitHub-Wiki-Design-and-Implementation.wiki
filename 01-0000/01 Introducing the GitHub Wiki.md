@@ -61,9 +61,23 @@ Every repository in GitHub can have Wiki pages, it’s a built-in function of Gi
 
 Wiki pages are enabled for a new repository by default, but can be disabled if required.
 
-To disable the Wiki option for a repository, click ${\large\color{#00B050}\underline{\langle\text{Settings}\rangle}}$, point &#x2461; in the figure above, select ${\large\color{#00B050}\langle\text{General}\rangle}$ in the left-hand menu bar and then in the ${\large \color{#00B050}\langle\text{Features}\rangle}$ area (main section) untick the Wikis box:
+To disable the Wiki option for a repository, click ${\large\color{#00B050}\langle\text{Settings}\rangle}$, point &#x2461; in the figure above, select ${\large\color{#00B050}\langle\text{General}\rangle}$ in the left-hand menu bar and then in the ${\large \color{#00B050}\langle\text{Features}\rangle}$ area (main section) untick the ${\large \color{#00B050}\langle\text{Wikis}\rangle}$ box:
 
+<table name="f-01-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-03.png" alt="Disabling a Wiki">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 1.3 &mdash; Disabling a Wiki
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The second option here determines who can modify the Wiki. By default this is restricted to those users that are able to *push* changes to the main repository. 
+
+**Unticking this box is not recommended and allows anyone to edit and change the Wiki.**
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *Disabling a Wiki does not delete it, it simply stops it being accessed. Re-enabling a disabled Wiki will put it back just as it was (it is even possible to push changes to a disabled Wiki from a local repository).*
 
 
 

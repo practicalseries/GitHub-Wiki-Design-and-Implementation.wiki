@@ -578,6 +578,31 @@ This is a placeholder link (for a section/item that does not yet exist) to <a hr
 <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf"><img height="30" src="https://img.shields.io/badge/Download_the_pdf_document-1F883D"></a>
 
 
+
+<br><br><br>
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥                ALERTS
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+
+
+> [!NOTE]<!-- NOTE ALERT -->
+> Sidenotes and footnotes for reference
+
+> [!TIP]<!-- TIP ALERT -->
+> Advice or guidance for doing something
+
+> [!IMPORTANT]<!-- IMPORTANT ALERT -->
+> Essential information
+
+> [!WARNING]<!-- WARNING ALERT -->
+> Information for avoiding problems
+
+> [!CAUTION]<!-- CAUTION ALERT -->
+> Potential risks associated with specific actions
+
+
+
+
 <br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥               COLOURS
