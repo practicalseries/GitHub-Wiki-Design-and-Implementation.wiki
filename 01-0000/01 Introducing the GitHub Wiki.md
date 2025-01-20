@@ -256,7 +256,7 @@ Editing a Wiki page is exactly the same process, just click the ${\large \color{
 
 The only differences being the options to ${\large \color{#00B050}\langle\text{Delete the page}\rangle}$ and to see the ${\large \color{#00B050}\langle\text{Page history}\rangle}$. The page history is covered in the next section (<a href="#141viewing-a-wiki-page-history">section 1.4.1</a>).
 
-Again, if changes are made, the changes are made permanent by clicking the Save button.
+Again, if changes are made, the changes are made permanent by clicking the ${\large \color{#00B050}\langle\text{Save}\rangle}$ button.
 
 As before the ${\large \color{#00B050}\langle\text{Edit message}\rangle}$ area can be used to enter a message explaining the changes (this message will be visible when looking at the page history). It is not compulsory to enter an edit message, if you don’t GitHub will create one for you (in this case `Updated 01 Introduction`).
 
