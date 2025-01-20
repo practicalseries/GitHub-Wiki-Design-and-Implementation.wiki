@@ -176,7 +176,7 @@ The other choices are:
 </table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 > [!NOTE]<!-- NOTE ALERT -->
-> *I’m not sure if any of these are better than Markdown (they all seem to do the same things in different ways. The following site provides a fairly good summary of the differences: https://hyperpolyglot.org/lightweight-markup). From the little I have read, it seems `AsciiDoc` is the best alternative, its syntax is similar to Markdown, but it offers more features and flexibility.*
+> *I’m not sure if any of these are better than Markdown (they all seem to do the same things in different ways. The following site provides a fairly good summary of the differences:* https://hyperpolyglot.org/lightweight-markup). *From the little I have read, it seems* `AsciiDoc` *is the best alternative, its syntax is similar to Markdown, but it offers more features and flexibility.*
 
 
 
