@@ -365,6 +365,17 @@ Firstly, lets access the `README.md` file (by clicking on it in the file list, h
 <!-- CAPTION TEXT -->   Figure 1.16 &mdash; URL for a standard REPOSITORY page
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The URL the browser is looking at is:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/TestRepo/blob/master/README.md
+
+This is a standard format for every repository, it is made up as follows:
+
+${\color{1F883D}\text{https:/}}$${\color{1F883D}\text{/github.com/}}$[UserName]/[RepositoryName]/blob/[BranchName]/|[FolderPath]/[FileName]
+
+The important thing here is *(the surprisingly named)* /blob/ folder *(I think GitHub could have come up with a better name than “blob”)*.
+
+If we do the same with the Wiki Home page (by clicking the Wiki link in the navigation bar), we get this (again I’ve shown the whole browser window):
 
 
 
