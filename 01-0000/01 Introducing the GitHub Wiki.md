@@ -254,15 +254,48 @@ Editing a Wiki page is exactly the same process, just click the ${\large \color{
 <!-- CAPTION TEXT -->   Figure 1.11 &mdash; Edit a Wiki Page
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-The only differences being the options to Delete the page and to see the Page history. The page history is covered in the next section (section 1.4.1).
+The only differences being the options to ${\large \color{#00B050}\langle\text{Delete the page}\rangle}$ and to see the ${\large \color{#00B050}\langle\text{Page history}\rangle}$. The page history is covered in the next section (<a href="#1.4.1Viewing a Wiki page history">section 1.4.1</a>).
 
 Again, if changes are made, the changes are made permanent by clicking the Save button.
 
-As before the Edit message area can be used to enter a message explaining the changes (this message will be visible when looking at the page history). It is not compulsory to enter an edit message, if you don’t GitHub will create one for you (in this case “Updated 01 Introduction”).
+As before the ${\large \color{#00B050}\langle\text{Edit message}\rangle}$ area can be used to enter a message explaining the changes (this message will be visible when looking at the page history). It is not compulsory to enter an edit message, if you don’t GitHub will create one for you (in this case `Updated 01 Introduction`).
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 1.4<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">The Wiki is its own repository
+
+*It’s as well to get this out of the way — it’s confusing.*
+
+Although nothing suggests this, the Wiki pages are in fact a repository in their own right. It does not form part of the main project repository and it does not use the same terminology (it says *“Save”* instead of *“Commit”*), but it is, nonetheless, a fully-fledged repository.
+
+If the Wiki pages were cloned to a local machine (see <a href="pagennn#idxxx">section 2</a>), it would have a `.git` folder that stores all the commit information and respective versions. This is just like any other GitHub repository.
+
+Every time a Wiki page is modified and “saved”, it is just the same as modifying a file in a standard repository and “committing” the changes.
+
+This is the reason that we can view the history of a particular page in the repository.
+
+Despite the fact that the Wiki is a repository, GitHub does not exactly treat it as such. GitHub will ignore any branches within a Wiki (unlike a standard repository) and it does not have the same ability to tag commits or even view the full commit history.
+
+GitHub will allow the history of a particular page to be viewed though:
 
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 1.4.1<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Viewing a Wiki page history
 
+To view the history of a particular page, select the page in the Wiki and click Edit, this will open the editor for the page (see <a href="#f-01-11">Figure 1.11</a>) and select Page history. This is the history for one of the PAL Software Wiki pages:
+
+<table name="f-01-12" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-12.png" alt="Page history">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 1.12 &mdash; Wiki page history
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
