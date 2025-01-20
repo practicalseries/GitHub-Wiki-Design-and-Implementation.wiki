@@ -100,11 +100,21 @@ They both start with:
 
 &emsp;&emsp;&emsp;`https://github.com/practicalseries/PS2001-pal-software/`
 
-but the main repository is in the folder **`/blob/`**, the Wiki files are under a different folder `/wiki/`. This `wiki` folder is completely separate to the main folder.
+but the main repository is in the folder `/blob/`, the Wiki files are under a different folder `/wiki/`. This `wiki` folder is completely separate to the main folder.
 
 If you were to clone *(“fork” in GitHub terminology)* the PS2001 PAL software repository to a local machine, **the Wiki files would not be present within the local repository**.
 
 The Wiki pages are in fact a repository in their own right, they are associated with the main repository (PS2001-pal-software in this case) but are not part of it.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 1.3<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">Creating a Wiki for a repository
+
+This bit is easy. To create a Wiki for a repository, all that is necessary is to create the first page *(I actually think the structure for the Wiki is created when the main repository is created, it just doesn’t have any pages in it)*.
+
+To create the Wiki, just create the first page (below):
 
 
 
