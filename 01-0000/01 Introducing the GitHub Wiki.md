@@ -367,7 +367,7 @@ Firstly, lets access the `README.md` file (by clicking on it in the file list, h
 
 The URL the browser is looking at is:
 
-&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/TestRepo/blob/master/README.md
+&emsp;&emsp;&nbsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/TestRepo/blob/master/README.md
 
 This is a standard format for every repository, it is made up as follows:
 
