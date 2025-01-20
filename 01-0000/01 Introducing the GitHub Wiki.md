@@ -219,6 +219,14 @@ When the content has been entered and previewed, the page can be saved by pressi
 
 The final thing looks like this:
 
+<table name="f-01-09" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-09.png" alt="The new page">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 1.9 &mdash; A new Wiki Page editor
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
