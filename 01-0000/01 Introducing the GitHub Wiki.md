@@ -76,7 +76,7 @@ The second option here determines who can modify the Wiki. By default this is re
 
 **Unticking this box is not recommended and allows anyone to edit and change the Wiki.**
 
-> [!NOTE]<!-- NOTE ALERT -->
+> [!TIP]<!-- TIP ALERT -->
 > *Disabling a Wiki does not delete it, it simply stops it being accessed. Re-enabling a disabled Wiki will put it back just as it was (it is even possible to push changes to a disabled Wiki from a local repository).*
 
 
