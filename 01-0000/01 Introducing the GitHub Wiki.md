@@ -100,7 +100,7 @@ They both start with:
 
 &emsp;&emsp;&emsp;`https://github.com/practicalseries/PS2001-pal-software/`
 
-but the main repository is in the folder `/blob/`, the Wiki files are under a different folder `/wiki/`. This `wiki` folder is completely separate to the main folder.
+but the main repository is in the folder **`/blob/`**, the Wiki files are under a different folder `/wiki/`. This `wiki` folder is completely separate to the main folder.
 
 If you were to clone *(“fork” in GitHub terminology)* the PS2001 PAL software repository to a local machine, **the Wiki files would not be present within the local repository**.
 
