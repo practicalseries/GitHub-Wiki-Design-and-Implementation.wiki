@@ -161,6 +161,7 @@ This creates the main page of the Wiki; this page is always called *Home* (it’
 
 <hr><!-- FOOTNOTE SEPARATOR -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
+
 <br><br>
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
