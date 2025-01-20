@@ -266,7 +266,7 @@ As before, the ${\large \color{#00B050}\langle\text{Edit message}\rangle}$ area 
 
 ## 1.4<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">The Wiki is its own repository
 
-*It’s as well to get this out of the way — it’s confusing.*
+***It’s as well to get this out of the way — it’s confusing.***
 
 Although nothing suggests this, the Wiki pages are in fact a repository in their own right. It does not form part of the main project repository and it does not use the same terminology (it says *“Save”* instead of *“Commit”*), but it is, nonetheless, a fully-fledged repository.
 
