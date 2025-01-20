@@ -617,7 +617,7 @@ ${\large \color{#1F883D}\text{MenuCommands}}$
 
 ${\large \color{#00B050}\langle\text{menuCommand}\rangle}$ Menu command
 
-${\large \color{#446FBD}\langle\text{menuCommand}\rangle}$ Page
+${\large \color{#446FBD}\text{pageName}}$ Page ID
 
 
 
