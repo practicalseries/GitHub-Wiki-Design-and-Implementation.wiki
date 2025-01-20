@@ -98,7 +98,7 @@ The home (landing) page for the Wiki documents for the same repository is:
 
 They both start with:
 
-`https://github.com/practicalseries/PS2001-pal-software/`
+&emsp;&emsp;&emsp;`https://github.com/practicalseries/PS2001-pal-software/`
 
 but the main repository is in the folder `/blob/`, the Wiki files are under a different folder `/wiki/`. This `wiki` folder is completely separate to the main folder.
 
