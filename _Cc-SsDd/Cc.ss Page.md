@@ -21,6 +21,7 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 # 20<!--        🟥H1🟥--><img width="083" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1
 
 ## 1.1<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
+## 1.2<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
 ## 2.20<!--     🟥H2🟥--><img width="073" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
 ## 12.5<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
 ## 13.21<!--    🟥H2🟥--><img width="067" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
