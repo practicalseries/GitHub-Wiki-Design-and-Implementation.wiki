@@ -375,10 +375,29 @@ This is a standard format for every repository, it is made up as follows:
 
 The important thing here is *(the surprisingly named)* ${\large \color{#446FBD}\text{/}\color{#c00000}\text{blob}\color{#446FBD}\text{/}}$ folder *(I think GitHub could have come up with a better name than “blob”)*.
 
-If we do the same with the Wiki Home page (by clicking the Wiki link in the navigation bar), we get this (again I’ve shown the whole browser window):
+If we do the same with the Wiki Home page (by clicking the ${\large \color{#00B050}\langle\text{Wiki}\rangle}$ link in the navigation bar), we get this (again I’ve shown the whole browser window):
 
+<table name="f-01-17" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-17.png" alt="WIKI page URL">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 1.15 &mdash; URL for a WIKI page
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+This time the URL the browser is looking at is:
 
+The URL the browser is looking at is:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/TestRepo/wiki
+
+This is a standard format for every repository, it is made up as follows:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#7030A0}\text{https:/}\text{/github.com}\color{#446FBD}\text{/}\color{#ED7D31}\text{[UserName]}\color{#446FBD}\text{/}\color{#ED7D31}\text{[RepositoryName]}\color{#446FBD}\text{/}\color{#c00000}\text{wiki}}$
+
+The important thing here is the ${\large \color{#446FBD}\text{/}\color{#c00000}\text{wiki}}$ folder.
+
+Comparing these two URLs:
 
 
 
