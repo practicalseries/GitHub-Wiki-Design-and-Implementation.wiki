@@ -156,6 +156,27 @@ This creates the main page of the Wiki; this page is always called *Home* (it’
 
 The important thing to note here is the ${\large \color{#00B050}\langle\text{Edit\ mode}\rangle}$: this is automatically set to ${\large \color{#00B050}\langle\text{Markdown}\rangle}$ which is usually the best options. 
 
+The other choices are:
+
+<table name="l-01-01" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- ORD LIST -->     <tr><td><ol>
+<li>&emsp;&emsp;<!-- TEXT -->`AcsiiDoc`</li>
+<li>&emsp;&emsp;<!-- TEXT -->`Creole`</li>
+<li>&emsp;&emsp;<!-- TEXT -->`MediaWiki`</li>
+<li>&emsp;&emsp;<!-- TEXT -->`Org-mode`</li>
+<li>&emsp;&emsp;<!-- TEXT -->`Pod`</li>
+<li>&emsp;&emsp;<!-- TEXT -->`RDoc`</li>
+<li>&emsp;&emsp;<!-- TEXT -->`Textile`</li>
+<li>&emsp;&emsp;<!-- TEXT -->`reStructuredText`</li>
+<!-- END OF LIST -->  </ol></td></tr>
+<!-- CAPTION -->      <tr>
+<!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
+<!-- CAPTION TEXT -->List 1.1 &mdash; Edit modes for a Wiki page
+                       </sup></th></tr>
+</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
 
 
 
