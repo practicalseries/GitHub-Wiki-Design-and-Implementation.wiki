@@ -254,7 +254,7 @@ Editing a Wiki page is exactly the same process, just click the ${\large \color{
 <!-- CAPTION TEXT -->   Figure 1.11 &mdash; Edit a Wiki Page
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-The only differences being the options to ${\large \color{#00B050}\langle\text{Delete the page}\rangle}$ and to see the ${\large \color{#00B050}\langle\text{Page history}\rangle}$. The page history is covered in the next section (<a href="#1.4.1Viewing a Wiki page history">section 1.4.1</a>).
+The only differences being the options to ${\large \color{#00B050}\langle\text{Delete the page}\rangle}$ and to see the ${\large \color{#00B050}\langle\text{Page history}\rangle}$. The page history is covered in the next section (<a href="#141viewing-a-wiki-page-history">section 1.4.1</a>).
 
 Again, if changes are made, the changes are made permanent by clicking the Save button.
 
@@ -272,7 +272,7 @@ Although nothing suggests this, the Wiki pages are in fact a repository in their
 
 If the Wiki pages were cloned to a local machine (see <a href="pagennn#idxxx">section 2</a>), it would have a `.git` folder that stores all the commit information and respective versions. This is just like any other GitHub repository.
 
-Every time a Wiki page is modified and “saved”, it is just the same as modifying a file in a standard repository and “committing” the changes.
+Every time a Wiki page is modified and “saved”, it is just the same as modifying a file in a standard repository and *“committing”* the changes.
 
 This is the reason that we can view the history of a particular page in the repository.
 
@@ -295,10 +295,7 @@ To view the history of a particular page, select the page in the Wiki and click 
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.12 &mdash; Wiki page history
-</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
-
-
-
+</table>        
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
