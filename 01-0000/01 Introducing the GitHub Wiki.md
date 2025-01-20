@@ -134,7 +134,7 @@ This opens the create first page screen:
 
 <table name="f-01-05" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-05.png" alt="Create the first page">
+<!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-05.png" alt="Create first page">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.5 &mdash; Create the first page
@@ -179,6 +179,24 @@ The other choices are:
 > *I’m not sure if any of these are better than Markdown (they all seem to do the same things in different ways. The following site provides a fairly good summary of the differences:* https://hyperpolyglot.org/lightweight-markup). *From the little I have read, it seems* `AsciiDoc` *is the best alternative, its syntax is similar to Markdown, but it offers more features and flexibility.*
 >
 > *For the purpose of everything in this document, I’m using* `Markdown`. *The reason for this is that everyone who has created a repository will have used Markdown (it’s the same language used for all those* `README.md` *files) and will have some familiarity with it. It also means that sections of the Wiki can be directly cut and pasted into repository* `.md` *files without modification.*
+
+To create the page, click Save page and that’s it, clicking the Wiki link on the top line of the repository will show the new Home page:
+
+<table name="f-01-07" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-07.png" alt="New Home page">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 1.7 &mdash; The newly created Wiki Home page
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
 
 
 
