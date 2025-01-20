@@ -84,8 +84,27 @@ The second option here determines who can modify the Wiki. By default this is re
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 1.2<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">Understanding the Wiki pages
 
+The way the Wiki pages work and the way they link to a repository takes a bit of getting used to. 
 
+In its simplest form a GitHub Wiki document is just a markdown file (just like `README.md`) that lives in a separate area of a GitHub repository. In practice *(and this can be slightly hard to grasp)* it doesn’t actually get stored in the main repository (although it has the same start to its URL). For example, the `README.md` file in the [PS2001 PAL Software](https://github.com/practicalseries/PS2001-pal-software/) repository has the following URL:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/PS2001-pal-software/blob/master/README.md
+
+The home (landing) page for the Wiki documents for the same repository is:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/PS2001-pal-software/wiki
+
+They both start with:
+
+`https://github.com/practicalseries/PS2001-pal-software/`
+
+but the main repository is in the folder `/blob/`, the Wiki files are under a different folder `/wiki/`. This `wiki` folder is completely separate to the main folder.
+
+If you were to clone *(“fork” in GitHub terminology)* the PS2001 PAL software repository to a local machine, **the Wiki files would not be present within the local repository**.
+
+The Wiki pages are in fact a repository in their own right, they are associated with the main repository (PS2001-pal-software in this case) but are not part of it.
 
 
 
