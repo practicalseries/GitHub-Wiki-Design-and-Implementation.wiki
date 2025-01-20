@@ -287,7 +287,7 @@ GitHub will allow the history of a particular page to be viewed though:
 
 ### 1.4.1<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Viewing a Wiki page history
 
-To view the history of a particular page, select the page in the Wiki and click Edit, this will open the editor for the page (see <a href="#f-01-11">Figure 1.11</a>) and select Page history. This is the history for one of the PAL Software Wiki pages:
+To view the history of a particular page, select the page in the Wiki and click ${\large \color{#00B050}\langle\text{Edit}\rangle}$, this will open the editor for the page (see <a href="#f-01-11">Figure 1.11</a>) and select ${\large \color{#00B050}\langle\text{Page history}\rangle}$. This is the history for one of the PAL Software Wiki pages:
 
 <table name="f-01-12" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
