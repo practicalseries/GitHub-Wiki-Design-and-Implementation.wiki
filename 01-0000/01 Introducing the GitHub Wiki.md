@@ -297,6 +297,26 @@ To view the history of a particular page, select the page in the Wiki and click 
 <!-- CAPTION TEXT -->   Figure 1.12 &mdash; Wiki page history
 </table>        
 
+The number on the right is the 7-digit SHA *(hash)* commit number (just like a normal repository).
+
+Ticking any two of the tick boxes and selecting ${\large \color{#00B050}\langle\text{Compare revisions}\rangle}$ will show the difference between the two versions of the file:
+
+<table name="f-01-13" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-13.png" alt="Version differences">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 1.13 &mdash; Version differences within a file
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *Unlike a standard repository, it is not possible (from within GitHub) to see all the commits for all pages in one place. For a standard repository, clicking where it says* ${\large \color{#00B050}\langle\text{Commits}\rangle}$ *above the file list shows the full history of the repository and all files in it.*
+
+Once a Wiki is cloned to a local machine (see <a href="pagennn#idxxx">section 2</a>) and opened in a text editor *([VS Code](https://code.visualstudio.com/)* is the editor of choice) it can be viewed like any other repository and all commits can be seen.
+
+
+
+
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 <br><br><br>
