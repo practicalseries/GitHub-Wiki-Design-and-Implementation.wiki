@@ -160,14 +160,14 @@ The other choices are:
 
 <table name="l-01-01" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- ORD LIST -->     <tr><td><ol>
-<li>&emsp;&emsp;<!-- TEXT -->${\large \color{#00B050}\langle\text{AcsiiDoc}\rangle}$</li>
-<li>&emsp;&emsp;<!-- TEXT -->`Creole`</li>
-<li>&emsp;&emsp;<!-- TEXT -->`MediaWiki`</li>
-<li>&emsp;&emsp;<!-- TEXT -->`Org-mode`</li>
-<li>&emsp;&emsp;<!-- TEXT -->`Pod`</li>
-<li>&emsp;&emsp;<!-- TEXT -->`RDoc`</li>
-<li>&emsp;&emsp;<!-- TEXT -->`Textile`</li>
-<li>&emsp;&emsp;<!-- TEXT -->`reStructuredText`</li>
+<li>&emsp;&emsp;<!-- TEXT --><code>AcsiiDoc</code></li>
+<li>&emsp;&emsp;<!-- TEXT --><code>Creole</code></li>
+<li>&emsp;&emsp;<!-- TEXT --><code>MediaWiki</code></li>
+<li>&emsp;&emsp;<!-- TEXT --><code>Org-mode</code></li>
+<li>&emsp;&emsp;<!-- TEXT --><code>Pod</code></li>
+<li>&emsp;&emsp;<!-- TEXT --><code>RDoc</code></li>
+<li>&emsp;&emsp;<!-- TEXT --><code>Textile</code></li>
+<li>&emsp;&emsp;<!-- TEXT --><pre>reStructuredText</pre></li>
 <!-- END OF LIST -->  </ol></td></tr>
 <!-- CAPTION -->      <tr>
 <!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
