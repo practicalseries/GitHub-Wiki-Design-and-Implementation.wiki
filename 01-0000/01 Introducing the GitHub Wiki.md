@@ -371,7 +371,7 @@ The URL the browser is looking at is:
 
 This is a standard format for every repository, it is made up as follows:
 
-${\color{#1F883D}\text{https:/}\text{/github.com/}\text{[UserName]}\text{/}\text{[RepositoryName]}\text{/}\text{/blob/}\text{[BranchName]}\text{/}\text{[FolderPath]}\text{/}\text{[FileName]}}$
+${\color{#1F883D}\text{https:/}\text{/github.com/}\text{[UserName]}\text{/}\text{[RepositoryName]}\text{/}\text{blob}\text{/}\text{[BranchName]}\text{/}\text{[FolderPath]}\text{/}\text{[FileName]}}$
 
 The important thing here is *(the surprisingly named)* /blob/ folder *(I think GitHub could have come up with a better name than “blob”)*.
 
