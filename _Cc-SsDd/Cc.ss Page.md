@@ -587,7 +587,7 @@ Inline ${\color{blue}\text{READ.me}}$ Colouring (enclose in ${...}$)
 
 ${\large \color{#1F883D}\text{MenuCommands}}$
 
-Men ${\large \color{#00B050}\langle\text{menuCommand}\rangle}$ command
+Menu ${\large \color{#00B050}\langle\text{menuCommand}\rangle}$ command
 
 <br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
