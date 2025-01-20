@@ -160,7 +160,7 @@ The other choices are:
 
 <table name="l-01-01" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- ORD LIST -->     <tr><td><ol>
-<li>&emsp;&emsp;<!-- TEXT -->`AcsiiDoc`</li>
+<li>&emsp;&emsp;<!-- TEXT -->${\large \color{#00B050}\langle\text{AcsiiDoc}\rangle}$</li>
 <li>&emsp;&emsp;<!-- TEXT -->`Creole`</li>
 <li>&emsp;&emsp;<!-- TEXT -->`MediaWiki`</li>
 <li>&emsp;&emsp;<!-- TEXT -->`Org-mode`</li>
