@@ -200,7 +200,7 @@ To create the page, click Save page and that’s it, clicking the Wiki link on t
 
 ### 1.3.2<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Creating additional pages
 
-Once a Wiki has been created (the ${\large \color{#446FBD}\langle\text{Home}\rangle}$ page exists), a new page can be created by clicking the ${\large \color{#00B050}\langle\text{New\ page}\rangle}$ button (top left in <a href="#f-01-07">Figure 1.7</a> above). It opens the following editor:
+Once a Wiki has been created (the ${\large \color{#446FBD}\langle\text{Home}\rangle}$ page exists), a new page can be created by clicking the ${\large \color{#00B050}\text{New\ page}}$ button (top left in <a href="#f-01-07">Figure 1.7</a> above). It opens the following editor:
 
 <table name="f-01-08" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
