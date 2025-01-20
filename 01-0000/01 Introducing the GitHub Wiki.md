@@ -272,7 +272,7 @@ Although nothing suggests this, the Wiki pages are in fact a repository in their
 
 If the Wiki pages were cloned to a local machine (see <a href="pagennn#idxxx">section 2</a>), it would have a `.git` folder that stores all the commit information and respective versions. This is just like any other GitHub repository.
 
-Every time a Wiki page is modified and “saved”, it is just the same as modifying a file in a standard repository and *“committing”* the changes.
+Every time a Wiki page is modified and *“saved”*, it is just the same as modifying a file in a standard repository and *“committing”* the changes.
 
 This is the reason that we can view the history of a particular page in the repository.
 
