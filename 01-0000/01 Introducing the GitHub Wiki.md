@@ -351,7 +351,7 @@ It looks like this:
 <!-- CAPTION TEXT -->   Figure 1.15 &mdash; The new test repository
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-Now let’s add a new Wiki (${\large \color{#446FBD}\text{Home}}$) page, this is exactly the same as <a href="#131creating-the-first-wiki-page">section 1.3.1</a>. Click ${\large \color{#00B050}\langle\text{Wiki}\rangle}$ in the main navigation bar and then click ${\large \color{#00B050}\langle\text{Create\ the\ first\ page}\rangle}$ button, just go with the default (we don’t care what is on the page). Now click Save page and the Wiki will be accessible.
+Now let’s add a new Wiki (${\large \color{#446FBD}\text{Home}}$) page, this is exactly the same as <a href="#131creating-the-first-wiki-page">section 1.3.1</a>. Click ${\large \color{#00B050}\langle\text{Wiki}\rangle}$ in the main navigation bar and then click ${\large \color{#00B050}\langle\text{Create\ the\ first\ page}\rangle}$ button, just go with the default (we don’t care what is on the page). Now click ${\large \color{#00B050}\langle\text{Save page}\rangle}$ and the Wiki will be accessible.
 
 The next thing is to access a page in the main repository and also a page in the Wiki.
 
