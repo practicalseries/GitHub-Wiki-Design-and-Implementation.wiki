@@ -373,7 +373,7 @@ This is a standard format for every repository, it is made up as follows:
 
 &emsp;&emsp;&nbsp;&nbsp; ${\large \color{#7030A0}\text{https:/}\text{/github.com}\color{#446FBD}\text{/}\color{#ED7D31}\text{[UserName]}\color{#446FBD}\text{/}\color{#ED7D31}\text{[RepositoryName]}\color{#446FBD}\text{/}\color{#c00000}\text{blob}\color{#446FBD}\text{/}\color{#00B050}\text{[BranchName]}\color{#446FBD}\text{/}\color{#00B050}\text{[FolderPath]}\color{#446FBD}\text{/}\color{#00B050}\text{[FileName]}}$
 
-The important thing here is *(the surprisingly named)* ${\color{#446FBD}\text{/}\color{#c00000}\text{blob}\color{#446FBD}\text{/}}$ folder *(I think GitHub could have come up with a better name than “blob”)*.
+The important thing here is *(the surprisingly named)* ${\large \color{#446FBD}\text{/}\color{#c00000}\text{blob}\color{#446FBD}\text{/}}$ folder *(I think GitHub could have come up with a better name than “blob”)*.
 
 If we do the same with the Wiki Home page (by clicking the Wiki link in the navigation bar), we get this (again I’ve shown the whole browser window):
 
