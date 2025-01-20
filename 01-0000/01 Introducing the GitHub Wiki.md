@@ -312,7 +312,7 @@ Ticking any two of the tick boxes and selecting ${\large \color{#00B050}\langle\
 > [!NOTE]<!-- NOTE ALERT -->
 > *Unlike a standard repository, it is not possible (from within GitHub) to see all the commits for all pages in one place. For a standard repository, clicking where it says* ${\large \color{#00B050}\langle\text{Commits}\rangle}$ *above the file list shows the full history of the repository and all files in it.*
 
-Once a Wiki is cloned to a local machine (see <a href="pagennn#idxxx">section 2</a>) and opened in a text editor *([VS Code](https://code.visualstudio.com/)* is the editor of choice) it can be viewed like any other repository and all commits can be seen.
+Once a Wiki is cloned to a local machine (see <a href="pagennn#idxxx">section 2</a>) and opened in a text editor *([VS Code](https://code.visualstudio.com/) is the editor of choice)* it can be viewed like any other repository and all commits can be seen.
 
 
 

@@ -591,10 +591,10 @@ This is a placeholder link (for a section/item that does not yet exist) to <a hr
 
 
 > [!NOTE]<!-- NOTE ALERT -->
-> Sidenotes and footnotes for reference
+> *Sidenotes and footnotes for reference*
 
 > [!TIP]<!-- TIP ALERT -->
-> Advice or guidance for doing something
+> *Advice or guidance for doing something*
 
 > [!IMPORTANT]<!-- IMPORTANT ALERT -->
 > Essential information
