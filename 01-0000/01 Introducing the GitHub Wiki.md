@@ -154,7 +154,7 @@ This creates the main page of the Wiki; this page is always called *Home* (it’
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-The important thing to note here is the ${\large \color{#00B050}\langle\text{Edit\ mode}\rangle}$: this is automatically set to ${\large \color{#00B050}\langle\text{Markdown}\rangle}$ which is usually the best options. 
+The important thing to note here is the ${\large \color{#00B050}\langle\text{Edit\ mode}\rangle}$: this is automatically set to `Markdown` which is usually the best options. 
 
 The other choices are:
 
@@ -167,7 +167,7 @@ The other choices are:
 <li>&emsp;&emsp;<!-- TEXT --><code>Pod</code></li>
 <li>&emsp;&emsp;<!-- TEXT --><code>RDoc</code></li>
 <li>&emsp;&emsp;<!-- TEXT --><code>Textile</code></li>
-<li>&emsp;&emsp;<!-- TEXT --><pre>reStructuredText</pre></li>
+<li>&emsp;&emsp;<!-- TEXT --><code>reStructuredText</code></li>
 <!-- END OF LIST -->  </ol></td></tr>
 <!-- CAPTION -->      <tr>
 <!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
