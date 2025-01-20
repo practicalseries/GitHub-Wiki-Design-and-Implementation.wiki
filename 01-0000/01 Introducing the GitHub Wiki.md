@@ -116,6 +116,9 @@ This bit is easy. To create a Wiki for a repository, all that is necessary is to
 
 To create the Wiki, just create the first page (below):
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
 ### 1.3.1<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Creating the first Wiki page
 
@@ -190,6 +193,11 @@ To create the page, click Save page and that’s it, clicking the Wiki link on t
 <!-- CAPTION TEXT -->   Figure 1.7 &mdash; The newly created Wiki Home page
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
 
 
 
