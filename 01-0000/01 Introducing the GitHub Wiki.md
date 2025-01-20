@@ -154,7 +154,7 @@ This creates the main page of the Wiki; this page is always called *Home* (it’
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-
+The important thing to note here is the ${\large \color{#00B050}\langle\text{Edit\ mode}\rangle}$: this is automatically set to ${\large \color{#00B050}\langle\text{Markdown}\rangle}$ which is usually the best options. 
 
 
 

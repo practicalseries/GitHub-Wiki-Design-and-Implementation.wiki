@@ -614,7 +614,7 @@ Inline ${\color{blue}\text{READ.me}}$ Colouring (enclose in ${...}$)
 
 ${\large \color{#1F883D}\text{MenuCommands}}$
 
-Menu ${\large \color{#00B050}\langle\text{menuCommand}\rangle}$ command
+${\large \color{#00B050}\langle\text{menuCommand}\rangle}$ Menu command
 
 <br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
@@ -637,6 +637,7 @@ Text with a footnote<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><
 
 <hr><!-- FOOTNOTE SEPARATOR -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
+<br><br><br>
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->This is the footnote itself. The number at the start of the footnote and the reverse arrow link at the end both navigate back to the footnote indictor point.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
