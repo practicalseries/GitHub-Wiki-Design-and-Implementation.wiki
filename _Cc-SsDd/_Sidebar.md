@@ -109,8 +109,6 @@ licence
 <hr>
 <hr>
 
-
-
 <!--          [SECTION_NAME] 🟢🟢🟢 UNNUMBERED, NO COLLAPSE -->
 &emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="./page"><!-- HEAD -->Heading_Unnumbered_noCollapse</a>
 <!--                         🟩🟩🟩 -->
