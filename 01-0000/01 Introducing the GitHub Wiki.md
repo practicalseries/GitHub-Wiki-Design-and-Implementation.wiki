@@ -525,9 +525,52 @@ This can be seen in the following example:
 <!-- CAPTION TEXT -->   Figure 1.21 &mdash; Pages listed in the right order
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The key is to always use leading zeros. This arrangement always works.
+
+<a href="page#heading">Section 3.3</a> explains this in more detail with the inclusion of a folder structure and full numbering arrangements.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 1.5.3<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Sidebars
+
+The sidebar is an optional component and is a common area to the top-right of all Wiki document pages (point &#x2463; in <a href="#f-01-18">Figure 1.18</a>). 
+
+The sidebar is user configurable (you can put what you like in it), but is generally used to hold a user configured contents area. The sidebar is always narrow and uses a smaller text size than the main area of the Wiki page, it about a third of the width of the main text area.
+
+Sidebars created with GitHub are common to all pages, the same sidebar, once created will appear on every Wiki page. <a href="pagennn#idxxx">Section 4</a> explains how to have different sidebars for each page.
+
+By default, there is no sidebar (see <a href="#161creating-a-sidebar-and-footer-in-github">section 1.6.1</a> for how to create a basic GitHub sidebar).
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 1.5.4<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Footers
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### 1.6.1<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Creating a sidebar and footer in GitHub
 
 
 
