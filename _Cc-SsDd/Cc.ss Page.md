@@ -611,7 +611,7 @@ This is a placeholder link (for a section/item that does not yet exist) to <a hr
 #   🟥🟥🟥🟥🟥               COLOURS
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-${\large \color{1F883D}\text{Text}}$ Inline Colouring (enclose in ${...}$)
+${\large \color{#1F883D}\text{Text}}$ Inline Colouring (enclose in ${...}$)
 
 ${\large \color{#00B050}\langle\text{menuCommand}\rangle}$ Menu command
 
