@@ -584,7 +584,6 @@ This is a placeholder link (for a section/item that does not yet exist) to <a hr
 <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf"><img height="30" src="https://img.shields.io/badge/Download_the_pdf_document-1F883D"></a>
 
 
-
 <br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥                ALERTS
@@ -607,8 +606,6 @@ This is a placeholder link (for a section/item that does not yet exist) to <a hr
 > Potential risks associated with specific actions
 
 
-
-
 <br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥               COLOURS
@@ -619,6 +616,25 @@ ${\color{1F883D}\text{Text}}$ Inline Colouring (enclose in ${...}$)
 ${\large \color{#00B050}\langle\text{menuCommand}\rangle}$ Menu command
 
 ${\large \color{#446FBD}\text{pageName}}$ Page ID
+
+
+<br><br><br>
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥         INDEX NUMBERS
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+
+&#x2460;<!-- 1 -->
+&#x2461;<!-- 2 -->
+&#x2462;<!-- 3 -->
+&#x2463;<!-- 4 -->
+&#x2464;<!-- 5 -->
+&#x2465;<!-- 6 -->
+&#x2466;<!-- 7 -->
+&#x2467;<!-- 8 -->
+&#x2468;<!-- 9 -->
+&#x2469;<!--10 -->
+&#x246A;<!-- 2 -->
+
 
 
 
