@@ -549,34 +549,62 @@ By default, there is no sidebar (see <a href="#161creating-a-sidebar-and-footer-
 
 ### 1.5.4<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Footers
 
+The footer is another optional component and appears as a common area at the bottom of all Wiki document pages (point &#x2464; in <a href="#f-01-18">Figure 1.18</a>). 
 
+The footer is user configurable (you can put what you like in it), but is generally used to hold copyright and colophonic information. The footer is the same width as the main text area.
+Footers created with GitHub are common to all pages, the same footer, once created will appear on every Wiki page. <a href="pagennn#idxxx">Section 4</a> explains how to have different footers for each page.
 
+By default, there is no footer (see <a href="#161creating-a-sidebar-and-footer-in-github">section 1.6.1</a> for how to create a basic GitHub footer).
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 1.6<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">Sidebars and footers
 
+The sidebar and footer are optional components of the GitHub Wiki and are configurable by the user.
 
+In <a href="#f-01-18">Figure 1.18</a>, the sidebar (point &#x2463;) is located in the top-right area below the GitHub generated Contents/pages section. The footer is at the bottom of the page (point &#x2464;).
 
+When you create a sidebar or footer (see below), that sidebar will appear on every page in the Wiki.
 
+GitHub, *I think*, intends the sidebar to hold a custom navigation list that allows the user to specify the order in which pages appear &c. The footer is intended to hold common information such as a colophon, copyright and licence message.
 
+GitHub intends the sidebar and footer to be simple elements that are common to all pages.
 
+This approach may be fine for GitHub, but the PAL Software Wiki needs something a bit more advanced. The navigation tables shown in <a href="#f-01-18">Figure 1.18</a> above (with the arrows and home symbol) take the user to previous or next chapters and pages, consequently, these have to be adaptable from one page to the next and this requires each page to have unique *(ish)* sidebars and footers.
 
+It is possible to have separate sidebars and footers on each page, however GitHub does not explain how to do it. This document contains a full description of how to have different sidebars and footers for each Wiki page, it is explained fully in <a href="pagennn#idxxx">section 4</a>.
 
+First of all let’s examine what GitHub intended with a sidebar and a footer:
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 1.6.1<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Creating a sidebar and footer in GitHub
 
+If no sidebar or footer exists, GitHub will prompt for them to be made on the Home page. Clicking either option will open the editor and allow entries to be made.
 
+<table name="f-01-22" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-22.png" alt="Creating a sidebar/footer">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 1.22 &mdash; Creating a sidebar or footer
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+Sidebars and footers that already exist can be edited from any page by clicking the pencil symbols at the top right of each area (highlighted below for the sidebar):
 
+<table name="f-01-22" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-23.png" alt="Editing a sidebar/footer">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 1.23 &mdash; Editing a sidebar or footer
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-
-
-### 1.6.1<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Creating a sidebar and footer in GitHub
-
-
-
-
-
-
+Creating a sidebar or footer using this method creates common sidebars and footers that are visible on every page of the Wiki. <a href="pagennn#idxxx">Section 4</a> explains how to create individual sidebar and footer areas for each page.
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
