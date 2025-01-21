@@ -473,7 +473,7 @@ The third point (point &#x2462; in <a href="#f-01-18">Figure 1.18</a>) is the Co
 
 <table name="f-01-19" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-19.png" alt="Wiki contents page">
+<!-- FIGURE -->         <img width="400" src="./01-0000/02-images/figm-01-19.png" alt="Wiki contents page">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.19 &mdash; The Wiki contents page
