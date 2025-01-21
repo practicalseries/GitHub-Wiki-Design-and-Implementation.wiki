@@ -487,6 +487,14 @@ I can see what GitHub is doing, it is making sure that all the pages in the Wiki
 
 The order of the pages in the Pages area is always listed in alphanumeric order.
 
+Let’s say that a Wiki numbers its pages by Chapter and Section and has multiple instances of each, then the following pages:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#1F883D}\text{5.5\ The\ fifth\ section\ in\ chapter\ five}}$
+And
+
+	5.10 The tenth section in chapter five
+
+Would appear in the Pages area as:
 
 
 
