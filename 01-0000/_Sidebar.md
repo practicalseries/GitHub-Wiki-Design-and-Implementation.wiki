@@ -95,15 +95,15 @@ licence
 &emsp;&ensp;&hairsp;[1.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;The Wiki is its own repository](01-introducing-the-github-wiki#14the-wiki-is-its-own-repository)<br>
 &emsp;&ensp;&hairsp;[1.4.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Viewing a Wiki page history](01-introducing-the-github-wiki#141viewing-a-wiki-page-history)<br>
 &emsp;&ensp;&hairsp;[1.4.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;How GitHub handles Wiki branche](01-introducing-the-github-wiki#142how-github-handles-wiki-branches)<br>
-&emsp;&ensp;&hairsp;[1.4.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The Wiki and its link to the main repository](01-introducing-the-github-wiki#143the-wiki-and-its-link-to-the-main-repository)<br>
+&emsp;&ensp;&hairsp;[1.4.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The Wiki link to the main repository](01-introducing-the-github-wiki#143the-wiki-and-its-link-to-the-main-repository)<br>
 &emsp;&ensp;&hairsp;[1.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Basic components of a Wiki page](01-introducing-the-github-wiki#15basic-components-of-a-wiki-page)<br>
 &emsp;&ensp;&hairsp;[1.5.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Title bar and revision](01-introducing-the-github-wiki#151title-bar-and-revision)<br>
 &emsp;&ensp;&hairsp;[1.5.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Contents (pages) area](01-introducing-the-github-wiki#152contents-pages-area)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Listing the pages in the order you want](01-introducing-the-github-wiki#listing-the-pages-in-the-order-you-want)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Listing pages in the order you want](01-introducing-the-github-wiki#listing-the-pages-in-the-order-you-want)<br>
 &emsp;&ensp;&hairsp;[1.5.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Sidebars](01-introducing-the-github-wiki#153sidebars)<br>
 &emsp;&ensp;&hairsp;[1.5.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Footers](01-introducing-the-github-wiki#154footers)<br>
 &emsp;&ensp;&hairsp;[1.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Sidebars and footers](01-introducing-the-github-wiki#16sidebars-and-footers)<br>
-&emsp;&ensp;&hairsp;[1.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Creating a sidebar and footer in GitHub](01-introducing-the-github-wiki#161creating-a-sidebar-and-footer-in-github)<br>
+&emsp;&ensp;&hairsp;[1.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Creating a sidebar and footer](01-introducing-the-github-wiki#161creating-a-sidebar-and-footer-in-github)<br>
 </details><!--               🟩🟩🟩 --
 
 
