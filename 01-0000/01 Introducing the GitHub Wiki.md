@@ -497,6 +497,14 @@ And
 
 Would appear in the Pages area as:
 
+<table name="f-01-20" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="300" src="./01-0000/02-images/figm-01-20.png" alt="Pages in wrong order">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 1.20 &mdash; TPages listed in the wrong order
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
 
 
 
