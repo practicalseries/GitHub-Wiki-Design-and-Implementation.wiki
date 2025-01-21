@@ -18,30 +18,6 @@
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
-<table align="center"><tr><!-- NAVIGATION BAR WITH BLANK ENTRIES-->
-        <td align="center"><!-- PREVIOUS PAGE -->
-                <img height="30px" src="https://psop.uk/wi-b"></td>
-        <td align="center"><!-- PREVIOUS CHAPTER -->
-                <img height="30px" src="https://psop.uk/wi-b"></td>
-        <td align="center"><!-- HOME -->
-                <a class="hlink" href="home">
-                <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
-        <td align="center"><!-- NEXT CHAPTER -->
-                <img height="30px" src="https://psop.uk/wi-b"></td>
-        <td align="center"><!-- NEXT PAGE -->
-                <img height="30px" src="https://psop.uk/wi-b"></td>
-</tr></table><!-- END OF NAVIGATION BAR -->
-
-
-<!-- PRACTICALSERIES COMMENT FIELD
-💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠
-
-USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵🟣⚫⚪🟥🟧🟨🟩🟦🟪🟫⬛⬜
-🔶🔷🔸🔹🔺🔻💠❎✅✔⭕0️⃣1️⃣2️⃣3️⃣4️⃣5️⃣6️⃣7️⃣8️⃣9️⃣🔟🅰🅱🅾
-
-💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠
-
-
 <!-- PAGE REFERENCES FOR LINKS
 https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/
 home
