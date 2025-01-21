@@ -99,7 +99,7 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
 
 <table name="f-cc-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="400" src="./16-0000/02-images/fig-16-20.png" alt="Matilda">
+<!-- FIGURE -->         <img width="850" src="./16-0000/02-images/fig-16-20.png" alt="Matilda">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure cc.1 &mdash; Matilda
