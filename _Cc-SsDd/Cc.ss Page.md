@@ -611,12 +611,13 @@ This is a placeholder link (for a section/item that does not yet exist) to <a hr
 #   🟥🟥🟥🟥🟥               COLOURS
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-${\color{1F883D}\text{Text}}$ Inline Colouring (enclose in ${...}$)
+${\large \color{1F883D}\text{Text}}$ Inline Colouring (enclose in ${...}$)
 
 ${\large \color{#00B050}\langle\text{menuCommand}\rangle}$ Menu command
 
 ${\large \color{#446FBD}\text{pageName}}$ Page ID
 
+`Text` Text entry
 
 <br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
