@@ -502,11 +502,28 @@ Would appear in the Pages area as:
 <!-- FIGURE -->         <img width="300" src="./01-0000/02-images/figm-01-20.png" alt="Pages in wrong order">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 1.20 &mdash; TPages listed in the wrong order
+<!-- CAPTION TEXT -->   Figure 1.20 &mdash; Pages listed in the wrong order
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+I.e. the ${\large \color{#1F883D}\text{5.10\ Section}}$ appears before the ${\large \color{#1F883D}\text{5.10\ Section}}$. GitHub puts them in the wrong order.
 
+It’s even worse if there are no section numbers and the pages are just given a title. Under these circumstances the pages will appear in alphabetical order and this is probably not the order that is required.
 
+#### <!--       🟥H4🟥-->Listing the pages in the order you want
+
+This is covered in more detail in <a href="page#heading">section 3.3</a>, but for the sake of completeness I summarise it here.
+
+The best way to get around the problem is to give pages a numbering structure, let’s say Chapter, Section and Division, each being a two-digit number with leading zeros. 
+
+This can be seen in the following example:
+
+<table name="f-01-21" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="300" src="./01-0000/02-images/figm-01-21.png" alt="Pages in right order">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 1.21 &mdash; Pages listed in the right order
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
