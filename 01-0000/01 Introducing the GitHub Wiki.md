@@ -535,7 +535,7 @@ The key is to always use leading zeros. This arrangement always works.
 
 ### 1.5.3<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Sidebars
 
-The sidebar is an optional component and is a common area to the top-right of all Wiki document pages (point &#x2463; in <a href="#f-01-18">Figure 1.18</a>). 
+The sidebar is an optional component and is a common area to the top-right of all Wiki document pages (point &#x2463; in <a href="#f-01-18">Figure&nbsp;1.18</a>). 
 
 The sidebar is user configurable (you can put what you like in it), but is generally used to hold a user configured contents area. The sidebar is always narrow and uses a smaller text size than the main area of the Wiki page, it about a third of the width of the main text area.
 
