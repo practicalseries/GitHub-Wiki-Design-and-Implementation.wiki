@@ -613,7 +613,6 @@ Creating a sidebar or footer using this method creates common sidebars and foote
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->I’m not sure why there are differences, it seems a bit arbitrary. The main difference is that the `[^1]:` footnote format available in `README.md` files is not supported in Wikis. I document the differences I find in <a href="pagennn#idxxx">section 5.6</a>..<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
-
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->

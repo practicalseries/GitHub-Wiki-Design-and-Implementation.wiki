@@ -234,6 +234,6 @@ licence
 </details><!-- APPENDICES TOP🟥🟥🟥 LEVEL COLLAPSE -->
 
 
-<table align="center"><tr><!-- END OF PAGE -->
+<table align="center"><tr><!-- 🟣END OF PAG🟣E -->
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
 </tr></table>
