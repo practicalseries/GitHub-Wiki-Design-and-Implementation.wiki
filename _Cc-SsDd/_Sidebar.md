@@ -106,6 +106,10 @@ licence
 &emsp;&ensp;&hairsp;[1.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Creating a sidebar and footer](01-introducing-the-github-wiki#161creating-a-sidebar-and-footer-in-github)<br>
 </details><!--               🟩🟩🟩 -->
 
+<hr>
+
+<hr>
+
 
 
 <!--          [SECTION_NAME] 🟢🟢🟢 UNNUMBERED, NO COLLAPSE -->
