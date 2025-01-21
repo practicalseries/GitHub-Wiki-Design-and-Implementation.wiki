@@ -645,15 +645,15 @@ ${\large \color{#446FBD}\text{pageName}}$ Page ID
 &#x2472;<!--19 -->
 &#x2473;<!--20 -->
 <br>
-&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-&#x2779;<!-- 4  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-&#x277D;<!-- 8  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-&#x277E;<!-- 9  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&#x2776;<!-- 1  -->
+&#x2777;<!-- 2  -->
+&#x2778;<!-- 3  -->
+&#x2779;<!-- 4  -->
+&#x277A;<!-- 5  -->
+&#x277B;<!-- 6  -->
+&#x277C;<!-- 7  -->
+&#x277D;<!-- 8  -->
+&#x277E;<!-- 9  -->
 &#x277F;<!-- 10 -->
 
 
