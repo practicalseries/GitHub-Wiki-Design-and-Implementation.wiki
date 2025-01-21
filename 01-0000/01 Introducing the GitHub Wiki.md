@@ -479,6 +479,13 @@ The third point (point &#x2462; in <a href="#f-01-18">Figure 1.18</a>) is the Co
 <!-- CAPTION TEXT -->   Figure 1.19 &mdash; The Wiki contents page
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+When expanded, the headings within a page are shown in black *(it irritates me the way these headings break across lines)*.
+
+I’ll say right from the start I’m not a fan of the default Contents area and I don’t use it. It would be nice if there was a way to turn it off.
+
+I can see what GitHub is doing, it is making sure that all the pages in the Wiki are accessible, the problem I have is the way it does it:
+
+The order of the pages in the Pages area is always listed in alphanumeric order.
 
 
 
