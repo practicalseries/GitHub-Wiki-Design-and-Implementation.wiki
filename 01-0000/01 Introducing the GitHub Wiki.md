@@ -200,7 +200,7 @@ To create the page, click Save page and that’s it, clicking the Wiki link on t
 
 ### 1.3.2<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Creating additional pages
 
-Once a Wiki has been created (the ${\large \color{#446FBD}\text{Home}}$ page exists), a new page can be created by clicking the ${\large \color{#00B050}\langle\text{New\ page}\rangle}$ button (top left in <a href="#f-01-07">Figure 1.7</a> above). It opens the following editor:
+Once a Wiki has been created (the ${\large \color{#446FBD}\text{Home}}$ page exists), a new page can be created by clicking the ${\large \color{#00B050}\langle\text{New\ page}\rangle}$ button (top left in <a href="#f-01-07">Figure&nbsp;1.7</a> above). It opens the following editor:
 
 <table name="f-01-08" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
@@ -254,7 +254,7 @@ Editing a Wiki page is exactly the same process, just click the ${\large \color{
 <!-- CAPTION TEXT -->   Figure 1.11 &mdash; Edit a Wiki Page
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-The only differences being the options to ${\large \color{#00B050}\langle\text{Delete the page}\rangle}$ and to see the ${\large \color{#00B050}\langle\text{Page history}\rangle}$. The page history is covered in the next section (<a href="#141viewing-a-wiki-page-history">section 1.4.1</a>).
+The only differences being the options to ${\large \color{#00B050}\langle\text{Delete the page}\rangle}$ and to see the ${\large \color{#00B050}\langle\text{Page history}\rangle}$. The page history is covered in the next section (<a href="#141viewing-a-wiki-page-history">section&nbsp;1.4.1</a>).
 
 Again, if changes are made, the changes are made permanent by clicking the ${\large \color{#00B050}\langle\text{Save}\rangle}$ button.
 
@@ -286,7 +286,7 @@ GitHub will allow the history of a particular page to be viewed though:
 
 ### 1.4.1<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Viewing a Wiki page history
 
-To view the history of a particular page, select the page in the Wiki and click ${\large \color{#00B050}\langle\text{Edit}\rangle}$, this will open the editor for the page (see <a href="#f-01-11">Figure 1.11</a>) and select ${\large \color{#00B050}\langle\text{Page history}\rangle}$. This is the history for one of the PAL Software Wiki pages:
+To view the history of a particular page, select the page in the Wiki and click ${\large \color{#00B050}\langle\text{Edit}\rangle}$, this will open the editor for the page (see <a href="#f-01-11">Figure&nbsp;1.11</a>) and select ${\large \color{#00B050}\langle\text{Page history}\rangle}$. This is the history for one of the PAL Software Wiki pages:
 
 <table name="f-01-12" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
@@ -311,7 +311,7 @@ Ticking any two of the tick boxes and selecting ${\large \color{#00B050}\langle\
 > [!NOTE]<!-- NOTE ALERT -->
 > *Unlike a standard repository, it is not possible (from within GitHub) to see all the commits for all pages in one place. For a standard repository, clicking where it says* ${\large \color{#00B050}\langle\text{Commits}\rangle}$ *above the file list shows the full history of the repository and all files in it.*
 
-Once a Wiki is cloned to a local machine (see <a href="pagennn#idxxx">section 2</a>) and opened in a text editor *([VS Code](https://code.visualstudio.com/) is the editor of choice)* it can be viewed like any other repository and all commits can be seen.
+Once a Wiki is cloned to a local machine (see <a href="pagennn#idxxx">section&nbsp;2</a>) and opened in a text editor *([VS Code](https://code.visualstudio.com/) is the editor of choice)* it can be viewed like any other repository and all commits can be seen.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
@@ -351,7 +351,7 @@ It looks like this:
 <!-- CAPTION TEXT -->   Figure 1.15 &mdash; The new test repository
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-Now let’s add a new Wiki (${\large \color{#446FBD}\text{Home}}$) page, this is exactly the same as <a href="#131creating-the-first-wiki-page">section 1.3.1</a>. Click ${\large \color{#00B050}\langle\text{Wiki}\rangle}$ in the main navigation bar and then click ${\large \color{#00B050}\langle\text{Create\ the\ first\ page}\rangle}$ button, just go with the default (we don’t care what is on the page). Now click ${\large \color{#00B050}\langle\text{Save page}\rangle}$ and the Wiki will be accessible.
+Now let’s add a new Wiki (${\large \color{#446FBD}\text{Home}}$) page, this is exactly the same as <a href="#131creating-the-first-wiki-page">section&nbsp;1.3.1</a>. Click ${\large \color{#00B050}\langle\text{Wiki}\rangle}$ in the main navigation bar and then click ${\large \color{#00B050}\langle\text{Create\ the\ first\ page}\rangle}$ button, just go with the default (we don’t care what is on the page). Now click ${\large \color{#00B050}\langle\text{Save page}\rangle}$ and the Wiki will be accessible.
 
 The next thing is to access a page in the main repository and also a page in the Wiki.
 
@@ -457,11 +457,11 @@ Taking them in order:
 
 ### 1.5.1<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Title bar and revision
 
-At the top left is the title of the particular page (point &#x2460; in the <a href="#f-01-18">Figure 1.18</a>, Home in this case). The title is always the name of the `.md` file containing the content of the page (in this case the file is called `Home.md` and the page title is thus ${\large \color{#446FBD}\text{Home}}$).
+At the top left is the title of the particular page (point &#x2460; in the <a href="#f-01-18">Figure&nbsp;1.18</a>, Home in this case). The title is always the name of the `.md` file containing the content of the page (in this case the file is called `Home.md` and the page title is thus ${\large \color{#446FBD}\text{Home}}$).
 
-Beneath the title is the revision information (point &#x2461; in the <a href="#f-01-18">Figure 1.18</a>), this again is generated by GitHub. It shows the username of the last person to edit the page, when the page was edited and how many revisions of the particular page exist.
+Beneath the title is the revision information (point &#x2461; in the <a href="#f-01-18">Figure&nbsp;1.18</a>), this again is generated by GitHub. It shows the username of the last person to edit the page, when the page was edited and how many revisions of the particular page exist.
 
-Clicking the number of revisions (${\large \color{#00B050}\langle\text{2 revisions}\rangle}$ in this case), will take you to the ${\large \color{#00B050}\langle\text{History page}\rangle}$ (<a href="#f-01-12">Figure 1.12</a>) and list all the changes that have been made to the particular Wiki page **(remember the Wiki is a repository in its own right)**.
+Clicking the number of revisions (${\large \color{#00B050}\langle\text{2 revisions}\rangle}$ in this case), will take you to the ${\large \color{#00B050}\langle\text{History page}\rangle}$ (<a href="#f-01-12">Figure&nbsp;1.12</a>) and list all the changes that have been made to the particular Wiki page **(remember the Wiki is a repository in its own right)**.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
@@ -469,7 +469,7 @@ Clicking the number of revisions (${\large \color{#00B050}\langle\text{2 revisio
 
 ### 1.5.2<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Contents (pages) area
 
-The third point (point &#x2462; in <a href="#f-01-18">Figure 1.18</a>) is the Contents or Pages area, this contains a list of all the pages present in the Wiki. Clicking the little arrow on the left will expand the page and list all the headings within it, for the PAL Software Wiki it looks like this:
+The third point (point &#x2462; in <a href="#f-01-18">Figure&nbsp;1.18</a>) is the Contents or Pages area, this contains a list of all the pages present in the Wiki. Clicking the little arrow on the left will expand the page and list all the headings within it, for the PAL Software Wiki it looks like this:
 
 <table name="f-01-19" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
@@ -511,7 +511,7 @@ It’s even worse if there are no section numbers and the pages are just given a
 
 #### <!--       🟥H4🟥-->Listing the pages in the order you want
 
-This is covered in more detail in <a href="page#heading">section 3.3</a>, but for the sake of completeness I summarise it here.
+This is covered in more detail in <a href="page#heading">section&nbsp;3.3</a>, but for the sake of completeness I summarise it here.
 
 The best way to get around the problem is to give pages a numbering structure, let’s say Chapter, Section and Division, each being a two-digit number with leading zeros. 
 
@@ -527,7 +527,7 @@ This can be seen in the following example:
 
 The key is to always use leading zeros. This arrangement always works.
 
-<a href="page#heading">Section 3.3</a> explains this in more detail with the inclusion of a folder structure and full numbering arrangements.
+<a href="page#heading">Section&nbsp;3.3</a> explains this in more detail with the inclusion of a folder structure and full numbering arrangements.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
@@ -549,12 +549,12 @@ By default, there is no sidebar (see <a href="#161creating-a-sidebar-and-footer-
 
 ### 1.5.4<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Footers
 
-The footer is another optional component and appears as a common area at the bottom of all Wiki document pages (point &#x2464; in <a href="#f-01-18">Figure 1.18</a>). 
+The footer is another optional component and appears as a common area at the bottom of all Wiki document pages (point &#x2464; in <a href="#f-01-18">Figure&nbsp;1.18</a>). 
 
 The footer is user configurable (you can put what you like in it), but is generally used to hold copyright and colophonic information. The footer is the same width as the main text area.
-Footers created with GitHub are common to all pages, the same footer, once created will appear on every Wiki page. <a href="pagennn#idxxx">Section 4</a> explains how to have different footers for each page.
+Footers created with GitHub are common to all pages, the same footer, once created will appear on every Wiki page. <a href="pagennn#idxxx">Section&nbsp;4</a> explains how to have different footers for each page.
 
-By default, there is no footer (see <a href="#161creating-a-sidebar-and-footer-in-github">section 1.6.1</a> for how to create a basic GitHub footer).
+By default, there is no footer (see <a href="#161creating-a-sidebar-and-footer-in-github">section&nbsp;1.6.1</a> for how to create a basic GitHub footer).
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
@@ -572,9 +572,9 @@ GitHub, *I think*, intends the sidebar to hold a custom navigation list that all
 
 GitHub intends the sidebar and footer to be simple elements that are common to all pages.
 
-This approach may be fine for GitHub, but the PAL Software Wiki needs something a bit more advanced. The navigation tables shown in <a href="#f-01-18">Figure 1.18</a> above (with the arrows and home symbol) take the user to previous or next chapters and pages, consequently, these have to be adaptable from one page to the next and this requires each page to have unique *(ish)* sidebars and footers.
+This approach may be fine for GitHub, but the PAL Software Wiki needs something a bit more advanced. The navigation tables shown in <a href="#f-01-18">Figure&nbsp;1.18</a> above (with the arrows and home symbol) take the user to previous or next chapters and pages, consequently, these have to be adaptable from one page to the next and this requires each page to have unique *(ish)* sidebars and footers.
 
-It is possible to have separate sidebars and footers on each page, however GitHub does not explain how to do it. This document contains a full description of how to have different sidebars and footers for each Wiki page, it is explained fully in <a href="pagennn#idxxx">section 4</a>.
+It is possible to have separate sidebars and footers on each page, however GitHub does not explain how to do it. This document contains a full description of how to have different sidebars and footers for each Wiki page, it is explained fully in <a href="pagennn#idxxx">section&nbsp;4</a>.
 
 First of all let’s examine what GitHub intended with a sidebar and a footer:
 
@@ -604,7 +604,7 @@ Sidebars and footers that already exist can be edited from any page by clicking 
 <!-- CAPTION TEXT -->   Figure 1.23 &mdash; Editing a sidebar or footer
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-Creating a sidebar or footer using this method creates common sidebars and footers that are visible on every page of the Wiki. <a href="pagennn#idxxx">Section 4</a> explains how to create individual sidebar and footer areas for each page.
+Creating a sidebar or footer using this method creates common sidebars and footers that are visible on every page of the Wiki. <a href="pagennn#idxxx">Section&nbsp;4</a> explains how to create individual sidebar and footer areas for each page.
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
