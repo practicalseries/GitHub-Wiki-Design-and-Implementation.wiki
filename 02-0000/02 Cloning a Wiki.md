@@ -278,7 +278,7 @@ This will open a window asking you to sign in to GitHub:
 <table name="f-02-11" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./02-0000/02-images/figm-02-11.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="200" src="./02-0000/02-images/figm-02-11.png" alt="GitHub sign in options">
+<!-- FIGURE -->         <img src="./02-0000/02-images/figm-02-11.png" alt="GitHub sign in options">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.11 &mdash; GitHub prompt to sign in
@@ -290,7 +290,7 @@ Click ${\large \color{#00B050}\langle\text{Sign\ in\ wit\ your\ browser}\rangle}
 <table name="f-02-12" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./02-0000/02-images/figm-02-12.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="200" src="./02-0000/02-images/figm-02-12.png" alt="GitHub sign in prompt">
+<!-- FIGURE -->         <img src="./02-0000/02-images/figm-02-12.png" alt="GitHub sign in prompt">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.12 &mdash; GitHub prompt to sign in
@@ -302,7 +302,7 @@ You can use a passkey if you have one set up, otherwise it will text a code to y
 <table name="f-02-13" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./02-0000/02-images/figm-02-13.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="200" src="./02-0000/02-images/figm-02-13.png" alt="GitHub authorisation code">
+<!-- FIGURE -->         <img src="./02-0000/02-images/figm-02-13.png" alt="GitHub authorisation code">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.13 &mdash; GitHub authorisation code
