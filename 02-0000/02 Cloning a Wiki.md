@@ -108,6 +108,9 @@ Having cloned the repository (see the previous section), there is a copy of it o
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+It just has one line in it.
+
+Change the text in the line as follows, point &#x2776;:
 
 
 
