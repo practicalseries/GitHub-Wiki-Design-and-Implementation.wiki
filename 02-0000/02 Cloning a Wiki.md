@@ -35,16 +35,19 @@ The Wiki repository can be “cloned” (copied) locally to a PC using the clone
 
 <table name="f-02-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-01.png" alt="Accessing a Wiki">
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-01.png" alt="Clone a Wiki">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 2.1 &mdash; Accessing a Wiki
+<!-- CAPTION TEXT -->   Figure 2.1 &mdash; Clone a local copy of a Wiki
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+Clicking the link copies the wiki link to the clipboard, in the case of this Wiki it is:
 
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation.wiki.git
 
-
+> [!IMPORTANT]<!-- IMPORTANT ALERT -->
+> *The following explanation and those in the sections that follow assume that Visual Studio Code is being used as a text editor and that the user has access rights to the GitHub Wiki being cloned.*
 
 
 
