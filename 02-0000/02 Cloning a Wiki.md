@@ -128,6 +128,36 @@ In VS Code, select ${\large \color{#00B050}\langle\text{Terminal}\rangle}$ in th
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+Next, we have to issue two commands to Git using the peculiar terminology common to it. 
+
+First, we must give it a user name *(this should be the same as the username for your GitHub account), the command is (the quotation marks are necessary)*:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER CODE🟡-->`git config --global user.name "[UserName]"`
+
+In my case my username is mgledhill so I enter:
+
+   git config --global user.name "mgledhill"
+
+Next, it needs an email address (any will do, nothing will ever check it), the command is
+
+&emsp;&emsp;&emsp;<!---🟡ENTER CODE🟡-->`git config --global email "[EmailAddress]"`
+
+In my case my email is git@practicalseries.com so I enter:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER CODE🟡-->`git config --global email "git@practicalseries.com"`
+
+In both cases, you will get no response from Git *(no news is good news with Git)*.
+
+In my case it all looks like this:
+
+<table name="f-02-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-03.png?bxno=1437" alt="Git username and emaill">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 2.3 &mdash; Git username and email
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
