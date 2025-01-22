@@ -204,7 +204,7 @@ Click ${\large \color{#00B050}\langle\text{Source\ Control}\rangle}$ and it show
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-The Home page is showing as a *changed file*. Before the changes can be added to the re-pository, it must be *“staged” (Git terminology for marking a file as ready to be added to the repository)*. To stage the file, click the ${\large \color{#00B050}\langle\text{plus sign}\rangle}$plus sign in the changes area (highlighted above). It now looks like this:
+The Home page is showing as a *changed file*. Before the changes can be added to the re-pository, it must be *“staged” (Git terminology for marking a file as ready to be added to the repository)*. To stage the file, click the ${\large \color{#00B050}\langle\text{plus sign}\rangle}$ in the changes area (highlighted above). It now looks like this:
 
 <table name="f-02-07" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
