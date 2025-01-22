@@ -208,7 +208,7 @@ The Home page is showing as a *changed file*. Before the changes can be added to
 
 <table name="f-02-07" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-06.png" alt="Staged files">
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-07.png" alt="Staged files">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.7 &mdash; Staged files
