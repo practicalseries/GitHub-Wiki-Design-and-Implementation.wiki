@@ -64,8 +64,7 @@ Clicking the link copies the wiki link to the clipboard, in the case of this Wik
 <tr><td valign="top">&#x277B</td><td>At the next prompt, open the repository, it looks like this:<br><br>
     <img src="./02-0000/02-images/figm-02-01c.png" alt="Clone a Wiki step 6"></td></tr>
 <tr><td valign="top">&#x277C</td><td>This is the cloned repository on a local machine, in Windows File Explorer it looks like this:<br><br>
-    <img src="./02-0000/02-images/figm-02-0
-    1d.png" alt="Clone a Wiki step 7"></td></tr>
+    <img src="./02-0000/02-images/figm-02-01d.png" alt="Clone a Wiki step 7"></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="800"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 2.1 &mdash; Cloning a Wiki
