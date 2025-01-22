@@ -53,8 +53,9 @@ Every repository in GitHub can have Wiki pages, it’s a built-in function of Gi
 
 <table name="f-01-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-02.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-02.png" alt="Accessing a Wiki and its settings">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.2 &mdash; Accessing a Wiki and its settings
                     </sup></th></tr>
@@ -66,8 +67,9 @@ To disable the Wiki option for a repository, click ${\large\color{#00B050}\langl
 
 <table name="f-01-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-03.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-03.png" alt="Disabling a Wiki">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.3 &mdash; Disabling a Wiki
                     </sup></th></tr>
@@ -127,8 +129,9 @@ In the main repository, click the ${\large \color{#00B050}\langle\text{Wiki}\ran
 
 <table name="f-01-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-04.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-04.png" alt="Creating a Wiki">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.4 &mdash; Creating a Wiki
                     </sup></th></tr>
@@ -138,8 +141,9 @@ This opens the create first page screen:
 
 <table name="f-01-05" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-05.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-05.png" alt="Create first page">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.5 &mdash; Create the first page
                     </sup></th></tr>
@@ -151,8 +155,9 @@ This creates the main page of the Wiki; this page is always called *Home* (it’
 
 <table name="f-01-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-06.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-06.png" alt="Add content">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.6 &mdash; Add content to the first page
                     </sup></th></tr>
@@ -188,8 +193,9 @@ To create the page, click Save page and that’s it, clicking the Wiki link on t
 
 <table name="f-01-07" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-07.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-07.png" alt="New Home page">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.7 &mdash; The newly created Wiki Home page
                     </sup></th></tr>
@@ -205,8 +211,9 @@ Once a Wiki has been created (the ${\large \color{#446FBD}\text{Home}}$ page exi
 
 <table name="f-01-08" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-08.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-08.png" alt="New page">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.8 &mdash; Create a new Wiki Page
                     </sup></th></tr>
@@ -222,8 +229,9 @@ The final thing looks like this:
 
 <table name="f-01-09" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-09.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-09.png" alt="New page editor">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.9 &mdash; A new Wiki Page editor
                     </sup></th></tr>
@@ -233,8 +241,9 @@ It renders like this:
 
 <table name="f-01-10" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-10.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-10.png" alt="The new page">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.10 &mdash; The new Wiki Page
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
@@ -249,8 +258,9 @@ Editing a Wiki page is exactly the same process, just click the ${\large \color{
 
 <table name="f-01-11" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-11.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-11.png" alt="Edit a Page">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.11 &mdash; Edit a Wiki Page
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
@@ -291,8 +301,9 @@ To view the history of a particular page, select the page in the Wiki and click 
 
 <table name="f-01-12" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-12.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-12.png" alt="Page history">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.12 &mdash; Wiki page history
 </table>        
@@ -303,8 +314,9 @@ Ticking any two of the tick boxes and selecting ${\large \color{#00B050}\langle\
 
 <table name="f-01-13" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-13.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-13.png" alt="Version differences">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.13 &mdash; Version differences within a file
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
@@ -346,8 +358,9 @@ It looks like this:
 
 <table name="f-01-15" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-15.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-15.png" alt="New repository">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.15 &mdash; The new test repository
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
@@ -360,8 +373,9 @@ Firstly, lets access the `README.md` file (by clicking on it in the file list, h
 
 <table name="f-01-16" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-16.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-16.png" alt="Repository URL">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.16 &mdash; URL for a standard REPOSITORY page
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
@@ -380,8 +394,9 @@ If we do the same with the Wiki Home page (by clicking the ${\large \color{#00B0
 
 <table name="f-01-17" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-17.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-17.png" alt="WIKI page URL">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.17 &mdash; URL for a WIKI page
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
@@ -442,8 +457,9 @@ GitHub Wiki pages have various standard (and in some cases, optional) components
 
 <table name="f-01-18" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-18.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-18.png" alt="PAL Software page">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.18 &mdash; The PAL Software Wiki page
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
@@ -474,8 +490,9 @@ The third point (point &#x2462; in <a href="#f-01-18">Figure&nbsp;1.18</a>) is t
 
 <table name="f-01-19" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-19.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="300" src="./01-0000/02-images/figm-01-19.png" alt="Wiki contents page">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.19 &mdash; The Wiki contents page
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
@@ -500,8 +517,9 @@ Would appear in the Pages area as:
 
 <table name="f-01-20" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-20.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="300" src="./01-0000/02-images/figm-01-20.png" alt="Pages in wrong order">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.20 &mdash; Pages listed in the wrong order
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
@@ -520,8 +538,9 @@ This can be seen in the following example:
 
 <table name="f-01-21" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-21.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="300" src="./01-0000/02-images/figm-01-21.png" alt="Pages in right order">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.21 &mdash; Pages listed in the right order
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
@@ -589,8 +608,9 @@ If no sidebar or footer exists, GitHub will prompt for them to be made on the Ho
 
 <table name="f-01-22" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-22.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-22.png" alt="Creating a sidebar/footer">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.22 &mdash; Creating a sidebar or footer
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
@@ -599,8 +619,9 @@ Sidebars and footers that already exist can be edited from any page by clicking 
 
 <table name="f-01-22" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-23.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-23.png" alt="Editing a sidebar/footer">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.23 &mdash; Editing a sidebar or footer
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
