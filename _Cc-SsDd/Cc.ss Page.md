@@ -634,13 +634,13 @@ This is a placeholder link (for a section/item that does not yet exist) to <a hr
 #   🟥🟥🟥🟥🟥               COLOURS
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-<!-- inline colour -->${\large \color{#1F883D}\text{Text}}$
+${\large \color{#1F883D}\text{Text}}$ <!-- ⚪inline colour⚪ --> 
 
-<!-- Menu command -->${\large \color{#00B050}\langle\text{menuCommand}\rangle}$
+${\large \color{#00B050}\langle\text{menuCommand}\rangle}$ <!-- ⚪Menu command⚪ -->
 
-<!-- Page ID -->${\large \color{#446FBD}\text{pageName}}$
+${\large \color{#446FBD}\text{pageName}}$ <!-- ⚪Page ID⚪ -->
 
-<!-- Chort key -->${\large \color{#00B050}\text{KeyCode}}$
+${\large \color{#00B050}\text{KeyCode}}$ <!-- ⚪Chort key⚪ -->
 
 
 `Text` Text entry

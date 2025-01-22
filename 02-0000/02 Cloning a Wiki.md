@@ -195,18 +195,27 @@ VS Code detects this change and indicates it as the number 1 over the *Source Co
 
 Click ${\large \color{#00B050}\langle\text{Source\ Control}\rangle}$ and it shows the status of the modified files in the repository:
 
-<table name="f-02-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-02-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-04.png" alt="Changed files">
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-06.png" alt="Changed files">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 2.4 &mdash; Changed files
+<!-- CAPTION TEXT -->   Figure 2.6 &mdash; Changed files
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The Home page is showing as a *changed file*. Before the changes can be added to the re-pository, it must be *“staged” (Git terminology for marking a file as ready to be added to the repository)*. To stage the file, click the ${\large \color{#00B050}\langle\text{plus sign}\rangle}$plus sign in the changes area (highlighted above). It now looks like this:
 
+<table name="f-02-07" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-06.png" alt="Staged files">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 2.7 &mdash; Staged files
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-
+The file is now staged and ready to be *“committed”* (this means stored in the repository, this is the same as ${\large \color{#00B050}\langle\text{Saving}\rangle}$ the Wiki page in GitHub).
 
 
 
