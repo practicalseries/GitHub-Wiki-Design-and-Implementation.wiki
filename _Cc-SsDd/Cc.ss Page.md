@@ -638,7 +638,7 @@ This is a placeholder link (for a section/item that does not yet exist) to <a hr
 
 <!-- Page ID -->${\large \color{#446FBD}\text{pageName}}$
 
-<!-- Chort key -->${\large \color{#446FBD}\text{KeyCode}}$
+<!-- Chort key -->${\large \color{#00B050}\text{KeyCode}}$
 
 
 `Text` Text entry
