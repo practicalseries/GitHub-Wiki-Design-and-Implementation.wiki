@@ -95,9 +95,7 @@ The first thing is you must have a GitHub account that has access to the parent 
 > [!IMPORTANT]<!-- IMPORTANT ALERT -->
 > *Git is the local version of GitHub, it’s a bastard to use but must be installed to allow VS Code to interface with a GitHub repository. Git can be installed from this link: https://git-scm.com/, just click **Download** in the monitor icon. I have a guide that takes you through the installation of Git on your PC, you can find it here:*
 >
-> https://www.practicalseries.com/1002-vcs/03-00-install.html
->
-> Don’t worry about SSH keys, you won’t need them for this.
+> https://www.practicalseries.com/1002-vcs/03-00-install.html *Don’t worry about SSH keys, you won’t need them for this.*
 
 Having cloned the repository (see the previous section), there is a copy of it on the local machine. At this point I’m assuming it is just the Home page created in <a href="01-introducing-the-github-wiki#131creating-the-first-wiki-page">Section&nbsp;1.3.1</a>, it looks like this in VS Code:
 
