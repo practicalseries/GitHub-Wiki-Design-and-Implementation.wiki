@@ -97,6 +97,33 @@ The first thing is you must have a GitHub account that has access to the parent 
 >
 > https://www.practicalseries.com/1002-vcs/03-00-install.html *Don’t worry about SSH keys, you won’t need them for this.*
 
+
+**Before we start, there is something irritating that must be done before we can change things and send stuff back to GitHub. 
+
+We must first record our GitHub username and email address in Git. See below:**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Having cloned the repository (see the previous section), there is a copy of it on the local machine. At this point I’m assuming it is just the Home page created in <a href="01-introducing-the-github-wiki#131creating-the-first-wiki-page">Section&nbsp;1.3.1</a>, it looks like this in VS Code:
 
 <table name="f-02-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
