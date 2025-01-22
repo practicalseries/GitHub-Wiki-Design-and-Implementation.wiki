@@ -122,8 +122,9 @@ In VS Code, select ${\large \color{#00B050}\langle\text{Terminal}\rangle}$ in th
 
 <table name="f-02-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-02.png?bxno=1437" alt="The terminal">
-                    </td></tr>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-02.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-02.png" alt="The terminal">
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.2 &mdash; VS Code terminal
                     </sup></th></tr>
