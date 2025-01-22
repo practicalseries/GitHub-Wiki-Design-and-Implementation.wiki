@@ -59,7 +59,8 @@ Clicking the link copies the wiki link to the clipboard, in the case of this Wik
     <img src="./02-0000/02-images/figm-02-02.png" alt="Clone a Wiki step 4"></td></tr>
 <tr><td valign="top">&#x277A</td><td>Hit enter and when prompted select a repository location on the local machine (this was mine):<br><br>
     <img src="./02-0000/02-images/figm-02-03.png" alt="Clone a Wiki step 5"><br>
-Note: Only select the parent directory, VS Code will create the subdirectory that contains the Wiki.
+> [!TIP]<!-- TIP ALERT -->
+> Note: Only select the parent directory, VS Code will create the subdirectory that contains the Wiki.
 
 It will have the same name as the repository with which the Wiki is associated with `.WIKI` at the end (spaces in the name will be replaced by dashes).
 </td></tr>
