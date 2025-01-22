@@ -223,7 +223,7 @@ The file is now staged and ready to be *“committed”* (this means stored in t
 
 ### 2.3.3<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Committing and synchronising the changes
 
-With the username and email address configured, the modified files can now be committed to the local repository.
+The modified files can now be committed to the local repository.
 
 To do this, enter a message in the box above the blue ${\large \color{#00B050}\langle\text{Commit}\rangle}$ button (it can be anything you like) and then press ${\large \color{#00B050}\langle\text{Commit}\rangle}$:
 
