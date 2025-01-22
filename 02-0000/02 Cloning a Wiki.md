@@ -110,7 +110,7 @@ Having cloned the repository (see the previous section), there is a copy of it o
 
 It just has one line in it.
 
-Change the text in the line as follows, point &#x2462;:
+Change the text in the line as follows, point &#x2460;:
 
 <table name="f-02-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
@@ -121,7 +121,7 @@ Change the text in the line as follows, point &#x2462;:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-VS Code detects this change and indicates it as the number &#x2776; over the ${\large \color{#00B050}\langle\text{Source\ Control}\rangle}$ icon, point &#x2463; .
+VS Code detects this change and indicates it as the number &#x2776; over the ${\large \color{#00B050}\langle\text{Source\ Control}\rangle}$ icon, point &#x2461; .
 
 Click source control and it shows the status of the modified files in the repository:
 
