@@ -165,30 +165,16 @@ That’s it, the credentials have been entered *(I wish VS Code would find a way
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 2.3.2<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Modifying the local repository
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+### 2.3.2<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Modifying the local repository
 
 Having cloned the repository (see the previous section), there is a copy of it on the local machine. At this point I’m assuming it is just the Home page created in <a href="01-introducing-the-github-wiki#131creating-the-first-wiki-page">Section&nbsp;1.3.1</a>, it looks like this in VS Code:
 
-<table name="f-02-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-02-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-02.png" alt="Cloned page">
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-04.png" alt="Cloned page">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 2.2 &mdash; The cloned Home page in VS Code
+<!-- CAPTION TEXT -->   Figure 2.4 &mdash; The cloned Home page in VS Code
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -196,12 +182,12 @@ It just has one line in it.
 
 Change the text in the line as follows, point &#x2460;:
 
-<table name="f-02-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-02-05" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-03.png" alt="Modified page">
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-05.png" alt="Modified page">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 2.3 &mdash; Modified Home page
+<!-- CAPTION TEXT -->   Figure 2.5 &mdash; Modified Home page
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
