@@ -78,11 +78,28 @@ In the image above it is possible to see the `.git` folder, this is the standard
 > [!TIP]<!-- TIP ALERT -->
 > *The `.git` folder is a hidden folder and will only be visible if Windows explorer is set to show hidden files (**Options, View, Show hidden files, folders and drives**).*
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 2.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Pushing local changes to GitHub
 
+Cloning a Wiki onto a local machine, provides a copy of the Wiki on that machine. This can now be locally edited and modified as required.
 
+At some point, those modified *(or new/deleted)* files must be sent back to GitHub so that it can be displayed when the Wiki button is pressed. *So how is this done?*
 
+The first thing is you must have a GitHub account that has access to the parent repository. In this instance, I’m assuming you have a GitHub account *(you wouldn’t be able to create a repository without one)* and I’m also assuming that the Wiki in question is one you have created in your own repository *(or in a repository to which you have full read/write permissions)*.
 
+**I will take you through this from the point of view of using VS Code as your text editor and that you are not signed into any accounts via VS Code (if it is a clean install of VS Code, you won’t be signed into anything). I’m also assuming that Git has been installed on your machine.**
+
+> [!IMPORTANT]<!-- IMPORTANT ALERT -->
+> *Git is the local version of GitHub, it’s a bastard to use but must be installed to allow VS Code to interface with a GitHub repository. Git can be installed from this link: https://git-scm.com/, just click **Download** in the monitor icon. I have a guide that takes you through the installation of Git on your PC, you can find it here:*
+>
+> https://www.practicalseries.com/1002-vcs/03-00-install.html
+>
+> Don’t worry about SSH keys, you won’t need them for this.
+
+Having cloned the repository (see the previous section), there is a copy of it on the local machine. At this point I’m assuming it is just the Home page created in <a href="01-introducing-the-github-wiki#131creating-the-first-wiki-page">Section&nbsp;1.3.1</a>, it looks like this in VS Code:
 
 
 
