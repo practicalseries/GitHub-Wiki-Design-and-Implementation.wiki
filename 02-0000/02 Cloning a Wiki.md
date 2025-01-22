@@ -35,7 +35,7 @@ The Wiki repository can be *“cloned”* (copied) locally to a PC using the ${\
 
 <table name="f-02-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <a href="./02-0000/02-images/figm-02-01.png" target="_blank"><img width="850" src="./02-0000/02-images/figm-02-01.png" alt="Clone a Wiki"></a>
+<!-- FIGURE -->         <a href="./02-0000/02-images/figm-02-01.png"><img width="850" src="./02-0000/02-images/figm-02-01.png" alt="Clone a Wiki"></a>
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.1 &mdash; Clone a local copy of a Wiki
