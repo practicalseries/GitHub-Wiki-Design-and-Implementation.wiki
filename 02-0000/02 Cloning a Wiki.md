@@ -101,7 +101,7 @@ Having cloned the repository (see the previous section), there is a copy of it o
 
 <table name="f-02-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-02.png" alt="Cloned page">
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-02.png?bxno=1437" alt="Cloned page">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.2 &mdash; The cloned Home page in VS Code

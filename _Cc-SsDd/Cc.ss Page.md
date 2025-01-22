@@ -112,7 +112,7 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
 
 This is a link to <a href="#f-cc-01">Figure cc.1</a>.
 
-
+<!-- ?bxno=1437 -->
 <br>
 
 ## 🟥 Double figure
