@@ -519,7 +519,7 @@ Would appear in the Pages area as:
 <table name="f-01-20" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./01-0000/02-images/figm-01-20.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="300" src="./01-0000/02-images/figm-01-20.png" alt="Pages in wrong order">
+<!-- FIGURE -->         <img src="./01-0000/02-images/figm-01-20.png" alt="Pages in wrong order">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.20 &mdash; Pages listed in the wrong order
@@ -540,7 +540,7 @@ This can be seen in the following example:
 <table name="f-01-21" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./01-0000/02-images/figm-01-21.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="300" src="./01-0000/02-images/figm-01-21.png" alt="Pages in right order">
+<!-- FIGURE -->         <img src="./01-0000/02-images/figm-01-21.png" alt="Pages in right order">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.21 &mdash; Pages listed in the right order
