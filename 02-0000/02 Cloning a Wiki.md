@@ -101,7 +101,7 @@ Having cloned the repository (see the previous section), there is a copy of it o
 
 <table name="f-02-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-02.png?bxno=1437" alt="Cloned page">
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-02.png" alt="Cloned page">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.2 &mdash; The cloned Home page in VS Code
@@ -110,8 +110,20 @@ Having cloned the repository (see the previous section), there is a copy of it o
 
 It just has one line in it.
 
-Change the text in the line as follows, point &#x2776;:
+Change the text in the line as follows, point &#x2462;:
 
+<table name="f-02-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-03.png" alt="modified page">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 2.3 &mdash; Modified Home page
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+VS Code detects this change and indicates it as the number &#x2776; over the ${\large \color{#00B050}\langle\text{Source\ Control}\rangle}$ icon, point &#x2463; .
+
+Click source control and it shows the status of the modified files in the repository:
 
 
 
