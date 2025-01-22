@@ -154,8 +154,9 @@ In my case it all looks like this:
 
 <table name="f-02-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-03.png?bxno=1437" alt="Git username and emaill">
-                    </td></tr>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-03.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-03.png" alt="Git username and emaill">
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.3 &mdash; Git username and email
                     </sup></th></tr>
@@ -173,8 +174,9 @@ Having cloned the repository (see the previous section), there is a copy of it o
 
 <table name="f-02-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-04.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-04.png" alt="Cloned page">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.4 &mdash; The cloned Home page in VS Code
                     </sup></th></tr>
@@ -186,8 +188,9 @@ Change the text in the line as follows, point &#x2460;:
 
 <table name="f-02-05" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-05.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-05.png" alt="Modified page">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.5 &mdash; Modified Home page
                     </sup></th></tr>
@@ -199,8 +202,9 @@ Click ${\large \color{#00B050}\langle\text{Source\ Control}\rangle}$ and it show
 
 <table name="f-02-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-06.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-06.png" alt="Changed files">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.6 &mdash; Changed files
                     </sup></th></tr>
@@ -210,8 +214,9 @@ The Home page is showing as a *changed file*. Before the changes can be added to
 
 <table name="f-02-07" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-07.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-07.png" alt="Staged files">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.7 &mdash; Staged files
                     </sup></th></tr>
@@ -231,8 +236,9 @@ To do this, enter a message in the box above the blue ${\large \color{#00B050}\l
 
 <table name="f-02-08" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-08.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-08.png" alt="Committing files">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.8 &mdash; Commit the change
                     </sup></th></tr>
@@ -242,8 +248,9 @@ VS Code will now ask you to synchronise the files with GitHub *(this is called a
 
 <table name="f-02-09" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-09.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-09.png" alt="Synchronise the change">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.9 &mdash; Synchronise the change
                     </sup></th></tr>
@@ -254,8 +261,9 @@ VS Code will now ask you to synchronise the files with GitHub *(this is called a
 
 <table name="f-02-10" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-10.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="400" src="./02-0000/02-images/figm-02-10.png" alt="Configuration error">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.10 &mdash; Username and email configuration error
                     </sup></th></tr>
@@ -269,8 +277,9 @@ This will open a window asking you to sign in to GitHub:
 
 <table name="f-02-11" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-11.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="200" src="./02-0000/02-images/figm-02-11.png" alt="GitHub sign in options">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.11 &mdash; GitHub prompt to sign in
                     </sup></th></tr>
@@ -280,8 +289,9 @@ Click ${\large \color{#00B050}\langle\text{Sign\ in\ wit\ your\ browser}\rangle}
 
 <table name="f-02-12" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-12.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="200" src="./02-0000/02-images/figm-02-12.png" alt="GitHub sign in prompt">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.12 &mdash; GitHub prompt to sign in
                     </sup></th></tr>
@@ -291,8 +301,9 @@ You can use a passkey if you have one set up, otherwise it will text a code to y
 
 <table name="f-02-13" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-13.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="200" src="./02-0000/02-images/figm-02-13.png" alt="GitHub authorisation code">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.13 &mdash; GitHub authorisation code
                     </sup></th></tr>
@@ -304,8 +315,9 @@ If you now open the Wiki in a browser, you will see the changes. It looks like t
 
 <table name="f-02-14" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-14.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-14.png" alt="GitHub modified page">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.14 &mdash; Modified page on GitHub
                     </sup></th></tr>
