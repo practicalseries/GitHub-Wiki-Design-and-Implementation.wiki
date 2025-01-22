@@ -88,9 +88,9 @@ licence
 &emsp;&ensp;&hairsp;[2.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Why clone a Wiki?](02-cloning-a-wiki#21why-clone-a-wiki)<br>
 &emsp;&ensp;&hairsp;[2.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How to clone a Wiki](02-cloning-a-wiki#22how-to-clone-a-wiki)<br>
 &emsp;&ensp;&hairsp;[2.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Pushing local changes to GitHub](02-cloning-a-wiki#23pushing-local-changes-to-github)<br>
-&emsp;&ensp;&hairsp;[2.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Configuring a Git username and email address](02-cloning-a-wiki#231configuring-a-git-username-and-email-address)<br>
+&emsp;&ensp;&hairsp;[2.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Configuring username and email](02-cloning-a-wiki#231configuring-a-git-username-and-email-address)<br>
 &emsp;&ensp;&hairsp;[2.3.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Modifying the local repository](02-cloning-a-wiki#232modifying-the-local-repository)<br>
-&emsp;&ensp;&hairsp;[2.3.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Committing and synchronising the changes](02-cloning-a-wiki#233committing-and-synchronising-the-changes)<br>
+&emsp;&ensp;&hairsp;[2.3.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Committing and synchronising](02-cloning-a-wiki#233committing-and-synchronising-the-changes)<br>
 </details><!--               🟩🟩🟩 -->
 
 <table align="center"><tr><!-- 🟣END OF PAG🟣E -->
