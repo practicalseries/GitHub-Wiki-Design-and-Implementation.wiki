@@ -76,7 +76,7 @@ In the image above it is possible to see the `.git` folder, this is the standard
 **The Wiki is indeed its own repository.**
 
 > [!TIP]<!-- TIP ALERT -->
-> *The `.git` folder is a hidden folder and will only be visible if Windows explorer is set to show hidden files (${\large \color{#00B050}\langle\text{Options,\ View,\ Show\ hidden\ files,\ folders\ and\ drives}\rangle}$).*
+> *The `.git` folder is a hidden folder and will only be visible if Windows explorer is set to show hidden files (**Options, View, Show hidden files, folders and drives**).*
 
 
 
