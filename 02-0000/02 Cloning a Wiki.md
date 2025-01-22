@@ -134,7 +134,7 @@ First, we must give it a user name *(this should be the same as the username for
 
 &emsp;&emsp;&emsp;<!---🟡ENTER CODE🟡-->`git config --global user.name "[UserName]"`
 
-In my case my username is mgledhill so I enter:
+In my case my username is `mgledhill` so I enter:
 
    git config --global user.name "mgledhill"
 
@@ -142,7 +142,7 @@ Next, it needs an email address (any will do, nothing will ever check it), the c
 
 &emsp;&emsp;&emsp;<!---🟡ENTER CODE🟡-->`git config --global email "[EmailAddress]"`
 
-In my case my email is git@practicalseries.com so I enter:
+In my case my email is `git@practicalseries.com` so I enter:
 
 &emsp;&emsp;&emsp;<!---🟡ENTER CODE🟡-->`git config --global email "git@practicalseries.com"`
 
