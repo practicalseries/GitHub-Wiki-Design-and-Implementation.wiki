@@ -492,7 +492,7 @@ The third point (point &#x2462; in <a href="#f-01-18">Figure&nbsp;1.18</a>) is t
 <table name="f-01-19" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./01-0000/02-images/figm-01-19.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="300" src="./01-0000/02-images/figm-01-19.png" alt="Wiki contents page">
+<!-- FIGURE -->         <img src="./01-0000/02-images/figm-01-19.png" alt="Wiki contents page">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.19 &mdash; The Wiki contents page
