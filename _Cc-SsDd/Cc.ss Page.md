@@ -383,18 +383,19 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
+## 🟥 Reversed, indexed informational list
 
 <table name="l-02-01" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
-<tr><td>&#x2776</td><td>Text</td></tr>
-<tr><td>&#x2777</td><td>Text</td></tr>
-<tr><td>&#x2778</td><td>Text</td></tr>
-<tr><td>&#x2779</td><td>Text</td></tr>
-<tr><td>&#x277A</td><td>Text</td></tr>
-<tr><td>&#x277B</td><td>Text</td></tr>
-<tr><td>&#x277C</td><td>Text</td></tr>
-<tr><td>&#x277D</td><td>Text</td></tr>
-<tr><td>&#x277E</td><td>Text</td></tr>
-<tr><td>&#x277F</td><td>Text</td></tr>
+<tr><td valign="top">&#x2776</td><td>Text</td></tr>
+<tr><td valign="top">&#x2777</td><td>Text</td></tr>
+<tr><td valign="top">&#x2778</td><td>Text</td></tr>
+<tr><td valign="top">&#x2779</td><td>Text</td></tr>
+<tr><td valign="top">&#x277A</td><td>Text</td></tr>
+<tr><td valign="top">&#x277B</td><td>Text</td></tr>
+<tr><td valign="top">&#x277C</td><td>Text</td></tr>
+<tr><td valign="top">&#x277D</td><td>Text</td></tr>
+<tr><td valign="top">&#x277E</td><td>Text</td></tr>
+<tr><td valign="top">&#x277F</td><td>Text</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="300"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 2.1 &mdash; Cloning a Wiki
@@ -631,11 +632,14 @@ This is a placeholder link (for a section/item that does not yet exist) to <a hr
 #   🟥🟥🟥🟥🟥               COLOURS
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-${\large \color{#1F883D}\text{Text}}$ Inline Colouring (enclose in `${...}$`)
+<!-- inline colour -->${\large \color{#1F883D}\text{Text}}$
 
-${\large \color{#00B050}\langle\text{menuCommand}\rangle}$ Menu command
+<!-- Menu command -->${\large \color{#00B050}\langle\text{menuCommand}\rangle}$
 
-${\large \color{#446FBD}\text{pageName}}$ Page ID
+<!-- Page ID -->${\large \color{#446FBD}\text{pageName}}$
+
+<!-- Chort key -->${\large \color{#446FBD}\text{KeyCode}}$
+
 
 `Text` Text entry
 

@@ -53,19 +53,19 @@ Clicking the link copies the wiki link to the clipboard, in the case of this Wik
 
 <table name="l-02-01" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td valign="top">&#x2776</td><td>Open a new VS Code window and do the following:</td></tr>
-<tr><td valign="top">&#x2777</td><td>Select Source Control (in the left bar), Ctrl+Shift+G</td></tr>
+<tr><td valign="top">&#x2777</td><td>Select Source Control (in the left bar), ${\large \color{#446FBD}\text{Ctrl+Shift+G}}$ </td></tr>
 <tr><td valign="top">&#x2778</td><td>Select Clone Repository </td></tr>
 <tr><td valign="top">&#x2779</td><td>Paste the link above into the editor as shown below:<br>
-    <img src="./02-0000/02-images/figm-02-02.png" alt="Clone a Wiki step 1"></td></tr>
-<tr><td>&#x277A</td><td>Text</td></tr>
-<tr><td>&#x277B</td><td>Text</td></tr>
-<tr><td>&#x277C</td><td>Text</td></tr>
-<tr><td>&#x277D</td><td>Text</td></tr>
-<tr><td>&#x277E</td><td>Text</td></tr>
-<tr><td>&#x277F</td><td>Text</td></tr>
+    <img src="./02-0000/02-images/figm-02-02.png" alt="Clone a Wiki step 4"></td></tr>
+<tr><td valign="top">&#x277A</td><td>Hit enter and when prompted select a repository location on the local machine (this was mine):<br>
+    <img src="./02-0000/02-images/figm-02-03.png" alt="Clone a Wiki step 5"></td></tr>
+<tr><td valign="top">&#x277B</td><td>At the next prompt, open the repository, it looks like this:<br>
+    <img src="./02-0000/02-images/figm-02-04.png" alt="Clone a Wiki step 6"></td></tr>
+<tr><td valign="top">&#x277C</td><td>This is the cloned repository on a local machine, in Windows File Explorer it looks like this:<br>
+    <img src="./02-0000/02-images/figm-02-05.png" alt="Clone a Wiki step 7"></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="800"><sup>
-<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 2.1 &mdash; Cloning a Wiki
+<!-- CAPTION TEXT --><!-- TEXT -->List 2.1 &mdash; Cloning a Wiki
                            </sup></th></tr>
 </table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
