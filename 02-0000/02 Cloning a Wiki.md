@@ -7,8 +7,23 @@
 
 Cloning a Wiki simply means copying the Wiki to a local machine where it can be edited in a text editor ([Visual Studio Code](https://code.visualstudio.com/) for example, *this is the editor of choice and interfaces with GitHub allowing all the version control tools for a repository to be accessed locally on a PC)* that usually offers more facilities than the basic GitHub web-based editor. Changes made on the local machine can be *“pushed”* back to GitHub where they will appear within the Wiki.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 1.2<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">Why clone a Wiki to a local machine?
 
+Unless your Wiki is very short and simple, you will almost certainly want to clone it to your local machine.
+
+The GitHub Wiki editor is rudimentary and has only basic editing facilities. It cannot search and replace in multiple files; it does not have syntax highlighting  and it does not allow folder structures to be created. A fully fledged text editor such as [VS Code](https://code.visualstudio.com/) has all these things. Text editors generally have flexible preview facilities, proper search and replace (within and across multiple files), file and folder management, they also (usually) have some form of extensions that can be incorporated to give additional facilities (version control interfaces, image file previews &c.).
+
+*Life is much easier using a proper text editor rather than the GitHub editor.*
+
+That said, it is not the main reason for cloning a Wiki: 
+
+**The main reason for cloning a Wiki to a local machine is it allows a folder structure to be applied to the Wiki**. 
+
+This is essential for what we will do later on **(it allows different sidebars and footers for each Wiki page)**.
 
 
 
