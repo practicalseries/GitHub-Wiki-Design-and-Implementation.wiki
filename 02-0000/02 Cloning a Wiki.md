@@ -7,6 +7,37 @@
 
 Cloning a Wiki simply means copying the Wiki to a local machine where it can be edited in a text editor ([Visual Studio Code](https://code.visualstudio.com/) for example, *this is the editor of choice and interfaces with GitHub allowing all the version control tools for a repository to be accessed locally on a PC)* that usually offers more facilities than the basic GitHub web-based editor. Changes made on the local machine can be *“pushed”* back to GitHub where they will appear within the Wiki.
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
