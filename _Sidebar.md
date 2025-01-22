@@ -23,8 +23,7 @@ casenotes
 licence
 01-introducing-the-github-wiki
 02-imposing-a-folder-structure-on-a-wiki
-03-markdown,-github-markdown-and-html
-99-template
+03-a-folder-structure-for-a-wiki
 -->
 
 <details open><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->

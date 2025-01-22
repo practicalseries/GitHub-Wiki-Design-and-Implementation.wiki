@@ -1,0 +1,259 @@
+### Wiki contents<img width="107" height="1" src="https://psop.uk/wi-s" alt="Spacer"><!-- LOCATION BADGE --><img height="15px" src="https://img.shields.io/badge/loc-cc--ssdd-808080">
+
+<table align="center"><tr><!-- NAVIGATION BAR -->
+        <td align="center"><!-- PREVIOUS PAGE -->
+                <a class="hlink" href="home">
+                <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
+        <td align="center"><!-- PREVIOUS CHAPTER -->
+                <a class="hlink" href="home">
+                <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
+        <td align="center"><!-- HOME -->
+                <a class="hlink" href="home">
+                <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
+        <td align="center"><!-- NEXT CHAPTER -->
+                <a class="hlink" href="home">
+                <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
+        <td align="center"><!-- NEXT PAGE -->
+                <a class="hlink" href="home">
+                <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
+</tr></table><!-- END OF NAVIGATION BAR -->
+
+<table align="center"><tr><!-- NAVIGATION BAR WITH BLANK ENTRIES-->
+        <td align="center"><!-- PREVIOUS PAGE -->
+                <img height="30px" src="https://psop.uk/wi-b"></td>
+        <td align="center"><!-- PREVIOUS CHAPTER -->
+                <img height="30px" src="https://psop.uk/wi-b"></td>
+        <td align="center"><!-- HOME -->
+                <a class="hlink" href="home">
+                <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
+        <td align="center"><!-- NEXT CHAPTER -->
+                <img height="30px" src="https://psop.uk/wi-b"></td>
+        <td align="center"><!-- NEXT PAGE -->
+                <img height="30px" src="https://psop.uk/wi-b"></td>
+</tr></table><!-- END OF NAVIGATION BAR -->
+
+
+<!-- PRACTICALSERIES COMMENT FIELD
+💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠
+
+USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵🟣⚫⚪🟥🟧🟨🟩🟦🟪🟫⬛⬜
+🔶🔷🔸🔹🔺🔻💠❎✅✔⭕0️⃣1️⃣2️⃣3️⃣4️⃣5️⃣6️⃣7️⃣8️⃣9️⃣🔟🅰🅱🅾
+
+💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠💠
+
+
+<!-- PAGE REFERENCES FOR LINKS
+https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/
+home
+casenotes
+licence
+01-introducing-the-github-wiki
+02-imposing-a-folder-structure-on-a-wiki
+03-a-folder-structure-for-a-wiki
+
+-->
+
+<details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
+<summary>&emsp;&ensp;&nbsp;<a href="home"><!-- HEAD -->Home</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The GitHub Wiki](home#github-wiki--design-and-implementation)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What does this guide cover?](home#what-does-this-guide-cover)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author](ho,e#a-note-by-the-author)<br>
+</details><!--               🟩🟩🟩 -->
+
+
+<!--          [CASENOTES]    🟢🟢🟢 UNNUMBERED, NO COLLAPSE -->
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="casenotes"><!-- HEAD -->CaseNotes</a>
+<!--                         🟩🟩🟩 -->
+
+<details ><!-- LICENCE       🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
+<summary>&emsp;&ensp;&nbsp;<a href="licence"><!-- HEAD -->Licence</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The licences and other details](licence#the-licences-and-other-details)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The Licence](licence#the-licence)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Why did I choose the MIT Licence?](licence#why-did-i-choose-the-mit-licence)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Permissive licences](licence#permissive-licences)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Copyleft licence](licence#copyleft-licence)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Limiting liabilities](licence#limiting-liabilities)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Which licence to use?](licence#which-licence-to-use)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note on spelling: licence or license](licence#a-note-on-spelling-licence-or-license)<br>
+</details><!--               🟩🟩🟩 -->
+
+<details><!-- [SECTION 01]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./01-introducing-the-github-wiki">1<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Introducing the GitHub Wiki</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[1.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;What are GitHub Wiki pages?](01-introducing-the-github-wiki#11what-are-github-wiki-pages)<br>
+&emsp;&ensp;&hairsp;[1.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Understanding the Wiki pages](01-introducing-the-github-wiki#12understanding-the-wiki-pages)<br>
+&emsp;&ensp;&hairsp;[1.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Creating a Wiki for a repository](01-introducing-the-github-wiki#13creating-a-wiki-for-a-repository)<br>
+&emsp;&ensp;&hairsp;[1.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Creating the first Wiki page](01-introducing-the-github-wiki#131creating-the-first-wiki-page)<br>
+&emsp;&ensp;&hairsp;[1.3.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Creating additional pages](01-introducing-the-github-wiki#132creating-additional-pages)<br>
+&emsp;&ensp;&hairsp;[1.3.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Editing a Wiki page](01-introducing-the-github-wiki#133editing-a-wiki-page)<br>
+&emsp;&ensp;&hairsp;[1.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;The Wiki is its own repository](01-introducing-the-github-wiki#14the-wiki-is-its-own-repository)<br>
+&emsp;&ensp;&hairsp;[1.4.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Viewing a Wiki page history](01-introducing-the-github-wiki#141viewing-a-wiki-page-history)<br>
+&emsp;&ensp;&hairsp;[1.4.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;How GitHub handles Wiki branche](01-introducing-the-github-wiki#142how-github-handles-wiki-branches)<br>
+&emsp;&ensp;&hairsp;[1.4.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The Wiki link to the main repository](01-introducing-the-github-wiki#143the-wiki-and-its-link-to-the-main-repository)<br>
+&emsp;&ensp;&hairsp;[1.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Basic components of a Wiki page](01-introducing-the-github-wiki#15basic-components-of-a-wiki-page)<br>
+&emsp;&ensp;&hairsp;[1.5.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Title bar and revision](01-introducing-the-github-wiki#151title-bar-and-revision)<br>
+&emsp;&ensp;&hairsp;[1.5.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Contents (pages) area](01-introducing-the-github-wiki#152contents-pages-area)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Listing pages in the order you want](01-introducing-the-github-wiki#listing-the-pages-in-the-order-you-want)<br>
+&emsp;&ensp;&hairsp;[1.5.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Sidebars](01-introducing-the-github-wiki#153sidebars)<br>
+&emsp;&ensp;&hairsp;[1.5.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Footers](01-introducing-the-github-wiki#154footers)<br>
+&emsp;&ensp;&hairsp;[1.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Sidebars and footers](01-introducing-the-github-wiki#16sidebars-and-footers)<br>
+&emsp;&ensp;&hairsp;[1.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Creating a sidebar and footer](01-introducing-the-github-wiki#161creating-a-sidebar-and-footer-in-github)<br>
+</details><!--               🟩🟩🟩 -->
+
+<hr>
+<hr>
+
+<!--          [SECTION_NAME] 🟢🟢🟢 UNNUMBERED, NO COLLAPSE -->
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="./page"><!-- HEAD -->Heading_Unnumbered_noCollapse</a>
+<!--                         🟩🟩🟩 -->
+
+<details><!-- [SECTION_NAME] 🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
+<summary>&emsp;&ensp;&nbsp;<a href="./page"><!-- HEAD -->Heading_Unnumbered_Collapsible</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Heading](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Heading](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Heading](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Heading](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Heading](page#heading)<br>
+</details><!--               🟩🟩🟩 -->
+
+<details><!-- [SECTION_NAME] 🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./page">0<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Heading_Chap_1_Digit</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[0.0&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[0.00&emsp;&emsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[0.0.0&emsp;&nbsp;&nbsp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[0.00.0&emsp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[0.00.00&ensp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+</details><!--               🟩🟩🟩 -->
+
+<details><!-- [SECTION_NAME] 🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<summary><a href="./page">00<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Heading_Chap_2_Digit</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[00.0&emsp;&emsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[00.00&emsp;&ensp;&nbsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[00.0.0&emsp;&ensp;&nbsp;HeadingSecHeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[00.00.0&ensp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[00.00.00&ensp;Heading](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+</details><!--               🟩🟩🟩 -->
+
+<!-- APPENDICES -->
+<hr><!-- SEPARATOR -->
+<details><!-- APPENDICES TOP 🔴🔴🔴 LEVEL COLLAPSE -->
+<summary><a href="./page"><!-- APP TOP LEVEL -->Appendices</a>
+</summary>
+<br><!-- BLANK LINE BELOW -->
+
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./page">A<!-- NUM -->&ensp;&nbsp;&nbsp;&#8202;<!-- HEAD -->Heading_App_Digit_A_C_R_V</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[A.0&emsp;&emsp;&nbsp;&nbsp;&thinsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[A.00&emsp;&emsp;&thinsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[A.0.0&emsp;&nbsp;&nbsp;&nbsp;&thinsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[A.00.0&emsp;&nbsp;&thinsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[A.00.00&ensp;&nbsp;&thinsp;HeadingDiv](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+</details><!--               🟨🟨🟨 -->
+
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./page">B<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Heading_App_Digit_B_K_P_S_T_X_Y_Z</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[B.0&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[B.00&emsp;&emsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[B.0.0&emsp;&nbsp;&nbsp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[B.00.0&emsp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[B.00.00&ensp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+</details><!--               🟨🟨🟨 -->
+
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./page">D<!-- NUM -->&ensp;&nbsp;&nbsp;<!-- HEAD -->Heading_App_Digit_D_G_H_N_O_Q_U</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[D.0&emsp;&emsp;&nbsp;&nbsp;&thinsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[D.00&emsp;&emsp;&thinsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[D.0.0&emsp;&nbsp;&nbsp;&nbsp;&hairsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[D.00.0&emsp;&nbsp;&hairsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[D.00.00&ensp;&nbsp;&hairsp;HeadingDiv](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+</details>
+
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./page">E<!-- NUM -->&ensp;&nbsp;&nbsp;&nbsp;<!-- HEAD -->Heading_App_Digit_E_F_L</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[E.0&emsp;&emsp;&nbsp;&nbsp;&thinsp;&thinsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[E.00&emsp;&emsp;&thinsp;&thinsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[E.0.0&emsp;&nbsp;&nbsp;&nbsp;&emsp13;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[E.00.0&emsp;&nbsp;&thinsp;&hairsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[E.00.00&ensp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+</details><!--               🟨🟨🟨 -->
+
+
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./page">I<!-- NUM -->&ensp;&nbsp;&ensp;&nbsp;<!-- HEAD -->Heading_App_Digit_I</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[I.0&emsp;&emsp;&emsp;&hairsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[I.00&emsp;&emsp;&nbsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[I.0.0&emsp;&nbsp;&nbsp;&nbsp;&nbsp;&thinsp;&hairsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[I.00.0&emsp;&nbsp;&nbsp;&thinsp;&hairsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[I.00.00&emsp;&thinsp;&hairsp;HeadingDiv](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+</details><!--               🟨🟨🟨 -->
+
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./page">J<!-- NUM -->&ensp;&nbsp;&ensp;&thinsp;<!-- HEAD -->Heading_App_Digit_I</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[J.0&emsp;&emsp;&ensp;&emsp13;&thinsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[J.00&emsp;&emsp;&nbsp;&hairsp;&hairsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[J.0.0&emsp;&nbsp;&nbsp;&nbsp;&nbsp;&hairsp;&hairsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[J.00.0&emsp;&nbsp;&nbsp;&hairsp;&hairsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[J.00.00&emsp;&hairsp;&hairsp;HeadingDiv](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+</details><!--               🟨🟨🟨 -->
+
+<details><!-- [[APP_NAME]    🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./page">M<!-- NUM -->&ensp;&nbsp;&#8202;<!-- HEAD -->Heading_App_Digit_M</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[M.0&emsp;&emsp;&ensp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[M.00&emsp;&emsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[M.0.0&emsp;&ensp;&emsp14;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[M.00.0&emsp;&emsp14;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[M.00.00&ensp;&thinsp;HeadingDiv](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+</details><!--               🟨🟨🟨 -->
+
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./page">W<!-- NUM -->&ensp;&nbsp;&#8202;<!-- HEAD -->Heading_App_Digit_W</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[W.0&emsp;&emsp;&ensp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[W.00&emsp;&ensp;&puncsp;&thinsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[W.0.0&emsp;&ensp;&emsp14;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[W.00.0&emsp;&thinsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[W.00.00&ensp;&hairsp;HeadingDiv](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+</details><!--               🟨🟨🟨 -->
+
+</details><!-- APPENDICES TOP🟥🟥🟥 LEVEL COLLAPSE -->
+
+
+<table align="center"><tr><!-- 🟣END OF PAG🟣E -->
+        <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
+</tr></table>

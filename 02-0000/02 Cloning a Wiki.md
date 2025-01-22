@@ -1,7 +1,7 @@
 <a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
 
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
-<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0200--eau-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0200--eav-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
 # 2<!--         🟥H1🟥--><img width="105" height="1" src="https://psop.uk/wi-s" alt="Spacer">Cloning a Wiki
 
@@ -11,7 +11,7 @@ Cloning a Wiki simply means copying the Wiki to a local machine where it can be 
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## 1.2<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">Why clone a Wiki?
+## 2.1<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">Why clone a Wiki?
 
 Unless your Wiki is very short and simple, you will almost certainly want to clone it to your local machine.
 
@@ -82,7 +82,7 @@ In the image above it is possible to see the `.git` folder, this is the standard
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## 2.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Pushing local changes to GitHub
+## 2.3<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Pushing local changes to GitHub
 
 Cloning a Wiki onto a local machine, provides a copy of the Wiki on that machine. This can now be locally edited and modified as required.
 
@@ -317,10 +317,14 @@ And that’s it. Local changes pushed to GitHub.
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->Syntax highlighting visually colours elements of the text making it easier to navigate and identify errors.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
-
-
-
-
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
+
+- [2Cloning a Wiki](#2cloning-a-wiki)
+  - [2.1Why clone a Wiki?](#21why-clone-a-wiki)
+  - [2.2How to clone a Wiki](#22how-to-clone-a-wiki)
+  - [2.3Pushing local changes to GitHub](#23pushing-local-changes-to-github)
+    - [2.3.1Configuring a Git username and email address](#231configuring-a-git-username-and-email-address)
+    - [2.3.2Modifying the local repository](#232modifying-the-local-repository)
+    - [2.3.3Committing and synchronising the changes](#233committing-and-synchronising-the-changes)

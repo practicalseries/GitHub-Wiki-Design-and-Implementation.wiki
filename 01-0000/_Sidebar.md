@@ -25,8 +25,7 @@ casenotes
 licence
 01-introducing-the-github-wiki
 02-cloning-a-wiki
-03-markdown,-github-markdown-and-html
-99-template
+03-a-folder-structure-for-a-wiki
 
 -->
 
