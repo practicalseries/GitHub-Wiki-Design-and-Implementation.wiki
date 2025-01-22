@@ -98,7 +98,7 @@ The first thing is you must have a GitHub account that has access to the parent 
 > https://www.practicalseries.com/1002-vcs/03-00-install.html *Don’t worry about SSH keys, you won’t need them for this.*
 
 
-**Before we start, there is something irritating that must be done before we can change things and send stuff back to GitHub. 
+**Before we start, there is something irritating that must be done before we can change things and send stuff back to GitHub.**
 
 We must first record our GitHub username and email address in Git. See below:**
 
