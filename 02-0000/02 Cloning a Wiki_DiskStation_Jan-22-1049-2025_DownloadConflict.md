@@ -1,0 +1,105 @@
+<a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
+
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0200--eau-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
+
+# 2<!--         🟥H1🟥--><img width="105" height="1" src="https://psop.uk/wi-s" alt="Spacer">Cloning a Wiki
+
+Cloning a Wiki simply means copying the Wiki to a local machine where it can be edited in a text editor ([Visual Studio Code](https://code.visualstudio.com/) for example, *this is the editor of choice and interfaces with GitHub allowing all the version control tools for a repository to be accessed locally on a PC)* that usually offers more facilities than the basic GitHub web-based editor. Changes made on the local machine can be *“pushed”* back to GitHub where they will appear within the Wiki.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 1.2<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">Why clone a Wiki?
+
+Unless your Wiki is very short and simple, you will almost certainly want to clone it to your local machine.
+
+The GitHub Wiki editor is rudimentary and has only basic editing facilities. It cannot search and replace in multiple files; it does not have syntax highlighting<a name="rn-01" href="#fn-01"> and it does not allow folder structures to be created. A fully fledged text editor such as [VS Code](https://code.visualstudio.com/) has all these things. Text editors generally have flexible preview facilities, proper search and replace (within and across multiple files), file and folder management, they also (usually) have some form of extensions that can be incorporated to give additional facilities (version control interfaces, image file previews &c.).
+
+*Life is much easier using a proper text editor rather than the GitHub editor.*
+
+That said, it is not the main reason for cloning a Wiki: 
+
+**The main reason for cloning a Wiki to a local machine is it allows a folder structure to be applied to the Wiki**. 
+
+This is essential for what we will do later on **(it allows different sidebars and footers for each Wiki page)**.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 2.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">How to clone a Wiki
+
+The Wiki repository can be *“cloned”* (copied) locally to a PC using the ${\large \color{#00B050}\langle\text{clone\ this\ wiki\ locally}\rangle}$ link on any Wiki page:
+
+<table name="f-02-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-01.png" alt="Clone a Wiki">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 2.1 &mdash; Clone a local copy of a Wiki
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+Clicking the link copies the wiki link to the clipboard, in the case of this Wiki it is:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation.wiki.git
+
+> [!IMPORTANT]<!-- IMPORTANT ALERT -->
+> *The following explanation and those in the sections that follow assume that Visual Studio Code is being used as a text editor and that the user has access rights to the GitHub Wiki being cloned.*
+>
+> *Anyone can clone a Wiki, you do not need access rights to the Wiki, if you can see the link, you can clone it. If you do not have access rights to the Wiki, you will not, however, be able to “push” any changes you make back to the Wiki in the GitHub repository.*
+
+<table name="l-02-01" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td valign="top">&#x2776</td><td>Open a new VS Code window and do the following:</td></tr>
+<tr><td valign="top">&#x2777</td><td>Select ${\large \color{#00B050}\langle\text{Source\ Control}\rangle}$ (in the left bar), ${\large \color{#00B050}\text{Ctrl+Shift+G}}$ </td></tr>
+<tr><td valign="top">&#x2778</td><td>Select ${\large \color{#00B050}\langle\text{Clone\ Repository}\rangle}$</td></tr>
+<tr><td valign="top">&#x2779</td><td>Paste the link above into the editor as shown below:<br><br>
+    <img src="./02-0000/02-images/figm-02-02.png" alt="Clone a Wiki step 4"></td></tr>
+<tr><td valign="top">&#x277A</td><td>Hit enter and when prompted select a repository location on the local machine (this was mine):<br><br>
+    <img src="./02-0000/02-images/figm-02-03.png" alt="Clone a Wiki step 5"><br>
+Note: Only select the parent directory, VS Code will create the subdirectory that contains the Wiki.
+
+It will have the same name as the repository with which the Wiki is associated with `.WIKI` at the end (spaces in the name will be replaced by dashes).
+</td></tr>
+<tr><td valign="top">&#x277B</td><td>At the next prompt, open the repository, it looks like this:<br><br>
+    <img src="./02-0000/02-images/figm-02-04.png" alt="Clone a Wiki step 6"></td></tr>
+<tr><td valign="top">&#x277C</td><td>This is the cloned repository on a local machine, in Windows File Explorer it looks like this:<br><br>
+    <img src="./02-0000/02-images/figm-02-05.png" alt="Clone a Wiki step 7"></td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="800"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 2.1 &mdash; Cloning a Wiki
+                           </sup></th></tr>
+</table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
+<a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
+<br><br><br>
+
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->Syntax highlighting visually colours elements of the text making it easier to navigate and iden-tify errors.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
+
+
+
+
+<br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
