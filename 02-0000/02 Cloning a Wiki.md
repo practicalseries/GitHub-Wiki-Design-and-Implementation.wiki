@@ -15,7 +15,7 @@ Cloning a Wiki simply means copying the Wiki to a local machine where it can be 
 
 Unless your Wiki is very short and simple, you will almost certainly want to clone it to your local machine.
 
-The GitHub Wiki editor is rudimentary and has only basic editing facilities. It cannot search and replace in multiple files; it does not have syntax highlighting<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a> and it does not allow folder structures to be created. A fully fledged text editor such as [VS Code](https://code.visualstudio.com/) has all these things. Text editors generally have flexible preview facilities, proper search and replace (within and across multiple files), file and folder management, they also (usually) have some form of extensions that can be incorporated to give additional facilities (version control interfaces, image file previews &c.).
+The GitHub Wiki editor is rudimentary and has only basic editing facilities. It cannot search and replace in multiple files; it does not have syntax highlighting<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a> and it does not allow folder structures to be created. A fully fledged text editor such as [VS&nbsp;Code](https://code.visualstudio.com/) has all these things. Text editors generally have flexible preview facilities, proper search and replace (within and across multiple files), file and folder management, they also (usually) have some form of extensions that can be incorporated to give additional facilities (version control interfaces, image file previews &c.).
 
 *Life is much easier using a proper text editor rather than the GitHub editor.*
 
