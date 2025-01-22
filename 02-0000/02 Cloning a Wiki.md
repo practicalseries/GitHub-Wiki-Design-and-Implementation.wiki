@@ -56,7 +56,7 @@ Clicking the link copies the wiki link to the clipboard, in the case of this Wik
 <tr><td valign="top">&#x2777</td><td>Select Source Control (in the left bar), Ctrl+Shift+G</td></tr>
 <tr><td valign="top">&#x2778</td><td>Select Clone Repository </td></tr>
 <tr><td valign="top">&#x2779</td><td>Paste the link above into the editor as shown below:<br>
-    <!--<img src="./02-0000/02-images/figm-02-02.png" alt="Clone a Wiki step 1">--></td></tr>
+    <img src="./02-0000/02-images/figm-02-02.png" alt="Clone a Wiki step 1"></td></tr>
 <tr><td>&#x277A</td><td>Text</td></tr>
 <tr><td>&#x277B</td><td>Text</td></tr>
 <tr><td>&#x277C</td><td>Text</td></tr>
