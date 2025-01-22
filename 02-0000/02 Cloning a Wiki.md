@@ -121,9 +121,9 @@ Change the text in the line as follows, point &#x2460;:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-VS Code detects this change and indicates it as the number &#x2776; over the ${\large \color{#00B050}\langle\text{Source\ Control}\rangle}$ icon, point &#x2461; .
+VS Code detects this change and indicates it as the number 1 over the ${\large \color{#00B050}\langle\text{Source\ Control}\rangle}$ icon, point &#x2461; .
 
-Click source control and it shows the status of the modified files in the repository:
+Click ${\large \color{#00B050}\langle\text{Source\ Control}\rangle}$ and it shows the status of the modified files in the repository:
 
 
 
