@@ -104,7 +104,7 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
 
 <table name="f-cc-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="850" src="./16-0000/02-images/fig-16-20.png" alt="Matilda">
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-01.png" alt="Matilda">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure cc.1 &mdash; Matilda
@@ -116,23 +116,36 @@ This is a link to <a href="#f-cc-01">Figure cc.1</a>.
 <!-- ?bxno=1437 -->
 <br>
 
+## 🟥 Single figure with link to image
+
+<table name="f-cc-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-01.png" title="Opens larger image">
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-01.png" alt="Clone a Wiki">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure cc.2 &mdash; Clone a local copy of a Wiki
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
 ## 🟥 Double figure
 
 <table align="center"><!-- DBL FIGURE START             🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr>
-<!-- FIGURE 1 ID -->    <td name="f-cc-02">
-<!-- FIGURE 1 IMAGE --> <img width="400" src="./16-0000/02-images/fig-16-21.png" alt="Puppy">
+<!-- FIGURE 1 ID -->    <td name="f-cc-03">
+<!-- FIGURE 1 IMAGE --> <img width="400" src="./02-0000/02-images/figm-02-01.png" alt="Puppy">
                         </td>
-<!-- FIGURE 2 ID -->    <td name="f-cc-03">
-<!-- FIGURE 2 IMAGE --> <img width="400" src="./16-0000/02-images/fig-16-22.png" alt="Adult">
+<!-- FIGURE 2 ID -->    <td name="f-cc-04">
+<!-- FIGURE 2 IMAGE --> <img width="400" src="./02-0000/02-images/figm-02-01.png" alt="Adult">
                         </td>
                     </tr>
 <!-- CAPTION -->    <tr>
                         <th align="center"><sup>
-<!-- CAPTION TEXT 1 --> Figure cc.2 &mdash; Matilda1
+<!-- CAPTION TEXT 1 --> Figure cc.3 &mdash; Matilda1
                         </sup></th>
                         <th align="center"><sup>
-<!-- CAPTION TEXT 2 --> Figure cc.3 &mdash; Matilda2
+<!-- CAPTION TEXT 2 --> Figure cc.4 &mdash; Matilda2
                         </sup></th>
                     </tr>
 </table>                             <!-- DBL FIGURE END🔼🔼(BLANK LINE BELOW) -->
