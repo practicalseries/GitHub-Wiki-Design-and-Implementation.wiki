@@ -51,6 +51,14 @@ Clicking the link copies the wiki link to the clipboard, in the case of this Wik
 >
 > *Anyone can clone a Wiki, you do not need access rights to the Wiki, if you can see the link, you can clone it. If you do not have access rights to the Wiki, you will not, however, be able to “push” any changes you make back to the Wiki in the GitHub repository.*
 
+<table name="l-02-01" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td>&#x2776</td><td>Text</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 2.1 &mdash; Cloning a Wiki
+                           </sup></th></tr>
+</table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+
 
 
 
