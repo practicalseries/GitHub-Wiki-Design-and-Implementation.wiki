@@ -388,7 +388,8 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <table name="l-02-01" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td valign="top">&#x2776</td><td>Text</td></tr>
 <tr><td valign="top">&#x2777</td><td>Text</td></tr>
-<tr><td valign="top">&#x2778</td><td>Text</td></tr>
+<tr><td valign="top">&#x2778</td><td>Text<br><br><!-- In cell image -->
+    <img src="./02-0000/02-images/figm-02-02.png" alt="Clone a Wiki step 4"></td></tr>
 <tr><td valign="top">&#x2779</td><td>Text</td></tr>
 <tr><td valign="top">&#x277A</td><td>Text</td></tr>
 <tr><td valign="top">&#x277B</td><td>Text</td></tr>

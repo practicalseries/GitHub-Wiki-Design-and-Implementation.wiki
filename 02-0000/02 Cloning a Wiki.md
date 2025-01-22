@@ -71,8 +71,12 @@ Clicking the link copies the wiki link to the clipboard, in the case of this Wik
                            </sup></th></tr>
 </table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
+In the image above it is possible to see the `.git` folder, this is the standard folder for a Git repository, it was created by GitHub when we created the first Wiki page
 
+**The Wiki is indeed its own repository.**
 
+> [!TIP]<!-- TIP ALERT -->
+> *The `.git` folder is a hidden folder and will only be visible if Windows explorer is set to show hidden files (Options, View, Show hidden files, folders and drives).*
 
 
 
