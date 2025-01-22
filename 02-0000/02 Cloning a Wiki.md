@@ -59,13 +59,13 @@ Clicking the link copies the wiki link to the clipboard, in the case of this Wik
 <tr><td valign="top">&#x2779</td><td>Paste the link above into the editor as shown below:<br><br>
     <a href="./02-0000/02-images/figm-02-01a.png" title="Use ctrl+click to open image in new tab"><img src="./02-0000/02-images/figm-02-01a.png" alt="Clone a Wiki step 4"></a></td></tr>
 <tr><td valign="top">&#x277A</td><td>Hit enter and when prompted select a repository location on the local machine (this was mine):<br><br>
-    <img src="./02-0000/02-images/figm-02-01b.png" alt="Clone a Wiki step 5"><br>
+    <a href="./02-0000/02-images/figm-02-01b.png" title="Use ctrl+click to open image in new tab"><img src="./02-0000/02-images/figm-02-01b.png" alt="Clone a Wiki step 5"></a><br>
 <em>Only select the parent directory, VS Code will create the subdirectory that contains the Wiki. It will have the same name as the repository with which the Wiki is associated with <code>.WIKI</code> at the end (spaces in the name will be replaced by dashes).</em>
 </td></tr>
 <tr><td valign="top">&#x277B</td><td>At the next prompt, open the repository, it looks like this:<br><br>
-    <img src="./02-0000/02-images/figm-02-01c.png" alt="Clone a Wiki step 6"></td></tr>
+    <a href="./02-0000/02-images/figm-02-01c.png" title="Use ctrl+click to open image in new tab"><img src="./02-0000/02-images/figm-02-01c.png" alt="Clone a Wiki step 6"></a></td></tr>
 <tr><td valign="top">&#x277C</td><td>This is the cloned repository on a local machine, in Windows File Explorer it looks like this:<br><br>
-    <img src="./02-0000/02-images/figm-02-01d.png" alt="Clone a Wiki step 7"></td></tr>
+    <a href="./02-0000/02-images/figm-02-01d.png" title="Use ctrl+click to open image in new tab"><img src="./02-0000/02-images/figm-02-01d.png" alt="Clone a Wiki step 7"></a></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="800"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 2.1 &mdash; Cloning a Wiki
