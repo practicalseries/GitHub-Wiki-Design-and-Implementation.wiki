@@ -64,7 +64,7 @@ Clicking the link copies the wiki link to the clipboard, in the case of this Wik
 <tr><td>&#x277E</td><td>Text</td></tr>
 <tr><td>&#x277F</td><td>Text</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="800"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 2.1 &mdash; Cloning a Wiki
                            </sup></th></tr>
 </table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
