@@ -159,6 +159,14 @@ In my case it all looks like this:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+That’s it, the credentials have been entered *(I wish VS Code would find a way around this, it’s a pain in the arse)*. If you don’t do this, you will get an error message when you try to synchronise the Wiki with GitHub.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 2.3.2<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Modifying the local repository
+
 
 
 
