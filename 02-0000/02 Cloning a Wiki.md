@@ -31,7 +31,7 @@ This is essential for what we will do later on **(it allows different sidebars a
 
 ## 2.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">How to clone a Wiki
 
-The Wiki repository can be “cloned” (copied) locally to a PC using the clone this wiki locally link on any Wiki page:
+The Wiki repository can be *“cloned”* (copied) locally to a PC using the ${\large \color{#00B050}\langle\text{clone\ this\ wiki\ locally}\rangle}$ link on any Wiki page:
 
 <table name="f-02-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
