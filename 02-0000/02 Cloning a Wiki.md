@@ -320,11 +320,3 @@ And that’s it. Local changes pushed to GitHub.
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
-
-- [2Cloning a Wiki](#2cloning-a-wiki)
-  - [2.1Why clone a Wiki?](#21why-clone-a-wiki)
-  - [2.2How to clone a Wiki](#22how-to-clone-a-wiki)
-  - [2.3Pushing local changes to GitHub](#23pushing-local-changes-to-github)
-    - [2.3.1Configuring a Git username and email address](#231configuring-a-git-username-and-email-address)
-    - [2.3.2Modifying the local repository](#232modifying-the-local-repository)
-    - [2.3.3Committing and synchronising the changes](#233committing-and-synchronising-the-changes)
