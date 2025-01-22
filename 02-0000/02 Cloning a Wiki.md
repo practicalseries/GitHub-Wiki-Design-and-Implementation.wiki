@@ -11,7 +11,7 @@ Cloning a Wiki simply means copying the Wiki to a local machine where it can be 
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## 1.2<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">Why clone a Wiki to a local machine?
+## 1.2<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">Why clone a Wiki?
 
 Unless your Wiki is very short and simple, you will almost certainly want to clone it to your local machine.
 
@@ -25,8 +25,22 @@ That said, it is not the main reason for cloning a Wiki:
 
 This is essential for what we will do later on **(it allows different sidebars and footers for each Wiki page)**.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 2.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">How to clone a Wiki
 
+The Wiki repository can be “cloned” (copied) locally to a PC using the clone this wiki locally link on any Wiki page:
+
+<table name="f-02-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-01.png" alt="Accessing a Wiki">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 2.1 &mdash; Accessing a Wiki
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 

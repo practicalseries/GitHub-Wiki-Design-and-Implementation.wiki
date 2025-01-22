@@ -77,7 +77,7 @@ licence
 &emsp;&ensp;&hairsp;[1.5.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Footers](01-introducing-the-github-wiki#154footers)<br>
 &emsp;&ensp;&hairsp;[1.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Sidebars and footers](01-introducing-the-github-wiki#16sidebars-and-footers)<br>
 &emsp;&ensp;&hairsp;[1.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Creating a sidebar and footer](01-introducing-the-github-wiki#161creating-a-sidebar-and-footer-in-github)<br>
-</details><!--               🟩🟩🟩 --
+</details><!--               🟩🟩🟩 -->
 
 
 <table align="center"><tr><!-- END OF PAGE -->
