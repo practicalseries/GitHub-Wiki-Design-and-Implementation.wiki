@@ -106,7 +106,7 @@ The first thing is you must have a GitHub account that has access to the parent 
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 2.3.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Configuring the Git username and email address
+### 2.3.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Configuring a Git username and email address
 
 This is a bit convoluted and it is a requirement of the Git version control system (installed on your PC) and has nothing at all to do with GitHub.
 
@@ -223,20 +223,98 @@ The file is now staged and ready to be *“committed”* (this means stored in t
 
 ### 2.3.3<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Committing and synchronising the changes
 
-With the username and email address configured, the modified files can now be com-mitted to the local repository.
+With the username and email address configured, the modified files can now be committed to the local repository.
 
-To do this, enter a message in the box above the blue ${\large \color{#00B050}\langle\text{Commit}\rangle}$ button (it can be any-thing you like) and then press ${\large \color{#00B050}\langle\text{Commit}\rangle}$:
+To do this, enter a message in the box above the blue ${\large \color{#00B050}\langle\text{Commit}\rangle}$ button (it can be anything you like) and then press ${\large \color{#00B050}\langle\text{Commit}\rangle}$:
 
+<table name="f-02-08" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-08.png" alt="Committing files">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 2.8 &mdash; Commit the change
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+VS Code will now ask you to synchronise the files with GitHub *(this is called a “push” or “pushing” in GitHub terminology)*:
 
+<table name="f-02-09" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-09.png" alt="Synchronise the change">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 2.9 &mdash; Synchronise the change
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *It is at this point that VS Code would have returned an error message if the username and email address for the repository had not been configured (see <a href="#231configuring-a-git-username-and-email-address">section&nbsp;2.3.1</a>). The error message being:*
+
+<table name="f-02-10" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="400" src="./02-0000/02-images/figm-02-10.png" alt="Configuration error">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 2.10 &mdash; Username and email configuration error
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+When you try to do this for the first time, you will be prompted to login to GitHub to verify your status **(again you will only have to do this once)**.
+
+Click the ${\large \color{#00B050}\langle\text{Sync\ changes}\rangle}$ button.
+
+This will open a window asking you to sign in to GitHub:
+
+<table name="f-02-11" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="400" src="./02-0000/02-images/figm-02-11.png" alt="GitHub sign in options">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 2.11 &mdash; GitHub prompt to sign in
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+Click ${\large \color{#00B050}\langle\text{Sign\ in\ wit\ your\ browser}\rangle}$ (unless you have a code). This opens the GitHub sign in screen, enter your credentials:
+
+<table name="f-02-12" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="400" src="./02-0000/02-images/figm-02-12.png" alt="GitHub sign in prompt">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 2.12 &mdash; GitHub prompt to sign in
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+You can use a passkey if you have one set up, otherwise it will text a code to your mobile phone. Enter your details and click ${\large \color{#00B050}\langle\text{Sign\ in}\rangle}$: and enter the authorisation code that has been sent to you:
+
+<table name="f-02-13" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="400" src="./02-0000/02-images/figm-02-13.png" alt="GitHub authorisation code">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 2.13 &mdash; GitHub authorisation code
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+That’s it, you can now close the browser and VS Code will sync the changes.
+
+If you now open the Wiki in a browser, you will see the changes. It looks like this:
+
+<table name="f-02-14" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-14.png" alt="GitHub modified page">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 2.14 &mdash; Modified page on GitHub
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 <br><br><br>
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
-> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->Syntax highlighting visually colours elements of the text making it easier to navigate and iden-tify errors.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->Syntax highlighting visually colours elements of the text making it easier to navigate and identify errors.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
 
 
 
