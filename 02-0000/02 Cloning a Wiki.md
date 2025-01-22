@@ -99,6 +99,17 @@ The first thing is you must have a GitHub account that has access to the parent 
 
 Having cloned the repository (see the previous section), there is a copy of it on the local machine. At this point I’m assuming it is just the Home page created in <a href="01-introducing-the-github-wiki#131creating-the-first-wiki-page">Section&nbsp;1.3.1</a>, it looks like this in VS Code:
 
+<table name="f-02-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-02.png" alt="Cloned page">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 2.2 &mdash; The cloned Home page in VS Code
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
 
 
 
