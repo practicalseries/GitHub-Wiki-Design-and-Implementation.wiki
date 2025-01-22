@@ -81,7 +81,7 @@ licence
 &emsp;&ensp;&hairsp;[1.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Creating a sidebar and footer](01-introducing-the-github-wiki#161creating-a-sidebar-and-footer-in-github)<br>
 </details><!--               🟩🟩🟩 -->
 
-<details><!-- [SECTION 02]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details open><!-- [SECTION 02]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./02-cloning-a-wiki">2<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Cloning a Wiki</a>
 </summary><!-- BLANK LINE BELOW -->
 
