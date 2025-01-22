@@ -348,8 +348,9 @@ Let’s say that I logon to GitHub using the username: `practicalseries` and let
 
 <table name="f-01-14" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./01-0000/02-images/figm-01-14.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="850" src="./01-0000/02-images/figm-01-14.png" alt="Test repository">
-                    </td></tr>
+                    </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 1.14 &mdash; A test repository
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
