@@ -114,16 +114,25 @@ Change the text in the line as follows, point &#x2460;:
 
 <table name="f-02-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-03.png" alt="modified page">
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-03.png" alt="Modified page">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.3 &mdash; Modified Home page
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-VS Code detects this change and indicates it as the number 1 over the Source Control icon, point &#x2461; .
+VS Code detects this change and indicates it as the number 1 over the *Source Control* icon, point &#x2461; .
 
 Click ${\large \color{#00B050}\langle\text{Source\ Control}\rangle}$ and it shows the status of the modified files in the repository:
+
+<table name="f-02-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-04.png" alt="Changed files">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 2.4 &mdash; Changed files
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
