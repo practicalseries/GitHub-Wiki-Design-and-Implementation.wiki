@@ -100,7 +100,7 @@ The first thing is you must have a GitHub account that has access to the parent 
 
 **Before we start, there is something irritating that must be done before we can change things and send stuff back to GitHub.**
 
-We must first record our GitHub username and email address in Git. See below:**
+**We must first record our GitHub username and email address in Git. See below:**
 
 
 
