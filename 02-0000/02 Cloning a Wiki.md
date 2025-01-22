@@ -262,7 +262,7 @@ VS Code will now ask you to synchronise the files with GitHub *(this is called a
 <table name="f-02-10" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./02-0000/02-images/figm-02-10.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="400" src="./02-0000/02-images/figm-02-10.png" alt="Configuration error">
+<!-- FIGURE -->         <img src="./02-0000/02-images/figm-02-10.png" alt="Configuration error">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 2.10 &mdash; Username and email configuration error
