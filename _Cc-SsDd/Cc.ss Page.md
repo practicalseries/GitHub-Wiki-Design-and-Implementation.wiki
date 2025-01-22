@@ -384,6 +384,22 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 
+<table name="l-02-01" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td>&#x2776</td><td>Text</td></tr>
+<tr><td>&#x2777</td><td>Text</td></tr>
+<tr><td>&#x2778</td><td>Text</td></tr>
+<tr><td>&#x2779</td><td>Text</td></tr>
+<tr><td>&#x277A</td><td>Text</td></tr>
+<tr><td>&#x277B</td><td>Text</td></tr>
+<tr><td>&#x277C</td><td>Text</td></tr>
+<tr><td>&#x277D</td><td>Text</td></tr>
+<tr><td>&#x277E</td><td>Text</td></tr>
+<tr><td>&#x277F</td><td>Text</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 2.1 &mdash; Cloning a Wiki
+                           </sup></th></tr>
+</table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->

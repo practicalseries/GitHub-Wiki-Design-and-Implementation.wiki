@@ -52,7 +52,22 @@ Clicking the link copies the wiki link to the clipboard, in the case of this Wik
 > *Anyone can clone a Wiki, you do not need access rights to the Wiki, if you can see the link, you can clone it. If you do not have access rights to the Wiki, you will not, however, be able to “push” any changes you make back to the Wiki in the GitHub repository.*
 
 <table name="l-02-01" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
-<tr><td>&#x2776</td><td>Text</td></tr>
+<tr><td>&#x2776</td><td>Open a new VS Code window and do the following:</td></tr>
+<tr><td>&#x2777</td><td>Select Source Control (in the left bar), Ctrl+Shift+G</td></tr>
+<tr><td>&#x2778</td><td>Select Clone Repository </td></tr>
+<tr><td>&#x2779</td><td>Paste the link above into the editor as shown below:<br>
+    <table name="f-02-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+    <!-- Figure row --> <tr><td>
+    <!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-02.png" alt="Clone a Wiki step 1">
+                        </td></tr>
+    </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+</td></tr>
+<tr><td>&#x277A</td><td>Text</td></tr>
+<tr><td>&#x277B</td><td>Text</td></tr>
+<tr><td>&#x277C</td><td>Text</td></tr>
+<tr><td>&#x277D</td><td>Text</td></tr>
+<tr><td>&#x277E</td><td>Text</td></tr>
+<tr><td>&#x277F</td><td>Text</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="300"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 2.1 &mdash; Cloning a Wiki
