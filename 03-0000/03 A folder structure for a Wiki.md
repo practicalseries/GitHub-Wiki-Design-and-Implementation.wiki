@@ -527,6 +527,18 @@ The folder structure for this Wiki looks like this (at the time of writing):
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+Files for each Wiki page are stored in the specific folders. This can be seen in the following image (page files are shown in orange, the individual subfolders in white and the root folder is highlighted in blue. The individual sidebar files are in purple and the individual footer files in dark blue):
+
+<table name="f-03-11" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./03-0000/02-images/figm-03-12.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./03-0000/02-images/figm-03-12.png" alt="This Wiki folder structure">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 3.12 &mdash; This Wiki folder structure
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
