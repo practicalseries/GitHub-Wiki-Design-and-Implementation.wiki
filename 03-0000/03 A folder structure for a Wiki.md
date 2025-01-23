@@ -42,7 +42,7 @@ In actuality, the link should be:
 &emsp;&emsp;&nbsp;&nbsp; ${\large \color{#7030A0}\text{https:/}\text{/github.com}\color{#446FBD}\text{/}\color{#ED7D31}\text{practicalseries}\color{#446FBD}\text{/}\color{#00B050}\text{GitHub-Wiki-Design-and-Implementation}\color{#446FBD}\text{/}\color{#c00000}\text{wiki}\color{#446FBD}\text{/}\color{#FF0000}\text{home}}$
 
 > [!TIP]<!-- TIP ALERT -->
-> *The reason it is not necessary to use the `home` addition is that the GitHub Wiki server knows that if no page is specified, it will default to the home page. This is similar to a website not having to specify index.html in their base URL.*
+> *The reason it is not necessary to use the* `home` *addition is that the GitHub Wiki server knows that if no page is specified, it will default to the home page. This is similar to a website not having to specify index.html in their base URL.*
 
 
 
