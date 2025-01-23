@@ -66,7 +66,41 @@ If all the Wiki pages were built using GitHub and if that Wiki repository were c
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 3.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Create a sidebar or footer locally
+
+*This is a slight aside from the folder structure, but is necessary to explain how the folder structure impacts the sidebar and footer (in particular how it impacts individual sidebars and footers for different Wiki pages).*
+
+If there were no sidebar or footer created using GitHub, the `_sidebar.md` and `_footer.md` files will not be present in the root folder.
+
+It is possible to create sidebars and footers in a local copy of the Wiki and then push them to GitHub. All that is required is that either or both the `_sidebar.md` and `_footer.md` files are created locally in the root directory (where the Home.md file is), the files must have some content.
+
+A typical example of the `_Sidebar.md` file for this Wiki is shown below *(in VS Code)*:
+
+<table name="f-03-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./03-0000/02-images/figm-03-03.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./03-0000/02-images/figm-03-03.png" alt="Editing a sidebar">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 3.3 &mdash; Editing a sidebar in VS Code
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+The above code renders like this *(the bit you can see in the listing above is the navigation bar at the top):
+
+<table name="f-03-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./03-0000/02-images/figm-03-04.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./03-0000/02-images/figm-03-04.png" alt="Rendered sidebar">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 3.4 &mdash; Rendered version of the sidebar
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
