@@ -128,40 +128,40 @@ Wiki content pages are generally Markdown files (.md), virtually all Wiki pages 
                    </tr>
 <!-- DATA ROW -->  <tr>
                      <td>Markdown</td>
-                     <td><code>.md</code></td>
+                     <td align="center"><code>.md</code></td>
                    </tr>
 <!-- DATA ROW -->  <tr>
                      <td>AsciiDoc</td>
-                     <td><code>.asciidoc</code></td>
+                     <td align="center"><code>.asciidoc</code></td>
                    </tr>
 <!-- DATA ROW -->  <tr>
                      <td>Creole</td>
-                     <td><code>.creole</code></td>
+                     <td align="center"><code>.creole</code></td>
                    </tr>
 <!-- DATA ROW -->  <tr>
                      <td>MediaWiki</td>
-                     <td><code>.mediaWiki</code></td>
+                     <td align="center"><code>.mediaWiki</code></td>
                    </tr>
 <!-- DATA ROW -->  <tr>
                      <td>Org-mode</td>
-                     <td><code>.org</code></td>
+                     <td align="center"><code>.org</code></td>
                    </tr>
 <!-- DATA ROW -->  <tr>
                      <td>Pod</td>
-                     <td><code>.pod</code></td>
+                     <td align="center"><code>.pod</code></td>
                    </tr>
 <!-- DATA ROW -->  <tr>
                      <td>RDoc</td>
-                     <td><code>.rdoc</code></td>
+                     <td align="center"><code>.rdoc</code></td>
                    </tr>
 <!-- DATA ROW -->  <tr>
                      <td>ReStructuredText</td>
-                     <td><code>.rest</code></td>
+                     <td align="center"><code>.rest</code></td>
                    </tr>
 <!-- CAPTION -->   <tr>
 <!-- DATA ROW -->  <tr>
                      <td>Textile</td>
-                     <td>.textile</td>
+                     <td align="center">.textile</td>
                    </tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th align="left" colspan="2""><sup>
