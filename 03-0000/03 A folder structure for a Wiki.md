@@ -116,6 +116,58 @@ Before starting the folder structure, it is worth examining the page naming conv
 
 It is also worth knowing the limits that GitHub imposes on Wikis and the files that can be included.
 
+### 3.3.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Supported file types
+
+Wiki content pages are generally Markdown files (.md), virtually all Wiki pages are Markdown files, but other filetypes are supported and show up in the GitHub generated contents area. The following file types are supported for page content:
+
+
+<table name="t-03-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --><tr>
+                     <th width="400">Page Content Language</th>
+                     <th width="400">File extension</th>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>Markdown</td>
+                     <td><code>.md</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>AsciiDoc</td>
+                     <td><code>.asciidoc</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>Creole</td>
+                     <td><code>.creole</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>MediaWiki</td>
+                     <td><code>.mediaWiki</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>Org-mode</td>
+                     <td><code>.org</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>Pod</td>
+                     <td><code>.pod</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>RDoc</td>
+                     <td><code>.rdoc</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>ReStructuredText</td>
+                     <td><code>.rest</code></td>
+                   </tr>
+<!-- CAPTION -->   <tr>
+<!-- DATA ROW -->  <tr>
+                     <td>Textile</td>
+                     <td>.textile</td>
+                   </tr>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th align="left" colspan="2""><sup>
+<!-- CAPTION TEXT -->Table 3.1 &mdash; Wiki page content file types
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 

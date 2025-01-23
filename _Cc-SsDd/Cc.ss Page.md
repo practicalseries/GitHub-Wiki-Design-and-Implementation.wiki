@@ -156,6 +156,33 @@ This is a link to <a href="#f-cc-02">Figure cc.2</a>.
 This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 
+
+
+<table name="t-cc-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --><tr>
+                     <th width="400">HeadText</th>
+                     <th width="400">HeadText</th>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>Text</td>
+                     <td>Text</td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>Text</td>
+                     <td>Text</td>
+                   </tr>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th align="left" colspan="2""><sup>
+<!-- CAPTION TEXT -->Table cc.1 &mdash; Description
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
 <br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥                 LISTS
