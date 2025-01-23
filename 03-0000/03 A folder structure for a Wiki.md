@@ -76,7 +76,7 @@ If all the Wiki pages were built using GitHub and if that Wiki repository were c
 
 If there were no sidebar or footer created using GitHub, the `_sidebar.md` and `_footer.md` files will not be present in the root folder.
 
-It is possible to create sidebars and footers in a local copy of the Wiki and then push them to GitHub. All that is required is that either or both the `_sidebar.md` and `_footer.md` files are created locally in the root directory (where the Home.md file is), the files must have some content.
+It is possible to create sidebars and footers in a local copy of the Wiki and then push them to GitHub. All that is required is that either or both the `_sidebar.md` and `_footer.md` files are created locally in the root directory (where the `Home.md` file is), the files must have some content.
 
 A typical example of the `_Sidebar.md` file for this Wiki is shown below *(in VS Code)*:
 
