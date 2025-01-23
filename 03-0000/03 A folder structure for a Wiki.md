@@ -520,7 +520,7 @@ The folder structure for this Wiki looks like this (at the time of writing):
 <table name="f-03-10" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./03-0000/02-images/figm-03-10.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="466" src="./03-0000/02-images/figm-03-10.png" alt="Wiki folder structure">
+<!-- FIGURE -->         <img width="297" src="./03-0000/02-images/figm-03-10.png" alt="Wiki folder structure">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 3.10 &mdash; A typical example of the Wiki folder structure
