@@ -220,7 +220,7 @@ GitHub supports these common video files:
 
 <table name="t-03-03" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- HEADER ROW --><tr>
-                     <th width="350" align="left">Video file</th>
+                     <th width="330" align="left">Video file</th>
                      <th width="190">File extension</th>
                    </tr>
 <!-- DATA ROW -->  <tr>
