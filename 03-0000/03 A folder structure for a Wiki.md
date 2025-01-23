@@ -322,11 +322,11 @@ The numbering is always in the format:
 
 &emsp;&emsp;&nbsp;&nbsp; ${\large \color{#1F883D}\text{Chapter.Section.Division}}$
 
-Thus, ${\large \color{#1F883D}\text{1.5.2\ Contents\ arean}}$ is **division 2, of section 5 in chapter 1**.
+Thus, ${\large \color{#1F883D}\text{1.5.2\ Contents\ area}}$ is **division 2, of section 5 in chapter 1**.
 
 The corresponding page filename would be
 
-&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{01.05.02\ Contents\ area.md}}$
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#1F883D}\text{01.05.02\ Contents\ area.md}}$
 
 The rules for these naming conventions are given in the following section:
 
