@@ -83,7 +83,7 @@ A typical example of the `_Sidebar.md` file for this Wiki is shown below *(in VS
 <table name="f-03-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./03-0000/02-images/figm-03-03.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./03-0000/02-images/figm-03-03.png" alt="Editing a sidebar">
+<!-- FIGURE -->         <img width="850" src="./03-0000/02-images/figm-03-03.png?bxno=1437" alt="Editing a sidebar">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 3.3 &mdash; Editing a sidebar in VS Code
