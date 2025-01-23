@@ -123,8 +123,8 @@ Wiki content pages are generally Markdown files (.md), virtually all Wiki pages 
 
 <table name="t-03-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- HEADER ROW --><tr>
-                     <th width="200">Page Content Language</th>
-                     <th width="200">File extension</th>
+                     <th width="100">Page Content Language</th>
+                     <th width="100">File extension</th>
                    </tr>
 <!-- DATA ROW -->  <tr>
                      <td>Markdown</td>
