@@ -344,34 +344,34 @@ The chapter, section and division numbering of pages within the PracticalSeries 
 &emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Always use a numbering structure:<br>
 <!-- END OF MAIN LIST --> </td></tr>
 <!-- SUB LIST - START --> <tr><td></td><td><ul>
-<li>&emsp;&emsp;<!-- TEXT -->Chapter number only for small Wikis `Cc`</li>
-<li>&emsp;&emsp;<!-- TEXT -->Chapter and section `Cc.Ss` or</li>
-<li>&emsp;&emsp;<!-- TEXT -->Chapter Section and division `Cc.Ss.Dd`</li>
+<li>&emsp;&emsp;<!-- TEXT -->Chapter number only for small Wikis <code>Cc</code></li>
+<li>&emsp;&emsp;<!-- TEXT -->Chapter and section <code>Cc.Ss</code> or</li>
+<li>&emsp;&emsp;<!-- TEXT -->Chapter Section and division <code>Cc.Ss.Dd</code></li>
 <!-- END OF SUB LIST -->  </ul></td></tr>
 <!-- MAIN LIST - START --><tr><td colspan="2">
 &emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Pages that start at a **chapter** should be named:<br>
 <!-- END OF MAIN LIST --> </td></tr>
 <!-- SUB LIST - START --> <tr><td></td><td><ul>
-<li>&emsp;&emsp;<!-- TEXT -->`Cc Chapter title text.md`</li>
+<li>&emsp;&emsp;<!-- TEXT --><code>Cc Chapter title text.md</code></li>
 <!-- END OF SUB LIST -->  </ul></td></tr>
 <!-- MAIN LIST - START --><tr><td colspan="2">
 &emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Pages that start at a **section** should be named:<br>
 <!-- END OF MAIN LIST --> </td></tr>
 <!-- SUB LIST - START --> <tr><td></td><td><ul>
-<li>&emsp;&emsp;<!-- TEXT -->`Cc.Ss Section title text.md`</li>
+<li>&emsp;&emsp;<!-- TEXT --><code>Cc.Ss Section title text.md</code></li>
 <!-- END OF SUB LIST -->  </ul></td></tr>
 <!-- MAIN LIST - START --><tr><td colspan="2">
 &emsp;&#x2779;<!-- 4  -->&emsp;&ensp;&thinsp;<!-- TEXT -->4	Pages that start at a **division** should be named:<br>
 <!-- END OF MAIN LIST --> </td></tr>
 <!-- SUB LIST - START --> <tr><td></td><td><ul>
-<li>&emsp;&emsp;<!-- TEXT -->`Cc.Ss.Dd Division title text.md`</li>
+<li>&emsp;&emsp;<!-- TEXT --><code>Cc.Ss.Dd Division title text.md</code></li>
 <!-- END OF SUB LIST -->  </ul></td></tr>
 <!-- MAIN LIST - START --><tr><td colspan="2">
-&emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT -->`Cc,` `Ss` and `Dd` must always be two numerical digits<br>
+&emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT --><code>Cc,</code> <code>Ss</code> and <code>Dd</code> must always be two numerical digits<br>
 &emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Leading zeros must be used where necessary<br>
-&emsp;&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT -->`Ss` and `Dd` must always preceded by a full stop character (`.`)<br>
+&emsp;&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT --><code>Ss</code> and <code>Dd</code> must always preceded by a full stop character (<code>.<code>)<br>
 &emsp;&#x277D;<!-- 8  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The title text must be separated from the last numerical digit with a space character<br>
-&emsp;&#x277E;<!-- 9  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The title text (the `.md` filename) must be correctly capitalised<br>
+&emsp;&#x277E;<!-- 9  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The title text (the <code>.md</code> filename) must be correctly capitalised<br>
 <!-- END OF MAIN LIST --> </td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="650"><sup>
