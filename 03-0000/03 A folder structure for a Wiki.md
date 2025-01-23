@@ -427,7 +427,7 @@ To give some idea of the (very) rough rules of thumb employed on PS Wiki pages, 
 &emsp;&#x277D;<!-- 8  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Never start a new Wiki page in the middle of body text<br>
 <!-- END OF LIST -->  </td></tr>
 <!-- CAPTION -->      <tr>
-<!-- LIST WIDTH -->            <th align="left" width="600">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>&thinsp;
+<!-- LIST WIDTH -->            <th align="left" width="650">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>&thinsp;
 <!-- CAPTION TEXT -->List 3.3 &mdash; Guidelines for Wiki pages
                     </sup></th></tr>
 </table>                             <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
