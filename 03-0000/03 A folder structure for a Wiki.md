@@ -374,7 +374,7 @@ The chapter, section and division numbering of pages within the PracticalSeries 
 &emsp;&#x277E;<!-- 9  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The title text (the `.md` filename) must be correctly capitalised<br>
 <!-- END OF MAIN LIST --> </td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="800"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="700"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List cc.8 &mdash; Reverse indexed, mixed list
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
