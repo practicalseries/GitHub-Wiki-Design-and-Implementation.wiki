@@ -90,7 +90,7 @@ A typical example of the `_Sidebar.md` file for this Wiki is shown below *(in VS
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-The above code renders like this *(the bit you can see in the listing above is the navigation bar at the top):
+The above code renders like this *(the bit you can see in the listing above is the navigation bar at the top of the image below)*:
 
 <table name="f-03-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
@@ -102,6 +102,19 @@ The above code renders like this *(the bit you can see in the listing above is t
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+Creating or changing these files within VS Code and pushing the changes to GitHub will change the common sidebar and footer used by all pages.
+
+A full discussion of sidebars and footers and their contents is given in <a href="pagennn#idxxx">section&nbsp;16.6</a> and <a href="pagennn#idxxx">section&nbsp;16.7</a> (these relate to how they are constructed for the PracticalSeries Wiki pages).
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 3.3<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Page naming and Wiki limits
+
+Before starting the folder structure, it is worth examining the page naming conventions used in the PracticalSeries Wikis. These to some extent determine the folder names that will be used in the Wiki folder structure.
+
+It is also worth knowing the limits that GitHub imposes on Wikis and the files that can be included.
 
 
 
