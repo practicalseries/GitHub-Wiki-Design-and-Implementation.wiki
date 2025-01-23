@@ -380,7 +380,7 @@ The chapter, section and division numbering of pages within the PracticalSeries 
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 > [!IMPORTANT]<!-- IMPORTANT ALERT -->
-> *This structure only caters for numbers 0-99. This should be more than adequate for any document.*
+> *This structure only caters for chapter, section and division numbers in the range 0-99. This should be more than adequate for most document.*
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
