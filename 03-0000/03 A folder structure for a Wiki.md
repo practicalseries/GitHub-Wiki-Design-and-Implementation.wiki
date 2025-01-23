@@ -304,10 +304,18 @@ To get round this problem chapter, section and division numbers must always be t
 <!-- CAPTION TEXT -->   Figure 3.6 &mdash; Pages listed in the right order
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+All pages within the PracticalSeries Wikis are given chapter, section and division numbers *(with the exception of the Home page and some other special pages)*.
 
+While it is necessary for the filenames to start with the chapter, section and division numbers (with leading zeros), any manually configured contents list (that links to these files) can show the abbreviated number (without leading zeros). The following diagram shows the numbering structure for the first two chapters of the this Wiki:
 
-
-
+<table name="f-03-08" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./03-0000/02-images/figm-03-08.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img src="./03-0000/02-images/figm-03-08.png" alt="Wiki contents">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 3.8 &mdash; Contents list for a Wiki
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
