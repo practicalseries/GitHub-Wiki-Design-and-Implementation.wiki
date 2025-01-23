@@ -432,6 +432,49 @@ To give some idea of the (very) rough rules of thumb employed on PS Wiki pages, 
                     </sup></th></tr>
 </table>                             <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 3.4<!--      🟥H2🟥--><img width="086" height="1" src="https://psop.uk/wi-s" alt="Spacer">A Practical Wiki folder structure
+
+The default GitHub arrangement may be enough for small Wikis, but it is not sufficient for more complex Wikis like the PracticalSeries (PS) Wikis. These contain quite comprehensive sets of documentation and need a little more sophistication than is provided for with the basic GitHub structure. To do this, each Wiki page is stored in its own subfolder.
+
+The mechanism described here is the one used throughout the PracticalSeries Wiki pages. It can be applied or adapted to any other GitHub Wiki
+
+These are the principal reasons for using a folder structure within a Wiki:
+
+<table name="l-03-04" align="center"><!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- INDEXED LIST --> <tr><td>
+&emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->It allows each page to have its own, individual sidebar and footer<br>
+&emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->It allows the pages to be better organised<br>
+&emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Each page subfolder has its own folders for images and data<br>
+<!-- END OF LIST -->  </td></tr>
+<!-- CAPTION -->      <tr>
+<!-- LIST WIDTH -->            <th align="left" width="650">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>&thinsp;
+<!-- CAPTION TEXT -->List 3.4 &mdash; Reasons for using a folder structure 
+                    </sup></th></tr>
+</table>                             <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+
+In the case of this Wiki [GitHub Wiki — Design and Implementation](https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/), only the Home page, a common logo image and the home page sidebar and footer is in the root directory of the Wiki repository:
+
+All the other pages are in their own subfolder. 
+
+This page, for example, has the filename `03 A folder structure for a Wiki.md` and is in the folder
+`03-0000`.
+
+It can be seen here in VS Code:
+
+<table name="f-03-09" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./03-0000/02-images/figm-03-09.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="305" src="./03-0000/02-images/figm-03-09.png" alt="Wiki subdirectory">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 3.9 &mdash; A Wiki page subdirectory
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
 
 
 
@@ -460,3 +503,4 @@ To give some idea of the (very) rough rules of thumb employed on PS Wiki pages, 
     - [3.3.2Page names and numbering](#332page-names-and-numbering)
     - [3.3.3Rules for page numbering](#333rules-for-page-numbering)
     - [3.3.4Limits for Wiki pages](#334limits-for-wiki-pages)
+  - [3.4A Practical Wiki folder structure](#34a-practical-wiki-folder-structure)
