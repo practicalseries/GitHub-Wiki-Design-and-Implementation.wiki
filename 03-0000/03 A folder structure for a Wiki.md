@@ -367,7 +367,7 @@ The chapter, section and division numbering of pages within the PracticalSeries 
 <li>&emsp;&emsp;<!-- TEXT --><code>Cc.Ss.Dd Division title text.md</code></li>
 <!-- END OF SUB LIST -->  </ul></td></tr>
 <!-- MAIN LIST - START --><tr><td colspan="2">
-&emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT --><code>Cc,</code> <code>Ss</code> and <code>Dd</code> must always be two numerical digits<br>
+&emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT --><code>Cc</code>, <code>Ss</code> and <code>Dd</code> must always be two numerical digits<br>
 &emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Leading zeros must be used where necessary<br>
 &emsp;&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT --><code>Ss</code> and <code>Dd</code> must always preceded by a full stop character (<code>.</code>)<br>
 &emsp;&#x277D;<!-- 8  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The title text must be separated from the last numerical digit with a space character<br>
