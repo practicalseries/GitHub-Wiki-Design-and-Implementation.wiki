@@ -356,6 +356,8 @@ The chapter, section and division numbering of pages within the PracticalSeries 
 <!-- END OF SUB LIST -->  </ul></td></tr>
 <!-- MAIN LIST - START --><tr><td colspan="2">
 &emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Pages that start at a **section** should be named:<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
 <li>&emsp;&emsp;<!-- TEXT -->`Cc.Ss Section title text.md`</li>
 <!-- END OF SUB LIST -->  </ul></td></tr>
 <!-- MAIN LIST - START --><tr><td colspan="2">
