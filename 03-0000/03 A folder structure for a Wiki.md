@@ -468,7 +468,7 @@ It can be seen here in VS Code:
 <table name="f-03-09" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./03-0000/02-images/figm-03-09.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="305" src="./03-0000/02-images/figm-03-09.png" alt="Wiki subdirectory">
+<!-- FIGURE -->         <img width="466" src="./03-0000/02-images/figm-03-09.png" alt="Wiki subdirectory">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 3.9 &mdash; A Wiki page subdirectory
