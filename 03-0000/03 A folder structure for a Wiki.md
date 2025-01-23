@@ -369,7 +369,7 @@ The chapter, section and division numbering of pages within the PracticalSeries 
 <!-- MAIN LIST - START --><tr><td colspan="2">
 &emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT --><code>Cc,</code> <code>Ss</code> and <code>Dd</code> must always be two numerical digits<br>
 &emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Leading zeros must be used where necessary<br>
-&emsp;&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT --><code>Ss</code> and <code>Dd</code> must always preceded by a full stop character (<code>.<code>)<br>
+&emsp;&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT --><code>Ss</code> and <code>Dd</code> must always preceded by a full stop character (<code>.</code>)<br>
 &emsp;&#x277D;<!-- 8  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The title text must be separated from the last numerical digit with a space character<br>
 &emsp;&#x277E;<!-- 9  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The title text (the <code>.md</code> filename) must be correctly capitalised<br>
 <!-- END OF MAIN LIST --> </td></tr>
