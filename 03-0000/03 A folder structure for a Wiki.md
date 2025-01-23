@@ -289,9 +289,20 @@ Would appear in the Pages area as:
 <!-- CAPTION TEXT -->   Figure 3.6 &mdash; Pages listed in the wrong order
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+I.e. the ${\large \color{#1F883D}\text{5.10\ Section}}$ appears before the ${\large \color{#1F883D}\text{5.10\ Section}}$. GitHub puts them in the wrong order.
 
+It’s even worse if there are no section numbers and the pages are just given a title. Under these circumstances the pages will appear in alphabetical order and this is probably not the order that is required.
 
+To get round this problem chapter, section and division numbers must always be two digits and leading zeros must be used where necessary. This can be seen in the following example:
 
+<table name="f-03-07" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./03-0000/02-images/figm-03-07.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img src="./03-0000/02-images/figm-03-07.png" alt="Pages in right order">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 3.6 &mdash; Pages listed in the right order
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
