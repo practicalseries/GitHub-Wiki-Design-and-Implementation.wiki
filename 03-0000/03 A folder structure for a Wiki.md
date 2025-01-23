@@ -394,7 +394,7 @@ There are some absolute limits for the size of Wiki pages, generally, these are 
 <!-- INDEXED LIST --> <tr><td>
 &emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->A Wiki can have a maximum of 5000 files within it (of any type)<br>
 &emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->A Wiki page can have a maximum of 484,044 characters<br>
-&emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The maximum size for a Wiki page (.md file) is 0.5 MB<br>
+&emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The maximum size for a Wiki page (`.md` file) is 0.5 MB<br>
 &emsp;&#x2779;<!-- 4  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The maximum size for images and videos is 10 MB<br>
 &emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The maximum size for any other file is 25 MB (pdfs, docs &c.)<br>
 &emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Files over 100 MB cannot be uploaded<br>
