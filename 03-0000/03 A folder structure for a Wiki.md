@@ -375,26 +375,33 @@ The chapter, section and division numbering of pages within the PracticalSeries 
 <!-- END OF MAIN LIST --> </td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="650"><sup>
-<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List cc.8 &mdash; Reverse indexed, mixed list
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 3.1 &mdash; Rules for page numbering
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
+> [!IMPORTANT]<!-- IMPORTANT ALERT -->
+> *This structure only caters for numbers 0-99. This should be more than adequate for any document.*
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
 ### 3.3.4<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Limits for Wiki pages
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
