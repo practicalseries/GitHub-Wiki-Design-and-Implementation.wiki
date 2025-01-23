@@ -92,7 +92,7 @@ A typical example of the `_Sidebar.md` file for this Wiki is shown below *(in VS
 
 The above code renders like this *(the bit you can see in the listing above is the navigation bar at the top of the image below)*:
 
-<table name="f-03-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-03-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./03-0000/02-images/figm-03-04.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="305" src="./03-0000/02-images/figm-03-04.png" alt="Rendered sidebar">
@@ -244,6 +244,73 @@ GitHub supports these common video files:
 > [!IMPORTANT]<!-- IMPORTANT ALERT -->
 > *Video files themselves cannot be played within a Wiki page, however, the formats are recognised as video files and file size limits are adjusted accordingly (see <a href="#334limits-for-wiki-pages">Section&nbsp;3.3.4</a>).*
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 3.3.2<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Page names and numbering
+
+There are two things of importance when naming pages, the first is that GitHub always displays the page filename name at the top of the Wiki page, point &#x2460; below:
+
+<table name="f-03-05" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./03-0000/02-images/figm-03-05.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./03-0000/02-images/figm-03-05.png" alt="Page name">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 3.5 &mdash; Page name displayed at top of a Wiki page
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+The second point is that the page filename is also listed in the GitHub generated Pages section *(effectively a contents list)*, point &#x2461;.
+
+The first point isn’t particularly serious, but the name should match the first heading on the page (in this example: *Execution of Controller software)*.
+
+The second point is more problematic and was touched upon in <a href="01-introducing-the-github-wiki#152contents-pages-area">Section&nbsp;1.5.2</a>.
+
+The order of the pages in the Pages area is listed in alphanumeric order (based on the ASCII table https://www.ascii-code.com/ to those of a certain age, or nowadays the Unicode table https://www.unicode.org/charts/charindex.html<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a>). 
+
+This means that if pages were numbered directly with chapter, section and division then the following pages:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#1F883D}\text{5.5\ The\ fifth\ section\ in\ chapter\ five}}$
+
+And
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#1F883D}\text{5.10\ The\ tenth\ section\ in\ chapter\ five}}$
+
+Would appear in the Pages area as:
+
+<table name="f-03-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./03-0000/02-images/figm-03-06.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img src="./03-0000/02-images/figm-03-06.png" alt="Pages in wrong order">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 3.6 &mdash; Pages listed in the wrong order
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -253,6 +320,12 @@ GitHub supports these common video files:
 ### 3.3.4<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Limits for Wiki pages
 
 
+<hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
+<a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
+<br><br><br>
+
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->If there is a worse website than the Unicode website I’d like to see it. It has a Circa 1989 feel, it’s impenetrable and virtually useless. If Tim Berners-Lee had seen it, he would have given up on the World Wide Web there and then.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
@@ -264,4 +337,5 @@ GitHub supports these common video files:
   - [3.2Create a sidebar or footer locally](#32create-a-sidebar-or-footer-locally)
   - [3.3Page naming and Wiki limits](#33page-naming-and-wiki-limits)
     - [3.3.1Supported file types](#331supported-file-types)
+    - [3.3.2Page names and numbering](#332page-names-and-numbering)
     - [3.3.4Limits for Wiki pages](#334limits-for-wiki-pages)
