@@ -169,6 +169,8 @@ Wiki content pages are generally Markdown files (.md), virtually all Wiki pages 
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+> [!IMPORTANT]<!-- IMPORTANT ALERT -->
+> *Plain text* (`.txt`) *files and rich text files* (`.rtf`) *are not supported as page content platforms and will not appear in the contents area.*
 
 
 
