@@ -29,8 +29,8 @@ Entering the above link in a web browser will take you to the Home page of the W
 
 <table name="f-03-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- LINK -->         <a href="./02-0000/02-images/figm-03-01.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-03-01.png" alt="Wiki Home page">
+<!-- LINK -->         <a href="./03-0000/02-images/figm-03-01.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./03-0000/02-images/figm-03-01.png" alt="Wiki Home page">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 3.1 &mdash; The Wiki Home page
