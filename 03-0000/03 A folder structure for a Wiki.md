@@ -158,7 +158,6 @@ Wiki content pages are generally Markdown files (.md), virtually all Wiki pages 
                      <td>ReStructuredText</td>
                      <td align="center"><code>.rest</code></td>
                    </tr>
-<!-- CAPTION -->   <tr>
 <!-- DATA ROW -->  <tr>
                      <td>Textile</td>
                      <td align="center"><code>.textile</code></td>
@@ -171,6 +170,61 @@ Wiki content pages are generally Markdown files (.md), virtually all Wiki pages 
 
 > [!IMPORTANT]<!-- IMPORTANT ALERT -->
 > *Plain text* `.txt` *files and rich text files* `.rtf` *are not supported as page content platforms and will not appear in the contents area.*
+
+
+GitHub supports these common image files:
+
+<table name="t-03-02" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --><tr>
+                     <th width="230" align="left">Image file</th>
+                     <th width="190">File extension</th>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>AV1 (Alliance for Open Media Video)</td>
+                     <td align="center"><code>.avif</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>BMP (Bitmap)</td>
+                     <td align="center"><code>.bmp</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>JPEG (Joint Photographic Experts Group)</td>
+                     <td align="center"><code>.jpg</code> or <code>.jpeg</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>PNG (portable network graphic)</td>
+                     <td align="center"><code>.png</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>GIF (graphic interchange format)</td>
+                     <td align="center"><code>.gif</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>PSD (Photoshop document file)</td>
+                     <td align="center"><code>.psd</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>SVG (scalable vector graphic)</td>
+                     <td align="center"><code>.svg</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>WEBP (web picture format)</td>
+                     <td align="center"><code>.webp</code></td>
+                   </tr>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th align="left" colspan="2""><sup>
+<!-- CAPTION TEXT -->Table 3.2 &mdash; Wiki page renderable image formats
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
 
 
 
