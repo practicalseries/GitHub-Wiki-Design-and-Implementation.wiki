@@ -95,7 +95,7 @@ The above code renders like this *(the bit you can see in the listing above is t
 <table name="f-03-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./03-0000/02-images/figm-03-04.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./03-0000/02-images/figm-03-04.png" alt="Rendered sidebar">
+<!-- FIGURE -->         <img width="305" src="./03-0000/02-images/figm-03-04.png" alt="Rendered sidebar">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 3.4 &mdash; Rendered version of the sidebar
