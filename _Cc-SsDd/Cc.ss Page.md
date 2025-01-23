@@ -617,9 +617,9 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 
 <a href="#e-00-01">Equation&nbsp;cc.1</a> <!-- On-page Equation -->
 
-<a href="#heading">Section&nbsp;cc.ss.dd</a> <!-- On-page Section -->
+<a href="#heading">Section&nbsp;cc_ss_dd</a> <!-- On-page Section -->
 
-<a href="#idxxx">section&nbsp;cc.ss.dd</a> <!-- 🟡🟡On-page None existant section -->
+<a href="#idxxx">section&nbsp;cc_ss_dd</a> <!-- 🟡🟡On-page None existant section -->
 
 ## 🟥 Links on a different page
 
@@ -633,7 +633,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 
 <a href="page#e-00-01">Equation&nbsp;cc.1</a> <!-- Off-page Equation -->
 
-<a href="page#heading">Section&nbsp;cc.ss.dd</a> <!-- Off-page Section -->
+<a href="page#heading">Section&nbsp;cc_ss_dd</a> <!-- Off-page Section -->
 
 <a href="pagennn#idxxx">section&nbsp;cc_ss_dd</a> <!-- 🟡🟡Off-page None existant section -->
 
