@@ -161,7 +161,7 @@ Wiki content pages are generally Markdown files (.md), virtually all Wiki pages 
 <!-- CAPTION -->   <tr>
 <!-- DATA ROW -->  <tr>
                      <td>Textile</td>
-                     <td align="center">.textile</td>
+                     <td align="center"><code>.textile</code></td>
                    </tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th align="left" colspan="2""><sup>
