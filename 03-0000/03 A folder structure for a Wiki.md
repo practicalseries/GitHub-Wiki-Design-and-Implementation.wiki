@@ -330,7 +330,52 @@ The corresponding page filename would be
 
 The rules for these naming conventions are given in the following section:
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 3.3.3<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Rules for page numbering
+
+The chapter, section and division numbering of pages within the PracticalSeries Wikis is important, it affects how the folders for each page are numbered in the Wiki folder structure. The following are the rules for page numbering:
+
+
+<table name="l-03-01" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Always use a numbering structure:<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->Chapter number only for small Wikis `Cc`</li>
+<li>&emsp;&emsp;<!-- TEXT -->Chapter and section `Cc.Ss` or</li>
+<li>&emsp;&emsp;<!-- TEXT -->Chapter Section and division `Cc.Ss.Dd`</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Pages that start at a **chapter** should be named:<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->`Cc Chapter title text.md`</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td></td><td><ul>
+&emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Pages that start at a **section** should be named:<br>
+<li>&emsp;&emsp;<!-- TEXT -->`Cc.Ss Section title text.md`</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2779;<!-- 4  -->&emsp;&ensp;&thinsp;<!-- TEXT -->4	Pages that start at a **division** should be named:<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->`Cc.Ss.Dd Division title text.md`</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td></td><td><ul>
+&emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT -->`Cc,` `Ss` and `Dd` must always be two numerical digits<br>
+&emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Leading zeros must be used where necessary<br>
+&emsp;&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT -->`Ss` and `Dd` must always preceded by a full stop character (`.`)<br>
+&emsp;&#x277D;<!-- 8  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The title text must be separated from the last numerical digit with a space character<br>
+&emsp;&#x277E;<!-- 9  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The title text (the `.md` filename) must be correctly capitalised<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List cc.8 &mdash; Reverse indexed, mixed list
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -368,4 +413,5 @@ The rules for these naming conventions are given in the following section:
   - [3.3Page naming and Wiki limits](#33page-naming-and-wiki-limits)
     - [3.3.1Supported file types](#331supported-file-types)
     - [3.3.2Page names and numbering](#332page-names-and-numbering)
+    - [3.3.3Rules for page numbering](#333rules-for-page-numbering)
     - [3.3.4Limits for Wiki pages](#334limits-for-wiki-pages)
