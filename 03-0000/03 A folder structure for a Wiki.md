@@ -388,8 +388,22 @@ The chapter, section and division numbering of pages within the PracticalSeries 
 
 ### 3.3.4<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Limits for Wiki pages
 
+There are some absolute limits for the size of Wiki pages, generally, these are quite liberal and are unlikely to cause problems. These limits are:
 
-
+<table name="l-03-02" align="center"><!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- INDEXED LIST --> <tr><td>
+&emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->A Wiki can have a maximum of 5000 files within it (of any type)<br>
+&emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->A Wiki page can have a maximum of 484,044 characters<br>
+&emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The maximum size for a Wiki page (.md file) is 0.5 MB<br>
+&emsp;&#x2779;<!-- 4  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The maximum size for images and videos is 10 MB<br>
+&emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The maximum size for any other file is 25 MB (pdfs, docs &c.)<br>
+&emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Files over 100 MB cannot be uploaded<br>
+<!-- END OF LIST -->  </td></tr>
+<!-- CAPTION -->      <tr>
+<!-- LIST WIDTH -->            <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>&thinsp;
+<!-- CAPTION TEXT -->List 3.2 &mdash; Wiki page file size limits
+                    </sup></th></tr>
+</table>                             <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
