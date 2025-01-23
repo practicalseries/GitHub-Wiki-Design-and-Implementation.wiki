@@ -42,7 +42,33 @@ In actuality, the link should be:
 &emsp;&emsp;&nbsp;&nbsp; ${\large \color{#7030A0}\text{https:/}\text{/github.com}\color{#446FBD}\text{/}\color{#ED7D31}\text{practicalseries}\color{#446FBD}\text{/}\color{#00B050}\text{GitHub-Wiki-Design-and-Implementation}\color{#446FBD}\text{/}\color{#c00000}\text{wiki}\color{#446FBD}\text{/}\color{#FF0000}\text{home}}$
 
 > [!TIP]<!-- TIP ALERT -->
-> *The reason it is not necessary to use the* `home` *addition is that the GitHub Wiki server knows that if no page is specified, it will default to the home page. This is similar to a website not having to specify index.html in their base URL.*
+> *The reason it is not necessary to use the* `home` *addition is that the GitHub Wiki server knows that if no page is specified, it will default to the home page. This is similar to a website not having to specify `index.html` in their base URL.*
+
+To link to another page, the name of the page must be included:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#7030A0}\text{https:/}\text{/github.com}\color{#446FBD}\text{/}\color{#ED7D31}\text{practicalseries}\color{#446FBD}\text{/}\color{#00B050}\text{GitHub-Wiki-Design-and-Implementation}\color{#446FBD}\text{/}\color{#c00000}\text{wiki}\color{#446FBD}\text{/}\color{#FF0000}\text{11-images}}$
+
+The above will link to the ${\large \color{#446FBD}\text{Images}}$ page of this Wiki *(note, if any spaces are in the name they must be replaced with a dash)*.
+
+In all cases, it is not necessary to specify the `.md` extension, GitHub will figure this out .
+
+In fact, if the `.md` extension is added, GitHub will not find the file *(I think it adds `.md` to the filename and is now trying to find a file that ends `.md.md` and it can’t).*
+
+If all the Wiki pages were built using GitHub and if that Wiki repository were copied to a local machine, everything would be in one directory, like this:
+
+<table name="f-03-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./03-0000/02-images/figm-03-02.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./03-0000/02-images/figm-03-02.png" alt="Default GitHub folder">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 3.2 &mdash; The default GitHub folder arrangement for a Wiki
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
 
 
 
