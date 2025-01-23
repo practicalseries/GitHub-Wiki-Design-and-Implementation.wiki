@@ -475,10 +475,38 @@ It can be seen here in VS Code:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 3.4.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Subfolder names for Wiki pages
+
+Each PS Wiki page is stored in its own subfolder. The subfolder is simply a number in the format:
+
+	Cc-SsDd
+
+Where Cc is the chapter number, Ss is the section number and Dd is the division number (all with leading zeros where required).
+
+Thus, a Wiki page subfolder is made up of the chapter, section and division number of the first heading on the page. If it is a new chapter, then Ss and Dd will be zero, i.e.:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{Cc-0000}}$
+
+Thus, if a Wiki page starts at chapter 3, it will be in subfolder:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{03-0000}}$
+
+If a page were to start at chapter 4, section 2 it would be in subfolder:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{04-0200}}$
+
+If a page were to start at a Division, say chapter 11, section 12, division 15; it would be stored in subfolder:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{11-1215}}$
 
 
 
 
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{Indented}}$
 
 
 
@@ -504,3 +532,4 @@ It can be seen here in VS Code:
     - [3.3.3Rules for page numbering](#333rules-for-page-numbering)
     - [3.3.4Limits for Wiki pages](#334limits-for-wiki-pages)
   - [3.4A Practical Wiki folder structure](#34a-practical-wiki-folder-structure)
+    - [3.4.1Subfolder names for Wiki pages](#341subfolder-names-for-wiki-pages)

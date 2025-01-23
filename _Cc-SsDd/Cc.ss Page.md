@@ -696,7 +696,10 @@ ${\large \color{#00B050}\langle\text{menuCommand}\rangle}$ <!-- ⚪Menu command�
 
 ${\large \color{#446FBD}\text{pageName}}$ <!-- ⚪Page ID⚪ -->
 
-${\large \color{#00B050}\text{KeyCode}}$ <!-- ⚪Chort key⚪ -->
+${\large \color{#00B050}\text{KeyCode}}$ <!-- ⚪Short key⚪ -->
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{Indented}}$ <!-- ⚪Indented⚪ -->
+
 
 
 `Text` Text entry
