@@ -394,7 +394,7 @@ There are some absolute limits for the size of Wiki pages, generally, these are 
 <!-- INDEXED LIST --> <tr><td>
 &emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->A Wiki can have a maximum of 5000 files within it (of any type)<br>
 &emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->A Wiki page can have a maximum of 484,044 characters<br>
-&emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The maximum size for a Wiki page (`.md` file) is 0.5 MB<br>
+&emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The maximum size for a Wiki page (<code>.md</code> file) is 0.5 MB<br>
 &emsp;&#x2779;<!-- 4  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The maximum size for images and videos is 10 MB<br>
 &emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT -->The maximum size for any other file is 25 MB (pdfs, docs &c.)<br>
 &emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Files over 100 MB cannot be uploaded<br>
@@ -405,10 +405,32 @@ There are some absolute limits for the size of Wiki pages, generally, these are 
                     </sup></th></tr>
 </table>                             <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
+The largest files within the Wiki associated with this document are some of the character tables in the Appendices *(the largest is <a href="pagennn#idxxx">Appendix&nbsp;C.3</a> and the `.md` file is 501 kB, just less than the 512 kB or 0.5 MB limit)*. These all work, but occasionally, GitHub generates an error saying the page takes too long to render (reloading the page usually works).
 
+The above limits do not generally cause any problems with Wiki pages *(you are unlikely to hit any of them)*. With the PracticalSeries Wiki pages, other restrictions are imposed to manage page lengths and the splitting of text in to individual Wiki pages.
 
+The rules for how chapters, sections and divisions are split into Wiki pages is fairly arbitrary and generally depends on the resultant length of the Wiki page.
 
+All PracticalSeries Wikis use the chapter, section, division numbering `Cc.Ss.Dd`, In practice, the vast majority of PracticalSeries Wiki pages start at the *chapter* level (each page *“mostly”* starts at a new chapter). For very long chapters, the pages break at the section level. There are no breaks at the division level.
 
+To give some idea of the (very) rough rules of thumb employed on PS Wiki pages, the following conditions are applied:
+
+<table name="l-03-03" align="center"><!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- INDEXED LIST --> <tr><td>
+&emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Limit the number of lines on a page to a maximum of 500<br>
+&emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Limit the number of words on a page to a maximum of 4000<br>
+&emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->A new Chapter must always start on a its own Wiki page<br>
+&emsp;&#x2779;<!-- 4  -->&emsp;&ensp;&thinsp;<!-- TEXT -->If splitting a chapter do so at a new section<br>
+&emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Avoid starting new pages at the division level<br>
+&emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->A new page can start with a new division, but only when absolutely necessary<br>
+&emsp;&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Never start a new Wiki page with an inline (unnumbered) heading<br>
+&emsp;&#x277D;<!-- 8  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Never start a new Wiki page in the middle of body text<br>
+<!-- END OF LIST -->  </td></tr>
+<!-- CAPTION -->      <tr>
+<!-- LIST WIDTH -->            <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>&thinsp;
+<!-- CAPTION TEXT -->List 3.3 &mdash; Guidelines for Wiki pages
+                    </sup></th></tr>
+</table>                             <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
