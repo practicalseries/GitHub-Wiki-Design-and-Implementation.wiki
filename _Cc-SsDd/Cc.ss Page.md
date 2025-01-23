@@ -577,35 +577,35 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 
 ## 🟥 Links on current page
 
-This is a link to <a href="#f-cc-01">Figure&nbsp;cc.1</a>.
+<a href="#f-cc-01">Figure&nbsp;cc.1</a> <!-- On-page Figure -->
 
-This is a link to <a href="#t-cc-01">Table&nbsp;cc.1</a>.
+<a href="#t-cc-01">Table&nbsp;cc.1</a> <!-- On-page Table -->
 
-This is a link to <a href="#l-00-01">List&nbsp;cc.1</a>.
+<a href="#l-00-01">List&nbsp;cc.1</a> <!-- On-page List -->
 
-This is a link to <a href="#c-00-01">Code&nbsp;fragment&nbsp;cc.1</a>.
+<a href="#c-00-01">Code&nbsp;fragment&nbsp;cc.1</a> <!-- On-page Code frag -->
 
-This is a link to <a href="#e-00-01">Equation&nbsp;cc.1</a>.
+<a href="#e-00-01">Equation&nbsp;cc.1</a> <!-- On-page Equation -->
 
-This is a link to <a href="#heading">Section&nbsp;cc.ss.dd</a>.
+<a href="#heading">Section&nbsp;cc.ss.dd</a> <!-- On-page Section -->
 
-This is a placeholder link (for a section/item that does not yet exist) to <a href="#idxxx">item&nbsp;cc.ss.dd</a>.
+<a href="#idxxx">section&nbsp;cc.ss.dd</a> <!-- 🟡🟡On-page None existant section -->
 
 ## 🟥 Links on a different page
 
-This is a link to <a href="page#f-cc-01">Figure&nbsp;cc.1</a>.
+<a href="page#f-cc-01">Figure&nbsp;cc.1</a> <!-- Off-page Figure -->
 
-This is a link to <a href="page#t-cc-01">Table&nbsp;cc.1</a>.
+<a href="page#t-cc-01">Table&nbsp;cc.1</a> <!-- Off-page Table -->
 
-This is a link to <a href="page#l-00-01">List&nbsp;cc.1</a>.
+<a href="page#l-00-01">List&nbsp;cc.1</a> <!-- Off-page List -->
 
-This is a link to <a href="page#c-00-01">Code&nbsp;fragment&nbsp;cc.1</a>.
+<a href="page#c-00-01">Code&nbsp;fragment&nbsp;cc.1</a> <!-- Off-page Code frag -->
 
-This is a link to <a href="page#e-00-01">Equation&nbsp;cc.1</a>.
+<a href="page#e-00-01">Equation&nbsp;cc.1</a> <!-- Off-page Equation -->
 
-This is a link to <a href="page#heading">Section&nbsp;cc.ss.dd</a>.
+<a href="page#heading">Section&nbsp;cc.ss.dd</a> <!-- Off-page Section -->
 
-This is a placeholder link (for a section/item that does not yet exist) to <a href="pagennn#idxxx">item&nbsp;cc.ss.dd</a>.
+<a href="pagennn#idxxx">section&nbsp;cc_ss_dd</a> <!-- 🟡🟡Off-page None existant section -->
 
 ## 🟥 Offsite direct link
 
