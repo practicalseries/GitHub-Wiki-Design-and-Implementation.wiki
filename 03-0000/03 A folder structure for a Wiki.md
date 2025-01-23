@@ -504,10 +504,28 @@ If a page were to start at a Division, say chapter 11, section 12, division 15; 
 &emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{11-1215}}$
 
 
+> [!TIP]<!-- TIP ALERT -->
+> *Starting pages at a division is not recommended and is generally avoided on the PracticalSeries Wiki pages — it’s there if you need it, but try not to do it.*
 
+The folder structure also accommodates Appendices. Appendices are numbered with a letter (A-Z) in place of a chapter number, the sections and divisions within an appendix are numbed in exactly the same was as normal chapters.
 
-&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{Indented}}$
+The folder name for Appendix B, would be:
 
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{B-0000}}$
+
+There is no need to put a leading zero before the appendix letter (these will automatically fall into the correct alphabetical order). This arrangement accommodates up to 26 appendices (A to Z), if more than this are required, it is better to us a numerical structure for appendices.
+
+The folder structure for this Wiki looks like this (at the time of writing):
+
+<table name="f-03-10" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./03-0000/02-images/figm-03-10.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="466" src="./03-0000/02-images/figm-03-10.png" alt="Wiki folder structure">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 3.10 &mdash; A typical example of the Wiki folder structure
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
