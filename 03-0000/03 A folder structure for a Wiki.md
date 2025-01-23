@@ -242,7 +242,7 @@ GitHub supports these common video files:
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 > [!IMPORTANT]<!-- IMPORTANT ALERT -->
-> *Video files themselves cannot be played within a Wiki page, however, the formats are recognised as video files and file size limits are adjusted accordingly (see <a href="#334limits-for-wiki-page-sizes">Section&nbsp;3.3.4</a>).*
+> *Video files themselves cannot be played within a Wiki page, however, the formats are recognised as video files and file size limits are adjusted accordingly (see <a href="#334limits-for-wiki-pages">Section&nbsp;3.3.4</a>).*
 
 
 
@@ -250,7 +250,7 @@ GitHub supports these common video files:
 
 
 
-### 3.3.4<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Limits for Wiki page sizes
+### 3.3.4<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Limits for Wiki pages
 
 
 
@@ -264,4 +264,4 @@ GitHub supports these common video files:
   - [3.2Create a sidebar or footer locally](#32create-a-sidebar-or-footer-locally)
   - [3.3Page naming and Wiki limits](#33page-naming-and-wiki-limits)
     - [3.3.1Supported file types](#331supported-file-types)
-    - [3.3.4Limits for Wiki page sizes](#334limits-for-wiki-page-sizes)
+    - [3.3.4Limits for Wiki pages](#334limits-for-wiki-pages)
