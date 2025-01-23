@@ -354,7 +354,7 @@ The chapter, section and division numbering of pages within the PracticalSeries 
 <!-- SUB LIST - START --> <tr><td></td><td><ul>
 <li>&emsp;&emsp;<!-- TEXT -->`Cc Chapter title text.md`</li>
 <!-- END OF SUB LIST -->  </ul></td></tr>
-<!-- MAIN LIST - START --><tr><td></td><td><ul>
+<!-- MAIN LIST - START --><tr><td colspan="2">
 &emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Pages that start at a **section** should be named:<br>
 <li>&emsp;&emsp;<!-- TEXT -->`Cc.Ss Section title text.md`</li>
 <!-- END OF SUB LIST -->  </ul></td></tr>
@@ -364,7 +364,7 @@ The chapter, section and division numbering of pages within the PracticalSeries 
 <!-- SUB LIST - START --> <tr><td></td><td><ul>
 <li>&emsp;&emsp;<!-- TEXT -->`Cc.Ss.Dd Division title text.md`</li>
 <!-- END OF SUB LIST -->  </ul></td></tr>
-<!-- MAIN LIST - START --><tr><td></td><td><ul>
+<!-- MAIN LIST - START --><tr><td colspan="2">
 &emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT -->`Cc,` `Ss` and `Dd` must always be two numerical digits<br>
 &emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Leading zeros must be used where necessary<br>
 &emsp;&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT -->`Ss` and `Dd` must always preceded by a full stop character (`.`)<br>
