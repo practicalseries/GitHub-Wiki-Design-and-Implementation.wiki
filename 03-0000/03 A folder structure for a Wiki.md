@@ -400,7 +400,7 @@ There are some absolute limits for the size of Wiki pages, generally, these are 
 &emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Files over 100 MB cannot be uploaded<br>
 <!-- END OF LIST -->  </td></tr>
 <!-- CAPTION -->      <tr>
-<!-- LIST WIDTH -->            <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>&thinsp;
+<!-- LIST WIDTH -->            <th align="left" width="700">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>&thinsp;
 <!-- CAPTION TEXT -->List 3.2 &mdash; Wiki page file size limits
                     </sup></th></tr>
 </table>                             <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
