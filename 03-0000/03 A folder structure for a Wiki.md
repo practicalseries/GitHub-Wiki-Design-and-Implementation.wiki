@@ -120,7 +120,6 @@ It is also worth knowing the limits that GitHub imposes on Wikis and the files t
 
 Wiki content pages are generally Markdown files (.md), virtually all Wiki pages are Markdown files, but other filetypes are supported and show up in the GitHub generated contents area. The following file types are supported for page content:
 
-
 <table name="t-03-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- HEADER ROW --><tr>
                      <th width="230" align="left">Page Content Language</th>
@@ -217,8 +216,33 @@ GitHub supports these common image files:
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+GitHub supports these common video files:
 
+<table name="t-03-03" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --><tr>
+                     <th width="230" align="left">Video file</th>
+                     <th width="190">File extension</th>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>MP4 (Moving Picture Experts Group 4)</td>
+                     <td align="center"><code>.mp4</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>MOV (QuickTime movie format)</td>
+                     <td align="center"><code>.mov</code></td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>WEBM (web movie format)</td>
+                     <td align="center"><code>.webm</code></td>
+                   </tr>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th align="left" colspan="2""><sup>
+<!-- CAPTION TEXT -->Table 3.3 &mdash; Wiki page recognised video formats
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+> [!IMPORTANT]<!-- IMPORTANT ALERT -->
+> *Video files themselves cannot be played within a Wiki page, however, the formats are recognised as video files and file size limits are adjusted accordingly (see section 3.3.4)..*
 
 
 
