@@ -176,7 +176,7 @@ GitHub supports these common image files:
 
 <table name="t-03-02" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- HEADER ROW --><tr>
-                     <th width="250" align="left">Image file</th>
+                     <th width="290" align="left">Image file</th>
                      <th width="190">File extension</th>
                    </tr>
 <!-- DATA ROW -->  <tr>
