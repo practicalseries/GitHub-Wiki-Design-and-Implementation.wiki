@@ -25,8 +25,8 @@ casenotes
 licence
 01-introducing-the-github-wiki
 02-cloning-a-wiki
-03-a-folder-structure-for-a-wiki
-
+03-a-wiki-folder-structure
+04-different-sidebars-and-footers-for-wiki-pages
 -->
 
 <details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
@@ -92,6 +92,24 @@ licence
 &emsp;&ensp;&hairsp;[2.3.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Modifying the local repository](#232modifying-the-local-repository)<br>
 &emsp;&ensp;&hairsp;[2.3.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Committing and synchronising](#233committing-and-synchronising-the-changes)<br>
 </details><!--               🟩🟩🟩 -->
+
+<details><!-- [SECTION_NAME] 🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./03-a-wiki-folder-structure">3<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->A Wiki folder structure</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[3.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;The default arrangement](03-a-wiki-folder-structure#31the-default-arrangement)<br>
+&emsp;&ensp;&hairsp;[3.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Create a sidebar or footer locally](03-a-wiki-folder-structure#32create-a-sidebar-or-footer-locally)<br>
+&emsp;&ensp;&hairsp;[3.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Page naming and Wiki limits](03-a-wiki-folder-structure#33page-naming-and-wiki-limits)<br>
+&emsp;&ensp;&hairsp;[3.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Supported file types](03-a-wiki-folder-structure#331supported-file-types)<br>
+&emsp;&ensp;&hairsp;[3.3.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Page names and numbering](03-a-wiki-folder-structure#332page-names-and-numbering)<br>
+&emsp;&ensp;&hairsp;[3.3.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for page numbering](03-a-wiki-folder-structure#333rules-for-page-numbering)<br>
+&emsp;&ensp;&hairsp;[3.3.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Limits for Wiki pages](03-a-wiki-folder-structure#334limits-for-wiki-pages)<br>
+&emsp;&ensp;&hairsp;[3.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;A Practical Wiki folder structure](03-a-wiki-folder-structure#4a-practical-wiki-folder-structure)<br>
+&emsp;&ensp;&hairsp;[3.4.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfolder names for Wiki pages](03-a-wiki-folder-structure#341subfolder-names-for-wiki-pages)<br>
+&emsp;&ensp;&hairsp;[3.4.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Storing images and other data](03-a-wiki-folder-structure#342storing-images-and-other-data)<br>
+</details><!--               🟩🟩🟩 -->
+
+
 
 <table align="center"><tr><!-- 🟣END OF PAG🟣E -->
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
