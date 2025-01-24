@@ -583,15 +583,3 @@ The ${\large \color{#446FBD}\text{04-data}}$ folder is to store any other type o
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
-
-- [3A Wiki folder structure](#3a-wiki-folder-structure)
-  - [3.1The default arrangement](#31the-default-arrangement)
-  - [3.2Create a sidebar or footer locally](#32create-a-sidebar-or-footer-locally)
-  - [3.3Page naming and Wiki limits](#33page-naming-and-wiki-limits)
-    - [3.3.1Supported file types](#331supported-file-types)
-    - [3.3.2Page names and numbering](#332page-names-and-numbering)
-    - [3.3.3Rules for page numbering](#333rules-for-page-numbering)
-    - [3.3.4Limits for Wiki pages](#334limits-for-wiki-pages)
-  - [3.4A Practical Wiki folder structure](#34a-practical-wiki-folder-structure)
-    - [3.4.1Subfolder names for Wiki pages](#341subfolder-names-for-wiki-pages)
-    - [3.4.2Storing images and other data](#342storing-images-and-other-data)
