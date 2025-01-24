@@ -570,7 +570,7 @@ It can be seen in <a href="#f-03-12">Figure&nbsp;3.12</a> that there are three .
 
 &emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{01\ Introducing\ the\ GitHub\ Wiki.md}}$
 
-The ${\large \color{#446FBD}\text{04-data}}$ folder is to store any other type of file that may be linked to a particular page (say a pdf file that is not stored anywhere else).
+The ${\large \color{#446FBD}\text{04-data}}$ folder is to store any other type of file that may be linked to a particular page *(a pdf file in this case)*.
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
