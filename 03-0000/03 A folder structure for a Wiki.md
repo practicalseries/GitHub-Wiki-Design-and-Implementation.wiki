@@ -550,7 +550,7 @@ Images and data for a particular page are stored in two separate folders within 
 <table name="f-03-12" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./03-0000/02-images/figm-03-12.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./03-0000/02-images/figm-03-12.png" alt="Storing images and data">
+<!-- FIGURE -->         <img width="451" src="./03-0000/02-images/figm-03-12.png" alt="Storing images and data">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 3.12 &mdash; Storing images and data
