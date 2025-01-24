@@ -539,6 +539,38 @@ Files for each Wiki page are stored in the specific folders. This can be seen in
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 3.4.2<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Storing images and other data
+
+Images and data for a particular page are stored in two separate folders within the subfolder for a particular page, this can be seen here:
+
+<table name="f-03-12" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./03-0000/02-images/figm-03-12.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./03-0000/02-images/figm-03-12.png" alt="Storing images and data">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 3.12 &mdash; Storing images and data
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+Figures are stored in a subfolder called:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{02-images}}$
+
+And any data files are stored in 
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{04-data}}$
+
+It can be seen in <a href="#f-03-12">Figure&nbsp;3.12</a> that there are three .png images stored for the page:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{02.02\ Execution\ of\ Controller\ software.md}}$
+
+The ${\large \color{#446FBD}\text{04-data}}$ folder is to store any other type of file that may be linked to a particular page (say a pdf file that is not stored anywhere else).
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
@@ -551,15 +583,3 @@ Files for each Wiki page are stored in the specific folders. This can be seen in
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
-
-
-- [3A Wiki folder structure](#3a-wiki-folder-structure)
-  - [3.1The default arrangement](#31the-default-arrangement)
-  - [3.2Create a sidebar or footer locally](#32create-a-sidebar-or-footer-locally)
-  - [3.3Page naming and Wiki limits](#33page-naming-and-wiki-limits)
-    - [3.3.1Supported file types](#331supported-file-types)
-    - [3.3.2Page names and numbering](#332page-names-and-numbering)
-    - [3.3.3Rules for page numbering](#333rules-for-page-numbering)
-    - [3.3.4Limits for Wiki pages](#334limits-for-wiki-pages)
-  - [3.4A Practical Wiki folder structure](#34a-practical-wiki-folder-structure)
-    - [3.4.1Subfolder names for Wiki pages](#341subfolder-names-for-wiki-pages)
