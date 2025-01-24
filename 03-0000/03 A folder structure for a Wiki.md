@@ -568,7 +568,7 @@ And any data files are stored in
 
 It can be seen in <a href="#f-03-12">Figure&nbsp;3.12</a> that there are three .png images stored for the page:
 
-&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{02.02\ Execution\ of\ Controller\ software.md}}$
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{01\ Introducing\ the\ GitHub\ Wiki.md}}$
 
 The ${\large \color{#446FBD}\text{04-data}}$ folder is to store any other type of file that may be linked to a particular page (say a pdf file that is not stored anywhere else).
 
