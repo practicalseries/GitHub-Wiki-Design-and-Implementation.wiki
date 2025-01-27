@@ -331,6 +331,39 @@ It explains things like the collapsible content tables in the sidebar, badges an
 
 I cover all of these *“conventions”* in <a href="pagennn#idxxx">section&nbsp;16</a>.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 5.6<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown difference between files
+
+Surprisingly, there are difference between Markdown files used in a GitHub Wiki and that used in repository Markdown files (such as `README.md`).
+
+I don’t really have an explanation why this should be the case; to my mind, I would have thought they used the same Markdown engine.
+
+Anyway, here are the differences I’ve found
+
+<table name="l-cc-06" align="center"><!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- INDEXED LIST --> <tr><td>
+&emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Footnotes, these work in repositories, but not in Wiki markdown, see <a href="pagennn#idxxx">section&nbsp;12.6</a><br>
+&emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Repository Markdown does not support the `<u>` tag for underlining text (you have to use the `<ins>` tag instead) see <a href="pagennn#idxxx">section&nbsp;6.7</a><br>
+&emsp;`&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->HTML in GitHub Markdown does not support the `&numsp;`, `&emsp13;`, `&emsp14;`, `&puncsp;` or `&hairsp;` escape sequences. Repostitory HTML has no problems <a href="pagennn#idxxx">section&nbsp;7.2.1</a><br>
+&emsp;&#x2779;<!-- 4  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277D;<!-- 8  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277E;<!-- 9  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277F;<!-- 10 -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF LIST -->  </td></tr>
+<!-- CAPTION -->      <tr>
+<!-- LIST WIDTH -->            <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>&thinsp;
+<!-- CAPTION TEXT -->List 1.6 &mdash; Reversed, indexed list
+                    </sup></th></tr>
+</table>                             <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
 
 
 
