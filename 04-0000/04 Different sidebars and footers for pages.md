@@ -42,7 +42,7 @@ Sidebars are just an area that appears at the top-right side of the page, the PA
 <table name="f-04-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./04-0000/02-images/figm-04-02.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="350" src="./04-0000/02-images/figm-04-02.png" alt="Sidebar arrangement">
+<!-- FIGURE -->         <img width="850" src="./04-0000/02-images/figm-04-02.png" alt="Sidebar arrangement">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 4.2 &mdash; Sidebar arrangement
@@ -56,7 +56,7 @@ If the browser window width contracts to less than 996&nbsp;pixels wide, the sid
 <table name="f-04-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./04-0000/02-images/figm-04-03.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="350" src="./04-0000/02-images/figm-04-03.png" alt="Reduced with sidebar">
+<!-- FIGURE -->         <img width="735" src="./04-0000/02-images/figm-04-03.png" alt="Reduced with sidebar">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 4.3 &mdash; Reduced with sidebar for smaller browser windows
