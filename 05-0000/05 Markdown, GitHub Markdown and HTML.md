@@ -146,9 +146,24 @@ The PracticalSeries Wikis use HTML a lot, particularly where tables are concerne
 
 **GitHub needs to either bite the bullet and embrace HTML or make its version of Markdown better**
 
-${\large\color{#C00000}\text{p.s.\ If\ you\ want\ to\ know\ how\ I\ got\ the\ red\ text\ in\ there,\ see}}$ <a href="pagennn#idxxx">section&nbsp;14.6</a>.*
+${\large\color{#C00000}\text{p.s.\ If\ you\ want\ to\ know\ how\ I\ got\ the\ red\ text\ in\ there,\ see}}$ <a href="pagennn#idxxx">section&nbsp;14.6</a>.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 5.5.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">HTML with GitHub Flavoured Markdown
+
+GitHub tolerates HTML in its Wiki pages *(I think reluctantly)*. It is however, quite strict about what it will allow. It does not, for example *(and much to many people’s annoyance)*, allow the `<style>` tag, it thinks it is dangerous: *“not allowed for security reasons”*. It’s annoying because the style tag give access to a lot of useful things like text alignment. It also means it’s practically impossible to change the font colour.
+
+> [!TIP]<!-- TIP ALERT -->
+> *Although GitHub doesn’t allow the style tag or the use of CSS on its Wiki pages, it does allow the use of SVG images. I hadn’t realised before I started this that SVG files can actually contain HTML and CSS code that is executed when the image is loaded. This gives a workaround (albeit a very awkward one) to having CSS on a Wiki page. It is also a glaring hole in GitHub’s security. There are several articles on the subject, this is one: https://pragmaticpineapple.com.
+
+When GitHub detects HTML tags in a Markdown page, it *“sanitises”* the HTML by stripping out anything it doesn’t like. Effectively there is a white list for tags that GitHub will allow. Similarly, it also removes certain attributes it doesn’t like if it finds them attached to a tag.
+
+In addition, there are some tags and attributes which, while not officially whitelisted by GitHub, work perfectly well. There is a useful page https://github.com/bryanbraun/github-wiki-html-test/wiki that runs through all the main HTML tags and tries them on a GitHub wiki page.
+
+The following tables summarise my findings:
 
 
 
