@@ -359,10 +359,6 @@ Anyway, here are the differences I’ve found
 *That’s it, that’s all I’ve found.*
 
 If I find any others, I’ll add them to this list.
-
-
-
-
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
