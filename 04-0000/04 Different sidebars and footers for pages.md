@@ -107,10 +107,23 @@ The navigation bar is a simple tool for navigating between previous and next pag
 
 Below the navigation bar is a table of contents, this shows the sections applicable to the current chapter expanded and all other chapters collapsed to just the chapter number. Any section can be expanded or collapsed by clicking the little black arrow next to the chapter number. <a href="pagennn#idxxx">Section&nbsp;12</a> explains how the table of contents is constructed and how the collapsing arrangement works.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 4.2<!--      🟥H2🟥--><img width="086" height="1" src="https://psop.uk/wi-s" alt="Spacer">How footers work
 
+Footers are just an area that appears at the bottom of the page (same width as the main page content), the PAL Software footer like this:
 
-
+<table name="f-04-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./04-0000/02-images/figm-04-06.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="292" src="./04-0000/02-images/figm-04-06.png" alt="Footer arrangement">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 4.5 &mdash; Footer arrangement
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
