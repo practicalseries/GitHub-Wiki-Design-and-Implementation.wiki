@@ -82,7 +82,7 @@ The sidebar also provides a fairly simple navigation bar, both are highlighted b
 <table name="f-04-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./04-0000/02-images/figm-04-04.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="735" src="./04-0000/02-images/figm-04-04.png" alt="PracticalSeries sidebar">
+<!-- FIGURE -->         <img width="309" src="./04-0000/02-images/figm-04-04.png" alt="PracticalSeries sidebar">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 4.4 &mdash; Components of the PracticalSeries sidebar
@@ -96,7 +96,7 @@ The navigation bar is a simple tool for navigating between previous and next pag
 <table name="f-04-05" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./04-0000/02-images/figm-04-05.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="735" src="./04-0000/02-images/figm-04-05.png" alt="Navigation bar">
+<!-- FIGURE -->         <img width="292" src="./04-0000/02-images/figm-04-05.png" alt="Navigation bar">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 4.5 &mdash; Navigation bar
