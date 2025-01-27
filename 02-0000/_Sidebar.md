@@ -24,9 +24,10 @@ home
 casenotes
 licence
 01-introducing-the-github-wiki
-02-cloning-a-wiki
-03-a-wiki-folder-structure
-04-different-sidebars-and-footers-for-wiki-pages
+02-imposing-a-folder-structure-on-a-wiki
+03-a-folder-structure-for-a-wiki
+04-different-sidebars-and-footers
+05-markdown-github-markdown-and-html
 -->
 
 <details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
@@ -107,6 +108,16 @@ licence
 &emsp;&ensp;&hairsp;[3.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;A Practical Wiki folder structure](03-a-wiki-folder-structure#34a-practical-wiki-folder-structure)<br>
 &emsp;&ensp;&hairsp;[3.4.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Subfolder names for Wiki pages](03-a-wiki-folder-structure#341subfolder-names-for-wiki-pages)<br>
 &emsp;&ensp;&hairsp;[3.4.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Storing images and other data](03-a-wiki-folder-structure#342storing-images-and-other-data)<br>
+</details><!--               🟩🟩🟩 -->
+
+<details><!-- [SECTION 04]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./04-different-sidebars-and-footers">4<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Different sidebars and footers</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[4.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How sidebars work](04-different-sidebars-and-footers#41how-sidebars-work)<br>
+&emsp;&ensp;&hairsp;[4.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The PracticalSeries sidebar](04-different-sidebars-and-footers#411the-practicalseries-sidebar)<br>
+&emsp;&ensp;&hairsp;[4.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How footers work](04-different-sidebars-and-footers#42how-footers-work)<br>
+&emsp;&ensp;&hairsp;[4.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The PracticalSeries footer](04-different-sidebars-and-footers#421the-practicalseries-footer)<br>
 </details><!--               🟩🟩🟩 -->
 
 
