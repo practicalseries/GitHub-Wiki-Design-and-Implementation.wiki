@@ -95,7 +95,7 @@ Markdown files are not *“what you see is what you get”* (WYSIWIG) files like
 <table name="f-05-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./05-0000/02-images/figm-05-02.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="768" src="./05-0000/02-images/figm-05-02.png" alt="Markdown process">
+<!-- FIGURE -->         <img width="786" src="./05-0000/02-images/figm-05-02.png" alt="Markdown process">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 5.2 &mdash; A visual representation of the Markdown process
