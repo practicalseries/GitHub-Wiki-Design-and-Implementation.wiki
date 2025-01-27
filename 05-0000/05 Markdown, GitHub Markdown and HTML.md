@@ -219,7 +219,101 @@ The tags that GitHub specifically supports (**WHITELIST**) are (by tag type):
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+<br><br>
+#### <!--       🟥H4🟥--><u>GFM HTML tags &mdash; the grey area</u>
 
+Tags that are not in either the blacklist or the whitelist are a grey area. Things like `<section>` work, things like `<option>` don't.
+
+A rough rule of thumb is that harmless or informative static tags like `<section>` and `<figure>` work, tags that have some form of live data or have an interaction or excesive influence like `<time>` and `<option>` do not work.
+
+<br><br>
+#### <!--       🟥H4🟥--><u>GFM whitelisted HTML attributes</u>
+
+In terms of HTML attributes, the following are WHITELISTED:
+
+<table name="t-05-03" align="center"><tr>
+    <td valign="top" width="200">
+        abbr<br>
+        accept<br>
+        accept-charset<br>
+        accesskey<br>
+        action<br>
+        align<br>
+        alt<br>
+        axis<br>
+        border<br>
+        cellpadding<br>
+        cellspacing<br>
+        char<br>
+        charoff<br>
+        charset<br>
+        checked<br>
+        cite<br>
+        clear<br>
+        cols<br>
+    </td><td valign="top" width="200">
+        colspan<br>
+        color<br>
+        compact<br>
+        coords<br>
+        datetime<br>
+        dir<br>
+        disabled<br>
+        enctype<br>
+        for<br>
+        frame<br>
+        headers<br>
+        height<br>
+        href<br>
+        hreflang<br>
+        hspace<br>
+        ismap<br>
+        itemprop<br>
+        itemscope<br>
+    </td><td valign="top" width="200">
+        itemtype<br>
+        label<br>
+        lang<br>
+        longdesc<br>
+        maxlength<br>
+        media<br>
+        method<br>
+        multiple<br>
+        name<br>
+        nohref<br>
+        noshade<br>
+        nowrap<br>
+        prompt<br>
+        readonly<br>
+        rel<br>
+        rev<br>
+        rows<br>
+        rowspan<br>
+    </td><td valign="top" width="200">
+        rules<br>
+        scope<br>
+        selected<br>
+        shape<br>
+        size<br>
+        span<br>
+        src<br>
+        start<br>
+        summary<br>
+        tabindex<br>
+        target<br>
+        title<br>
+        type<br>
+        usemap<br>
+        valign<br>
+        value<br>
+        vspace<br>
+        width<br>
+    </td>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th align="left" colspan="4""><sup>
+<!-- CAPTION TEXT -->Table 5.3 &mdash; GitHub Markdown WHITELISTED HTML attributes
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
