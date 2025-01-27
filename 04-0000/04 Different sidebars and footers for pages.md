@@ -63,6 +63,62 @@ If the browser window width contracts to less than 996&nbsp;pixels wide, the sid
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The main content window also begins to narrow at this browser width.
+
+If the browser window width drops below 752&nbsp;pixels, the sidebar is moved from the side to the bottom of the page *(ironically, it appears after the footer)*.
+
+Sidebars are generally used to provide a user configurable table of contents, and this is exactly what the PracticalSeries Wikis do:
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 4.1.1<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">The PracticalSeries sidebar
+
+The PracticalSeries Wiki sidebar shows the contents of the Wiki with the section applicable to the current page expanded and all other sections collapsed to just the chapter number. 
+
+The sidebar also provides a fairly simple navigation bar, both are highlighted below:
+
+<table name="f-04-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./04-0000/02-images/figm-04-04.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="735" src="./04-0000/02-images/figm-04-04.png" alt="PracticalSeries sidebar">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 4.4 &mdash; Components of the PracticalSeries sidebar
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+Everything in the sidebar is user configurable *(by default, the sidebar is entirely empty)*. In the case of the PracticalSeries Wiki sidebar, the title (of every sidebar) is always ${\large \color{#1F883D}\text{Wiki\ contents}}$. The identifier shows the associated folder number in abbreviated form (see <a href="pagennn#idxxx">section&nbsp;15.2</a> and <a href="pagennn#idxxx">section&nbsp;16.6.2</a> for details of how to produce these images).
+
+The navigation bar is a simple tool for navigating between previous and next pages, the home screen and previous and next chapters, the icons are as follows:
+
+<table name="f-04-05" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./04-0000/02-images/figm-04-05.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="735" src="./04-0000/02-images/figm-04-05.png" alt="Navigation bar">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 4.5 &mdash; Navigation bar
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+<a href="pagennn#idxxx">Section&nbsp;15.1</a> contains full detail of how this navigation bar is built.
+
+Below the navigation bar is a table of contents, this shows the sections applicable to the current chapter expanded and all other chapters collapsed to just the chapter number. Any section can be expanded or collapsed by clicking the little black arrow next to the chapter number. <a href="pagennn#idxxx">Section&nbsp;12</a> explains how the table of contents is constructed and how the collapsing arrangement works.
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->

@@ -638,7 +638,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 
 <a href="#e-00-01">Equation&nbsp;cc.1</a> <!-- On-page Equation -->
 
-<a href="#heading">Section&nbsp;cc_ss_dd</a> <!-- On-page Section -->
+<a href="#heading">section&nbsp;cc_ss_dd</a> <!-- On-page Section -->
 
 <a href="#idxxx">section&nbsp;cc_ss_dd</a> <!-- 🟡🟡On-page None existant section -->
 
@@ -654,7 +654,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 
 <a href="page#e-00-01">Equation&nbsp;cc.1</a> <!-- Off-page Equation -->
 
-<a href="page#heading">Section&nbsp;cc_ss_dd</a> <!-- Off-page Section -->
+<a href="page#heading">section&nbsp;cc_ss_dd</a> <!-- Off-page Section -->
 
 <a href="pagennn#idxxx">section&nbsp;cc_ss_dd</a> <!-- 🟡🟡Off-page None existant section -->
 
