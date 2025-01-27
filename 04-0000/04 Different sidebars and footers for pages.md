@@ -118,7 +118,7 @@ Footers are just an area that appears at the bottom of the page (same width as t
 <table name="f-04-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./04-0000/02-images/figm-04-06.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="292" src="./04-0000/02-images/figm-04-06.png" alt="Footer arrangement">
+<!-- FIGURE -->         <img width="850" src="./04-0000/02-images/figm-04-06.png" alt="Footer arrangement">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 4.5 &mdash; Footer arrangement
