@@ -349,36 +349,16 @@ Anyway, here are the differences I’ve found
 <!-- LIST ROW     --><tr><td valign="top">&#x2777;<!-- 2  --></td>
 <td align="left"><!-- TEXT -->Repository Markdown does not support the <code>&lt;u&gt;</code> tag for underlining text (you have to use the <code>&lt;ins&gt;</code> tag instead) see <a href="pagennn#idxxx">section&nbsp;6.7</a></td></tr>
 <!-- LIST ROW     --><tr><td valign="top">&#x2778;<!-- 2  --></td>
-<td align="left"><!-- TEXT -->HTML in GitHub Markdown does not support the <code>&numsp;</code>, <code>&emsp13;</code>, <code>&emsp14;</code>, <code>&puncsp;</code> or <code>&hairsp;</code> escape sequences. Repostitory HTML has no problems <a href="pagennn#idxxx">section&nbsp;7.2.1</a></td></tr>
+<td align="left"><!-- TEXT -->HTML in GitHub Markdown does not support the <code>&numsp;</code>, <code>&emsp13;</code>, <code>&emsp14;</code>, <code>&puncsp;</code> or <code>&hairsp;</code> (and others) escape sequences. Repostitory HTML has no problems <a href="pagennn#idxxx">section&nbsp;7.2.1</a></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="700"><sup>
-<!-- CAPTION TEXT -->List 5.1 &mdash; Indexed, mixed list
+<!-- CAPTION TEXT -->List 5.1 &mdash; List of Markdown differences
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
+*That’s it, that’s all I’ve found.*
 
-
-
-<table name="l-cc-06" align="center"><!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
-<!-- INDEXED LIST --> <tr><td valign="top">
-&emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Footnotes, these work in repositories, but not in Wiki markdown, see <a href="pagennn#idxxx">section&nbsp;12.6</a><br>
-&emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Repository Markdown does not support the <code>&lt;u&gt;</code> tag for underlining text (you have to use the <code>&lt;ins&gt;</code> tag instead) see <a href="pagennn#idxxx">section&nbsp;6.7</a><br>
-&emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->HTML in GitHub Markdown does not support the <code>&numsp;</code>, <code>&emsp13;</code>, <code>&emsp14;</code>, <code>&puncsp;</code> or <code>&hairsp;</code> escape sequences. Repostitory HTML has no problems <a href="pagennn#idxxx">section&nbsp;7.2.1</a><br>
-&emsp;&#x2779;<!-- 4  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-&emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-&emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-&emsp;&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-&emsp;&#x277D;<!-- 8  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-&emsp;&#x277E;<!-- 9  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-&emsp;&#x277F;<!-- 10 -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
-<!-- END OF LIST -->  </td></tr>
-<!-- CAPTION -->      <tr>
-<!-- LIST WIDTH -->            <th align="left" width="850">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>&thinsp;
-<!-- CAPTION TEXT -->List 1.6 &mdash; Reversed, indexed list
-                    </sup></th></tr>
-</table>                             <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
-
-
+If I find any others, I’ll add them to this list.
 
 
 
