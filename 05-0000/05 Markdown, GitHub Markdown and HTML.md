@@ -86,9 +86,21 @@ Markdown is written in a plain text file with the extension .md. Markdown files 
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-*It may be fair to say that my Markdown files might be considered, er... different. They don't look like everybody else’s*
+*It may be fair to say that my Markdown files might be considered, er... different. They don't look like everybody else’s. Don't worry, you'll get used to them.
 
+Markdown files are not *“what you see is what you get”* (WYSIWIG) files like Word files, it is encoded plain text.
 
+*So what happens once you have written a Markdown file?* Well, in the case of GitHub Wikis, GitHub uses a Markdown processor (sometimes called a *parser*) which converts the plain text in the .md into HTML. This HTML is then made available via the GitHub website to any web browser, as shown:
+
+<table name="f-05-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./05-0000/02-images/figm-05-02.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="806" src="./05-0000/02-images/figm-05-02.png" alt="Markdown process">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 5.2 &mdash; A visual representation of the Markdown process
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
