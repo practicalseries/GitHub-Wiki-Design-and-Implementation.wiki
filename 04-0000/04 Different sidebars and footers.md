@@ -144,9 +144,3 @@ Finally, like the sidebar, there is an identifier that shows the associated fold
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
-
-- [4Different sidebars and footers](#4different-sidebars-and-footers)
-  - [4.1How sidebars work](#41how-sidebars-work)
-    - [4.1.1The PracticalSeries sidebar](#411the-practicalseries-sidebar)
-  - [4.2How footers work](#42how-footers-work)
-    - [4.2.1The PracticalSeries footer](#421the-practicalseries-footer)
