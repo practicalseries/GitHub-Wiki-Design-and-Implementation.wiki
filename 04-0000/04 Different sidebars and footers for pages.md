@@ -49,7 +49,19 @@ Sidebars are just an area that appears at the top-right side of the page, the PA
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+By default, the sidebar is 296&nbsp;pixels wide (it won’t get any wider than this irrespective of the browser window size) and has a usable area that is 262&nbsp;pixels wide.
 
+If the browser window width contracts to less than 996&nbsp;pixels wide, the sidebar is reduced in width to 256&nbsp;pixels with a usable area that is 233&nbsp;pixels wide (see below):
+
+<table name="f-04-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./04-0000/02-images/figm-04-03.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="350" src="./04-0000/02-images/figm-04-03.png" alt="Reduced with sidebar">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 4.3 &mdash; Reduced with sidebar for smaller browser windows
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
