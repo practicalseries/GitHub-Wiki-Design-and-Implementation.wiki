@@ -344,15 +344,15 @@ I don’t really have an explanation why this should be the case; to my mind, I 
 Anyway, here are the differences I’ve found
 
 <table name="l-05-01" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
-<!-- LIST ROW     --><tr><td valign="top">&emsp;&#x2776;<!-- 1  --></td>
+<!-- LIST ROW     --><tr><td valign="top">&#x2776;<!-- 1  --></td>
 <td align="left"><!-- TEXT -->Footnotes, these work in repositories, but not in Wiki markdown, see <a href="pagennn#idxxx">section&nbsp;12.6</a></td></tr>
-<!-- LIST ROW     --><tr><td valign="top">&emsp;&#x2777;<!-- 2  --></td>
+<!-- LIST ROW     --><tr><td valign="top">&#x2777;<!-- 2  --></td>
 <td align="left"><!-- TEXT -->Repository Markdown does not support the <code>&lt;u&gt;</code> tag for underlining text (you have to use the <code>&lt;ins&gt;</code> tag instead) see <a href="pagennn#idxxx">section&nbsp;6.7</a></td></tr>
-<!-- LIST ROW     --><tr><td valign="top">&emsp;&#x2778;<!-- 2  --></td>
+<!-- LIST ROW     --><tr><td valign="top">&#x2778;<!-- 2  --></td>
 <td align="left"><!-- TEXT -->HTML in GitHub Markdown does not support the <code>&numsp;</code>, <code>&emsp13;</code>, <code>&emsp14;</code>, <code>&puncsp;</code> or <code>&hairsp;</code> escape sequences. Repostitory HTML has no problems <a href="pagennn#idxxx">section&nbsp;7.2.1</a></td></tr>
-<!-- CAPTION -->          <tr><th width="60"></th><!-- SPACER -->
+<!-- CAPTION -->          <tr><th width="70"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="500"><sup>
-<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 5.1 &mdash; Indexed, mixed list
+<!-- CAPTION TEXT -->List 5.1 &mdash; Indexed, mixed list
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
