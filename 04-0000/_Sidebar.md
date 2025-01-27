@@ -114,10 +114,10 @@ licence
 <summary><a href="./04-different-sidebars-and-footers">4<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Different sidebars and footers</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp;&hairsp;[4.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How sidebars work](page#41how-sidebars-work)<br>
-&emsp;&ensp;&hairsp;[4.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The PracticalSeries sidebar](page#11the-practicalseries-sidebar)<br>
-&emsp;&ensp;&hairsp;[4.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How footers work](page#42how-footers-work)<br>
-&emsp;&ensp;&hairsp;[4.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The PracticalSeries footer](page#421the-practicalseries-footer)<br>
+&emsp;&ensp;&hairsp;[4.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How sidebars work](#41how-sidebars-work)<br>
+&emsp;&ensp;&hairsp;[4.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The PracticalSeries sidebar](#411the-practicalseries-sidebar)<br>
+&emsp;&ensp;&hairsp;[4.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How footers work](pae#42how-footers-work)<br>
+&emsp;&ensp;&hairsp;[4.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The PracticalSeries footer](#421the-practicalseries-footer)<br>
 </details><!--               🟩🟩🟩 -->
 
 
@@ -126,7 +126,7 @@ licence
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;&hairsp;[4.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How sidebars work](04-different-sidebars-and-footers#41how-sidebars-work)<br>
-&emsp;&ensp;&hairsp;[4.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The PracticalSeries sidebar](04-different-sidebars-and-footers#11the-practicalseries-sidebar)<br>
+&emsp;&ensp;&hairsp;[4.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The PracticalSeries sidebar](04-different-sidebars-and-footers#411the-practicalseries-sidebar)<br>
 &emsp;&ensp;&hairsp;[4.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How footers work](04-different-sidebars-and-footers#42how-footers-work)<br>
 &emsp;&ensp;&hairsp;[4.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The PracticalSeries footer](04-different-sidebars-and-footers#421the-practicalseries-footer)<br>
 </details><!--               🟩🟩🟩 -->
