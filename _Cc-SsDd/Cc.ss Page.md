@@ -369,6 +369,38 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
                     </sup></th></tr>
 </table>                             <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
+## 🟥 Reversed, indexed 2-column
+
+
+<table name="l-cc-07" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW     --><tr><td>&emsp;&#x2776;<!-- 1  --></td>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW     --><tr><td>&emsp;&#x2777;<!-- 2  --></td>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW     --><tr><td>&emsp;&#x2778;<!-- 3  --></td>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW     --><tr><td>&emsp;&#x2779;<!-- 4  --></td>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW     --><tr><td>&emsp;&#x277A;<!-- 5  --></td>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW     --><tr><td>&emsp;&#x277B;<!-- 6  --></td>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW     --><tr><td>&emsp;&#x277C;<!-- 7  --></td>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW     --><tr><td>&emsp;&#x277D;<!-- 8  --></td>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW     --><tr><td>&emsp;&#x277E;<!-- 9  --></td>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW     --><tr><td>&emsp;&#x277F;<!--10  --></td>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List cc.7 &mdash; Indexed, mixed list
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+
+
 <br>
 
 ## 🟥 Staged, indexed mixed list
