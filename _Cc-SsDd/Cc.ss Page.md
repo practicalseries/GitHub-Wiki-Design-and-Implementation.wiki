@@ -26,8 +26,8 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 # 14<!--        🟥H1🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1
 # 17<!--        🟥H1🟥--><img width="088" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1
 # 20<!--        🟥H1🟥--><img width="083" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1
-# 21<!--        🟥H1🟥--><img width="083" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1
-# 24<!--        🟥H1🟥--><img width="083" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1
+# 21<!--        🟥H1🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1
+# 24<!--        🟥H1🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1
 # 27<!--        🟥H1🟥--><img width="083" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
