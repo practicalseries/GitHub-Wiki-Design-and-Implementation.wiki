@@ -26,6 +26,7 @@ licence
 03-a-wiki-folder-structure
 04-different-sidebars-and-footers
 05-markdown-github-markdown-and-html
+06-basic-markdown-and-text-formatting
 -->
 
 <details open><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
@@ -116,6 +117,25 @@ licence
 &emsp;&ensp;&hairsp;[4.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The PracticalSeries sidebar](04-different-sidebars-and-footers#411the-practicalseries-sidebar)<br>
 &emsp;&ensp;&hairsp;[4.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How footers work](04-different-sidebars-and-footers#42how-footers-work)<br>
 &emsp;&ensp;&hairsp;[4.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The PracticalSeries footer](04-different-sidebars-and-footers#421the-practicalseries-footer)<br>
+</details><!--               🟩🟩🟩 -->
+
+<details><!-- [SECTION 05]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./05-markdown,-github-markdown-and-html">5<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Markdown, GitHub Markdown and HTML</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[5.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Some useful Markdown sites](05-markdown,-github-markdown-and-html#51some-useful-markdown-sites)<br>
+&emsp;&ensp;&hairsp;[5.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;An overview of Markdown](05-markdown,-github-markdown-and-html#52an-overview-of-markdown)<br>
+&emsp;&ensp;&hairsp;[5.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How Markdown works](05-markdown,-github-markdown-and-html#53how-markdown-works)<br>
+&emsp;&ensp;&hairsp;[5.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Markdown flavours](05-markdown,-github-markdown-and-html#54markdown-flavours)<br>
+&emsp;&ensp;&hairsp;[5.4.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;GitHub Flavoured Markdown (GFM)](05-markdown,-github-markdown-and-html#541github-flavoured-markdown-gfm)<br>
+&emsp;&ensp;&hairsp;[5.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;HTML and Markdown](05-markdown,-github-markdown-and-html#55html-and-markdown)<br>
+&emsp;&ensp;&hairsp;[5.5.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;HTML with GFM](05-markdown,-github-markdown-and-html#551html-with-github-flavoured-markdown)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[GFM blacklisted HTML tags](05-markdown,-github-markdown-and-html#gfm-blacklisted-html-tags)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[GFM whitelisted HTML tags](05-markdown,-github-markdown-and-html#gfm-whitelisted-html-tags)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[GFM HTML tags - the grey area](05-markdown,-github-markdown-and-html#gfm-html-tags--the-grey-area)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[GFM whitelisted HTML attributes](05-markdown,-github-markdown-and-html#gfm-whitelisted-html-attributes)<br>
+&emsp;&ensp;&hairsp;[5.5.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;PracticalSeries and Markdown](05-markdown,-github-markdown-and-html#552practicalseries-and-markdown)<br>
+&emsp;&ensp;&hairsp;[5.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Markdown difference between files](05-markdown,-github-markdown-and-html#56markdown-difference-between-files)<br>
 </details><!--               🟩🟩🟩 -->
 
 
