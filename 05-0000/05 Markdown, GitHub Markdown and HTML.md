@@ -166,6 +166,43 @@ In addition, there are some tags and attributes which, while not officially whit
 The following tables summarise my findings:
 
 
+#### <!--       🟥H4🟥-->GFM blacklisted HTML tags
+
+The tags that GitHub specifically does not allow (BLACKLIST) are:
+
+<table name="t-05-01" align="center"><tr>
+<td valign="top" width="200">
+    &lt;audio&gt;<br>
+    &lt;font&gt;<br>
+    &lt;form&gt;<br>
+    &lt;iframe&gt;<br>
+</td><td valign="top" width="200">
+    &lt;input&gt;<br>
+    &lt;noembed&gt;<br>
+    &lt;noframes&gt;<br>
+    &lt;output&gt;<br>
+</td><td valign="top" width="200">
+    &lt;plaintext&gt;<br>
+    &lt;script&gt;<br>
+    &lt;select&gt;<br>
+    &lt;style&gt;<br>
+</td><td valign="top" width="200">
+    &lt;textarea&gt;<br>
+    &lt;title&gt;<br>
+    &lt;video&gt;<br>
+    &lt;xmp&gt;<br>
+</td>
+</tr>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th align="left" colspan="2""><sup>
+<!-- CAPTION TEXT -->Table 5.1 &mdash; GitHub Markdown **BLACKLISTED** HTML tags
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
