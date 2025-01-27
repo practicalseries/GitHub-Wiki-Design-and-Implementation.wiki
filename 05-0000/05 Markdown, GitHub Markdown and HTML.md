@@ -142,7 +142,7 @@ In many cases (tables for example), HTML is much easier and more flexible than M
 
 The PracticalSeries Wikis use HTML a lot, particularly where tables are concerned (see <a href="pagennn#idxxx">section&nbsp;10</a>).
 
-*It seems to me that using HTML in Markdown is frowned upon; I see the point: Markdown is supposed to be easy to read and adding HTML makes it harder. It’s a fair point; the trouble is HTML is needed to make Markdown do what you want it to do. It isn’t the 1990s anymore and online documentation has come a long way. Markdown needs to be more sophisticated in what it will allow* (changing the ${\color{#C00000}\text{font}}$ *colour doesn’t seem too outrageous to me). Until Markdown is better, people will find ways around the restrictions.*
+*It seems to me that using HTML in Markdown is frowned upon; I see the point: Markdown is supposed to be easy to read and adding HTML makes it harder. It’s a fair point; the trouble is HTML is needed to make Markdown do what you want it to do. It isn’t the 1990s anymore and online documentation has come a long way. Markdown needs to be more sophisticated in what it will allow* (changing the ${\large \color{#C00000}\text{font}}$ *colour doesn’t seem too outrageous to me). Until Markdown is better, people will find ways around the restrictions.*
 
 **GitHub needs to either bite the bullet and embrace HTML or make its version of Markdown better**
 
