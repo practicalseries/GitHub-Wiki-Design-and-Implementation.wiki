@@ -125,14 +125,23 @@ Footers are just an area that appears at the bottom of the page (same width as t
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+By default, the footer is 897&nbsp;pixels wide (it won’t get any wider than this irrespective of the browser window size) and has a usable width of 850&nbsp;pixels.
 
+If the browser window width contracts to less than 996&nbsp;pixels wide, the footer is reduced in width in line with the main contents area.
 
+Footers are generally used to provide copyright, licence and colophonic information.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 4.2.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">The PracticalSeries footer
 
+The PracticalSeries Wiki footer (see figure above) shows the same navigation bar that is used in the sidebar (see <a href="#41how-sidebars-work">section&nbsp;4.1</a>. Full detail of how this navigation bar is constructed is given in <a href="pagennn#idxxx">section&nbsp;15.1</a>).
 
+The footer also contains copyright and contact details (these are common to all footers).
 
-
+Finally, like the sidebar, there is an identifier that shows the associated folder number in abbreviated form (see <a href="pagennn#idxxx">section&nbsp;15.2</a> and <a href="pagennn#idxxx">section&nbsp;16.6.1</a> for details of how to produce these imag-es).
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
