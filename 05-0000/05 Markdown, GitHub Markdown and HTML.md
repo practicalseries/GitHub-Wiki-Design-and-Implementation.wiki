@@ -323,9 +323,13 @@ In terms of HTML attributes, the following are WHITELISTED:
 
 I haven’t invented my own Markdown *“flavour”*, but I have discovered various workarounds and techniques that give consistency and a visual style to the PracticalSeries Wiki pages, things like the link to the top of the page that appears at the end of each section:
 
-<p align="center"><a href="#idtop"><strong>⬆ Top</strong></a><!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) --></p>>
+<p align="center"><a href="#idtop"><strong>⬆ Top</strong></a><!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) --></p>
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+It explains things like the collapsible content tables in the sidebar, badges and buttons, navigation bars a consistent approach to images, tables and captions &c.
+
+I cover all of these *“conventions”* in <a href="pagennn#idxxx">section&nbsp;16</a>.
 
 
 
