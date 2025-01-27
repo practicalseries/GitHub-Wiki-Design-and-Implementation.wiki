@@ -345,25 +345,25 @@ Anyway, here are the differences I’ve found
 
 <table name="l-cc-07" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW     --><tr><td>&emsp;&#x2776;<!-- 1  --></td>
-<td></td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW     --><tr><td>&emsp;&#x2777;<!-- 1  --></td>
-<td></td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW     --><tr><td>&emsp;&#x2778;<!-- 1  --></td>
-<td></td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW     --><tr><td>&emsp;&#x2779;<!-- 1  --></td>
-<td></td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW     --><tr><td>&emsp;&#x277A;<!-- 1  --></td>
-<td></td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW     --><tr><td>&emsp;&#x277B;<!-- 1  --></td>
-<td></td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW     --><tr><td>&emsp;&#x277C;<!-- 1  --></td>
-<td></td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW     --><tr><td>&emsp;&#x277D;<!-- 1  --></td>
-<td></td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW     --><tr><td>&emsp;&#x277E;<!-- 1  --></td>
-<td></td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW     --><tr><td>&emsp;&#x277F;<!-- 1  --></td>
-<td></td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
+<td>&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="300"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List cc.7 &mdash; Indexed, mixed list
