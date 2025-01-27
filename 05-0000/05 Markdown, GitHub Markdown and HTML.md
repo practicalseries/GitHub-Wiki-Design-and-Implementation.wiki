@@ -351,7 +351,7 @@ Anyway, here are the differences I’ve found
 <!-- LIST ROW     --><tr><td valign="top">&#x2778;<!-- 2  --></td>
 <td align="left"><!-- TEXT -->HTML in GitHub Markdown does not support the <code>&numsp;</code>, <code>&emsp13;</code>, <code>&emsp14;</code>, <code>&puncsp;</code> or <code>&hairsp;</code> escape sequences. Repostitory HTML has no problems <a href="pagennn#idxxx">section&nbsp;7.2.1</a></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="500"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="700"><sup>
 <!-- CAPTION TEXT -->List 5.1 &mdash; Indexed, mixed list
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
