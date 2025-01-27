@@ -22,10 +22,51 @@ This is the official specification for what is supported by GFM, it is to a larg
 
 <a href="https://github.github.com/gfm/#html-blocks">Section&nbsp;4.6</a> for example, discusses the use of the HTML tag `<style>` (<a href="https://github.github.com/gfm/#example-114">example&nbsp;114</a>) and seems to imply it is supported by GFM. Similarly the `<script>` tag is used in <a href="https://github.github.com/gfm/#example-140">example&nbsp;140</a>; both however, are not supported by GFM. Again, the document is confusing — ***I may be missing something***.
 
+
+As an aside, the GitHub documentation for Wikis itself is actually a repository in it's own right *(it can be useful to see how GitHub do things)*. You can find it here:
+
+&emsp;&emsp;&emsp;<!--- ENTER URL -->https://github.com/github/docs/tree/main/content
+
 Next is a much more useful site:
 
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://www.markdownguide.org/
 
+This site is developed by Matt Cone and is a comprehensive list of what Markdown can do. The only slight problem is that is covers various different types of Markdown alternatives (GitHub Flavoured Markdown is only one of many) and the different variations all support different levels of complexity and function; they are all effectively different version of Markdown.
 
+This site was my goto reference for Markdown and the use of HTML within GitHub flavoured markdown.
+The following covers the features of Markdown in a concise form, it was written by John Gruber who, it so happens, invented Markdown:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://daringfireball.net/projects/markdown/basics
+
+There is one other site listed here that is a bit of an oddball, but I think it may turn out to be quite useful, it’s certainly clever:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://pragmaticpineapple.com/adding-custom-html-and-css-to-github-readme/
+
+GitHub Flavoured Markdown supports the use of SVG images. Now it turns out that you can do quite a lot with the SVG format (SVG is really just a container for code that usually renders a graphical image in a vector format). 
+
+SVG supports the use of a `ForeignObject` element and this element can contain HTML and also inline CSS, it is a way around the HTML restrictions imposed by GitHub *(given their obsession with security, I’m surprised they allow it)*.
+
+I haven’t used this yet, I don’t know enough about the SVG content language, but it is intriguing.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 5.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">An overview of Markdown
+
+Markdown is a lightweight Markup language *(It’s a bit stupid I know, Markdown, Markup… I blame the Linux people.)*.
+
+Markup languages are things like HTML, they use a lot of tags and a complex grouping of styles and elements to provide a very flexible arrangement for formatting text on web pages.
+
+Markdown is a simpler version of Markup, it uses plain text with certain specific characters that in some way format the text *(i.e. make headings, tables, bold, italic &c.)*. Markdown is not as flexible as markup. Comparing Markdown with HTML, Markdown does not provide the intricate styling available to HTML, but it is much easier to read, understand and use.
+
+Markdown is not a programming language (in the sense that HTML is) and it does not require the same level of understanding (Markup languages like HTML, due to their complex syntax and tags, require more time and effort to understand and to write and modify the content of a page or document).
+
+Markdown is designed to be easy to learn and accessible for beginners, but is also limited in what can be achieved. It is not a replacement for Word processors or HTML.
+
+Markdown was created by [John Gruber](https://en.wikipedia.org/wiki/John_Gruber) in 2004 and is the default mechanism for documenting repositories in GitHub (any file on GitHub that ends with the `.md` extension is a Markdown file). The following sections explain in some detail how Markdown and the GitHub version of Markdown (called *“GitHub Flavoured Markdown”* or GFM) work.
+
+Markdown is not generally application specific; it is designed to be platform independent. In our case though, we are using Markdown because that is what GitHub requires us to do for its Wiki pages *(yes, there are other languages: AcsiiDoc, Creole, MediaWiki &c. but they are not widely used. Everybody uses Markdown)*.
 
 
 
