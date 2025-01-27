@@ -166,7 +166,7 @@ In addition, there are some tags and attributes which, while not officially whit
 The following tables summarise my findings:
 
 <br><br>
-#### <!--       🟥H4🟥-->GFM blacklisted HTML tags
+#### <!--       🟥H4🟥--><u>GFM blacklisted HTML tags</u>
 
 The tags that GitHub specifically does not allow (**BLACKLIST**) are:
 
