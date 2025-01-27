@@ -72,7 +72,7 @@ Markdown is not generally application specific; it is designed to be platform in
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## 5.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">An overview of Markdown
+## 5.3<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">How Markdown works
 
 Markdown is written in a plain text file with the extension .md. Markdown files are normally created in a text editor (in my case this is Microsoft’s Visual Studio Code or more commonly just VS Code). The following is an extract of the Markdown file for this page:
 
@@ -106,9 +106,25 @@ For the purposes of producing a GitHub Wiki, all that is needed is the first par
 
 GitHub helps the writing process (on its website), by allowing the written `.md` file to be previewed. Within VS Code, the extension: [Markdown Preview Enhanced](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced)  does the same thing.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 5.4<!--      🟥H2🟥--><img width="086" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown flavours
 
+Virtually every implementation of Markdown uses a slightly different version, each with its own features and variations. These are referred to as *“flavours”* of Markdown *(I know, the terminology is awful)*.
 
+In the case of GitHub, the only thing we need to know about is GitHub Flavoured Markdown (GFM).
+
+### 5.4.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">GitHub Flavoured Markdown (GFM)
+
+There is a common set of rules for basic Markdown, these include adding headings, images, links, emphasis &c. This is called **basic Markdown syntax**.
+
+GitHub needed a bit more than this; they want to include tables, code fragments, flow charts, task lists and links to GitHub elements. These additions are referred to as **GitHub Flavoured Markdown** or **GFM**. 
+
+Finally, there is the extended Markdown syntax, this allows the use of certain HTML tags directly within the Markdown file.
+
+The following sections give full explanations of how each of these things work and the syntax and mechanisms involved.
 
 
 
