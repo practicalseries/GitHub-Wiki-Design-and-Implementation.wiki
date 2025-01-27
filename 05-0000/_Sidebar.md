@@ -122,7 +122,7 @@ licence
 </details><!--               🟩🟩🟩 -->
 
 <details><!-- [SECTION 05]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
-<summary><a href="./05-markdown-github-markdown-and-html">5<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->5markdown-github-markdown-and-html</a>
+<summary><a href="./05-markdown-github-markdown-and-html">5<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Markdown, GitHub Markdown and HTML</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;&hairsp;[5.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Some useful Markdown sites](05-markdown-github-markdown-and-html#hea51some-useful-markdown-sitesding)<br>
