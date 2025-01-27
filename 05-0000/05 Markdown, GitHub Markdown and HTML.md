@@ -79,7 +79,7 @@ Markdown is written in a plain text file with the extension .md. Markdown files 
 <table name="f-05-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./05-0000/02-images/figm-05-01.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./05-0000/02-images/figm-05-01.png" alt="A Markdown file">
+<!-- FIGURE -->         <img width="806" src="./05-0000/02-images/figm-05-01.png" alt="A Markdown file">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 5.1 &mdash; A Markdown file
