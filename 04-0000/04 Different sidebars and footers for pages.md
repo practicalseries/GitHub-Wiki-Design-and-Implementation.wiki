@@ -16,10 +16,10 @@ It can be seen here for the PracticalSeries PAL Software Wiki:
 <table name="f-04-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./04-0000/02-images/figm-04-01.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="350" src="./04-0000/02-images/figm-04-01.png" alt="Wiki Home page">
+<!-- FIGURE -->         <img width="350" src="./04-0000/02-images/figm-04-01.png" alt="Individual sidebars and footers">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 3.1 &mdash; The Wiki Home page
+<!-- CAPTION TEXT -->   Figure 3.1 &mdash; Individual sidebars and footers for different pages
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
