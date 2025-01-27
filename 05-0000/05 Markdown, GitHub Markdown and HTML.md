@@ -195,7 +195,7 @@ The tags that GitHub specifically does not allow (BLACKLIST) are:
 </tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th align="left" colspan="4""><sup>
-<!-- CAPTION TEXT -->Table 5.1 &mdash; GitHub Markdown **BLACKLISTED** HTML tags
+<!-- CAPTION TEXT -->Table 5.1 &mdash; GitHub Markdown <strong>BLACKLISTED</strong> HTML tags
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
