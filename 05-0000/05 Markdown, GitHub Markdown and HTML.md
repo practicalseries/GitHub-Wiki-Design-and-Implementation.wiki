@@ -20,7 +20,7 @@ Firstly (for what it is worth), the official GitHub specification for GitHub fla
 
 This is the official specification for what is supported by GFM, it is to a large extent impenetrable and is difficult to understand. 
 
-<a href="https://github.github.com/gfm/#html-blocks">Section&nbsp;4.6</a> for example, discusses the use of the HTML tag `<style>` (<a href="https://github.github.com/gfm/#example-114">example&nbsp;114</a>) and seems to imply it is supported by GFM. Similarly the `<script>` tag is used in <a href="https://github.github.com/gfm/#example-140">example&nbsp;140</a>; both however, are not supported by GFM. Again, the document is confusing — I may be missing something.
+<a href="https://github.github.com/gfm/#html-blocks">Section&nbsp;4.6</a> for example, discusses the use of the HTML tag `<style>` (<a href="https://github.github.com/gfm/#example-114">example&nbsp;114</a>) and seems to imply it is supported by GFM. Similarly the `<script>` tag is used in <a href="https://github.github.com/gfm/#example-140">example&nbsp;140</a>; both however, are not supported by GFM. Again, the document is confusing — ***I may be missing something***.
 
 Next is a much more useful site:
 
