@@ -125,7 +125,7 @@ licence
 <summary><a href="./05-markdown,-github-markdown-and-html">5<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Markdown, GitHub Markdown and HTML</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp;&hairsp;[5.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Some useful Markdown sites](05-markdown,-github-markdown-and-html#hea51some-useful-markdown-sitesding)<br>
+&emsp;&ensp;&hairsp;[5.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Some useful Markdown sites](05-markdown,-github-markdown-and-html#51some-useful-markdown-sites)<br>
 &emsp;&ensp;&hairsp;[5.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;An overview of Markdown](05-markdown,-github-markdown-and-html#52an-overview-of-markdown)<br>
 &emsp;&ensp;&hairsp;[5.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How Markdown works](05-markdown,-github-markdown-and-html#53how-markdown-works)<br>
 &emsp;&ensp;&hairsp;[5.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Markdown flavours](05-markdown,-github-markdown-and-html#54markdown-flavours)<br>
