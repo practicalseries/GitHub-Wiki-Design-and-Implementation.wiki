@@ -126,6 +126,26 @@ Finally, there is the extended Markdown syntax, this allows the use of certain H
 
 The following sections give full explanations of how each of these things work and the syntax and mechanisms involved.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 5.5<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">HTML and Markdown
+
+The fact the Markdown is rendered into HTML, and the fact that Markdown by itself is lacking in certain areas, probably explains why most Markdown processors allow *certain* elements of HTML to be used directly in the Markdown text.
+
+GitHub is no exception and it supports a wide range of HTML tags and attributes. In most cases, everything that can be done with Markdown can be replicated using HTML tags and attributes.
+
+This guide is not intended to be an instruction manual for HTML (although I do have one here: https://www.practicalseries.com/1001-webdevelopment/index.html), but wherever I give an example of how to do something with Markdown, I also include the HTML equivalent.
+
+In many cases (tables for example), HTML is much easier and more flexible than Markdown.
+
+The PracticalSeries Wikis use HTML a lot, particularly where tables are concerned (see <a href="pagennn#idxxx">section&nbsp;10</a>).
+
+*It seems to me that using HTML in Markdown is frowned upon; I see the point: Markdown is supposed to be easy to read and adding HTML makes it harder. It’s a fair point; the trouble is HTML is needed to make Markdown do what you want it to do. It isn’t the 1990s anymore and online documentation has come a long way. Markdown needs to be more sophisticated in what it will allow (changing the ${\color{#c00000}\text{font}}$ colour doesn’t seem too outrageous to me). Until Markdown is better, people will find ways around the restrictions.*
+
+**GitHub needs to either bite the bullet and embrace HTML or make its version of Markdown better**
+
 
 
 
