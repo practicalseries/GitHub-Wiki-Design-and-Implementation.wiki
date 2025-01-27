@@ -164,8 +164,8 @@ When GitHub detects HTML tags in a Markdown page, it *“sanitises”* the HTML 
 In addition, there are some tags and attributes which, while not officially whitelisted by GitHub, work perfectly well. There is a useful page https://github.com/bryanbraun/github-wiki-html-test/wiki that runs through all the main HTML tags and tries them on a GitHub wiki page.
 
 The following tables summarise my findings:
-
 <br>
+
 #### <!--       🟥H4🟥--><u>GFM blacklisted HTML tags</u>
 
 The tags that GitHub specifically does not allow (**BLACKLIST**) are:
