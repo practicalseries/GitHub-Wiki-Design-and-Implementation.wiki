@@ -19,11 +19,35 @@ It can be seen here for the PracticalSeries PAL Software Wiki:
 <!-- FIGURE -->         <img width="350" src="./04-0000/02-images/figm-04-01.png" alt="Individual sidebars and footers">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 3.1 &mdash; Individual sidebars and footers for different pages
+<!-- CAPTION TEXT -->   Figure 4.1 &mdash; Individual sidebars and footers for different pages
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+GitHub Wikis always use the `_Sidebar.md` and `_Footer.md` files in the subfolder containing the page being displayed in preference to those in the root folder. 
 
+In the image above, both the `CaseNotes.md` and `Licence.md` pages have the same sidebar and footer, this is because they are both in the same subfolder `00-0000`.
+
+It really is that simple.
+
+If there is no `_Sidebar.md` or `_Footer.md` files in the current subdirectory, GitHub will use the default `_Sidebar.md` or `_Footer.md` file in the root directory (containing the `Home.md` file) instead.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 4.1<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">How sidebars work
+
+Sidebars are just an area that appears at the top-right side of the page, the PAL Software side bar for the home page looks like this:
+
+<table name="f-04-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./04-0000/02-images/figm-04-02.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="350" src="./04-0000/02-images/figm-04-02.png" alt="Sidebar arrangement">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 4.2 &mdash; Sidebar arrangement
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
