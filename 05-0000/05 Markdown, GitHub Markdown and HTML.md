@@ -205,7 +205,7 @@ The tags that GitHub specifically does not allow (**BLACKLIST**) are:
 The tags that GitHub specifically supports (**WHITELIST**) are (by tag type):
 
 <table name="t-05-02" align="center">
-<tr><h valign="top">Anchor:</th><td valign="top">&lt;a&gt;</td></tr>
+<tr><th valign="top">Anchor:</th><td valign="top">&lt;a&gt;</td></tr>
 <tr><th valign="top">Breaks:</th><td valign="top">&lt;br&gt;&ensp;&lt;hr&gt;</td></tr>
 <tr><th valign="top">Headings:</th><td valign="top">&lt;h1&gt;&ensp;&lt;h2&gt;&ensp;&lt;h3&gt;&ensp;&lt;h4&gt;&ensp;&lt;h5&gt;&ensp;&lt;h6&gt;</td></tr>
 <tr><th valign="top">Images:</td><td valign="top">&lt;img&gt;</td></tr>
