@@ -104,7 +104,7 @@ Markdown files are not *“what you see is what you get”* (WYSIWIG) files like
 
 For the purposes of producing a GitHub Wiki, all that is needed is the first part — it is necessary to write the Wiki content. GitHub does the rest.
 
-GitHub helps the writing process (on its website), by allowing the written `.md` file to be previewed. Within VS Code, the extension: ${\large \color{#446FBD}\text{Markdown\ Preview\ Enhanced }}$ does the same thing.
+GitHub helps the writing process (on its website), by allowing the written `.md` file to be previewed. Within VS Code, the extension: [Markdown Preview Enhanced](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced)  does the same thing.
 
 
 
