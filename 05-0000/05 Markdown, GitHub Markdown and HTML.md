@@ -357,7 +357,7 @@ Anyway, here are the differences I’ve found
 &emsp;&#x277F;<!-- 10 -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
 <!-- END OF LIST -->  </td></tr>
 <!-- CAPTION -->      <tr>
-<!-- LIST WIDTH -->            <th align="left" width="700">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>&thinsp;
+<!-- LIST WIDTH -->            <th align="left" width="850">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>&thinsp;
 <!-- CAPTION TEXT -->List 1.6 &mdash; Reversed, indexed list
                     </sup></th></tr>
 </table>                             <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
