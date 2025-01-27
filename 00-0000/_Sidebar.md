@@ -21,7 +21,7 @@ casenotes
 licence
 01-introducing-the-github-wiki
 02-imposing-a-folder-structure-on-a-wiki
-03-a-folder-structure-for-a-wiki
+03-a-wiki-folder-structure
 04-different-sidebars-and-footers
 05-markdown-github-markdown-and-html
 -->

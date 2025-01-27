@@ -2,10 +2,10 @@
 
 <table align="center"><tr><!-- NAVIGATION BAR -->
         <td align="center"><!-- PREVIOUS PAGE -->
-                <a class="hlink" href="03-a-folder-structure-for-a-wiki">
+                <a class="hlink" href="03-a-wiki-folder-structure">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center"><!-- PREVIOUS CHAPTER -->
-                <a class="hlink" href="03-a-folder-structure-for-a-wiki">
+                <a class="hlink" href="03-a-wiki-folder-structure">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><!-- HOME -->
                 <a class="hlink" href="home">
@@ -25,7 +25,7 @@ casenotes
 licence
 01-introducing-the-github-wiki
 02-imposing-a-folder-structure-on-a-wiki
-03-a-folder-structure-for-a-wiki
+03-a-wiki-folder-structure
 04-different-sidebars-and-footers
 05-markdown-github-markdown-and-html
 -->
