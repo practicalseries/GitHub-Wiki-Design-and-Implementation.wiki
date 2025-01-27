@@ -146,7 +146,7 @@ The PracticalSeries Wikis use HTML a lot, particularly where tables are concerne
 
 **GitHub needs to either bite the bullet and embrace HTML or make its version of Markdown better**
 
-${\large\color{#C00000}\text{p.s.\ If\ you\ want\ to\ know\ how\ I\ got\ the\ red\ text\ in\ there,\ see}$ <a href="pagennn#idxxx">section&nbsp;14.6</a>.*
+${\large\color{#C00000}\text{p.s.\ If\ you\ want\ to\ know\ how\ I\ got\ the\ red\ text\ in\ there,\ see}}$ <a href="pagennn#idxxx">section&nbsp;14.6</a>.*
 
 
 
