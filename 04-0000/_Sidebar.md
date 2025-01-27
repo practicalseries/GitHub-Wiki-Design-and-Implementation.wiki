@@ -116,7 +116,7 @@ licence
 
 &emsp;&ensp;&hairsp;[4.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How sidebars work](#41how-sidebars-work)<br>
 &emsp;&ensp;&hairsp;[4.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The PracticalSeries sidebar](#411the-practicalseries-sidebar)<br>
-&emsp;&ensp;&hairsp;[4.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How footers work](pae#42how-footers-work)<br>
+&emsp;&ensp;&hairsp;[4.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;How footers work](#42how-footers-work)<br>
 &emsp;&ensp;&hairsp;[4.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The PracticalSeries footer](#421the-practicalseries-footer)<br>
 </details><!--               🟩🟩🟩 -->
 
