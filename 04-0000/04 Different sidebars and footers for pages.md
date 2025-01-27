@@ -4,7 +4,7 @@
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-ccss--eaq-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
 
-# 4<!--         🟥H1🟥--><img width="100" height="1" src="https://psop.uk/wi-s" alt="Spacer">04 Different sidebars and footers for pages
+# 4<!--         🟥H1🟥--><img width="100" height="1" src="https://psop.uk/wi-s" alt="Spacer">Different sidebars and footers for pages
 
 It was mentioned earlier (<a href="03-a-wiki-folder-structure#33page-naming-and-wiki-limits">section&nbsp;3.3</a> <!-- Off-page Section -->
 section ) that the PS Wiki pages require the ability for each Wiki page to have its own sidebar and footer (rather than using the default sidebar and footer created using GitHub). It turns out that this is remarkably easy, the only problem being that it has to be done on a local machine and then pushed to GitHub. It can’t be done via the GitHub website directly.
