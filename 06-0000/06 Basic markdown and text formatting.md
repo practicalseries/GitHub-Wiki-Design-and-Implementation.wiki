@@ -90,6 +90,11 @@ Taking the first 29 lines of the above extract (these are complete lines and end
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+By most publishing standards, these figures are way too high, the lines are too long for comfortable reading.
+
+Some good rules of thumb are: to have between 9.5 to 15 words per line, this equates to 45-90 characters per line (including spaces) or between 2-3 lowercase alphabets (without spaces).
+
+While it may be too high, we are however, stuck with it. GitHub determines these things.
 
 
 
