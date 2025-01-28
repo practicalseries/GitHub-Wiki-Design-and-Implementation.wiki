@@ -145,7 +145,13 @@ Tab characters are at best ignore and at worst convert text into a code fragment
                    </tr>
 <!-- DATA ROW -->  <tr>
                      <td align="left"><code>In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</code></td>
-                     <td align="left"><code>&lt;p&gt;In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.&lt;/p&gt;</code></td>
+                     <td align="left">
+
+```html
+&lt;p&gt;In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.&lt;/p&gt;
+```
+                     
+                     </td>
                      <td align="left">In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</td>
                    </tr>
 <!-- CAPTION -->   <tr>
@@ -153,13 +159,6 @@ Tab characters are at best ignore and at worst convert text into a code fragment
 <!-- CAPTION TEXT -->Table cc.1 &mdash; Body text examples
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-
-
-
-
-
-
 
 
 
