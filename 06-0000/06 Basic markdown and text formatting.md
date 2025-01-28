@@ -38,7 +38,7 @@ The font colour is a dark grey colour (not black), it is the colour `rgb(31, 35,
 <table name="f-06-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./06-0000/02-images/figm-06-02.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="806" src="./06-0000/02-images/figm-06-02.png" alt="Body text colour">
+<!-- FIGURE -->         <img width="89" src="./06-0000/02-images/figm-06-02.png" alt="Body text colour">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 6.2 &mdash; Body text font colour
