@@ -57,6 +57,7 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 ### 1.4.2<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 2.1.1<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 2.1.2<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
+### 2.1.4<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 2.2.2<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 2.2.4<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 2.1.10<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
@@ -206,6 +207,27 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th align="left" colspan="2""><sup>
 <!-- CAPTION TEXT -->Table cc.1 &mdash; Description
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+## 🟥 Markdown table
+
+
+<table name="t-06-03" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+    <tr>       
+<!-- HEADER ROW --><th width="297">MARKDOWN</th>
+                     <th width="297">HTML</th>
+                     <th width="297">GITHUB OUTPUT</th>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td align="left"><code>Text</code></td>
+                     <td align="left"><code>&lt;p&gt;Text&lt;/p&gt;</code></td>
+                     <td align="left">Text</td>
+                   </tr>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th align="left" colspan="3""><sup>
+<!-- CAPTION TEXT -->Table cc.1 &mdash; Body text examples
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 

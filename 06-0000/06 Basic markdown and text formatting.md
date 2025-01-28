@@ -125,10 +125,34 @@ Both sidebars and footers can have body text within them. Body text in sidebars 
                            </sup></th></tr>
 </table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
+GitHub always ignores multiple spaces (unless they’re at the end of a line in which case it can be treated as a line break, see <a href="#idxxx">section&nbsp;6.2.2</a>).
 
+GitHub always ignores multiple blank lines (it acts as if there is only one blank line, <a href="#idxxx">section&nbsp;6.2</a>).
 
+Tab characters are at best ignore and at worst convert text into a code fragment, see <a href="pagennn#idxxx">section&nbsp;13</a>.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 2.1.4<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Body text examples
+
+<table name="t-06-03" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+    <tr>       
+<!-- HEADER ROW --><th width="297">MARKDOWN</th>
+                     <th width="297">HTML</th>
+                     <th width="297">GITHUB OUTPUT</th>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td align="left"><code>In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</code></td>
+                     <td align="left"><code>&lt;p&gt;In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.&lt;/p&gt;</code></td>
+                     <td align="left">In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</td>
+                   </tr>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th align="left" colspan="3""><sup>
+<!-- CAPTION TEXT -->Table cc.1 &mdash; Body text examples
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
