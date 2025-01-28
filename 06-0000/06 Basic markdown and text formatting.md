@@ -107,6 +107,46 @@ Both sidebars and footers can have body text within them. Body text in sidebars 
 > [!NOTE]<!-- NOTE ALERT -->
 > *GitHub sidebar and footer body text is always 12&nbsp;px high (as opposed to 16&nbsp;px in the main body text) and has a line spacing of 18&nbsp;px (main body text line spacing 24&nbsp;px) or 150% (this is the same ratio as main body text).*
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 6.1.3<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Body text Markdown rules
+
+
+<table name="l-02-01" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td valign="top">&#x2776</td><td>Text</td></tr>
+<tr><td valign="top">&#x2777</td><td>Text</td></tr>
+<tr><td valign="top">&#x2778</td><td>Text<br><br><!-- In cell image -->
+    <img src="./02-0000/02-images/figm-02-02.png" alt="Clone a Wiki step 4"></td></tr>
+<tr><td valign="top">&#x2779</td><td>Text</td></tr>
+<tr><td valign="top">&#x277A</td><td>Text</td></tr>
+<tr><td valign="top">&#x277B</td><td>Text</td></tr>
+<tr><td valign="top">&#x277C</td><td>Text</td></tr>
+<tr><td valign="top">&#x277D</td><td>Text</td></tr>
+<tr><td valign="top">&#x277E</td><td>Text</td></tr>
+<tr><td valign="top">&#x277F</td><td>Text</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 2.1 &mdash; Cloning a Wiki
+                           </sup></th></tr>
+</table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
