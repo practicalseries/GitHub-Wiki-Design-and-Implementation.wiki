@@ -149,13 +149,13 @@ Tab characters are at best ignore and at worst convert text into a code fragment
 <!-- HEADER ROW --><th colspan="2" align="left">HTML</th>
                 </tr>
 <!-- HTML ROW --><tr>
-                <td align="left">
+                <td colspan="2" align="left">
 
 ```html
 <p>In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</p>
 ```
 
-                </td></tr>
+</td></tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th align="left" colspan="2"><sup>
 <!-- CAPTION TEXT -->Table 6.3 &mdash; Body text examples
