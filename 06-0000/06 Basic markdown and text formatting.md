@@ -53,7 +53,7 @@ The font colour is a dark grey colour (not black), it is the colour `rgb(31, 35,
 
 GitHub displays the body text in a responsive manner. At browser screen widths of 1280&nbsp;px or more, the main area of the screen is shown at a full width that never exceeds 896&nbsp;px (this is as wide as it gets). At this width, the body text displays an average of 21.2 words per line (this is based on the following extract):
 
-<hr>
+<hr><!-- HORIZONTAL LINE - BLANK LINE ABOVE AND BELOW -->
 
 **Body text extract for metrics**
 
@@ -61,7 +61,7 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 
 > *This is an extract  from “Race to the Moon”: Cox, Catherine Bly & Charles Murray (1989). Published by Simon and Schuster. There is a Kindle version by the same authors, but it is just called [Apollo](https://www.amazon.co.uk/Apollo-Catherine-Bly-Cox-ebook/dp/B003KN3Z4M/).*
 
-<hr>
+<hr><!-- HORIZONTAL LINE - BLANK LINE ABOVE AND BELOW -->
 
 **Below is a series of lowercase alphabets, also used for page metrics:**
 
@@ -69,8 +69,26 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 
 <hr><!-- HORIZONTAL LINE - BLANK LINE ABOVE AND BELOW -->
 
+Taking the first 29 lines of the above extract (these are complete lines and end with the phrase *“to ignite simultaneously and sustain”)*, the metrics are:
 
-
+<table name="t-06-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- DATA ROW -->  <tr>
+                     <td width="400">Average number of words per line:</td>
+                     <td width="400">21.2</td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>Average number of characters per line:</td>
+                     <td>123 (including spaces)</td>
+                   </tr>
+<!-- DATA ROW -->  <tr>
+                     <td>Lowercase alphabets:</td>
+                     <td>5.4 (without spaces)</td>
+                   </tr>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th align="left" colspan="2""><sup>
+<!-- CAPTION TEXT -->Table 6.1 &mdash; GitHub body text metrics
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
