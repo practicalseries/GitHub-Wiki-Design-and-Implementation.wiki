@@ -96,7 +96,16 @@ Some good rules of thumb are: to have between 9.5 to 15 words per line, this equ
 
 While it may be too high, we are however, stuck with it. GitHub determines these things.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 6.1.2<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Body text in sidebars and footers
+
+Both sidebars and footers can have body text within them. Body text in sidebars and footers is smaller than that in the main window. 
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *GitHub sidebar and footer body text is always 12&nbsp;px high (as opposed to 16&nbsp;px in the main body text) and has a line spacing of 18&nbsp;px (main body text line spacing 24&nbsp;px) or 150% (this is the same ratio as main body text).*
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
