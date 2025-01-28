@@ -28,11 +28,10 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The GitHub site is responsive in terms of screen width and sidebar (the sidebar drops to the bottom of the page at lower resolutions), the text narrows and line-wraps as the screen narrows. It does not however, change point size.
 
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum.
-
-
+> [!NOTE]<!-- NOTE ALERT -->
+> *GitHub body text is always 16px high and is in the Segoe UI font, (pronounced seg-o-ee) on a Windows machine. The line spacing is fixed at 24 px (giving a line spacing of 150% which is a bit big; most body text has line spacing in the range 120-145%).*
 
 
 
