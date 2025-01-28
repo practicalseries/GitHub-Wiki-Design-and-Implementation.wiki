@@ -73,8 +73,8 @@ Taking the first 29 lines of the above extract (these are complete lines and end
 
 <table name="t-06-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- DATA ROW -->  <tr>
-                     <td width="400">Average number of words per line:</td>
-                     <td width="400">21.2</td>
+                     <td width="350">Average number of words per line:</td>
+                     <td width="350">21.2</td>
                    </tr>
 <!-- DATA ROW -->  <tr>
                      <td>Average number of characters per line:</td>
