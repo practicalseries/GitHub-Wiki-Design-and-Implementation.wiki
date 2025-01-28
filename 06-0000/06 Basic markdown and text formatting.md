@@ -62,6 +62,8 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 
 > *This is an extract  from “Race to the Moon”: Cox, Catherine Bly & Charles Murray (1989). Published by Simon and Schuster. There is a Kindle version by the same authors, but it is just called [Apollo](https://www.amazon.co.uk/Apollo-Catherine-Bly-Cox-ebook/dp/B003KN3Z4M/).*
 
+<hr>
+
 **Below is a series of lowercase alphabets, also used for page metrics:**
 
 <hr><!-- HORIZONTAL LINE - BLANK LINE ABOVE AND BELOW -->
