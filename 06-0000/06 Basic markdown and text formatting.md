@@ -65,7 +65,6 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 
 **Below is a series of lowercase alphabets, also used for page metrics:**
 
-<hr><!-- HORIZONTAL LINE - BLANK LINE ABOVE AND BELOW -->
 <u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz<u>a</u>bcdefghijklmnopqrstuvwxyz
 
 <hr><!-- HORIZONTAL LINE - BLANK LINE ABOVE AND BELOW -->
