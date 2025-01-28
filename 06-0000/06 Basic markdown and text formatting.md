@@ -138,26 +138,37 @@ Tab characters are at best ignore and at worst convert text into a code fragment
 ### 2.1.4<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Body text examples
 
 <table name="t-06-03" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-                <tr>       
-<!-- HEADER ROW --><th width="297">MARKDOWN</th>
-                   <th width="297">GITHUB OUTPUT</th>
+<!-- Header row --> <tr>
+                        <th align="center">Markdown, HTML equivalence and GitHub output</th>
                     </tr>
-<!-- MD ROW --> <tr>
-                   <td align="left"><code>In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</code></td>
-<!-- GIT-OP ROW --><td align="left">In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</td>
-                </tr>
-<!-- HEADER ROW --><th colspan="2" align="left">HTML</th>
-                </tr>
-<!-- HTML ROW --><tr>
-                <td colspan="2" align="left">
+<!-- Header row --> <tr>
+                        <th align="left">MARKDOWN</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><!-- MARKDOWN TEXT BELOW -->
 
-```html
-<p>In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</p>
+```md
+In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.
 ```
 
 </td></tr>
+<!-- Header row --> <tr>
+                        <th align="left">HTML</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><!-- HTML TEXT BELOW -->
+
+```html
+<p> In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</p>
+```
+
+</td></tr>
+<!-- Header row --> <tr>
+                        <th align="left">GITHUB OUTPUT</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
+In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.
+</td></tr>
 <!-- CAPTION -->   <tr>
-<!-- LIST WIDTH -->  <th align="left" colspan="2"><sup>
+<!-- LIST WIDTH -->  <th align="left"><sup>
 <!-- CAPTION TEXT -->Table 6.3 &mdash; Body text examples
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
