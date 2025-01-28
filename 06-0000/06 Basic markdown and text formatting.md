@@ -148,12 +148,12 @@ Tab characters are at best ignore and at worst convert text into a code fragment
                      <td align="left">
 
 ```html
-<p>>In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</p>
+<p>In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</p>
 ```
                      
-                     </td>
-                     <td align="left">In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</td>
-                   </tr>
+</td>
+<td align="left">In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</td>
+</tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th align="left" colspan="3""><sup>
 <!-- CAPTION TEXT -->Table cc.1 &mdash; Body text examples
