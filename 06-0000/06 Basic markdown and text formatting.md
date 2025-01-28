@@ -115,19 +115,12 @@ Both sidebars and footers can have body text within them. Body text in sidebars 
 
 
 <table name="l-02-01" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
-<tr><td valign="top">&#x2776</td><td>Text</td></tr>
-<tr><td valign="top">&#x2777</td><td>Text</td></tr>
-<tr><td valign="top">&#x2778</td><td>Text<br><br><!-- In cell image -->
-    <img src="./02-0000/02-images/figm-02-02.png" alt="Clone a Wiki step 4"></td></tr>
-<tr><td valign="top">&#x2779</td><td>Text</td></tr>
-<tr><td valign="top">&#x277A</td><td>Text</td></tr>
-<tr><td valign="top">&#x277B</td><td>Text</td></tr>
-<tr><td valign="top">&#x277C</td><td>Text</td></tr>
-<tr><td valign="top">&#x277D</td><td>Text</td></tr>
-<tr><td valign="top">&#x277E</td><td>Text</td></tr>
-<tr><td valign="top">&#x277F</td><td>Text</td></tr>
+<tr><td valign="top">&#x2776</td><td>GitHub will ignore multiple consecutive spaces (it will treat them as a single space)</td></tr>
+<tr><td valign="top">&#x2777</td><td>Always leave a blank line between paragraphs (<a href="#idxxx">section&nbsp;6.2</a>)</td></tr>
+<tr><td valign="top">&#x2778</td><td>Multiple blank lines will be ignored (treated as a single blank line, see <a href="#idxxx">section&nbsp;6.2</a>)</td></tr>
+<tr><td valign="top">&#x2779</td><td>Never use the tab character</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="400"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 2.1 &mdash; Cloning a Wiki
                            </sup></th></tr>
 </table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
