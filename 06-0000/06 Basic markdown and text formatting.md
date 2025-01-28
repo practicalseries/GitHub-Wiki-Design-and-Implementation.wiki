@@ -33,8 +33,17 @@ The GitHub site is responsive in terms of screen width and sidebar (the sidebar 
 > [!NOTE]<!-- NOTE ALERT -->
 > *GitHub body text is always 16px high and is in the Segoe UI font, (pronounced seg-o-ee) on a Windows machine. The line spacing is fixed at 24 px (giving a line spacing of 150% which is a bit big; most body text has line spacing in the range 120-145%).*
 
+The font colour is a dark grey colour (not black), it is the colour `rgb(31, 35, 40)` or hex colour `#1F2328`. It looks like this:
 
-
+<table name="f-06-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./06-0000/02-images/figm-06-02.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="806" src="./06-0000/02-images/figm-06-02.png" alt="Body text colour">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 6.2 &mdash; Body text font colour
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
