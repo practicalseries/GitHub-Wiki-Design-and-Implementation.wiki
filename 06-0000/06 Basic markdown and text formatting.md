@@ -123,7 +123,7 @@ Both sidebars and footers can have body text within them. Body text in sidebars 
 <!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
     <td><!-- TEXT -->Never use the tab character</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="548"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 6.1 &mdash; Body text Markdown rules
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
