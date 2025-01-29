@@ -441,7 +441,7 @@ Paragraph 3<br>Paragraph 4
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
 
-Paragraph 1<br><br><br><br><br><br>
+Paragraph 1<br>
 Paragraph 2
 
 Paragraph 3<br>Paragraph 4
