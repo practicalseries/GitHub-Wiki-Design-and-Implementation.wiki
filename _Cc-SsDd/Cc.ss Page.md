@@ -445,7 +445,6 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <table name="l-cc-07" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW     --><tr><td>&emsp;&#x2777;<!-- 2  --></td>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 1  --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 1  --></td>
