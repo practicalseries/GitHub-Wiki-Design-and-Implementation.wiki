@@ -492,7 +492,7 @@ Paragraph 3<br>Paragraph 4
 <!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
 
 <a href="./06-0000/02-images/figm-06-02a.png" title="Opens larger image">
-<!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02a.png" alt="Clone a Wiki"></a>
+<!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02a.png?bxno=1437" alt="Clone a Wiki"></a>
 
 Text Line
 
