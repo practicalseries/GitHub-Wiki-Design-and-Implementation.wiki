@@ -618,7 +618,7 @@ The HTML `<p>` tag does produce the correct paragraph spacing (same as a blank l
 
 It is a feature of Markdown that two trailing spaces at the end of a line will force a line break.
 
-<img width="118" height="1" src="https://psop.uk/wi-s" alt="Spacer">${\LARGE \color{#c00000}\text{DO\ NOT\ USE\ TRAILING\ SPACE\ LINE\ BREAKS}}$ <!-- ⚪inline colour⚪ --> </p>
+<img width="118" height="1" src="https://psop.uk/wi-s" alt="Spacer">${\LARGE \color{#c00000}\text{DO\ NOT\ USE\ TRAILING\ SPACE\ LINE\ BREAKS}}$ <!-- ⚪inline colour⚪ -->
 
 It is hard to see two spaces at the end of a line (they don’t show up in most editors), The following shows how it works:
 
@@ -766,3 +766,22 @@ Consectetur
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
+
+- [6Basic Markdown and text formatting](#6basic-markdown-and-text-formatting)
+  - [6.1Body text and fonts](#61body-text-and-fonts)
+    - [6.1.1Body text responsive design](#611body-text-responsive-design)
+    - [6.1.2Body text in sidebars and footers](#612body-text-in-sidebars-and-footers)
+    - [6.1.3Body text Markdown rules](#613body-text-markdown-rules)
+    - [2.1.4Body text examples](#214body-text-examples)
+    - [6.1.5Alignment of Body text](#615alignment-of-body-text)
+      - [Left aligned text (default)     ](#left-aligned-text-default)
+      - [Right aligned text     ](#right-aligned-text)
+      - [Centred text     ](#centred-text)
+      - [Justified text     ](#justified-text)
+    - [6.1.6Body text properties](#616body-text-properties)
+  - [6.2Paragraphs and line breaks](#62paragraphs-and-line-breaks)
+    - [6.2.1Forced line break](#621forced-line-break)
+    - [6.2.2Blank line and a line break](#622blank-line-and-a-line-break)
+    - [6.2.3Trailing space line break](#623trailing-space-line-break)
+    - [6.2.4Paragraph and line break Markdown rules](#624paragraph-and-line-break-markdown-rules)
+    - [6.2.5Paragraph and line break examples](#625paragraph-and-line-break-examples)

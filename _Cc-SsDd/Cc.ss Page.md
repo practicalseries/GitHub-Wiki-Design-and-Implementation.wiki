@@ -842,6 +842,7 @@ ${\large \color{#00B050}\text{KeyCode}}$ <!-- ⚪Short key⚪ -->
 
 &emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{Indented}}$ <!-- ⚪Indented⚪ -->
 
+<img width="118" height="1" src="https://psop.uk/wi-s" alt="Spacer">${\LARGE \color{#C00000}\text{DO\ NOT\ USE\ TRAILING\ SPACE\ LINE\ BREAKS}}$ <!-- ⚪Indented emphasis⚪ -->
 
 
 #C00000<!-- RED -->
@@ -860,6 +861,7 @@ ${\large \color{#00B050}\text{KeyCode}}$ <!-- ⚪Short key⚪ -->
 #00C050<!-- HTML -->
 #B00000<!-- GITHUB OUTPUT -->
 #1F883D<!-- BUTTON -->
+#C00000<!-- WARNING TEXT -->
 
 #BF504D<!-- PS colour match - red -->
 #E60D18<!-- PS colour match - bright red (WIP) -->
