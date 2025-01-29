@@ -142,7 +142,7 @@ Tab characters are at best ignore and at worst convert text into a code fragment
                         <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
                     </tr>
 <!-- Header row --> <tr>
-                        <th align="left">${\large \color{#0050B0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left">${\large \color{#0000B0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 <!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
 
@@ -151,7 +151,7 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 ```
 <p> </p></td></tr><!-- MARKDOWN END OF ROW -->
 <!-- Header row --> <tr>
-                        <th align="left">${\large \color{#00B050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left">${\large \color{#00B000}\text{H\ T\ M\ L}}$ 🔽</th>
                     </tr>
 <!-- HTML row -->   <tr><td align="left"><br><!-- HTML BELOW -->
 
