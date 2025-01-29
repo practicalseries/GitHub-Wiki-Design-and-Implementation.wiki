@@ -711,8 +711,93 @@ Consectetur elit.<br><br>
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+-----------------------------------------------
 
+<table name="t-06-12" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th colspan="3" align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
+                    </tr>
+<!-- Header row --> <tr>
+                        <th colspan="3" align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr>
+<td align="left"><br><!-- MARKDOWN BELOW -->
 
+```md
+Lorem ipsum
+
+Consectetur elit.
+```
+<p> </p></td>
+<td align="left"><br><!-- MARKDOWN BELOW -->
+
+```md
+Lorem ipsum
+
+Consectetur elit.
+```
+<p> </p></td>
+<td align="left"><br><!-- MARKDOWN BELOW -->
+
+```md
+Lorem ipsum
+
+Consectetur elit.
+```
+<p> </p></td>
+
+</tr><!-- MARKDOWN END OF ROW -->
+<!-- Header row --> <tr>
+                        <th colspan="3" align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr>
+<td align="left"><br><!-- HTML BELOW -->
+
+```html
+<p>Lorem ipsum</p>
+<p>Consectetur elit</p>
+```
+<p> </p></td>
+<td align="left"><br><!-- HTML BELOW -->
+
+```html
+<p>Lorem ipsum</p>
+<p>Consectetur elit</p>
+```
+<p> </p></td>
+<td align="left"><br><!-- HTML BELOW -->
+
+```html
+<p>Lorem ipsum</p>
+<p>Consectetur elit</p>
+```
+<p> </p></td>
+</tr><!-- HTML END OF ROW -->
+<!-- Header row --> <tr>
+                        <th colspan="3" align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr>
+<td align="left"><br><!-- GITHUB OUTPUT BELOW -->
+Lorem ipsum
+
+Consectetur elit.<br><br>
+</td>
+<td align="left"><br><!-- GITHUB OUTPUT BELOW -->
+Lorem ipsum
+
+Consectetur elit.<br><br>
+</td>
+<td align="left"><br><!-- GITHUB OUTPUT BELOW -->
+Lorem ipsum
+
+Consectetur elit.<br><br>
+</td>
+</tr>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th colspan="3" width="600" align="left"><sup>
+<!-- CAPTION TEXT -->Table 6.12 &mdash; Paragraph and line break examples
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
