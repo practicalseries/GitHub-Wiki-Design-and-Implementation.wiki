@@ -364,9 +364,11 @@ Paragraph 2
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
+
 Paragraph 1
 
 Paragraph 2
+
 <br><br>
 </td></tr>
 <!-- CAPTION -->   <tr>
