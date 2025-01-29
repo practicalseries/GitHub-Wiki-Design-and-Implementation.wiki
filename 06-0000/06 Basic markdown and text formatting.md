@@ -180,6 +180,7 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 
 Markdown does not allow for the alignment of body text, it does however support HTML alignments with the use of the `align` attribute:
 
+<br><br>
 #### <!--       🟥H4🟥--><u>Left aligned text (default)&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 <table name="t-06-03" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
