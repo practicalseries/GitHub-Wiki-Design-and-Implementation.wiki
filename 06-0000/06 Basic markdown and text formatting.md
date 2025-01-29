@@ -164,7 +164,7 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
 In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.
-<br>
+<br><br>
 </td></tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th align="left"><sup>
