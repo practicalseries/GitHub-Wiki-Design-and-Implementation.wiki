@@ -403,15 +403,55 @@ Paragraph 2
 </td></tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th width="600" align="left"><sup>
-<!-- CAPTION TEXT -->Table 6.6 &mdash; Separating paragraphs (multiple blank lines are ignored)
+<!-- CAPTION TEXT -->Table 6.6 &mdash; Unseparated paragraphs
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+In this example, GitHub effectively ignores the physical line break after Paragraph 1 (the actual line break cause by hitting the enter key).
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 6.2.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Forced line break
 
+This is the correct mechanism for forcing a line break in Markdown.
 
+To force a line break, use `<br>` at the end of the line where the break is to occur, the `<br>` can also be used within lines:
 
+<table name="t-06-07" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
+                    </tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
+
+```md
+Paragraph 1<br>
+Paragraph 2
+
+Paragraph 3<br>Paragraph 4
+
+```
+<p> </p></td></tr><!-- MARKDOWN END OF ROW -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
+
+Paragraph 1<br>
+Paragraph 2
+
+Paragraph 3<br>Paragraph 4
+
+</td></tr>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th width="600" align="left"><sup>
+<!-- CAPTION TEXT -->Table 6.7 &mdash; Unseparated paragraphs
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
