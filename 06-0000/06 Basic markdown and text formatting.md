@@ -299,19 +299,19 @@ Justifies the text in the body text area *(the text is aligned with both margins
 
 The following are the GitHub properties applied body text:
 
-<table name="t-06-04" align="center"><tr>
-        <th> </th>
-        <th>MAIN WINDOW PROPERTIES</th>
-        <th>SIDEBAR AND FOOTER VARIATIONS</th>
-    </tr><tr>
-        <td align="left">Body text<br><br><br><br><br></td>
+<table name="t-06-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+        <tr colspan="2"><th>Body text properties</th></tr>
+        <tr><th>MAIN WINDOW PROPERTIES</th>
+        <th>SIDEBAR AND FOOTER VARIATIONS</th></tr>
+    <tr>
         <td align="left">Font: Segoe UI<br>Colour: <code>rgb(31, 35, 40) #1F2328</code><br>Font size: 16px<br>Line spacing: 24px (150%)<br>Underlined: No</td>
         <td align="left">Font: Segoe UI<br>Colour: <code>rgb(31, 35, 40) #1F2328</code><br><strong>Font size: 12px<br>Line spacing: 18px</strong> (150%)<br>Underlined: No</td>
     </tr>
-    <tr><!-- TABLE CAPTION START -->
-    <th colspan="3" align="center"><sup>Table 6.4 &mdash; Body text properties</sup></th>
-    </tr><!-- TABLE CAPTION END -->
-</table><!-- TABLE END-->     
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th align="left" colspan="2""><sup>
+<!-- CAPTION TEXT -->Table cc.1 &mdash; Description
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
