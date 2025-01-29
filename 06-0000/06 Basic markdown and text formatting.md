@@ -615,7 +615,7 @@ The HTML `<p>` tag does produce the correct paragraph spacing (same as a blank l
 
 It is a feature of Markdown that two trailing spaces at the end of a line will force a line break.
 
-<p align="center">${\HUGE \color{#c00000}\text{DO\ NOT\ USE\ TRAILING\ SPACE\ LINE\ BREAKS}}$ <!-- ⚪inline colour⚪ --> </p>
+<p align="center">${\LARGE \color{#c00000}\text{DO\ NOT\ USE\ TRAILING\ SPACE\ LINE\ BREAKS}}$ <!-- ⚪inline colour⚪ --> </p>
 
 
 DO NOT USE TRAILING SPACE LINE BREAKS.
