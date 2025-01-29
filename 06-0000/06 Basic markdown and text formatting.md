@@ -150,7 +150,7 @@ Tab characters are at best ignore and at worst convert text into a code fragment
 In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.
 ```
 
-<br><br></td></tr>
+<br></td></tr>
 <!-- Header row --> <tr>
                         <th align="left">HTML</th>
                     </tr>
