@@ -244,12 +244,12 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
                         <th align="left" colspan="2">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr>
-<!-- OP cell 1 -->    <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- OP cell 1 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 🔵🔵🔵GITHUB_CODE🔵🔵🔵
 
 </td><!-- 🔵OP END CELL 1 (BLANK LINE ABOVE)🔵 -->
-<!-- OP cell 2 -->    <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- OP cell 2 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 🔵🔵🔵GITHUB_CODE🔵🔵🔵
 
@@ -327,17 +327,17 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
                         <th align="left" colspan="3">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr>
-<!-- OP cell 1 -->    <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- OP cell 1 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 🔵🔵🔵GITHUB_CODE🔵🔵🔵
 
 </td><!-- 🔵OP END CELL 1 (BLANK LINE ABOVE)🔵 -->
-<!-- OP cell 2 -->    <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- OP cell 2 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 🔵🔵🔵GITHUB_CODE🔵🔵🔵
 
 </td><!-- 🔵OP END CELL 2 (BLANK LINE ABOVE)🔵 -->
-<!-- OP cell 3 -->    <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- OP cell 3 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 🔵🔵🔵GITHUB_CODE🔵🔵🔵
 
@@ -381,7 +381,7 @@ Copy caption from table Standard Markdown, HTML, Output table if required
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
-<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 🔵🔵🔵GITHUB_CODE🔵🔵🔵
 
@@ -415,7 +415,7 @@ Copy caption from table Standard Markdown, HTML, Output table if required
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
-<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 🔵🔵🔵GITHUB_CODE🔵🔵🔵
 
