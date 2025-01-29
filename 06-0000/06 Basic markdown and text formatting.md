@@ -160,7 +160,7 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 ```
 <p> </p></td></tr><!-- HTML END OF ROW -->
 <!-- Header row --> <tr>
-                        <th align="left">${\large \color{#B00000}\text{🔽G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
 In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.
@@ -176,9 +176,21 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 6.1.5<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
+### 6.1.5<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Alignment of Body text
 
 Markdown does not allow for the alignment of body text, it does however support HTML alignments with the use of the `align` attribute:
+
+
+
+
+
+
+
+
+
+
+
+
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
