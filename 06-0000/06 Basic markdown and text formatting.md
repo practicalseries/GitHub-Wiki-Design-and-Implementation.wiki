@@ -497,7 +497,7 @@ Paragraph 3<br>Paragraph 4
 </td></tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th width="600" align="left"><sup>
-<!-- CAPTION TEXT -->Table 6.7 &mdash; A single <code><br></code>
+<!-- CAPTION TEXT -->Table 6.7 &mdash; A single <code>&lt;br&gt;</code>
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
