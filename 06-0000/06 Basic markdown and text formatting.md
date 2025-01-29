@@ -300,7 +300,6 @@ Justifies the text in the body text area *(the text is aligned with both margins
 The following are the GitHub properties applied body text:
 
 <table name="t-06-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-    <tr><th colspan="2" align="right"><sup>Body text properties</sup></th>
     <tr><th width="300">MAIN WINDOW PROPERTIES</th>
         <th width="300">SIDEBAR AND FOOTER VARIATIONS</th>
     </tr>
