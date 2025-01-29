@@ -628,7 +628,7 @@ It is hard to see two spaces at the end of a line (they don’t show up in most 
                     </tr>
 <!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
 
-```md <!-- MARKDOWN BELOW -->
+```md
 Paragraph 1  
 Paragraph 2
 ```
@@ -648,9 +648,62 @@ Paragraph 2
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 6.2.4<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Paragraph and line break Markdown rules
 
 
+<table name="l-06-01" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td valign="top">&#x2776</td><td>Always leave a single blank line between paragraphs (multiple blank lines have no effect) or use HTML <code>&lt;p&gt;</code> tags</td></tr>
+<tr><td valign="top">&#x2777</td><td>Do not indent paragraphs at all (tabs will be misinterpreted, multiple spaces will be treated as single space)</td></tr>
+<tr><td valign="top">&#x2778</td><td>Always use <code>&lt;br&gt;</code> to force a line break</td></tr>
+<tr><td valign="top">&#x2779</td><td>4	Do not use trailing space line breaks</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="400"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 6.2 &mdash; Paragraph and line break Markdown rules
+                           </sup></th></tr>
+</table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
+<table name="t-06-12" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
+                    </tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
+
+```md
+Lorem ipsum
+
+Consectetur elit.
+```
+<p> </p></td></tr><!-- MARKDOWN END OF ROW -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- HTML BELOW -->
+
+```html
+<p>Lorem ipsum</p>
+<p>Consectetur elit</p>
+```
+<p> </p></td></tr><!-- HTML END OF ROW -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
+Lorem ipsum
+
+Consectetur elit.<br><br>
+</td></tr>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th align="left"><sup>
+<!-- CAPTION TEXT -->Table 6.12 &mdash; Paragraph and line break examples
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
