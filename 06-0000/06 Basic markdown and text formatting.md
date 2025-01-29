@@ -308,9 +308,12 @@ The following are the GitHub properties to applied body text:
         <td align="left">Font: Segoe UI<br>Colour: <code>rgb(31, 35, 40) #1F2328</code><br><strong>Font size: 12px<br>Line spacing: 18px</strong> (150%)<br>Underlined: No</td>
     </tr>
 <!-- CAPTION -->   <tr>
-<!-- LIST WIDTH -->  <th align="left" colspan="2""><sup>
+<!-- LIST WIDTH -->  <th align="left"><sup>
 <!-- CAPTION TEXT -->Table 6.4 &mdash; Body text properties
-                     </sup></th></tr>
+                     </sup></th>
+                    <th align="right"><sup>
+<!-- CAPTION TEXT -->Differences are in bold
+                     </sup></th>                     </tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 > [!NOTE]<!-- NOTE ALERT -->
