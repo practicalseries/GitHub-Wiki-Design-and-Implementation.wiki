@@ -144,7 +144,7 @@ Tab characters are at best ignore and at worst convert text into a code fragment
 <!-- Header row --> <tr>
                         <th align="left">MARKDOWN</th>
                     </tr>
-<!-- MD row -->    <tr><td align="left" height="400"><!-- MARKDOWN TEXT BELOW -->
+<!-- MD row -->    <tr><td align="left" height="200"><!-- MARKDOWN TEXT BELOW -->
 
 ```md
 In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.
