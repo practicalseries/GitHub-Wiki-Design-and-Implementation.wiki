@@ -267,7 +267,7 @@ Centres the text in the body text area.
 <br><br>
 #### <!--       🟥H4🟥--><u>Justified text&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
-Justifies the text in the body text area (the text is aligned with both margins of the page, giving it straight edges on both sides).
+Justifies the text in the body text area *(the text is aligned with both margins of the page, giving it straight edges on both sides)*.
 
 <table name="t-06-03c" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
@@ -291,7 +291,27 @@ Justifies the text in the body text area (the text is aligned with both margins 
 </td></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 6.1.6<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Body text properties
+
+The following are the GitHub properties applied body text:
+
+<table name="t-06-04" align="center"><tr>
+        <th> </th>
+        <th>MAIN WINDOW PROPERTIES</th>
+        <th>SIDEBAR AND FOOTER VARIATIONS</th>
+    </tr><tr>
+        <td align="left">Body text<br><br><br><br><br></td>
+        <td align="left">Font: Segoe UI<br>Colour: <code>rgb(31, 35, 40) #1F2328</code><br>Font size: 16px<br>Line spacing: 24px (150%)<br>Underlined: No</td>
+        <td align="left">Font: Segoe UI<br>Colour: <code>rgb(31, 35, 40) #1F2328</code><br><strong>Font size: 12px<br>Line spacing: 18px</strong> (150%)<br>Underlined: No</td>
+    </tr>
+    <tr><!-- TABLE CAPTION START -->
+    <th colspan="3" align="center"><sup>Table 6.4 &mdash; Body text properties</sup></th>
+    </tr><!-- TABLE CAPTION END -->
+</table><!-- TABLE END-->     
 
 
 
