@@ -492,14 +492,12 @@ Paragraph 3<br>Paragraph 4
 <!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
 
 <a href="./06-0000/02-images/figm-06-02a.png" title="Opens larger image">
-<!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02a.png?bxno=1437" alt="Clone a Wiki"></a>
-
-Text Line
+<!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02a.png" alt="Clone a Wiki"></a>
 
 </td></tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th width="600" align="left"><sup>
-<!-- CAPTION TEXT -->Table 6.7 &mdash; A single `<br>`
+<!-- CAPTION TEXT -->Table 6.7 &mdash; A single <code><br></code>
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
