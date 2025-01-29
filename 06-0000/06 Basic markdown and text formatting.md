@@ -441,7 +441,7 @@ Paragraph 3<br>Paragraph 4
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
 
-Paragraph 1<br>
+Paragraph 1<br><br><br><br><br><br>
 Paragraph 2
 
 Paragraph 3<br>Paragraph 4
@@ -453,6 +453,9 @@ Paragraph 3<br>Paragraph 4
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+Using `<br>` forces the text following onto the next immediate line (there is no blank line in-between). In the above example, the blank line between paragraphs 2 and 3 is because there is a blank line in the Markdown. 
+
+The `<br>` can be used consecutively to give the spacing required *(they are not ignored like blank lines)*.
 
 
 
