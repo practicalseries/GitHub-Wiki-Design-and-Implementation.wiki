@@ -560,7 +560,7 @@ Text line 3 (blank line above)
 <!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
 
 <a href="./06-0000/02-images/figm-06-02c.png" title="Opens larger image">
-<!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02c.jpg" alt="Blank line break"></a>
+<!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02c.png" alt="Blank line break"></a>
 
 </td></tr>
 <!-- CAPTION -->   <tr>
