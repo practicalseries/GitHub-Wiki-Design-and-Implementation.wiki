@@ -203,10 +203,6 @@ Markdown does not allow for the alignment of body text, it does however support 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
 <br><br>
 </td></tr>
-<!-- CAPTION -->   <tr>
-<!-- LIST WIDTH -->  <th align="left"><sup>
-<!-- CAPTION TEXT -->Table 6.3 &mdash; Body text examples
-                     </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
