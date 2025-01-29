@@ -311,7 +311,7 @@ The following are the GitHub properties to applied body text:
 <!-- LIST WIDTH -->  <th align="left"><sup>
 <!-- CAPTION TEXT -->Table 6.4 &mdash; Body text properties
                      </sup></th>
-                    <th align="right"><sup>
+                    <th align="left"><sup>
 <!-- CAPTION TEXT -->Differences are in bold
                      </sup></th>                     </tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
