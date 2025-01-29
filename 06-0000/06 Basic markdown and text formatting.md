@@ -363,7 +363,7 @@ Paragraph 2
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
-<!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
+<!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
 
 Paragraph 1
 
