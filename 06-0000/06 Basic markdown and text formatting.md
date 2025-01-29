@@ -331,7 +331,7 @@ Paragraphs must be separated by a blank line.
 
 Multiple blank lines are treated as a single blank line; this can be seen below:
 
-<table name="t-cc-02" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-06-05" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
                     </tr>
@@ -372,7 +372,7 @@ Paragraph 2
 </td></tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th width="600" align="left"><sup>
-<!-- CAPTION TEXT -->Table cc.2 &mdash; Body text examples
+<!-- CAPTION TEXT -->Table 6.5 &mdash; Separating paragraphs
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
