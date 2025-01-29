@@ -314,7 +314,7 @@ The following are the GitHub properties to applied body text:
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 > [!NOTE]<!-- NOTE ALERT -->
-> *These figures are for a Windows PC using a 2560 × 1560 monitor at native res-olution, the browser is Edge set to a zoom of 100%. Where there are differences between the columns, these are highlighted in bold.*
+> *These figures are for a Windows PC using a 2560 × 1560 monitor at native resolution, the browser is Edge set to a zoom of 100%. Where there are differences between the columns, these are highlighted in bold.*
 
 
 
