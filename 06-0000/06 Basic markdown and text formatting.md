@@ -333,7 +333,7 @@ Multiple blank lines are treated as a single blank line; this can be seen below:
 
 <table name="t-06-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
+                        <th align="right"><sup>Markdown and GitHub output</sup></th>
                     </tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -380,7 +380,7 @@ Leaving out the blank line between paragraphs, causes the paragraphs to merge to
 
 <table name="t-06-05" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
+                        <th align="right"><sup>Markdown and GitHub output</sup></th>
                     </tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -421,7 +421,7 @@ To force a line break, use `<br>` at the end of the line where the break is to o
 
 <table name="t-06-06" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
+                        <th align="right"><sup>Markdown and GitHub output</sup></th>
                     </tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -471,7 +471,7 @@ Using one `<br>` forces the text following onto the next
 
 <table name="t-06-07" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
+                        <th align="right"><sup>Markdown and GitHub output</sup></th>
                     </tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -507,7 +507,7 @@ In the next example, there are two `<br>` line breaks:
 
 <table name="t-06-08" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
+                        <th align="right"><sup>Markdown and GitHub output</sup></th>
                     </tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -518,7 +518,6 @@ In the next example, there are two `<br>` line breaks:
 Text line 1
 <br><br>
 Text line 3 (2 x forced breaks above)
-
 ```
 <p> </p></td></tr><!-- MARKDOWN END OF ROW -->
 <!-- Header row --> <tr>
@@ -536,7 +535,39 @@ Text line 3 (2 x forced breaks above)
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+As expected, there is now a blank line in the middle. The top-line (on the right) is in line with the first line of text (on the left) and the bottom-line lines up with the third line of text and there is a blank line in the middle. *All well and good.*
 
+Now look at this, this is Markdown with a blank line separating the paragraphs:
+
+<table name="t-06-08" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th align="right"><sup>Markdown and GitHub output</sup></th>
+                    </tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
+
+```md
+Text line 1
+
+Text line 3 (blank line above)
+```
+<p> </p></td></tr><!-- MARKDOWN END OF ROW -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
+
+<a href="./06-0000/02-images/figm-06-02c.png" title="Opens larger image">
+<!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02c.png" alt="Blank line break"></a>
+
+</td></tr>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th width="600" align="left"><sup>
+<!-- CAPTION TEXT -->Table 6.8 &mdash; A blank line between paragraphs
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
