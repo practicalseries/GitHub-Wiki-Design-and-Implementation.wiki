@@ -121,7 +121,7 @@ Both sidebars and footers can have body text within them. Body text in sidebars 
 <tr><td valign="top">&#x2779</td><td>Never use the tab character</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="400"><sup>
-<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 6.1 &mdash; Body text Markdown rules
+<!-- CAPTION TEXT --><!-- TEXT -->List 6.1 &mdash; Body text Markdown rules
                            </sup></th></tr>
 </table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -662,7 +662,7 @@ Paragraph 2
 <tr><td valign="top">&#x2779</td><td>Do not use trailing space line breaks<br></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="548"><sup>
-<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 6.2 &mdash; Paragraph and line break Markdown rules
+<!-- CAPTION TEXT --><!-- TEXT -->List 6.2 &mdash; Paragraph and line break Markdown rules
                            </sup></th></tr>
 </table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
