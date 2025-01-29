@@ -142,7 +142,7 @@ Tab characters are at best ignore and at worst convert text into a code fragment
                         <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
                     </tr>
 <!-- Header row --> <tr>
-                        <th align="left">MARKDOWN</th>
+                        <th align="left">MARKDOWN 🔽</th>
                     </tr>
 <!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN TEXT BELOW -->
 
@@ -151,7 +151,7 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 ```
 <p> </p></td></tr>
 <!-- Header row --> <tr>
-                        <th align="left">HTML</th>
+                        <th align="left">HTML 🔽</th>
                     </tr>
 <!-- MD row -->    <tr><td align="left"><br><!-- HTML TEXT BELOW -->
 
@@ -160,7 +160,7 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 ```
 <p> </p></td></tr>
 <!-- Header row --> <tr>
-                        <th align="left">GITHUB OUTPUT</th>
+                        <th align="left">GITHUB OUTPUT 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
 In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.
