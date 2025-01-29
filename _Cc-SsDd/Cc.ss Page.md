@@ -185,7 +185,7 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table c.n &mdash; Body text examples
+<!-- CAPTION TEXT -->Table c.n &mdash; Standard_Markdown_HTML_Output_table
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -220,6 +220,8 @@ Copy caption from table Standard Markdown, HTML, Output table if required
 <br>
 
 ## 🟥 Simplified HTML, Output table (no caption)
+
+Copy caption from table Standard Markdown, HTML, Output table if required
 
 <table name="t-cc-nnx" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="600" align="right"><sup>HTML and GitHub output
