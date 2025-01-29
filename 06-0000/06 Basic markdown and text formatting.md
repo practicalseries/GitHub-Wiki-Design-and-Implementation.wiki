@@ -774,18 +774,23 @@ Consectetur.
                     </tr>
 <!-- GIT row -->    <tr>
 <td align="left"><!-- GITHUB OUTPUT BELOW -->
+
 Lorem ipsum
 
 Consectetur
+
 </td>
-<td align="left"><br><!-- GITHUB OUTPUT BELOW -->
+<td align="left"><!-- GITHUB OUTPUT BELOW -->
+
 Lorem ipsum<br>
-Consectetur<br><br>
+Consectetur
+
 </td>
-<td align="left"><br><!-- GITHUB OUTPUT BELOW -->
+<td align="left"></td><!-- GITHUB OUTPUT BELOW -->
+
 Lorem ipsum<br><br>
 Consectetur
-<br><br>
+
 </td>
 </tr>
 <!-- CAPTION -->   <tr>
