@@ -166,7 +166,7 @@ In addition, there are some tags and attributes which, while not officially whit
 The following tables summarise my findings:
 
 <br><br>
-#### <!--       🟥H4🟥--><u>GFM blacklisted HTML tags&emsp;&emsp;&emsp;&emsp;&emsp;</u>
+#### <!--       🟥H4🟥--><u>GFM blacklisted HTML tags<img width="052" height="1" src="https://psop.uk/wi-s" alt="Spacer"></u>
 
 The tags that GitHub specifically does not allow (**BLACKLIST**) are:
 
