@@ -239,7 +239,7 @@ Forces text to the right-hand side of the body text area.
 
 Centres the text in the body text area.
 
-<table name="t-06-03b" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-06-03c" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th align="right"><sup>HTML and GitHub output</sup></th>
                     </tr>
