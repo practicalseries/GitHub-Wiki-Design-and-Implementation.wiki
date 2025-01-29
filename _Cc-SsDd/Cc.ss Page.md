@@ -211,7 +211,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
-## 🟥 Markdown table
+## 🟥 Standard Markdown, HTML, Output table
 
 
 <table name="t-cc-02" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
@@ -247,6 +247,32 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- LIST WIDTH -->  <th align="left"><sup>
 <!-- CAPTION TEXT -->Table cc.2 &mdash; Body text examples
                      </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+## 🟥 Simplified HTML, Output table (no caption)
+
+
+<table name="t-cc-03a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th align="right"><sup>HTML and GitHub output</sup></th>
+                    </tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- HTML BELOW -->
+
+```html
+🔵🔵🔵HTML_CODE_RAW🔵🔵🔵
+```
+<p> </p></td></tr><!-- HTML END OF ROW -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
+🔵🔵🔵GITHUB_CODE🔵🔵🔵
+<br><br>
+</td></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
