@@ -732,16 +732,14 @@ Consectetur elit.
 <td align="left"><br><!-- MARKDOWN BELOW -->
 
 ```md
-Lorem ipsum
-
+Lorem ipsum<br>
 Consectetur elit.
 ```
 <p> </p></td>
 <td align="left"><br><!-- MARKDOWN BELOW -->
 
 ```md
-Lorem ipsum
-
+Lorem ipsum<br><br>
 Consectetur elit.
 ```
 <p> </p></td>
@@ -761,15 +759,13 @@ Consectetur elit.
 <td align="left"><br><!-- HTML BELOW -->
 
 ```html
-<p>Lorem ipsum</p>
-<p>Consectetur elit</p>
+<p>Lorem ipsum<br>Consectetur elit</p>
 ```
 <p> </p></td>
 <td align="left"><br><!-- HTML BELOW -->
 
 ```html
-<p>Lorem ipsum</p>
-<p>Consectetur elit</p>
+<p>Lorem ipsum<br><br>Consectetur elit</p>
 ```
 <p> </p></td>
 </tr><!-- HTML END OF ROW -->
@@ -783,14 +779,13 @@ Lorem ipsum
 Consectetur elit.<br><br>
 </td>
 <td align="left"><br><!-- GITHUB OUTPUT BELOW -->
-Lorem ipsum
-
+Lorem ipsum<br>
 Consectetur elit.<br><br>
 </td>
 <td align="left"><br><!-- GITHUB OUTPUT BELOW -->
-Lorem ipsum
-
-Consectetur elit.<br><br>
+Lorem ipsum<br><br>
+Consectetur elit
+<br><br>
 </td>
 </tr>
 <!-- CAPTION -->   <tr>
