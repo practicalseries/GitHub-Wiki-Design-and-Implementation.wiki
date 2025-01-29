@@ -786,7 +786,7 @@ Lorem ipsum<br>
 Consectetur
 
 </td>
-<td align="left"></td><!-- GITHUB OUTPUT BELOW -->
+<td align="left"><!-- GITHUB OUTPUT BELOW -->
 
 Lorem ipsum<br><br>
 Consectetur
