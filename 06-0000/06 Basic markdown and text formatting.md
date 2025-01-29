@@ -300,8 +300,8 @@ Justifies the text in the body text area *(the text is aligned with both margins
 The following are the GitHub properties to applied body text:
 
 <table name="t-06-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-    <tr><th width="350">MAIN WINDOW PROPERTIES</th>
-        <th width="350">SIDEBAR AND FOOTER VARIATIONS</th>
+    <tr><th width="350" align="left">MAIN WINDOW PROPERTIES</th>
+        <th width="350" align="left">SIDEBAR AND FOOTER VARIATIONS</th>
     </tr>
     <tr>
         <td align="left">Font: Segoe UI<br>Colour: <code>rgb(31, 35, 40) #1F2328</code><br>Font size: 16px<br>Line spacing: 24px (150%)<br>Underlined: No</td>
