@@ -297,7 +297,7 @@ Justifies the text in the body text area *(the text is aligned with both margins
 
 ### 6.1.6<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Body text properties
 
-The following are the GitHub properties applied body text:
+The following are the GitHub properties to applied body text:
 
 <table name="t-06-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
     <tr><th width="300">MAIN WINDOW PROPERTIES</th>
@@ -313,6 +313,8 @@ The following are the GitHub properties applied body text:
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *These figures are for a Windows PC using a 2560 × 1560 monitor at native res-olution, the browser is Edge set to a zoom of 100%. Where there are differences between the columns, these are highlighted in bold.*
 
 
 
