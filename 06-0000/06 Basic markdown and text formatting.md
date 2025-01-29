@@ -142,7 +142,7 @@ Tab characters are at best ignore and at worst convert text into a code fragment
                         <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
                     </tr>
 <!-- Header row --> <tr>
-                        <th align="left"> ${\large \color{#1F883D}\text{M\A\R\K\D\O\W\N}}$ 🔽</th>
+                        <th align="left"> ${\large \color{#1F883D}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 <!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
 
