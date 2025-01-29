@@ -501,6 +501,11 @@ Paragraph 3<br>Paragraph 4
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+In the GitHub output above, I’ve shown the actual output on the right-hand side, the left side *(highlighted in blue)* with the dotted orange line and `Text Line` shows the standard linespacing used by GitHub *(this is the linespacing if a line wraps around at the edge of the screen)*.
+
+It can be seen that using a single `<br>` simply forces the text onto the next line (as you would expect).
+
+In the next example, there are two `<br>` line breaks:
 
 
 
