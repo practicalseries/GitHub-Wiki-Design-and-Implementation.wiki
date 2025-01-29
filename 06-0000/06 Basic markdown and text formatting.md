@@ -516,8 +516,9 @@ In the next example, there are two `<br>` line breaks:
 
 ```md
 Text line 1
-<br>
-Text line 2 (forced break above)
+<br><br>
+Text line 3 (2 x forced breaks above)
+
 ```
 <p> </p></td></tr><!-- MARKDOWN END OF ROW -->
 <!-- Header row --> <tr>
