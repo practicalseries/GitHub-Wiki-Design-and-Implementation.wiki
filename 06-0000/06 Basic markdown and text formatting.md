@@ -340,7 +340,7 @@ Multiple blank lines are treated as a single blank line; this can be seen below:
                     </tr>
 <!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
 
-```md
+```md=
 Paragraph 1
 
 Paragraph 2
