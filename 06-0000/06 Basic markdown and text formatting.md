@@ -700,7 +700,7 @@ Lorem ipsum
 Consectetur elit.<br><br>
 </td></tr>
 <!-- CAPTION -->   <tr>
-<!-- LIST WIDTH -->  <th align="left"><sup>
+<!-- LIST WIDTH -->  <th width="600" align="left"><sup>
 <!-- CAPTION TEXT -->Table 6.12 &mdash; Paragraph and line break examples
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
