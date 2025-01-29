@@ -569,6 +569,13 @@ Text line 3 (blank line above)
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**The blank line does not put in the spacing of a full blank line** *(it is actually ⅔ of a blank line)*.
+
+*So what does this mean?*
+
+Well, it means that normal paragraph spacing created by leaving a blank line between paragraphs, cannot be replicated by forced line breaks, one line break is not big enough, two is too big.
+
+The HTML `<p>` tag does produce the correct paragraph spacing (same as a blank line)
 
 
 
