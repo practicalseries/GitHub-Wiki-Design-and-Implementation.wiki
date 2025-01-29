@@ -267,7 +267,7 @@ Centres the text in the body text area.
 <br><br>
 #### <!--       🟥H4🟥--><u>Justified text&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
-Justifies the text in the body text area.
+Justifies the text in the body text area (the text is aligned with both margins of the page, giving it straight edges on both sides).
 
 <table name="t-06-03c" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
