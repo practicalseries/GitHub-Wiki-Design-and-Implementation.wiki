@@ -151,7 +151,7 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 ```
 <p> </p></td></tr><!-- MARKDOWN END OF ROW -->
 <!-- Header row --> <tr>
-                        <th align="left">HTML 🔽</th>
+                        <th align="left">${\large \color{#00B050}\text{H\ T\ M\ L}}$ 🔽</th>
                     </tr>
 <!-- HTML row -->   <tr><td align="left"><br><!-- HTML BELOW -->
 
@@ -160,7 +160,7 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 ```
 <p> </p></td></tr><!-- HTML END OF ROW -->
 <!-- Header row --> <tr>
-                        <th align="left">GITHUB OUTPUT 🔽</th>
+                        <th align="left">${\large \color{#B05000}\text{G\ I\ T\ H\ U\ B\ \ O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
 In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.
