@@ -491,9 +491,8 @@ Paragraph 3<br>Paragraph 4
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
 
-<!-- LINK -->         <a href="./06-0000/02-images/figm-06-02a.png" title="Opens larger image">
-<!-- FIGURE -->         <img width="850" src="./06-0000/02-images/figm-06-02a.png" alt="Clone a Wiki">
-                    </a>
+<a href="./06-0000/02-images/figm-06-02a.png" title="Opens larger image">
+<!-- FIGURE -->         <img width="850" src="./06-0000/02-images/figm-06-02a.png" alt="Clone a Wiki"></a>
 
 </td></tr>
 <!-- CAPTION -->   <tr>
