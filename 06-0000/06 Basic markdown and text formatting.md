@@ -142,23 +142,23 @@ Tab characters are at best ignore and at worst convert text into a code fragment
                         <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
                     </tr>
 <!-- Header row --> <tr>
-                        <th align="left">MARKDOWN 🔽</th>
+                        <th align="left"> ${\large \color{#1F883D}\text{MARKDOWN}}$ 🔽</th>
                     </tr>
-<!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN TEXT BELOW -->
+<!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
 
 ```md
 In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.
 ```
-<p> </p></td></tr>
+<p> </p></td></tr><!-- MARKDOWN END OF ROW -->
 <!-- Header row --> <tr>
                         <th align="left">HTML 🔽</th>
                     </tr>
-<!-- MD row -->    <tr><td align="left"><br><!-- HTML TEXT BELOW -->
+<!-- HTML row -->   <tr><td align="left"><br><!-- HTML BELOW -->
 
 ```html
 <p> In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</p>
 ```
-<p> </p></td></tr>
+<p> </p></td></tr><!-- HTML END OF ROW -->
 <!-- Header row --> <tr>
                         <th align="left">GITHUB OUTPUT 🔽</th>
                     </tr>
@@ -172,9 +172,13 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 6.1.5<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 
-
+Markdown does not allow for the alignment of body text, it does however support HTML alignments with the use of the `align` attribute:
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
