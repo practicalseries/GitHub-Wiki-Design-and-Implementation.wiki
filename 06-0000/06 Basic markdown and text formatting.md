@@ -137,7 +137,7 @@ Tab characters are at best ignore and at worst convert text into a code fragment
 
 ### 2.1.4<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Body text examples
 
-<table name="t-06-03" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-06-02" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
                     </tr>
@@ -168,7 +168,7 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 </td></tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th align="left"><sup>
-<!-- CAPTION TEXT -->Table 6.3 &mdash; Body text examples
+<!-- CAPTION TEXT -->Table 6.2 &mdash; Body text examples
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -185,7 +185,7 @@ Markdown does not allow for the alignment of body text, it does however support 
 
 This is the default arrangement, text is at the left-hand side of the body text area.
 
-<table name="t-06-03a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-06-02a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th align="right"><sup>HTML and GitHub output</sup></th>
                     </tr>
@@ -212,7 +212,7 @@ This is the default arrangement, text is at the left-hand side of the body text 
 
 Forces text to the right-hand side of the body text area.
 
-<table name="t-06-03b" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-06-02b" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th align="right"><sup>HTML and GitHub output</sup></th>
                     </tr>
@@ -239,7 +239,7 @@ Forces text to the right-hand side of the body text area.
 
 Centres the text in the body text area.
 
-<table name="t-06-03c" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-06-02c" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th align="right"><sup>HTML and GitHub output</sup></th>
                     </tr>
@@ -269,7 +269,7 @@ Centres the text in the body text area.
 
 Justifies the text in the body text area *(the text is aligned with both margins of the page, giving it straight edges on both sides)*.
 
-<table name="t-06-03c" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-06-02c" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th align="right"><sup>HTML and GitHub output</sup></th>
                     </tr>
@@ -299,7 +299,7 @@ Justifies the text in the body text area *(the text is aligned with both margins
 
 The following are the GitHub properties to applied body text:
 
-<table name="t-06-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-06-03" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
     <tr><th width="350" align="left">MAIN WINDOW PROPERTIES</th>
         <th width="350" align="left">SIDEBAR AND FOOTER VARIATIONS</th>
     </tr>
@@ -309,7 +309,7 @@ The following are the GitHub properties to applied body text:
     </tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th align="left"><sup>
-<!-- CAPTION TEXT -->Table 6.4 &mdash; Body text properties
+<!-- CAPTION TEXT -->Table 6.3 &mdash; Body text properties
                      </sup></th>
                     <th align="left"><sup>
 <!-- CAPTION TEXT -->Differences are in bold
@@ -331,7 +331,7 @@ Paragraphs must be separated by a blank line.
 
 Multiple blank lines are treated as a single blank line; this can be seen below:
 
-<table name="t-06-05" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-06-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
                     </tr>
@@ -372,13 +372,13 @@ Paragraph 2
 </td></tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th width="600" align="left"><sup>
-<!-- CAPTION TEXT -->Table 6.5 &mdash; Separating paragraphs (multiple blank lines are ignored)
+<!-- CAPTION TEXT -->Table 6.4 &mdash; Separating paragraphs (multiple blank lines are ignored)
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 Leaving out the blank line between paragraphs, causes the paragraphs to merge together:
 
-<table name="t-06-06" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-06-05" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
                     </tr>
@@ -403,7 +403,7 @@ Paragraph 2
 </td></tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th width="600" align="left"><sup>
-<!-- CAPTION TEXT -->Table 6.6 &mdash; Unseparated paragraphs
+<!-- CAPTION TEXT -->Table 6.5 &mdash; Unseparated paragraphs
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -418,6 +418,56 @@ In this example, GitHub effectively ignores the physical line break after Paragr
 This is the correct mechanism for forcing a line break in Markdown.
 
 To force a line break, use `<br>` at the end of the line where the break is to occur, the `<br>` can also be used within lines:
+
+<table name="t-06-06" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
+                    </tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
+
+```md
+Paragraph 1<br>
+Paragraph 2
+
+Paragraph 3<br>Paragraph 4
+
+```
+<p> </p></td></tr><!-- MARKDOWN END OF ROW -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
+
+Paragraph 1<br>
+Paragraph 2
+
+Paragraph 3<br>Paragraph 4
+
+</td></tr>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th width="600" align="left"><sup>
+<!-- CAPTION TEXT -->Table 6.6 &mdash; Forced line breaks
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+Using `<br>` forces the text following onto the next immediate line (there is no blank line in-between). In the above example, the blank line between paragraphs 2 and 3 is because there is a blank line in the Markdown. 
+
+The `<br>` can be used consecutively to give the spacing required *(they are not ignored like blank lines)*.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 6.2.2<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Blank line and a line break
+
+This is a bit odd, and I haven’t seen it mentioned anywhere else.
+
+There is a difference between leaving a blank line to separate paragraphs and using `<br>` forced line breaks.
+
+Using one `<br>` forces the text following onto the next 
 
 <table name="t-06-07" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
@@ -441,28 +491,16 @@ Paragraph 3<br>Paragraph 4
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
 
-Paragraph 1<br>
-Paragraph 2
-
-Paragraph 3<br>Paragraph 4
+<!-- LINK -->         <a href="./06-0000/02-images/figm-06-02a.png" title="Opens larger image">
+<!-- FIGURE -->         <img width="850" src="./06-0000/02-images/figm-06-02a.png" alt="Clone a Wiki">
+                    </a>
 
 </td></tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th width="600" align="left"><sup>
-<!-- CAPTION TEXT -->Table 6.7 &mdash; Forced line breaks
+<!-- CAPTION TEXT -->Table 6.7 &mdash; A single `<br>`
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-Using `<br>` forces the text following onto the next immediate line (there is no blank line in-between). In the above example, the blank line between paragraphs 2 and 3 is because there is a blank line in the Markdown. 
-
-The `<br>` can be used consecutively to give the spacing required *(they are not ignored like blank lines)*.
-
-
-
-
-
-
-
 
 
 
