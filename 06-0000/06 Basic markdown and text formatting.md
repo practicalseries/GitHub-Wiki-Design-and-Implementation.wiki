@@ -369,7 +369,7 @@ Paragraph 1
 
 Paragraph 2
 
-<br><br>
+<br>
 </td></tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th width="600" align="left"><sup>
