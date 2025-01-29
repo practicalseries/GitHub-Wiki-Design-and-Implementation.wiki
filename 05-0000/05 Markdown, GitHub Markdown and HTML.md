@@ -200,7 +200,7 @@ The tags that GitHub specifically does not allow (**BLACKLIST**) are:
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 <br><br>
-#### <!--       🟥H4🟥--><u>GFM whitelisted HTML tags</u>
+#### <!--       🟥H4🟥--><u>GFM whitelisted HTML tags&emsp;&emsp;&emsp;&emsp;&emsp;</u>
 
 The tags that GitHub specifically supports (**WHITELIST**) are (by tag type):
 
@@ -220,14 +220,14 @@ The tags that GitHub specifically supports (**WHITELIST**) are (by tag type):
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 <br><br>
-#### <!--       🟥H4🟥--><u>GFM HTML tags &mdash; the grey area</u>
+#### <!--       🟥H4🟥--><u>GFM HTML tags &mdash; the grey area&emsp;&emsp;&emsp;&emsp;&emsp;</u>
 
 Tags that are not in either the blacklist or the whitelist are a grey area. Things like `<section>` work, things like `<option>` don't.
 
 A rough rule of thumb is that harmless or informative static tags like `<section>` and `<figure>` work, tags that have some form of live data or have an interaction or excesive influence like `<time>` and `<option>` do not work.
 
 <br><br>
-#### <!--       🟥H4🟥--><u>GFM whitelisted HTML attributes</u>
+#### <!--       🟥H4🟥--><u>GFM whitelisted HTML attributes&emsp;&emsp;&emsp;&emsp;&emsp;</u>
 
 In terms of HTML attributes, the following are WHITELISTED:
 
