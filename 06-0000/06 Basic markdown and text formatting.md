@@ -627,8 +627,8 @@ It is hard to see two spaces at the end of a line (they don’t show up in most 
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 <!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
-<!--BLANK LINE -->
-```md
+
+```md <!-- MARKDOWN BELOW -->
 Paragraph 1  
 Paragraph 2
 ```
