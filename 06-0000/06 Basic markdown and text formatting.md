@@ -654,20 +654,6 @@ Paragraph 2
 
 ### 6.2.4<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Paragraph and line break Markdown rules
 
-
-<table name="l-06-01" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
-<tr><td valign="top">&#x2776</td><td>Always leave a single blank line between paragraphs (multiple blank lines have no effect) or use HTML <code>&lt;p&gt;</code> tags</td></tr>
-<tr><td valign="top">&#x2777</td><td>Do not indent paragraphs at all (tabs will be misinterpreted, multiple spaces will be treated as single space)</td></tr>
-<tr><td valign="top">&#x2778</td><td>Always use <code>&lt;br&gt;</code> to force a line break</td></tr>
-<tr><td valign="top">&#x2779</td><td>Do not use trailing space line breaks<br></td></tr>
-<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="548"><sup>
-<!-- CAPTION TEXT --><!-- TEXT -->List 6.2 &mdash; Paragraph and line break Markdown rules
-                           </sup></th></tr>
-</table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
-
---------------
-
 <table name="l-06-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
     <td><!-- TEXT -->Always leave a single blank line between paragraphs (multiple blank lines have no effect) or use HTML <code>&lt;p&gt;</code> tags</td></tr>
@@ -682,14 +668,6 @@ Paragraph 2
 <!-- CAPTION TEXT --><!-- TEXT -->List 6.2 &mdash; Paragraph and line break Markdown rules
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
-
-
-
-
-
-
-
-
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
