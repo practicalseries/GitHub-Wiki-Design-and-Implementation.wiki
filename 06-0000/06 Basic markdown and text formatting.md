@@ -180,8 +180,33 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 
 Markdown does not allow for the alignment of body text, it does however support HTML alignments with the use of the `align` attribute:
 
+#### <!--       🟥H4🟥--><img width="120" height="1" src="https://psop.uk/wi-s" alt="Spacer"><u>Left aligned text (default)&emsp;&emsp;&
 
+<table name="t-06-03" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th align="right"><sup>HTML and GitHub output</sup></th>
+                    </tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- HTML BELOW -->
 
+```html
+<p align="left">Align text to the left</p>
+```
+<p> </p></td></tr><!-- HTML END OF ROW -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
+<br><br>
+</td></tr>
+<!-- CAPTION -->   <tr>
+<!-- LIST WIDTH -->  <th align="left"><sup>
+<!-- CAPTION TEXT -->Table 6.3 &mdash; Body text examples
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
