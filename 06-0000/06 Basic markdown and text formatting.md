@@ -160,7 +160,7 @@ In principle, liquid rocket engines are simple, far simpler than the internal co
 ```
 <p> </p></td></tr><!-- HTML END OF ROW -->
 <!-- Header row --> <tr>
-                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\text{\ }O}$ 🔽</th>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\text{\ }\spacetext{G\ I\ T\ H\ U\ B}}$ 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
 In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.
