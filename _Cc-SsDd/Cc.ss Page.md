@@ -210,13 +210,13 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
                         <th align="left" colspan="2">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 <!-- MD row -->    <tr>
-<!-- MD cell 1 -->    <td width="600" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD cell 1 -->    <td width="400" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
 ```
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL 1🔴 -->
-<!-- MD cell 2 -->    <td width="600" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD cell 2 -->    <td width="400" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
@@ -281,19 +281,19 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
                         <th align="left" colspan="3">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 <!-- MD row -->    <tr>
-<!-- MD cell 1 -->    <td width="600" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD cell 1 -->    <td width="200" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
 ```
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL 1🔴 -->
-<!-- MD cell 2 -->    <td width="600" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD cell 2 -->    <td width="200" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
 ```
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL 2🔴 -->
-<!-- MD cell 3 -->    <td width="600" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD cell 3 -->    <td width="200" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
