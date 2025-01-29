@@ -90,34 +90,155 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 #   🟥🟥🟥🟥🟥                TABLES
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
+
+## 🟥 Simple table (2 column)
+
+
 <table name="t-cc-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --> <tr>
+                        <th width="400" align="center">HeadText</th>
+                        <th width="400" align="center">HeadText</th>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
+<!-- CAPTION TEXT -->Table c.n &mdash; Description
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+This is a link to <a href="#t-cc-01">Table cc.1</a>.
+
+
+## 🟥 Simple table (3 column)
+
+
+<table name="t-cc-nn" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th align="left">Character</th>
-                        <th align="left">Name</th>
-                        <th align="center">Escape symbol</th>
+                        <th width="200" align="left">HeadText</th>
+                        <th width="200" align="left">HeadText</th>
+                        <th width="200" align="left">HeadText</th>
                     </tr>
 <!-- Data row -->   <tr>
-                        <td align="left">\</td>
-                        <td align="left">Backslash</td>
-                        <td align="center">\\</td>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
                     </tr>
 <!-- Data row -->   <tr>
-                        <td align="left">`</td>
-                        <td align="left">Backtick</td>
-                        <td align="center">\`</td>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
                     </tr>
 <!-- Data row -->   <tr>
-                        <td align="left">*</td>
-                        <td align="left">Asterisk</td>
-                        <td align="center">\*</td>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
                     </tr>
-<!-- CAPTION -->    <tr><th colspan="3" align="center"><sup>
-<!-- CAPTION TEXT -->   Table cc.1 &mdash; Markdown escape characters
+<!-- CAPTION -->    <tr><th colspan="3" align="left"><sup>
+<!-- CAPTION TEXT -->   Table cc.n &mdash; Markdown escape characters
                     </sup></th></tr>
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
-This is a link to <a href="#t-cc-01">Table cc.1</a>.
+
+<br><br><br>
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥         COMMON TABLES
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+
+<br>
+
+## 🟥 Standard Markdown, HTML, Output table
+
+<table name="t-cc-nn" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="600" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+🟢🟢🟢HTML_CODE_RAW🟢🟢🟢
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><br><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+🔵🔵🔵GITHUB_CODE🔵🔵🔵
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table c.n &mdash; Body text examples
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+<br>
+
+## 🟥 Simplified Markdown and Output table (no caption)
+
+Copy caption from table Standard Markdown, HTML, Output table if required
+
+<table name="t-cc-nnx" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="600" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+🔵🔵🔵GITHUB_CODE🔵🔵🔵
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+<br>
+
+## 🟥 Simplified HTML, Output table (no caption)
+
+<table name="t-cc-nnx" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="600" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+🟢🟢🟢HTML_CODE_RAW🟢🟢🟢
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+🔵🔵🔵GITHUB_CODE🔵🔵🔵
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
 
 
 <br><br><br>
@@ -125,7 +246,7 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
 #   🟥🟥🟥🟥🟥               FIGURES
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-<br>
+
 
 ## 🟥 Single figure
 
@@ -143,6 +264,8 @@ This is a link to <a href="#f-cc-01">Figure cc.1</a>.
 <!-- ?bxno=1437 -->
 <br>
 
+
+
 ## 🟥 Single figure with link to image
 
 <table name="f-cc-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
@@ -154,6 +277,7 @@ This is a link to <a href="#f-cc-01">Figure cc.1</a>.
 <!-- CAPTION TEXT -->   Figure cc.2 &mdash; Clone a local copy of a Wiki
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
 
 
 ## 🟥 Double figure
@@ -169,10 +293,10 @@ This is a link to <a href="#f-cc-01">Figure cc.1</a>.
                     </tr>
 <!-- CAPTION -->    <tr>
                         <th align="center"><sup>
-<!-- CAPTION TEXT 1 --> Figure cc.3 &mdash; Matilda1
+<!-- CAPTION TEXT 1 --> Figure c.3 &mdash; Matilda1
                         </sup></th>
                         <th align="center"><sup>
-<!-- CAPTION TEXT 2 --> Figure cc.4 &mdash; Matilda2
+<!-- CAPTION TEXT 2 --> Figure c.4 &mdash; Matilda2
                         </sup></th>
                     </tr>
 </table>                             <!-- DBL FIGURE END🔼🔼(BLANK LINE BELOW) -->
@@ -180,100 +304,6 @@ This is a link to <a href="#f-cc-01">Figure cc.1</a>.
 
 This is a link to <a href="#f-cc-02">Figure cc.2</a>.
 This is a link to <a href="#f-cc-03">Figure cc.3</a>.
-
-
-<br><br><br>
-<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
-#   🟥🟥🟥🟥🟥         COMMON TABLES
-<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
-
-
-## 🟥 Simple table
-
-
-<table name="t-cc-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- HEADER ROW --><tr>
-                     <th width="400" align="center">HeadText</th>
-                     <th width="400" align="center">HeadText</th>
-                   </tr>
-<!-- DATA ROW -->  <tr>
-                     <td>Text</td>
-                     <td>Text</td>
-                   </tr>
-<!-- DATA ROW -->  <tr>
-                     <td>Text</td>
-                     <td>Text</td>
-                   </tr>
-<!-- CAPTION -->   <tr>
-<!-- LIST WIDTH -->  <th align="left" colspan="2""><sup>
-<!-- CAPTION TEXT -->Table cc.1 &mdash; Description
-                     </sup></th></tr>
-</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-
-## 🟥 Standard Markdown, HTML, Output table
-
-
-<table name="t-cc-02" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Header row --> <tr>
-                        <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
-                    </tr>
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                    </tr>
-<!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
-
-```md
-🔵🔵🔵MARKDOWN_CODE_RAW🔵🔵🔵
-```
-<p> </p></td></tr><!-- MARKDOWN END OF ROW -->
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
-                    </tr>
-<!-- HTML row -->   <tr><td align="left"><br><!-- HTML BELOW -->
-
-```html
-🔵🔵🔵HTML_CODE_RAW🔵🔵🔵
-```
-<p> </p></td></tr><!-- HTML END OF ROW -->
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-                    </tr>
-<!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
-🔵🔵🔵GITHUB_CODE🔵🔵🔵
-<br><br>
-</td></tr>
-<!-- CAPTION -->   <tr>
-<!-- LIST WIDTH -->  <th align="left"><sup>
-<!-- CAPTION TEXT -->Table cc.2 &mdash; Body text examples
-                     </sup></th></tr>
-</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-
-## 🟥 Simplified HTML, Output table (no caption)
-
-
-<table name="t-cc-03a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Header row --> <tr>
-                        <th align="right"><sup>HTML and GitHub output</sup></th>
-                    </tr>
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
-                    </tr>
-<!-- HTML row -->   <tr><td align="left"><br><!-- HTML BELOW -->
-
-```html
-🔵🔵🔵HTML_CODE_RAW🔵🔵🔵
-```
-<p> </p></td></tr><!-- HTML END OF ROW -->
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-                    </tr>
-<!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
-🔵🔵🔵GITHUB_CODE🔵🔵🔵
-<br><br>
-</td></tr>
-</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -286,7 +316,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Basic unordered list
 
-<table name="l-cc-01" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- UNORD LIST -->   <tr><td><ul>
 <li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
 <li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
@@ -296,7 +326,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- END OF LIST -->  </ul></td></tr>
 <!-- CAPTION -->      <tr>
 <!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
-<!-- CAPTION TEXT -->List cc.1 &mdash; Basic unordered list
+<!-- CAPTION TEXT -->List c.n &mdash; Basic unordered list
                        </sup></th></tr>
 </table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -304,7 +334,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Basic ordered list
 
-<table name="l-cc-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- ORD LIST -->     <tr><td><ol>
 <li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
 <li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
@@ -314,7 +344,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- END OF LIST -->  </ol></td></tr>
 <!-- CAPTION -->      <tr>
 <!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
-<!-- CAPTION TEXT -->List cc.2 &mdash; Basic ordered list
+<!-- CAPTION TEXT -->List c.n &mdash; Basic ordered list
                        </sup></th></tr>
 </table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -322,7 +352,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Basic (2-column) staged mixed list using GitHub OL and UL
 
-<table name="l-cc-03" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-cc-nn" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- MAIN LIST - START --><tr><td colspan="2"><ol start="1">
 <li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
 <li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
@@ -345,7 +375,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- END OF MAIN LIST --> </ol></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="400"><sup>
-<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List cc.3 &mdash; Basic staged, mixed list OL, UL
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List c.n &mdash; Basic staged, mixed list OL, UL
                           </sup></th></tr>
 </table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -353,7 +383,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Advanced (3-column) staged mixed list using GitHub OL and UL
 
-<table name="l-cc-04" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-cc-nn" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- MAIN LIST - START --><tr><td></td><!-- first cell is empty (spacer) -->
 <!-- MAIN LIST - NUMBER --> <td colspan="2"><ol start="1">
 <li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
@@ -379,7 +409,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- END OF MAIN LIST --> </ol></td></tr>
 <!-- CAPTION -->          <tr><th width="50"></th><th width="52"></th><!-- SPACERS -->
 <!-- LIST WIDTH -->         <th align="left" width="400"><sup>
-<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List cc.4 &mdash; Advanced staged, mixed list OL, UL
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List c.n &mdash; Advanced staged, mixed list OL, UL
                           </sup></th></tr>
 </table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -387,7 +417,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Indexed list - 20 numbers only
 
-<table name="l-cc-05" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- INDEXED LIST -->      <tr><td>
 &emsp;&#x2460;<!-- 1  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
 &emsp;&#x2461;<!-- 2  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
@@ -412,7 +442,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- END OF LIST -->      </td></tr>
 <!-- CAPTION -->          <tr>
 <!-- LIST WIDTH -->         <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
-<!-- CAPTION TEXT -->List cc.5 &mdash; Indexed list
+<!-- CAPTION TEXT -->List c.n &mdash; Indexed list
                           </sup></th></tr>
 </table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -420,7 +450,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Reversed Indexed list - 10 numbers only
 
-<table name="l-cc-06" align="center"><!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-cc-nn" align="center"><!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- INDEXED LIST --> <tr><td>
 &emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
 &emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
@@ -435,14 +465,15 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- END OF LIST -->  </td></tr>
 <!-- CAPTION -->      <tr>
 <!-- LIST WIDTH -->            <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>&thinsp;
-<!-- CAPTION TEXT -->List 1.6 &mdash; Reversed, indexed list
+<!-- CAPTION TEXT -->List c.n &mdash; Reversed, indexed list
                     </sup></th></tr>
 </table>                             <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
+<br>
+
 ## 🟥 Reversed, indexed 2-column
 
-
-<table name="l-cc-07" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
@@ -465,17 +496,15 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="300"><sup>
-<!-- CAPTION TEXT --><!-- TEXT -->List cc.7 &mdash; Reversed, indexed 2-column
+<!-- CAPTION TEXT --><!-- TEXT -->List c.n &mdash; Reversed, indexed 2-column
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
-
-
 
 <br>
 
 ## 🟥 Staged, indexed mixed list
 
-<table name="l-cc-07" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- MAIN LIST - START --><tr><td colspan="2">
 &emsp;&#x2460;<!-- 1  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
 &emsp;&#x2461;<!-- 2  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
@@ -512,7 +541,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- END OF MAIN LIST --> </td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="300"><sup>
-<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List cc.7 &mdash; Indexed, mixed list
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List c.n &mdash; Indexed, mixed list
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
@@ -520,7 +549,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Staged, reversed, indexed mixed list
 
-<table name="l-cc-08" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- MAIN LIST - START --><tr><td colspan="2">
 &emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
 &emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
@@ -547,13 +576,15 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- END OF MAIN LIST --> </td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="300"><sup>
-<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List cc.8 &mdash; Reverse indexed, mixed list
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List c.n &mdash; Reverse indexed, mixed list
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
+<br>
+
 ## 🟥 Reversed, indexed informational list
 
-<table name="l-02-01" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-cc-nn" align="center">  <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td valign="top">&#x2776</td><td>Text</td></tr>
 <tr><td valign="top">&#x2777</td><td>Text</td></tr>
 <tr><td valign="top">&#x2778</td><td>Text<br><br><!-- In cell image -->
@@ -567,7 +598,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <tr><td valign="top">&#x277F</td><td>Text</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="300"><sup>
-<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 2.1 &mdash; Cloning a Wiki
+<!-- CAPTION TEXT -->List c.n &mdash; Reversed, indexed informational list
                            </sup></th></tr>
 </table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -580,7 +611,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Basic task list
 
-<table name="l-cc-09" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
+<table name="l-cc-nn" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
 ⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
 ✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
@@ -597,7 +628,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- END OF SUBLIST --></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="300"><sup>&#8202;
-<!-- CAPTION TEXT -->List cc.09 &mdash; Task list
+<!-- CAPTION TEXT -->List c.n &mdash; Task list
                        </sup></th></tr>
 </table>                             <!-- TASK LIST END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -605,7 +636,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Enhanced task list
 
-<table name="l-cc-10" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
+<table name="l-cc-nn" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
 <tr><th width="52"></th><th align="left" width="300">Points and subpoints</th><th align="left" width="300">Observations</th></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
 ⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
@@ -639,7 +670,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- END OF MAIN --> </tr>
 <!-- CAPTION -->     <tr><th></th><!-- SPACER -->
                        <th align="left" colspan="2"><sup>&#8202;
-<!-- CAPTION TEXT -->List cc.10 &mdash; Enhanced task list
+<!-- CAPTION TEXT -->List c.n &mdash; Enhanced task list
                        </sup></th></tr>
 </table>                             <!-- TASK LIST END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -649,7 +680,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 #   🟥🟥🟥🟥🟥         CODE FRAGMENT
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-<table name="c-cc-01" align="center"><!-- CODE BLOCK START🔽🔽(BLANK LINE ABOVE) -->
+<table name="c-cc-nn" align="center"><!-- CODE BLOCK START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Filename --><th align="right"><code>FILENAME.ext</code></th>
 <tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
 
@@ -676,7 +707,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 </td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
 <!-- CAPTION -->     <tr>
                        <th align="center" width="200"><sup>
-<!-- CAPTION TEXT -->Code cc.1 &mdash; HTML code fragment
+<!-- CAPTION TEXT -->Code c.n &mdash; HTML code fragment
                        </sup></th></tr>
 </table>                             <!-- CODE BLOCK END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -690,7 +721,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Standard formulae
 
-<table name="e-cc-01" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="e-cc-nn" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td><!-- START OF FORMULAE BELOW (BLANK LINE BELOW) -->
 
 ```math
@@ -700,7 +731,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 </td></tr><!-- END OF FORMULAE (BLANK LINE ABOVE) --> 
 <!-- CAPTION -->     <tr>
                        <th align="center" width="400"><sup>
-<!-- CAPTION TEXT --> Equation cc.1 &mdash; General quadratic equation
+<!-- CAPTION TEXT --> Equation c.n &mdash; General quadratic equation
                        </sup></th></tr>
 </table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -708,13 +739,13 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 
 ## 🟥 Alternate formulae
 
-<table name="e-cc-02" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="e-cc-nn" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
 
 ```math
 x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 ```
-</td><th width="60"><sup>(cc.2)</sup></th></tr><!-- EQUATION NUMBER -->
+</td><th width="60"><sup>(c.n)</sup></th></tr><!-- EQUATION NUMBER -->
 </td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
 <!-- CAPTION -->     <tr>
                        <th align="center" width="400" colspan="2"><sup>
@@ -813,8 +844,37 @@ ${\large \color{#00B050}\text{KeyCode}}$ <!-- ⚪Short key⚪ -->
 
 
 
-`Text` Text entry
+#C00000<!-- RED -->
+#ED7D31<!-- ORANGE -->
+#FFFF00<!-- YELLOW -->
+#1F883D<!-- GREEN DK-->
+#00B050<!-- GREEN Lt -->
+#0070C0<!-- BLUE -->
+#4B0082<!-- INDIGO -->
+#7030A0<!-- PURPLE -->
+#923E94<!-- VIOLET -->
 
+#446FBD<!-- PAGE ID BLUE -->
+#00B050<!-- KEY CODE/MENU COMMAND -->
+#0050C0<!-- MARKDOWN -->
+#00C050<!-- HTML -->
+#B00000<!-- GITHUB OUTPUT -->
+#1F883D<!-- BUTTON -->
+
+#BF504D<!-- PS colour match - red -->
+#E60D18<!-- PS colour match - bright red (WIP) -->
+#F79545<!-- PS colour match - orange -->
+#3DB70F<!-- PS colour match - green -->
+#50CA22<!-- PS colour match - bright green -->
+#4BABC5<!-- PS colour match - turquoise -->
+#4F81BC<!-- PS colour match - blue -->
+#AB99C0<!-- PS colour match - violet -->
+#3F3F30<!-- PS colour match - grey -->
+
+#4F81BD<!-- Blue colour used for Git commands -->
+#404030<!-- Git command table background colour -->
+
+<!--  -->
 <br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥         INDEX NUMBERS
