@@ -661,10 +661,16 @@ Paragraph 2
 <tr><td valign="top">&#x2778</td><td>Always use <code>&lt;br&gt;</code> to force a line break</td></tr>
 <tr><td valign="top">&#x2779</td><td>4	Do not use trailing space line breaks</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="500"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="548"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 6.2 &mdash; Paragraph and line break Markdown rules
                            </sup></th></tr>
 </table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 6.2.5<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Paragraph and line break examples
 
 <table name="t-06-12" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
