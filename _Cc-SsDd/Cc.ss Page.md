@@ -272,7 +272,7 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
 
 
 
-## 🟥 Standard Markdown, HTML, Output table 2-columns
+## 🟥 Standard Markdown, HTML, Output table 3-columns
 
 <table name="t-cc-nn" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
