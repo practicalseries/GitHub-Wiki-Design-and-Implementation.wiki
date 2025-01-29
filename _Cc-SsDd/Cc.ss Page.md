@@ -219,7 +219,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
                         <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
                     </tr>
 <!-- Header row --> <tr>
-                        <th align="left">MARKDOWN 🔽</th>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 <!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
 
@@ -228,7 +228,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 ```
 <p> </p></td></tr><!-- MARKDOWN END OF ROW -->
 <!-- Header row --> <tr>
-                        <th align="left">HTML 🔽</th>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
                     </tr>
 <!-- HTML row -->   <tr><td align="left"><br><!-- HTML BELOW -->
 
@@ -237,7 +237,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 ```
 <p> </p></td></tr><!-- HTML END OF ROW -->
 <!-- Header row --> <tr>
-                        <th align="left">GITHUB OUTPUT 🔽</th>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
 🔵🔵🔵GITHUB_CODE🔵🔵🔵
