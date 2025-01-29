@@ -479,11 +479,9 @@ Using one `<br>` forces the text following onto the next
 <!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
 
 ```md
-Paragraph 1<br>
-Paragraph 2
-
-Paragraph 3<br>Paragraph 4
-
+Text line 1
+<br>
+Text line 2 (forced break above)
 ```
 <p> </p></td></tr><!-- MARKDOWN END OF ROW -->
 <!-- Header row --> <tr>
@@ -501,7 +499,7 @@ Paragraph 3<br>Paragraph 4
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-In the GitHub output above, I’ve shown the actual output on the right-hand side, the left side *(highlighted in blue)* with the dotted orange line and `Text Line` shows the standard linespacing used by GitHub *(this is the linespacing if a line wraps around at the edge of the screen)*.
+In the GitHub output above, I’ve shown the actual output on the right-hand side, the left side *(highlighted in blue)* with the dotted orange line and `Text Line` shows the standard line spacing used by GitHub *(this is the line spacing if a line wraps around at the edge of the screen, just like this paragraph)*.
 
 It can be seen that using a single `<br>` simply forces the text onto the next line (as you would expect).
 
