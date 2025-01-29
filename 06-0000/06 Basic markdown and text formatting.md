@@ -139,7 +139,7 @@ Tab characters are at best ignore and at worst convert text into a code fragment
 
 <table name="t-06-03" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <td align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></td>
+                        <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
                     </tr>
 <!-- Header row --> <tr>
                         <th align="left">MARKDOWN</th>
