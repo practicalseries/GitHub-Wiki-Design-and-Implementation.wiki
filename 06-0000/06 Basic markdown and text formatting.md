@@ -773,10 +773,10 @@ Consectetur.
                         <th colspan="3" align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr>
-<td align="left"><br><!-- GITHUB OUTPUT BELOW -->
+<td align="left"><!-- GITHUB OUTPUT BELOW -->
 Lorem ipsum
 
-Consectetur<br><br>
+Consectetur
 </td>
 <td align="left"><br><!-- GITHUB OUTPUT BELOW -->
 Lorem ipsum<br>
