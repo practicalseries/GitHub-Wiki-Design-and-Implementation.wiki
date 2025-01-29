@@ -3,7 +3,7 @@
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0600--eaq-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
-# 2<!--         🟥H1🟥--><img width="100" height="1" src="https://psop.uk/wi-s" alt="Spacer">Basic Markdown and text formatting
+# 6<!--         🟥H1🟥--><img width="100" height="1" src="https://psop.uk/wi-s" alt="Spacer">Basic Markdown and text formatting
 
 This section lists all the Basic Markdown syntax for formatting text. This stuff is supported by *(virtually)* every Markdown processor.
 
