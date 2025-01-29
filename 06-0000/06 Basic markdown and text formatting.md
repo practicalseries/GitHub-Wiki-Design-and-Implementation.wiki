@@ -262,8 +262,34 @@ Centres the text in the body text area.
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 > [!NOTE]<!-- NOTE ALERT -->
-> *The American spelling of **“Center”***
+> *The American spelling of **“center”***
 
+<br><br>
+#### <!--       🟥H4🟥--><u>Justified text&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+Justifies the text in the body text area.
+
+<table name="t-06-03c" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th align="right"><sup>HTML and GitHub output</sup></th>
+                    </tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- HTML BELOW -->
+
+```html
+<p align="justify">Justified text</p>
+```
+<p> </p></td></tr><!-- HTML END OF ROW -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
+<p align="justify">Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien</p>
+<br><br>
+</td></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
