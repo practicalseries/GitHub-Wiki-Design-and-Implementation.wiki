@@ -440,12 +440,10 @@ Paragraph 3<br>Paragraph 4
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
-
 Paragraph 1<br>
 Paragraph 2
 
 Paragraph 3<br>Paragraph 4
-
 </td></tr>
 <!-- CAPTION -->   <tr>
 <!-- LIST WIDTH -->  <th width="600" align="left"><sup>
