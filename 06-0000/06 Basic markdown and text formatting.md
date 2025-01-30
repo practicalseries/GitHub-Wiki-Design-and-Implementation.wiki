@@ -729,96 +729,6 @@ Consectetur
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
-
-
-
-<table name="t-06-12" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Header row --> <tr>
-                        <th colspan="3" align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
-                    </tr>
-<!-- Header row --> <tr>
-                        <th colspan="3" align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                    </tr>
-<!-- MD row -->    <tr>
-<td align="left"><br><!-- MARKDOWN BELOW -->
-
-```md
-Lorem ipsum
-
-Consectetur.
-```
-<p> </p></td>
-<td align="left"><br><!-- MARKDOWN BELOW -->
-
-```md
-Lorem ipsum<br>
-Consectetur.
-```
-<p> </p></td>
-<td align="left"><br><!-- MARKDOWN BELOW -->
-
-```md
-Lorem ipsum<br><br>
-Consectetur.
-```
-<p> </p></td>
-
-</tr><!-- MARKDOWN END OF ROW -->
-<!-- Header row --> <tr>
-                        <th colspan="3" align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
-                    </tr>
-<!-- HTML row -->   <tr>
-<td align="left"><br><!-- HTML BELOW -->
-
-```html
-<p>Lorem ipsum</p>
-<p>Consectetur</p>
-```
-<p> </p></td>
-<td align="left"><br><!-- HTML BELOW -->
-
-```html
-<p>Lorem ipsum<br>Consectetur</p>
-```
-<p> </p></td>
-<td align="left"><br><!-- HTML BELOW -->
-
-```html
-<p>Lorem ipsum<br><br>Consectetur</p>
-```
-<p> </p></td>
-</tr><!-- HTML END OF ROW -->
-<!-- Header row --> <tr>
-                        <th colspan="3" align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-                    </tr>
-<!-- GIT row -->    <tr>
-<td valign="top" align="left"><!-- GITHUB OUTPUT BELOW -->
-
-Lorem ipsum
-
-Consectetur
-
-</td>
-<td valign="top" align="left"><!-- GITHUB OUTPUT BELOW -->
-
-Lorem ipsum<br>
-Consectetur
-
-</td>
-<td valign="top" align="left"><!-- GITHUB OUTPUT BELOW -->
-
-Lorem ipsum<br><br>
-Consectetur
-
-</td>
-</tr>
-<!-- CAPTION -->   <tr>
-<!-- LIST WIDTH -->  <th colspan="3" width="600" align="left"><sup>
-<!-- CAPTION TEXT -->Table 6.12 &mdash; Paragraph and line break examples
-                     </sup></th></tr>
-</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
 ## 6.3<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Horizontal line
 
 Horizontal lines *(sometimes called “rules”)* are thick grey lines that span a Markdown page indicating some form of break. The also act as line breaks (see <a href="06-basic-markdown-and-text-formatting##621forced-line-break">section&nbsp;6.2.1</a>).
@@ -830,7 +740,7 @@ If using three dashes, make sure it is surrounded by blank lines, if there is an
 The following are all horizontal lines:
 
 <table name="t-06-13" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="600" align="right"><sup>Markdown, HTML equivalence and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -839,9 +749,7 @@ The following are all horizontal lines:
 
 ```md
 ***
-
 ---
-
 ___
 
 <hr>
