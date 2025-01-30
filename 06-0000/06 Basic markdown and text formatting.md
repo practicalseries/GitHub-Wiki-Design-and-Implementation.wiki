@@ -635,7 +635,7 @@ Paragraph 2
 <!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
     <td><!-- TEXT -->Do not use trailing space line breaks</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="548"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 6.2 &mdash; Paragraph and line break Markdown rules
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
