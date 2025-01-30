@@ -763,25 +763,129 @@ Consectetur
 <!-- CAPTION TEXT -->Table 6.12 &mdash; Paragraph and line break examples
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+## 6.3<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Horizontal line
+
+Horizontal lines *(sometimes called “rules”)* are thick grey lines that span a Markdown page indicating some form of break. The also act as line breaks (see <a href="06-basic-markdown-and-text-formatting##621forced-line-break">section&nbsp;6.2.1</a>).
+
+Horizontal lines are created using three or more asterisks `***`, dashes `---` or underscores `___`. That said, the best way to create a horizontal lines is to use the `<hr>` tag, this has become the standard.
+
+If using three dashes, make sure it is surrounded by blank lines, if there is any text on the line immediately above, it will be turned into a heading (see <a href="pagennn#idxxx">section&nbsp;6.10</a>)
+
+The following are all horizontal lines:
+
+<table name="t-06-13" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="600" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+***
+
+---
+
+___
+
+<hr>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<hr>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><br><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<hr>
+
+<br>
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 6.13 &mdash; Horizontal lines
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 6.3.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown rules for horizontal lines
+
+<table name="l-06-14" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
+    <td><!-- TEXT -->Use the <code>&lt;hr&gt;</code> tag for horizontal rules</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
+    <td><!-- TEXT -->Always put a blank line after the <code>&lt;hr&gt;</code></td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="400"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 6.3 &mdash; Markdown rules for horizontal lines
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *Always put a blank line after the `<hr>`, this evens up the spacing around the horizontal line. The difference is shown below:*
+
+
+<table name="t-06-14" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" colspan="2">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr>
+<!-- MD cell 1 -->    <td width="400" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+Text Linea
+<hr>
+Text Line
+```
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL 1🔴 -->
+<!-- MD cell 2 -->    <td width="400" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+Text Line
+<hr>
+
+Text Line
+```
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL 2🔴 -->
+                    </tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left" colspan="2">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr>
+<!-- OP cell 1 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+Text Linea
+<hr>
+Text Line
+
+</td><!-- 🔵OP END CELL 1 (BLANK LINE ABOVE)🔵 -->
+<!-- OP cell 2 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+Text Line
+<hr>
+
+Text Line
+
+</td><!-- 🔵OP END CELL 2 (BLANK LINE ABOVE)🔵 -->
+                    </tr><!-- 🔵GITHUB OUTPUT END🔵 -->
+<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
+<!-- CAPTION TEXT -->Table 6.14 &mdash; Horizontal lines with and without a blank line after
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
-
-- [6Basic Markdown and text formatting](#6basic-markdown-and-text-formatting)
-  - [6.1Body text and fonts](#61body-text-and-fonts)
-    - [6.1.1Body text responsive design](#611body-text-responsive-design)
-    - [6.1.2Body text in sidebars and footers](#612body-text-in-sidebars-and-footers)
-    - [6.1.3Body text Markdown rules](#613body-text-markdown-rules)
-    - [2.1.4Body text examples](#214body-text-examples)
-    - [6.1.5Alignment of Body text](#615alignment-of-body-text)
-      - [Left aligned text (default)     ](#left-aligned-text-default)
-      - [Right aligned text     ](#right-aligned-text)
-      - [Centred text     ](#centred-text)
-      - [Justified text     ](#justified-text)
-    - [6.1.6Body text properties](#616body-text-properties)
-  - [6.2Paragraphs and line breaks](#62paragraphs-and-line-breaks)
-    - [6.2.1Forced line break](#621forced-line-break)
-    - [6.2.2Blank line and a line break](#622blank-line-and-a-line-break)
-    - [6.2.3Trailing space line break](#623trailing-space-line-break)
-    - [6.2.4Paragraph and line break Markdown rules](#624paragraph-and-line-break-markdown-rules)
-    - [6.2.5Paragraph and line break examples](#625paragraph-and-line-break-examples)
