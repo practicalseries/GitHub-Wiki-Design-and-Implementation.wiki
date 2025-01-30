@@ -189,7 +189,7 @@ This is the default arrangement, text is at the left-hand side of the body text 
 
 
 <table name="t-06-02a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+<!-- TOP & WIDTH --><tr><th width="896" align="right"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
