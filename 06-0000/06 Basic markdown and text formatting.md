@@ -187,7 +187,6 @@ Markdown does not allow for the alignment of body text, it does however support 
 
 This is the default arrangement, text is at the left-hand side of the body text area.
 
-
 <table name="t-06-02a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
                     </sup></th></tr>
@@ -211,27 +210,25 @@ This is the default arrangement, text is at the left-hand side of the body text 
 
 Forces text to the right-hand side of the body text area.
 
-<table name="t-06-02b" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Header row --> <tr>
-                        <th align="right"><sup>HTML and GitHub output</sup></th>
-                    </tr>
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
-                    </tr>
-<!-- HTML row -->   <tr><td align="left"><br><!-- HTML BELOW -->
+
+<table name="t-06-02b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
 <p align="right">Align text to the right</p>
 ```
-<p> </p></td></tr><!-- HTML END OF ROW -->
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-                    </tr>
-<!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
-<p align="right">Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien</p>
-<br><br>
-</td></tr>
-</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<p align="right">Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus.</p>
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
 
 <br><br>
 #### <!--       🟥H4🟥--><u>Centred text&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
