@@ -646,6 +646,93 @@ Paragraph 2
 
 ### 6.2.5<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Paragraph and line break examples
 
+<table name="t-06-12" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" colspan="3">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr>
+<!-- MD cell 1 -->    <td width="283" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+Lorem ipsum
+
+Consectetur.
+```
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL 1🔴 -->
+<!-- MD cell 2 -->    <td width="284" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+Lorem ipsum<br>
+Consectetur.
+```
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL 2🔴 -->
+<!-- MD cell 3 -->    <td width="283" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+Lorem ipsum<br><br>
+Consectetur.
+```
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL 3🔴 -->
+                    </tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left" colspan="3">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr>
+<!-- HTML cell 1 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<p>Lorem ipsum</p>
+<p>Consectetur</p>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL 1🟢 -->
+<!-- HTML cell 2 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<p>Lorem ipsum<br>Consectetur</p>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL 2🟢 -->
+ <!-- HTML cell 3 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<p>Lorem ipsum<br><br>Consectetur</p>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL 3🟢 -->
+                   </tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr>
+                        <th align="left" colspan="3">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr>
+<!-- OP cell 1 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+Lorem ipsum
+
+Consectetur
+
+</td><!-- 🔵OP END CELL 1 (BLANK LINE ABOVE)🔵 -->
+<!-- OP cell 2 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+Lorem ipsum<br>
+Consectetur
+
+</td><!-- 🔵OP END CELL 2 (BLANK LINE ABOVE)🔵 -->
+<!-- OP cell 3 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+Lorem ipsum<br><br>
+Consectetur
+
+</td><!-- 🔵OP END CELL 3 (BLANK LINE ABOVE)🔵 -->
+                    </tr><!-- 🔵GITHUB OUTPUT END🔵 -->
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
+<!-- CAPTION TEXT -->Table 6.12 &mdash; Paragraph and line break examples
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
 <table name="t-06-12" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th colspan="3" align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
