@@ -142,14 +142,13 @@ Chester &mdash; October 2024
   ✅&emsp;&emsp;<!-- TEXT -->Links to top, bottom and other points on a page<br>
 <!-- END OF SUBLIST --></td></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
-⭕&emsp;&emsp;<!-- TEXT -->Managing a Wiki<br>
+✅&emsp;&emsp;<!-- TEXT -->Managing a Wiki<br>
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
   ✅&emsp;&emsp;<!-- TEXT -->Revision control<br>
   ✅&emsp;&emsp;<!-- TEXT -->History<br>
   ✅&emsp;&emsp;<!-- TEXT -->Managing commits<br>
   ✅&emsp;&emsp;<!-- TEXT -->Rebase a Wiki<br>
-  ⭕&emsp;&emsp;<!-- TEXT --><code>construction.txt</code> file and usage<br>
 <!-- END OF SUBLIST --></td></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
 ⭕&emsp;&emsp;<!-- TEXT -->Appendix content<br>
@@ -157,6 +156,12 @@ Chester &mdash; October 2024
 <!-- SUBLIST -->       <tr><td></td><td>
   ⭕&emsp;&emsp;<!-- TEXT -->Cheat sheet<br>
   ⭕&emsp;&emsp;<!-- TEXT -->keyboard shortcuts<br>
+<!-- END OF SUBLIST --></td></tr>
+<!-- MAIN LIST -->     <tr><th colspan="2" align="left">
+⭕&emsp;&emsp;<!-- TEXT -->Word document<br>
+<!-- END OF MAIN -->   </th></tr>
+<!-- SUBLIST -->       <tr><td></td><td>
+  ⭕&emsp;&emsp;<!-- TEXT -->Add HTML to emphasis sections (bold, italic &c.)<br>
 <!-- END OF SUBLIST --></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="700"><sup>&#8202;
