@@ -27,10 +27,9 @@ Chester &mdash; October 2024
 
 <table name="l-00-01" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
-⭕&emsp;&emsp;<!-- TEXT -->General points<br>
+✅&emsp;&emsp;<!-- TEXT -->General points<br>
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
-  ⭕&emsp;&emsp;<!-- TEXT -->Use of PSOP.UK shortlinks<br>
   ✅&emsp;&emsp;<!-- TEXT -->Comments within Markdown<br>
   ✅&emsp;&emsp;<!-- TEXT -->Gitkeep<br>
   ✅&emsp;&emsp;<!-- TEXT -->eadme.md does not suppoort &lt;u&gt; only &lt;ins&gt;(but &lt;s&gt; works)<br>
@@ -162,6 +161,7 @@ Chester &mdash; October 2024
 <!-- END OF MAIN -->   </th></tr>
 <!-- SUBLIST -->       <tr><td></td><td>
   ⭕&emsp;&emsp;<!-- TEXT -->Add HTML to emphasis sections (bold, italic &c.)<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Use of PSOP.UK shortlinks<br>
 <!-- END OF SUBLIST --></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="700"><sup>&#8202;
