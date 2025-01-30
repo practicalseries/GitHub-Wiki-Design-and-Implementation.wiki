@@ -470,7 +470,7 @@ Text line 2 (forced break above)
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-<a href="./06-0000/02-images/figm-06-02a.png" title="Opens larger image">
+<a href="./06-0000/02-images/figm-06-02a.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02a.png" alt="Single line break"></a>
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
@@ -504,7 +504,7 @@ Text line 3 (2 x forced breaks above)
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-<a href="./06-0000/02-images/figm-06-02b.png" title="Opens larger image">
+<a href="./06-0000/02-images/figm-06-02b.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02b.png" alt="Double line break"></a>
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
@@ -536,7 +536,7 @@ Text line 3 (blank line above)
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-<a href="./06-0000/02-images/figm-06-02c.png" title="Opens larger image">
+<a href="./06-0000/02-images/figm-06-02c.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02c.png" alt="Blank line break"></a>
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
@@ -571,7 +571,7 @@ The HTML `<p>` tag does produce the correct paragraph spacing (same as a blank l
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-<a href="./06-0000/02-images/figm-06-02d.png" title="Opens larger image">
+<a href="./06-0000/02-images/figm-06-02d.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02d.png" alt="HTML paragraphs"></a>
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
@@ -592,34 +592,32 @@ It is a feature of Markdown that two trailing spaces at the end of a line will f
 
 It is hard to see two spaces at the end of a line (they don’t show up in most editors), The following shows how it works:
 
-<table name="t-06-11" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Header row --> <tr>
-                        <th align="right"><sup>Markdown and GitHub output</sup></th>
-                    </tr>
+<table name="t-06-11" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
-<!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 Paragraph 1  
 Paragraph 2
 ```
-<p> </p></td></tr><!-- MARKDOWN END OF ROW -->
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
-<!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 Paragraph 1  
 Paragraph 2
 
-</td></tr>
-<!-- CAPTION -->   <tr>
-<!-- LIST WIDTH -->  <th width="600" align="left"><sup>
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 6.11 &mdash; Trailing space line break
                      </sup></th></tr>
-</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
