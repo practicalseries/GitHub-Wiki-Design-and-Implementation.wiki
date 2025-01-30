@@ -653,7 +653,7 @@ Paragraph 2
                         <th align="left" colspan="3">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 <!-- MD row -->    <tr>
-<!-- MD cell 1 -->    <td width="283" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD cell 1 -->    <td width="262" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 Lorem ipsum
@@ -696,8 +696,7 @@ Consectetur.
  <!-- HTML cell 3 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<p>Lorem ipsum<br>
-<br>Consectetur</p>
+<p>Lorem ipsum<br><br>Consectetur</p>
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL 3🟢 -->
                    </tr><!-- 🟢HTML END OF ROW🟢 -->
