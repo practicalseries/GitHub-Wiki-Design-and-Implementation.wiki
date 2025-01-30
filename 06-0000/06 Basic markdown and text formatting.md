@@ -653,7 +653,7 @@ Paragraph 2
                         <th align="left" colspan="3">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 <!-- MD row -->    <tr>
-<!-- MD cell 1 -->    <td width="230" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD cell 1 -->    <td width="225" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 Lorem ipsum
