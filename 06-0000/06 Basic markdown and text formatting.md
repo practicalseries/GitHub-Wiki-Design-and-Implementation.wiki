@@ -474,8 +474,7 @@ Text line 2 (forced break above)
 <!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02a.png" alt="Single line break"></a>
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- CAPTION -->   <tr>
-<!-- LIST WIDTH -->  <th width="600" align="left"><sup>
+<!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 6.7 &mdash; A single <code>&lt;br&gt;</code>
                      </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
@@ -486,69 +485,65 @@ It can be seen that using a single `<br>` simply forces the text onto the next l
 
 In the next example, there are two `<br>` line breaks:
 
-<table name="t-06-08" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Header row --> <tr>
-                        <th align="right"><sup>Markdown and GitHub output</sup></th>
-                    </tr>
+<table name="t-06-08" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
-<!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 Text line 1
 <br><br>
 Text line 3 (2 x forced breaks above)
 ```
-<p> </p></td></tr><!-- MARKDOWN END OF ROW -->
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
-<!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 <a href="./06-0000/02-images/figm-06-02b.png" title="Opens larger image">
 <!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02b.png" alt="Double line break"></a>
 
-</td></tr>
-<!-- CAPTION -->   <tr>
-<!-- LIST WIDTH -->  <th width="600" align="left"><sup>
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 6.8 &mdash; A double <code>&lt;br&gt;</code>
                      </sup></th></tr>
-</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 As expected, there is now a blank line in the middle. The top-line (on the right) is in line with the first line of text (on the left) and the bottom-line lines up with the third line of text and there is a blank line in the middle. *All well and good.*
 
 Now look at this, this is Markdown with a blank line separating the paragraphs:
 
-<table name="t-06-09" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Header row --> <tr>
-                        <th align="right"><sup>Markdown and GitHub output</sup></th>
-                    </tr>
+<table name="t-06-09" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
-<!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 Text line 1
 
 Text line 3 (blank line above)
 ```
-<p> </p></td></tr><!-- MARKDOWN END OF ROW -->
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
-<!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 <a href="./06-0000/02-images/figm-06-02c.png" title="Opens larger image">
 <!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02c.png" alt="Blank line break"></a>
 
-</td></tr>
-<!-- CAPTION -->   <tr>
-<!-- LIST WIDTH -->  <th width="600" align="left"><sup>
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 6.9 &mdash; A blank line between paragraphs
                      </sup></th></tr>
-</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 **The blank line does not put in the spacing of a full blank line** *(it is actually ⅔ of a blank line)*.
 
@@ -558,35 +553,32 @@ Well, it means that normal paragraph spacing created by leaving a blank line bet
 
 The HTML `<p>` tag does produce the correct paragraph spacing (same as a blank line):
 
-<table name="t-06-10" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Header row --> <tr>
-                        <th align="right"><sup>HTML and GitHub output</sup></th>
-                    </tr>
+<table name="t-06-10" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{H\ T\ M\ L}}$ 🔽</th>
                     </tr>
-<!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-1 <p>Text Line 1</p>
-2 <p>Text Line 3 (HTML paragraphs)</p>
-
+<p>Text Line 1</p>
+<p>Text Line 3 (HTML paragraphs)</p>
 ```
-<p> </p></td></tr><!-- MARKDOWN END OF ROW -->
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
-<!-- GIT row -->    <tr><td align="left"><!-- GITHUB OUTPUT BELOW -->
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 <a href="./06-0000/02-images/figm-06-02d.png" title="Opens larger image">
 <!-- FIGURE -->         <img width="359" src="./06-0000/02-images/figm-06-02d.png" alt="HTML paragraphs"></a>
 
-</td></tr>
-<!-- CAPTION -->   <tr>
-<!-- LIST WIDTH -->  <th width="600" align="left"><sup>
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 6.10 &mdash; HTML paragraphs
                      </sup></th></tr>
-</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
