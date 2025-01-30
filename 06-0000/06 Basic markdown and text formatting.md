@@ -696,7 +696,8 @@ Consectetur.
  <!-- HTML cell 3 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<p>Lorem ipsum<br><br>Consectetur</p>
+<p>Lorem ipsum<br>
+<br>Consectetur</p>
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL 3🟢 -->
                    </tr><!-- 🟢HTML END OF ROW🟢 -->
