@@ -123,7 +123,7 @@ Both sidebars and footers can have body text within them. Body text in sidebars 
 <!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
     <td><!-- TEXT -->Never use the tab character</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="548"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 6.1 &mdash; Body text Markdown rules
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
@@ -140,40 +140,39 @@ Tab characters are at best ignore and at worst convert text into a code fragment
 
 ### 2.1.4<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Body text examples
 
-<table name="t-06-02" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Header row --> <tr>
-                        <th align="right"><sup>Markdown, HTML equivalence and GitHub output</sup></th>
-                    </tr>
+<table name="t-06-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
-<!-- MD row -->    <tr><td align="left"><br><!-- MARKDOWN BELOW -->
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.
 ```
-<p> </p></td></tr><!-- MARKDOWN END OF ROW -->
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
                     </tr>
-<!-- HTML row -->   <tr><td align="left"><br><!-- HTML BELOW -->
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
 <p> In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</p>
 ```
-<p> </p></td></tr><!-- HTML END OF ROW -->
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
-<!-- GIT row -->    <tr><td align="left"><br><!-- GITHUB OUTPUT BELOW -->
-In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.
-<br><br>
-</td></tr>
-<!-- CAPTION -->   <tr>
-<!-- LIST WIDTH -->  <th align="left"><sup>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<p> In principle, liquid rocket engines are simple, far simpler than the internal combustion engine.</p>
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 6.2 &mdash; Body text examples
-                     </sup></th></tr>
-</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
