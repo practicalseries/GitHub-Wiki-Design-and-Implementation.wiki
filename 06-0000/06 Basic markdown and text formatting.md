@@ -790,7 +790,7 @@ ___
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
     <td><!-- TEXT -->Always put a blank line after the <code>&lt;hr&gt;</code></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="548"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 6.3 &mdash; Markdown rules for horizontal lines
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
@@ -806,7 +806,7 @@ ___
                         <th align="left" colspan="2">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 <!-- MD row -->    <tr>
-<!-- MD cell 1 -->    <td width="400" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD cell 1 -->    <td width="425" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 Text Linea
@@ -814,7 +814,7 @@ Text Linea
 Text Line
 ```
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL 1🔴 -->
-<!-- MD cell 2 -->    <td width="400" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD cell 2 -->    <td width="425" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 Text Line
