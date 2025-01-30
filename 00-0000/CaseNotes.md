@@ -18,7 +18,7 @@ Chester &mdash; October 2024
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## <!--       🟥H2🟥--><img height="25px" src="https://img.shields.io/badge/Date-2025--01--17-BF504D"><img width="100" height="1" src="https://psop.uk/wi-s" alt="Spacer">General points and observations
+## <!--       🟥H2🟥--><img height="25px" src="https://img.shields.io/badge/Date-2025--01--30-BF504D"><img width="100" height="1" src="https://psop.uk/wi-s" alt="Spacer">General points and observations
 
 **Open list &mdash; Points for consideration:**
 
