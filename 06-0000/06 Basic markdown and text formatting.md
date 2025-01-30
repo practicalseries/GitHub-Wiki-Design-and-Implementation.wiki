@@ -821,13 +821,13 @@ ___
 
 ### 6.3.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown rules for horizontal lines
 
-<table name="l-06-14" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-06-03" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
     <td><!-- TEXT -->Use the <code>&lt;hr&gt;</code> tag for horizontal rules</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
     <td><!-- TEXT -->Always put a blank line after the <code>&lt;hr&gt;</code></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="400"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="548"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 6.3 &mdash; Markdown rules for horizontal lines
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->

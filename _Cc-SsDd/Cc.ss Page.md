@@ -678,7 +678,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 <!-- LIST ROW 10  --><tr><td valign="top">&#x277F;<!-- 10 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="548"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List c.n &mdash; Reversed, indexed 2-column
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
