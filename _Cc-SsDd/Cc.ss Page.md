@@ -157,7 +157,7 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
 ## 🟥 Standard Markdown, HTML, Output table
 
 <table name="t-cc-nn" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="600" align="right"><sup>Markdown, HTML equivalence and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -211,13 +211,13 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
                         <th align="left" colspan="2">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 <!-- MD row -->    <tr>
-<!-- MD cell 1 -->    <td width="400" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD cell 1 -->    <td width="425" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
 ```
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL 1🔴 -->
-<!-- MD cell 2 -->    <td width="400" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD cell 2 -->    <td width="425" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
@@ -282,19 +282,19 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
                         <th align="left" colspan="3">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 <!-- MD row -->    <tr>
-<!-- MD cell 1 -->    <td width="200" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD cell 1 -->    <td width="283" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
 ```
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL 1🔴 -->
-<!-- MD cell 2 -->    <td width="200" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD cell 2 -->    <td width="284" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
 ```
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL 2🔴 -->
-<!-- MD cell 3 -->    <td width="200" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD cell 3 -->    <td width="283" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
