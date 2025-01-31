@@ -252,7 +252,7 @@ The following tables gives a list of common escape sequence and escape codes <a 
                             <th>Code</th>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td width="75" align="center">&#0215;</td>
+                            <td width="70" align="center">&#0215;</td>
                             <td width="184" align="left">Multiplication sign</td>
                             <td width="102" align="center">&amp;times;</td>
                             <td width="87" align="center">&amp;#0215;</td>
