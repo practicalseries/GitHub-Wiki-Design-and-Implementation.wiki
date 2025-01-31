@@ -1140,6 +1140,19 @@ Markdown supports several such space characters; this is a full list — the spa
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+These different size spaces are used extensively in the PracticalSeries Wiki page headings and tables of contents to ensure that the gaps between the heading numbers and the heading text are consistent. 
+
+The size of the gap between the heading number on the left and the heading text on the right, depends on how many numbers there are (**90.10.20** has six numbers, **1.2.4** only has three. Both are valid section numbers, but the first will have a smaller space between the last full stop and the heading text).
+
+The width of each type of space depends where the space is used. The space in a heading (all headings are different) is generally larger than the same space used in body text. Similarly, if the text is in a sidebar or footer, the spacings are again different for headings and body text. 
+
+The following tables give the width in pixels of each different type of space character for all headings and body text in both the main page area and sidebars/footers *(there is no difference between space sizes in sidebars and in footers, they are the same)*.
+
+
+
+
+
+
 
 
 
