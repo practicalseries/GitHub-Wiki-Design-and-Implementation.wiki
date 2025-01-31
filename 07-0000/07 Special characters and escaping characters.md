@@ -1436,33 +1436,33 @@ Mainly this affects some of the special space characters:
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>Number space</p></td>
-                            <td align="center"><p><code>&numsp;</code></p></td>
-                            <td align="center"><p><code>&#8199;</code></p></td>
-                            <td align="center"><p><code>&#x2007;</code></p></td>
+                            <td align="center"><p><code>&amp;numsp;</code></p></td>
+                            <td align="center"><p><code>&amp;#8199;</code></p></td>
+                            <td align="center"><p><code>&amp;#x2007;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>Em/3 space</p></td>
-                            <td align="center"><p><code>&emsp13;</code></p></td>
-                            <td align="center"><p><code>&#8196;</code></p></td>
-                            <td align="center"><p><code>&#x2004;</code></p></td>
+                            <td align="center"><p><code>&amp;emsp13;</code></p></td>
+                            <td align="center"><p><code>&amp;#8196;</code></p></td>
+                            <td align="center"><p><code>&amp;#x2004;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>Em/4 space</p></td>
-                            <td align="center"><p><code>&emsp14;</code></p></td>
-                            <td align="center"><p><code>&#8197;</code></p></td>
-                            <td align="center"><p><code>&#x2005;</code></p></td>
+                            <td align="center"><p><code>&amp;emsp14;</code></p></td>
+                            <td align="center"><p><code>&amp;#8197;</code></p></td>
+                            <td align="center"><p><code>&amp;#x2005;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>Punctuation space</p></td>
-                            <td align="center"><p><code>&puncsp;</code></p></td>
+                            <td align="center"><p><code>&amp;puncsp;</code></p></td>
                             <td align="center"><p><code>&amp;#8200;</code></p></td>
-                            <td align="center"><p><code>&#x2008;</code></p></td>
+                            <td align="center"><p><code>&amp;#x2008;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>Hair space</p></td>
-                            <td align="center"><p><code>&hairsp;</code></p></td>
-                            <td align="center"><p><code>&#8202;</code></p></td>
-                            <td align="center"><p><code>&#x200A;</code></p></td>
+                            <td align="center"><p><code>&amp;hairsp;</code></p></td>
+                            <td align="center"><p><code>&amp;#8202;</code></p></td>
+                            <td align="center"><p><code>&amp;#x200A;</code></p></td>
                         </tr>
 <!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
 <!-- CAPTION TEXT -->   Table 7.9 &mdash; Escape sequences that do not work in GitHub Markdown HTML
