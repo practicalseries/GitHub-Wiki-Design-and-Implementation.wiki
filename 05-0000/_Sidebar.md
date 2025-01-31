@@ -28,7 +28,10 @@ licence
 03-a-wiki-folder-structure
 04-different-sidebars-and-footers
 05-markdown,-github-markdown-and-html
-06-basic-markdown-and-text-formatting
+06-basic markdown and text formatting
+06.04-basic markdown and text formatting
+06.07-basic markdown and text formatting
+06.10-basic markdown and text formatting
 -->
 
 <details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
@@ -138,6 +141,53 @@ licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[GFM whitelisted HTML attributes](#gfm-whitelisted-html-attributes)<br>
 &emsp;&ensp;&hairsp;[5.5.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;PracticalSeries and Markdown](#552practicalseries-and-markdown)<br>
 &emsp;&ensp;&hairsp;[5.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Markdown difference between files](#56markdown-difference-between-files)<br>
+</details><!--               🟩🟩🟩 -->
+
+<details><!-- [SECTION 06]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./06-basic-markdown-and-text-formatting">6<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Basic Markdown and text formatting</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[6.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Body text and fonts](06-basic-markdown-and-text-formatting#61body-text-and-fonts)<br>
+&emsp;&ensp;&hairsp;[6.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Body text responsive design](06-basic-markdown-and-text-formatting#611body-text-responsive-design)<br>
+&emsp;&ensp;&hairsp;[6.1.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Body text in sidebars and footers](06-basic-markdown-and-text-formatting#612body-text-in-sidebars-and-footers)<br>
+&emsp;&ensp;&hairsp;[6.1.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for body text](06-basic-markdown-and-text-formatting#613body-text-markdown-rules)<br>
+&emsp;&ensp;&hairsp;[6.1.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Body text examples](06-basic-markdown-and-text-formatting#614body-text-examples)<br>
+&emsp;&ensp;&hairsp;[6.1.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Alignment of Body text](06-basic-markdown-and-text-formatting#615alignment-of-body-text)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Left aligned text (default)](06-basic-markdown-and-text-formatting#left-aligned-text-default)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Right aligned text](06-basic-markdown-and-text-formatting#right-aligned-text)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Centred text](06-basic-markdown-and-text-formatting#centred-text)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Justified text](06-basic-markdown-and-text-formatting#justified-text)<br>
+&emsp;&ensp;&hairsp;[6.1.6&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Body text propertie](06-basic-markdown-and-text-formatting#616body-text-properties)<br>
+&emsp;&ensp;&hairsp;[6.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Paragraphs and line breaks](06-basic-markdown-and-text-formatting#62paragraphs-and-line-breaks)<br>
+&emsp;&ensp;&hairsp;[6.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Forced line break](06-basic-markdown-and-text-formatting#621forced-line-break)<br>
+&emsp;&ensp;&hairsp;[6.2.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Blank line and a line break](06-basic-markdown-and-text-formatting#622blank-line-and-a-line-break)<br>
+&emsp;&ensp;&hairsp;[6.2.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Trailing space line break](06-basic-markdown-and-text-formatting#623trailing-space-line-break)<br>
+&emsp;&ensp;&hairsp;[6.2.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Paragraph and line break rules](06-basic-markdown-and-text-formatting#624paragraph-and-line-break-markdown-rules)<br>
+&emsp;&ensp;&hairsp;[6.2.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Paragraph and line break examples](06-basic-markdown-and-text-formatting#625paragraph-and-line-break-examples)<br>
+&emsp;&ensp;&hairsp;[6.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Horizontal line](06-basic-markdown-and-text-formatting#63horizontal-line)<br>
+&emsp;&ensp;&hairsp;[6.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for horizontal lines](06-basic-markdown-and-text-formatting#631markdown-rules-for-horizontal-lines)<br>
+&emsp;&ensp;&hairsp;[6.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with bold](06.04-basic-markdown-and-text-formatting#64emphasis-with-bold)<br>
+&emsp;&ensp;&hairsp;[6.4.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for bold](06.04-basic-markdown-and-text-formatting#641markdown-rules-for-bold)<br>
+&emsp;&ensp;&hairsp;[6.4.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Bold text examples](06.04-basic-markdown-and-text-formatting#642bold-text-examples)<br>
+&emsp;&ensp;&hairsp;[6.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with italics](06.04-basic-markdown-and-text-formatting#65emphasis-with-italics)<br>
+&emsp;&ensp;&hairsp;[6.5.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for italics](06.04-basic-markdown-and-text-formatting#651markdown-rules-for-italics)<br>
+&emsp;&ensp;&hairsp;[6.5.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Italic text examples](06.04-basic-markdown-and-text-formatting#652italic-text-examples)<br>
+&emsp;&ensp;&hairsp;[6.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with bold and italics](06.04-basic-markdown-and-text-formatting#66emphasis-with-both-bold-and-italics)<br>
+&emsp;&ensp;&hairsp;[6.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for bold and italics](06.04-basic-markdown-and-text-formatting#661markdown-rules-for-both-bold-and-italics)<br>
+&emsp;&ensp;&hairsp;[6.6.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Bold and italic text examples](06.04-basic-markdown-and-text-formatting#662both-bold-and-italic-text-examples)<br>
+&emsp;&ensp;&hairsp;[6.7&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with underlining](06.07-basic-markdown-and-text-formatting#67emphasis-with-underlining)<br>
+&emsp;&ensp;&hairsp;[6.7.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for underlining](06.07-basic-markdown-and-text-formatting#671markdown-rules-for-underlining)<br>
+&emsp;&ensp;&hairsp;[6.7.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Underlining text examples](06.07-basic-markdown-and-text-formatting#672underlining-text-examples)<br>
+&emsp;&ensp;&hairsp;[6.8&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with strikethrough](06.07-basic-markdown-and-text-formatting#68emphasis-with-strikethrough)<br>
+&emsp;&ensp;&hairsp;[6.8.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for strikethrough](06.07-basic-markdown-and-text-formatting#681markdown-rules-for-strikethrough)<br>
+&emsp;&ensp;&hairsp;[6.8.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Strikethrough text examples](06.07-basic-markdown-and-text-formatting#682strikethrough-text-examples)<br>
+&emsp;&ensp;&hairsp;[6.9&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Superscript and subscript](06.07-basic-markdown-and-text-formatting#69superscript-and-subscript)<br>
+&emsp;&ensp;&hairsp;[6.9.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for superscript and subscript](06.07-basic-markdown-and-text-formatting#691markdown-rules-for-superscript-and-subscript)<br>
+&emsp;&ensp;&hairsp;[6.9.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Superscript and subscript examples](06.07-basic-markdown-and-text-formatting#692superscript-and-subscript-text-examples)<br>
+&emsp;&ensp;&hairsp;[6.10&emsp;&emsp;&thinsp;&hairsp;Headings](06.10-basic-markdown-and-text-formatting#610headings)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Alternatives for heading 1 and 2](06.10-basic-markdown-and-text-formatting#alternatives-for-heading-1-and-2)<br>
+&emsp;&ensp;&hairsp;[6.10.1&emsp;&nbsp;&nbsp;Headings Markdown rules](06.10-basic-markdown-and-text-formatting#6101headings-markdown-rules)<br>
+&emsp;&ensp;&hairsp;[6.10.2&emsp;&nbsp;&nbsp;Heading properties](06.10-basic-markdown-and-text-formatting#6102heading-properties)<br>
 </details><!--               🟩🟩🟩 -->
 
 <table align="center"><tr><!-- 🟣END OF PAG🟣E -->
