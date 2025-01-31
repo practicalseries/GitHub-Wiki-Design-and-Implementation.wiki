@@ -204,7 +204,7 @@ There are several of these reserved characters in HTML:
                             <td align="left"><p>Replacement code:</p></td>
                             <td align="left"><p><code>&amp;apos;</code></p></td>
                         </tr>
-<!-- CAPTION -->    <tr><th colspan="3" align="left"><sup>
+<!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
 <!-- CAPTION TEXT -->Table 7.2 &mdash; HTML reserved characters and escape sequences 
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
