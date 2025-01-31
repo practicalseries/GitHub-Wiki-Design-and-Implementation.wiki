@@ -163,6 +163,31 @@ The following characters can all be *“escaped”* by placing a backslash befor
 
 
 
+${\large \color{#0050C0}\text{`}}$
+
+${\large \color{#0050C0}\text{*}}$
+
+${\large \color{#0050C0}\text{_}}$
+
+${\large \color{#0050C0}\text{{ }}}$
+
+${\large \color{#0050C0}\text{[ ]}}$
+
+${\large \color{#0050C0}\text{< >}}$
+
+${\large \color{#0050C0}\text{( )}}$
+
+${\large \color{#0050C0}\text{#}}$
+
+${\large \color{#0050C0}\text{+}}$
+
+${\large \color{#0050C0}\text{-}}$
+
+${\large \color{#0050C0}\text{.}}$
+
+${\large \color{#0050C0}\text{!}}$
+
+${\large \color{#0050C0}\text{|}}$
 
 
 
