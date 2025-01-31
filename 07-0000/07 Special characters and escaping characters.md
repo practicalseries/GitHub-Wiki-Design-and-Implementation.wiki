@@ -86,7 +86,7 @@ The following characters can all be *“escaped”* by placing a backslash befor
                             <th width="200" align="center">Escape symbol</th>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="center"><p>\</p></td>
+                            <td align="center"><p> ${\large \color{#1F883D}\text{Text}}$\ </p></td>
                             <td align="left"><p>Backslash</p></td>
                             <td align="center"><p><code>\\</code></p></td>
                         </tr>
