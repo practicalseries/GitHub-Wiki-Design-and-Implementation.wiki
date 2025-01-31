@@ -995,7 +995,7 @@ The following tables gives a list of common escape sequence and escape codes <a 
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 <br><br>
-#### <!--       🟥H4🟥--><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>Hexadecimal escape codes<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 The escape codes listed above use decimal numbers for the Unicode characters `&#65;` where `65` is the decimal value of the Unicode number for “A”. 
 
@@ -1007,9 +1007,38 @@ The escape codes can also be given in hexadecimal format and this will work with
 > [!TIP]<!-- TIP ALERT -->
 > *Being able to use hexadecimal notation is useful; simply because Unicode char-acters are generally given in hexadecimal format.* `U+0041` *is Unicode for* “A”.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 7.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Special space characters
 
+Markdown (and GitHub Markdown) ignore multiple spaces. In the following example, the two words “TEST” are separated by five spaces:
 
+<table name="t-07-04" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+TEST     TEST
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+TEST     TEST
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 7.4 &mdash; Markdown ignores multiple consecutive spaces
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
