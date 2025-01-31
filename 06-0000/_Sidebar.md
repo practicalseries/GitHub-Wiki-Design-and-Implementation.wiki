@@ -167,6 +167,40 @@ licence
 &emsp;&ensp;&hairsp;[6.2.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Paragraph and line break examples](06-basic-markdown-and-text-formatting#625paragraph-and-line-break-examples)<br>
 &emsp;&ensp;&hairsp;[6.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Horizontal line](06-basic-markdown-and-text-formatting#63horizontal-line)<br>
 &emsp;&ensp;&hairsp;[6.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for horizontal lines](06-basic-markdown-and-text-formatting#631markdown-rules-for-horizontal-lines)<br>
+
+
+
+
+&emsp;&ensp;&hairsp;[6.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with bold](06.04-basic-markdown-and-text-formatting#64emphasis-with-bold)<br>
+&emsp;&ensp;&hairsp;[6.4.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for bold](06.04-basic-markdown-and-text-formatting#641markdown-rules-for-bold)<br>
+&emsp;&ensp;&hairsp;[6.4.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Bold text examples](06.04-basic-markdown-and-text-formatting#642bold-text-examples)<br>
+
+
+&emsp;&ensp;&hairsp;[6.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with italics](06.04-basic-markdown-and-text-formatting#65emphasis-with-italics)<br>
+&emsp;&ensp;&hairsp;[6.5.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for italics](06.04-basic-markdown-and-text-formatting#651markdown-rules-for-italics)<br>
+&emsp;&ensp;&hairsp;[6.5.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Italic text examples](06.04-basic-markdown-and-text-formatting#652italic-text-examples)<br>
+
+
+&emsp;&ensp;&hairsp;[6.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with both bold and italics](06.04-basic-markdown-and-text-formatting#66emphasis-with-both-bold-and-italics)<br>
+&emsp;&ensp;&hairsp;[6.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for both bold and italics](06.04-basic-markdown-and-text-formatting#661markdown-rules-for-both-bold-and-italics)<br>
+&emsp;&ensp;&hairsp;[6.6.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Both bold and italic text examples](06.04-basic-markdown-and-text-formatting#662both-bold-and-italic-text-examples)<br>
+
+
+
+
+&emsp;&ensp;&hairsp;[0.0&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[0.0.0&emsp;&nbsp;&nbsp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[0.0.00&emsp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+
+
+
+
+
+
+
+
+
 </details><!--               🟩🟩🟩 -->
 
 
