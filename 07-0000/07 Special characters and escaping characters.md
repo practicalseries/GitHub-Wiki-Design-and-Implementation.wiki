@@ -1506,7 +1506,7 @@ This argument falls down with the CLDR: `smiling face with hearts` and the GitHu
 <a href="pagennn#idxxx">Appendix&nbsp;B</a> contains a full list of all the emojis. For completeness, it shows both the GitHub short name and the standardised CDLR short name, the decimal escape code and the hexadecimal escape code.
 
 <br><br>
-#### <!--       🟥H4🟥--><u>A note by the Author<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>A note by the Author about emojis<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 <table name="f-07-00a" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr>
@@ -1569,6 +1569,7 @@ Comments <!-- Like this --> are not displayed
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+*I think I’m one of the only people who bother putting comments in their Markdown.*
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
