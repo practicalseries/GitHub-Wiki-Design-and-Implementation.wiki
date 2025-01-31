@@ -19,10 +19,11 @@ There is a spreadsheet with the full Segoe UI character set <a href="https://git
 
 It’s a big list, there are 40,000 characters in it (not all of which render on GitHub, *but 26,684 of them do)*.
 
-These are also listed in <a href="pagennn#idxxx">Appendix&nbsp;C</a> of the Wiki version of this document, here:
+These are also listed in <a href="pagennn#idxxx">Appendix&nbsp;C</a> of this Wiki.
 
+## 7.1<!--      🟥H2🟥--><img width="091" height="1" src="https://psop.uk/wi-s" alt="Spacer">Escape characters and character codes
 
-
+Markdown has a mechanism for displaying characters that would otherwise be use to format text *(asterisks for example)*, this mechanism is called *“escaping the character”*. It is also possible to use a Unicode value to display a specific character (in either decimal or hexadecimal format), plus all the HTML symbol codes (the ones that begin with an ampersand) are also supported.
 
 
 
