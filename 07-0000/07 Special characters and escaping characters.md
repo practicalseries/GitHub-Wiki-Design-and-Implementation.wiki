@@ -88,72 +88,72 @@ The following characters can all be *“escaped”* by placing a backslash befor
 <!-- Data row -->       <tr>
                             <td align="left"><p>\</p></td>
                             <td align="left"><p>Backslash</p></td>
-                            <td align="center"><p>\\</p></td>
+                            <td align="center"><p><code>\\</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>`</p></td>
                             <td align="left"><p>Backtick</p></td>
-                            <td align="center"><p>\`</p></td>
+                            <td align="center"><p><code>\`</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>*</p></td>
                             <td align="left"><p>Asterisk</p></td>
-                            <td align="center"><p>\*</p></td>
+                            <td align="center"><p><code>\*</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>_</p></td>
                             <td align="left"><p>Underscore</p></td>
-                            <td align="center"><p>\_</p></td>
+                            <td align="center"><p><code>\_</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>{&emsp;}</p></td>
                             <td align="left"><p>Braces</p></td>
-                            <td align="center"><p>\{&emsp;\}</p></td>
+                            <td align="center"><p><code>\{</code>&emsp;<code>\}</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>[&emsp;]</p></td>
                             <td align="left"><p>Brackets</p></td>
-                            <td align="center"><p>\[&emsp;\]</p></td>
+                            <td align="center"><p><code>\[</code>&emsp;<code>\]</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>&lt;&emsp;&gt;</p></td>
                             <td align="left"><p>Angle brackets</p></td>
-                            <td align="center"><p>\&lt;&emsp;\&gt;</p></td>
+                            <td align="center"><p><code>\&lt;</code>&emsp;<code>\&gt;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>(&emsp;)</p></td>
                             <td align="left"><p>Parentheses</p></td>
-                            <td align="center"><p>\(&emsp;\)</p></td>
+                            <td align="center"><p><code>\(</code>&emsp;<code>\)</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>#</p></td>
                             <td align="left"><p>Hash sign</p></td>
-                            <td align="center"><p>\#</p></td>
+                            <td align="center"><p><code>\#</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>+</p></td>
                             <td align="left"><p>Plus sign</p></td>
-                            <td align="center"><p>\+</p></td>
+                            <td align="center"><p><code>\+</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>-</p></td>
                             <td align="left"><p>Minus sign (hyphen)</p></td>
-                            <td align="center"><p>\-</p></td>
+                            <td align="center"><p><code>\-</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>.</p></td>
                             <td align="left"><p>Full stop</p></td>
-                            <td align="center"><p>\.</p></td>
+                            <td align="center"><p><code>\.</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>!</p></td>
                             <td align="left"><p>Exclamation mark</p></td>
-                            <td align="center"><p>\!</p></td>
+                            <td align="center"><p><code>\!</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>|</p></td>
                             <td align="left"><p>Pipe</p></td>
-                            <td align="center"><p>\|</p></td>
+                            <td align="center"><p><code>\|</code></p></td>
                         </tr>
 <!-- CAPTION -->    <tr><th colspan="3" align="left"><sup>
 <!-- CAPTION TEXT -->Table 7.1 &mdash; Markdown escapable characters 
