@@ -111,7 +111,7 @@ The following characters can all be *“escaped”* by placing a backslash befor
                             <td align="center"><p><code>\{</code>&emsp;<code>\}</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="lcenterft"><p>[&emsp;]</p></td>
+                            <td align="center"><p>[&emsp;]</p></td>
                             <td align="left"><p>Brackets</p></td>
                             <td align="center"><p><code>\[</code>&emsp;<code>\]</code></p></td>
                         </tr>
