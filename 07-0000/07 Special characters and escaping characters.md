@@ -1135,7 +1135,7 @@ Markdown supports several such space characters; this is a full list — the spa
                             <td align="center"><p><code>&amp;hairsp;</code></p></td>
                         </tr>
 <!-- CAPTION -->    <tr><th colspan="8" align="left"><sup>
-<!-- CAPTION TEXT -->   Table 7.n &mdash; Different spaces and relative widths
+<!-- CAPTION TEXT -->   Table 7.6 &mdash; Different spaces and relative widths
                     </sup></th></tr>
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
