@@ -196,16 +196,16 @@ licence
 <summary><a href="./07-special-characters-and-escaping-characters">7<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Special characters and escaping characters</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp;&hairsp;[7.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Escape characters and codes](07-special-characters-and-escaping-characters#71escape-characters-and-character-codes)<br>
-&emsp;&ensp;&hairsp;[7.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown escape sequences](07-special-characters-and-escaping-characters#711markdown-escape-sequences)<br>
-&emsp;&ensp;&hairsp;[7.1.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;HTML escape sequences](07-special-characters-and-escaping-characters#712html-escape-sequences)<br>
-&emsp;&ensp;&hairsp;[7.1.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Decimal and hexadecimal codes](07-special-characters-and-escaping-characters#713html-decimal-and-hexadecimal-escape-codes)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Hexadecimal escape codes](07-special-characters-and-escaping-characters#hexadecimal-escape-codes)<br>
-&emsp;&ensp;&hairsp;[7.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Special space characters](07-special-characters-and-escaping-characters#72special-space-characters)<br>
-&emsp;&ensp;&hairsp;[7.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Escape sequence restrictions](07-special-characters-and-escaping-characters#721escape-sequence-restrictions-in-github-html)<br>
-&emsp;&ensp;&hairsp;[7.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emojis and emoticons](07-special-characters-and-escaping-characters#73emojis-and-emoticons)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author about emojis](07-special-characters-and-escaping-characters#a-note-by-the-author-about-emojis)<br>
-&emsp;&ensp;&hairsp;[7.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Comments](07-special-characters-and-escaping-characters#74comments)<br>
+&emsp;&ensp;&hairsp;[7.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Escape characters and codes](#71escape-characters-and-character-codes)<br>
+&emsp;&ensp;&hairsp;[7.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown escape sequences](#711markdown-escape-sequences)<br>
+&emsp;&ensp;&hairsp;[7.1.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;HTML escape sequences](#712html-escape-sequences)<br>
+&emsp;&ensp;&hairsp;[7.1.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Decimal and hexadecimal codes](#713html-decimal-and-hexadecimal-escape-codes)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Hexadecimal escape codes](#hexadecimal-escape-codes)<br>
+&emsp;&ensp;&hairsp;[7.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Special space characters](#72special-space-characters)<br>
+&emsp;&ensp;&hairsp;[7.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Escape sequence restrictions](#721escape-sequence-restrictions-in-github-html)<br>
+&emsp;&ensp;&hairsp;[7.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emojis and emoticons](#73emojis-and-emoticons)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author about emojis](#a-note-by-the-author-about-emojis)<br>
+&emsp;&ensp;&hairsp;[7.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Comments](#74comments)<br>
 </details><!--               🟩🟩🟩 -->
 
 
