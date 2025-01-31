@@ -28,11 +28,12 @@ licence
 03-a-wiki-folder-structure
 04-different-sidebars-and-footers
 05-markdown,-github-markdown-and-html
-06-basic-markdown-and-text-formatting
-06.04-basic-markdown-and-text-formatting
-06.07-basic-markdown-and-text-formatting
-06.10-basic-markdown-and-text-formatting
+06-basic markdown and text formatting
+06.04-basic markdown and text formatting
+06.07-basic markdown and text formatting
+06.10-basic markdown and text formatting
 07-special-characters-and-escaping-characters
+08-block-quotes,-lists-and-alerts
 -->
 
 <details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
