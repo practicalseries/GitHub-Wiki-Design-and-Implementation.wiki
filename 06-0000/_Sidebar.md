@@ -185,7 +185,6 @@ licence
 &emsp;&ensp;&hairsp;[6.9&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Superscript and subscript](06.07-basic-markdown-and-text-formatting#69superscript-and-subscript)<br>
 &emsp;&ensp;&hairsp;[6.9.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for superscript and subscript](06.07-basic-markdown-and-text-formatting#691markdown-rules-for-superscript-and-subscript)<br>
 &emsp;&ensp;&hairsp;[6.9.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Superscript and subscript examples](06.07-basic-markdown-and-text-formatting#692superscript-and-subscript-text-examples)<br>
-
 &emsp;&ensp;&hairsp;[6.10&emsp;&emsp;&thinsp;&hairsp;Headings](06.10-basic-markdown-and-text-formatting#610headings)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Alternatives for heading 1 and 2](06.10-basic-markdown-and-text-formatting#alternatives-for-heading-1-and-2)<br>
 &emsp;&ensp;&hairsp;[6.10.1&emsp;&nbsp;&nbsp;Headings Markdown rules](06.10-basic-markdown-and-text-formatting#6101headings-markdown-rules)<br>
