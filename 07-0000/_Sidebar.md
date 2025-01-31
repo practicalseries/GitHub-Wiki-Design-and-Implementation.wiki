@@ -192,7 +192,7 @@ licence
 &emsp;&ensp;&hairsp;[6.10.2&emsp;&nbsp;&nbsp;Heading properties](06.10-basic-markdown-and-text-formatting#6102heading-properties)<br>
 </details><!--               🟩🟩🟩 -->
 
-<details><!-- [SECTION 07]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details open><!-- [SECTION 07]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./07-special-characters-and-escaping-characters">7<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Special characters and escaping characters</a>
 </summary><!-- BLANK LINE BELOW -->
 
