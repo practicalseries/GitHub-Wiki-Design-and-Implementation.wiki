@@ -1511,8 +1511,8 @@ This argument falls down with the CLDR: `smiling face with hearts` and the GitHu
 <table name="f-07-00a" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr>
                         <td width="500" align="center">Well, I’m an engineer and engineers in particular are not at home to emojis <em>(we’re not generally tainted with emotion)</em>.<br>
-                        Engineer have only one rule for using emojis:<br>
-                        ${\LARGE \color{#C00000}\text{DON'T\ EVER}}$
+                        <strong>Engineers have only one rule for using emojis:</strong><br><br>
+                        ${\LARGE \color{#C00000}\text{DON'T\ EVER!}}$
                         </td>
                         <td>
 <!-- LINK -->         <a href="./07-0000/02-images/sgsmiley.png" title="Use ctrl+click to open image in new tab">
