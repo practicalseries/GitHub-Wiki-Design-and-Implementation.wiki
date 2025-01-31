@@ -86,7 +86,7 @@ The following characters can all be *“escaped”* by placing a backslash befor
                             <th width="200" align="center">Escape symbol</th>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td align="center"><p> ${\large \color{#0050C0}\text{\\}}$ </p></td>
+                            <td align="center"><p>\</p></td>
                             <td align="left"><p>Backslash</p></td>
                             <td align="center"><p><code>\\</code></p></td>
                         </tr>
@@ -159,36 +159,6 @@ The following characters can all be *“escaped”* by placing a backslash befor
 <!-- CAPTION TEXT -->Table 7.1 &mdash; Markdown escapable characters 
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-
-
-
-${\large \color{#0050C0}\text{`}}$
-
-${\large \color{#0050C0}\text{*}}$
-
-${\large \color{#0050C0}\ \textunderscore }$
-
-${\large \color{#0050C0}\text{{ }}}$
-
-${\large \color{#0050C0}\text{[ ]}}$
-
-${\large \color{#0050C0}\text{< >}}$
-
-${\large \color{#0050C0}\text{( )}}$
-
-${ \symbol{0020} }$
-
-${\large \color{#0050C0}\text{+}}$
-
-${\large \color{#0050C0}\text{-}}$
-
-${\large \color{#0050C0}\text{.}}$
-
-${\large \color{#0050C0}\text{!}}$
-
-${\large \color{#0050C0}\text{|}}$
-
 
 
 
