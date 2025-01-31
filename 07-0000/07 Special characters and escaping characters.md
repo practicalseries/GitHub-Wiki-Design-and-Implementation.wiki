@@ -1263,6 +1263,16 @@ The following tables give the width in pixels of each different type of space ch
                             <td align="center"><p>1.70</p></td>
                             <td align="center"><p>2.00</p></td>
                         </tr>
+<!-- Data row -->       <tr>
+                            <th align="right"><p>Two blocks ██</p></th>
+                            <td align="center"><p>47.00</p></td>
+                            <td align="center"><p>35.00</p></td>
+                            <td align="center"><p>30.00</p></td>
+                            <td align="center"><p>24.00</p></td>
+                            <td align="center"><p>21.00</p></td>
+                            <td align="center"><p>21.00</p></td>
+                            <td align="center"><p>24.00</p></td>
+                        </tr>
 <!-- CAPTION -->    <tr><th colspan="8" align="left"><sup>
 <!-- CAPTION TEXT -->   Table 7.7 &mdash; Space widths in the main page (in pixels)
                     </sup></th></tr>
@@ -1386,13 +1396,13 @@ The following tables give the width in pixels of each different type of space ch
                         </tr>
 <!-- Data row -->       <tr>
                             <th align="right"><p>Two blocks ██</p></th>
-                            <td align="center"><p>3.00</p></td>
-                            <td align="center"><p>2.23</p></td>
-                            <td align="center"><p>1.87</p></td>
-                            <td align="center"><p>1.47</p></td>
-                            <td align="center"><p>1.33</p></td>
-                            <td align="center"><p>1.27</p></td>
-                            <td align="center"><p>1.80</p></td>
+                            <td align="center"><p>35.00</p></td>
+                            <td align="center"><p>27.00</p></td>
+                            <td align="center"><p>23.00</p></td>
+                            <td align="center"><p>18.00</p></td>
+                            <td align="center"><p>16.00</p></td>
+                            <td align="center"><p>16.00</p></td>
+                            <td align="center"><p>18.00</p></td>
                         </tr>
 <!-- CAPTION -->    <tr><th colspan="8" align="left"><sup>
 <!-- CAPTION TEXT -->   Table 7.8 &mdash; Space widths in sidebars and footers (in pixels)
@@ -1400,6 +1410,8 @@ The following tables give the width in pixels of each different type of space ch
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *All widths in the above tables are measured using the Edge browser with page magnification set to 100% on a monitor set to its native resolution (2560 × 1440 px).*
 
 
 
