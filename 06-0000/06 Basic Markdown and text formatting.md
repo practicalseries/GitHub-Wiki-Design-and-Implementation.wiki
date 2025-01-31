@@ -19,12 +19,12 @@ In some cases there are alternative syntax options. I list these alternatives wh
 
 Body text in Markdown is whatever text is on a line that is not formatted by some other instruction. The following paragraph is body text and is rendered in the main GitHub Wiki window as shown below:
 
-<p align="center">🔽🔽 Body text below 🔽🔽</p>
+<p name="f-06-01" align="center">🔽🔽 <strongh><sub>Figure 6.1 &mdash; Body text on a GitHub Wiki page below</sub></strongh> 🔽🔽</p>
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum.                    </td></tr>
 
 
-<p name="f-06-01" align="center">🔼🔼 <sup>Figure 6.1 &mdash; Body text on a GitHub Wiki page above</sup> 🔼🔼</p>
+<p align="center">🔼🔼 <strongh><sup>Figure 6.1 &mdash; Body text on a GitHub Wiki page above</sup></strongh> 🔼🔼</p>
 
 
 <table name="f-06-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
