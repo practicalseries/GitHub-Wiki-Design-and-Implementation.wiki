@@ -11,10 +11,10 @@
                 <a class="hlink" href="home">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><!-- NEXT CHAPTER -->
-                <a class="hlink" href="home">
+                <a class="hlink" href="07-special-characters-and-escaping-characters">
                 <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center"><!-- NEXT PAGE -->
-                <a class="hlink" href="home">
+                <a class="hlink" href="06.04-basic-markdown-and-text-formatting">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
@@ -28,10 +28,10 @@ licence
 03-a-wiki-folder-structure
 04-different-sidebars-and-footers
 05-markdown-github-markdown-and-html
-06-basic markdown and text formatting
-06.04-basic markdown and text formatting
-06.07-basic markdown and text formatting
-06.10-basic markdown and text formatting
+06-basic-markdown-and-text-formatting
+06.04-basic-markdown-and-text-formatting
+06.07-basic-markdown-and-text-formatting
+06.10-basic-markdown-and-text-formatting
 07-special-characters-and-escaping-characters
 -->
 
