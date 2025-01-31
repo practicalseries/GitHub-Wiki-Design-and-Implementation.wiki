@@ -167,7 +167,7 @@ ${\large \color{#0050C0}\text{`}}$
 
 ${\large \color{#0050C0}\text{*}}$
 
-${\large \color{#0050C0}\text{ \textunderscore }}$
+${\large \color{#0050C0}\ \textunderscore }$
 
 ${\large \color{#0050C0}\text{{ }}}$
 
