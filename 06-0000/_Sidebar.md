@@ -148,12 +148,25 @@ licence
 <summary><a href="./06-basic-markdown-and-text-formatting">6<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Basic Markdown and text formatting</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp;&hairsp;[0.0&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
-&emsp;&ensp;&hairsp;[0.00&emsp;&emsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
-&emsp;&ensp;&hairsp;[0.0.0&emsp;&nbsp;&nbsp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
-&emsp;&ensp;&hairsp;[0.00.0&emsp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
-&emsp;&ensp;&hairsp;[0.00.00&ensp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+&emsp;&ensp;&hairsp;[6.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Body text and fonts](page#61body-text-and-fonts)<br>
+&emsp;&ensp;&hairsp;[6.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Body text responsive design](page#611body-text-responsive-design)<br>
+&emsp;&ensp;&hairsp;[6.1.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Body text in sidebars and footers](page#612body-text-in-sidebars-and-footers)<br>
+&emsp;&ensp;&hairsp;[6.1.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Body text Markdown rules](page#613body-text-markdown-rules)<br>
+&emsp;&ensp;&hairsp;[6.1.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Body text examples](page#614body-text-examples)<br>
+&emsp;&ensp;&hairsp;[6.1.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Alignment of Body text](page#615alignment-of-body-text)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Left aligned text (default)](page#left-aligned-text-default)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Right aligned text](page#right-aligned-text)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Centred text](page#centred-text)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Justified text](page#justified-text)<br>
+&emsp;&ensp;&hairsp;[6.1.6&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Body text propertie](page#616body-text-properties)<br>
+&emsp;&ensp;&hairsp;[6.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Paragraphs and line breaks](page#62paragraphs-and-line-breaks)<br>
+&emsp;&ensp;&hairsp;[6.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Forced line break](page#621forced-line-break)<br>
+&emsp;&ensp;&hairsp;[6.2.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Blank line and a line break](page#622blank-line-and-a-line-break)<br>
+&emsp;&ensp;&hairsp;[6.2.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Trailing space line break](page#623trailing-space-line-break)<br>
+&emsp;&ensp;&hairsp;[6.2.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Paragraph and line break Markdown rules](page#624paragraph-and-line-break-markdown-rules)<br>
+&emsp;&ensp;&hairsp;[6.2.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Paragraph and line break examples](page#625paragraph-and-line-break-examples)<br>
+&emsp;&ensp;&hairsp;[6.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Horizontal line](page#63horizontal-line)<br>
+&emsp;&ensp;&hairsp;[6.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for horizontal lines](page#631markdown-rules-for-horizontal-lines)<br>
 </details><!--               🟩🟩🟩 -->
 
 

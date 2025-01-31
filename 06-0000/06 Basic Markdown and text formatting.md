@@ -136,7 +136,7 @@ Tab characters are at best ignore and at worst convert text into a code fragment
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 2.1.4<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Body text examples
+### 6.1.4<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Body text examples
 
 <table name="t-06-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
@@ -849,3 +849,24 @@ Text Line
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
+
+- 
+  - [6.1Body text and fonts](#61body-text-and-fonts)
+    - [6.1.1Body text responsive design](#611body-text-responsive-design)
+    - [6.1.2Body text in sidebars and footers](#612body-text-in-sidebars-and-footers)
+    - [6.1.3Body text Markdown rules](#613body-text-markdown-rules)
+    - [6.1.4Body text examples](#614body-text-examples)
+    - [6.1.5Alignment of Body text](#615alignment-of-body-text)
+      - [Left aligned text (default)     ](#left-aligned-text-default)
+      - [Right aligned text     ](#right-aligned-text)
+      - [Centred text     ](#centred-text)
+      - [Justified text     ](#justified-text)
+    - [6.1.6Body text properties](#616body-text-properties)
+  - [6.2Paragraphs and line breaks](#62paragraphs-and-line-breaks)
+    - [6.2.1Forced line break](#621forced-line-break)
+    - [6.2.2Blank line and a line break](#622blank-line-and-a-line-break)
+    - [6.2.3Trailing space line break](#623trailing-space-line-break)
+    - [6.2.4Paragraph and line break Markdown rules](#624paragraph-and-line-break-markdown-rules)
+    - [6.2.5Paragraph and line break examples](#625paragraph-and-line-break-examples)
+  - [6.3Horizontal line](#63horizontal-line)
+    - [6.3.1Markdown rules for horizontal lines](#631markdown-rules-for-horizontal-lines)
