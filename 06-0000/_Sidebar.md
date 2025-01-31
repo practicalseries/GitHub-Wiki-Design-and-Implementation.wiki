@@ -176,7 +176,6 @@ licence
 &emsp;&ensp;&hairsp;[6.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with bold and italics](06.04-basic-markdown-and-text-formatting#66emphasis-with-both-bold-and-italics)<br>
 &emsp;&ensp;&hairsp;[6.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for bold and italics](06.04-basic-markdown-and-text-formatting#661markdown-rules-for-both-bold-and-italics)<br>
 &emsp;&ensp;&hairsp;[6.6.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Bold and italic text examples](06.04-basic-markdown-and-text-formatting#662both-bold-and-italic-text-examples)<br>
-
 &emsp;&ensp;&hairsp;[6.7&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with underlining](06.07-basic-markdown-and-text-formatting#67emphasis-with-underlining)<br>
 &emsp;&ensp;&hairsp;[6.7.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for underlining](06.07-basic-markdown-and-text-formatting#671markdown-rules-for-underlining)<br>
 &emsp;&ensp;&hairsp;[6.7.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Underlining text examples](06.07-basic-markdown-and-text-formatting#672underlining-text-examples)<br>
@@ -187,20 +186,10 @@ licence
 &emsp;&ensp;&hairsp;[6.9.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for superscript and subscript](06.07-basic-markdown-and-text-formatting#691markdown-rules-for-superscript-and-subscript)<br>
 &emsp;&ensp;&hairsp;[6.9.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Superscript and subscript examples](06.07-basic-markdown-and-text-formatting#692superscript-and-subscript-text-examples)<br>
 
-
-
-&emsp;&ensp;&hairsp;[0.0&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
-&emsp;&ensp;&hairsp;[0.0.0&emsp;&nbsp;&nbsp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
-&emsp;&ensp;&hairsp;[0.0.00&emsp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
-
-
-
-
-
-
-
-
+&emsp;&ensp;&hairsp;[6.10&emsp;&emsp;&thinsp;&hairsp;Headings](06.10-basic-markdown-and-text-formatting#610headings)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Alternatives for heading 1 and 2](06.10-basic-markdown-and-text-formatting#alternatives-for-heading-1-and-2)<br>
+&emsp;&ensp;&hairsp;[6.10.1&emsp;&nbsp;&nbsp;Headings Markdown rules](06.10-basic-markdown-and-text-formatting#6101headings-markdown-rules)<br>
+&emsp;&ensp;&hairsp;[6.10.2&emsp;&nbsp;&nbsp;Heading properties](06.10-basic-markdown-and-text-formatting#6102heading-properties)<br>
 
 </details><!--               🟩🟩🟩 -->
 
