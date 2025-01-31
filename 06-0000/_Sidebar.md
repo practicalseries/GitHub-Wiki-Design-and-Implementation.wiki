@@ -167,24 +167,24 @@ licence
 &emsp;&ensp;&hairsp;[6.2.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Paragraph and line break examples](06-basic-markdown-and-text-formatting#625paragraph-and-line-break-examples)<br>
 &emsp;&ensp;&hairsp;[6.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Horizontal line](06-basic-markdown-and-text-formatting#63horizontal-line)<br>
 &emsp;&ensp;&hairsp;[6.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for horizontal lines](06-basic-markdown-and-text-formatting#631markdown-rules-for-horizontal-lines)<br>
-
-
-
-
 &emsp;&ensp;&hairsp;[6.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with bold](06.04-basic-markdown-and-text-formatting#64emphasis-with-bold)<br>
 &emsp;&ensp;&hairsp;[6.4.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for bold](06.04-basic-markdown-and-text-formatting#641markdown-rules-for-bold)<br>
 &emsp;&ensp;&hairsp;[6.4.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Bold text examples](06.04-basic-markdown-and-text-formatting#642bold-text-examples)<br>
-
-
 &emsp;&ensp;&hairsp;[6.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with italics](06.04-basic-markdown-and-text-formatting#65emphasis-with-italics)<br>
 &emsp;&ensp;&hairsp;[6.5.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for italics](06.04-basic-markdown-and-text-formatting#651markdown-rules-for-italics)<br>
 &emsp;&ensp;&hairsp;[6.5.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Italic text examples](06.04-basic-markdown-and-text-formatting#652italic-text-examples)<br>
-
-
 &emsp;&ensp;&hairsp;[6.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with bold and italics](06.04-basic-markdown-and-text-formatting#66emphasis-with-both-bold-and-italics)<br>
 &emsp;&ensp;&hairsp;[6.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for bold and italics](06.04-basic-markdown-and-text-formatting#661markdown-rules-for-both-bold-and-italics)<br>
 &emsp;&ensp;&hairsp;[6.6.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Bold and italic text examples](06.04-basic-markdown-and-text-formatting#662both-bold-and-italic-text-examples)<br>
-
+&emsp;&ensp;&hairsp;[6.7&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with underlining](06.07-basic-markdown-and-text-formatting#67emphasis-with-underlining)<br>
+&emsp;&ensp;&hairsp;[6.7.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for underlining](06.07-basic-markdown-and-text-formatting#671markdown-rules-for-underlining)<br>
+&emsp;&ensp;&hairsp;[6.7.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Underlining text examples](06.07-basic-markdown-and-text-formatting#672underlining-text-examples)<br>
+&emsp;&ensp;&hairsp;[6.8&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with strikethrough](06.07-basic-markdown-and-text-formatting#68emphasis-with-strikethrough)<br>
+&emsp;&ensp;&hairsp;[6.8.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for strikethrough](06.07-basic-markdown-and-text-formatting#681markdown-rules-for-strikethrough)<br>
+&emsp;&ensp;&hairsp;[6.8.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Strikethrough text examples](06.07-basic-markdown-and-text-formatting#682strikethrough-text-examples)<br>
+&emsp;&ensp;&hairsp;[6.9&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Superscript and subscript](06.07-basic-markdown-and-text-formatting#69superscript-and-subscript)<br>
+&emsp;&ensp;&hairsp;[6.9.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for superscript and subscript](06.07-basic-markdown-and-text-formatting#691markdown-rules-for-superscript-and-subscript)<br>
+&emsp;&ensp;&hairsp;[6.9.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Superscript and subscript examples](06.07-basic-markdown-and-text-formatting#692superscript-and-subscript-text-examples)<br>
 
 
 
