@@ -1511,7 +1511,7 @@ This argument falls down with the CLDR: `smiling face with hearts` and the GitHu
 <table name="f-07-00a" align="right"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./07-0000/02-images/sgsmiley.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./07-0000/02-images/sgsmiley.png" alt="Smiley">
+<!-- FIGURE -->         <img width="689" src="./07-0000/02-images/sgsmiley.png" alt="Smiley">
                     </a></td></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
