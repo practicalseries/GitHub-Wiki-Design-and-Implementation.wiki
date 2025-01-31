@@ -218,13 +218,17 @@ There are many other HTML escape sequences for characters not accessible via the
 
 **All of these HTML escape sequences work in Markdown, just put them in the text and GitHub will display them correctly.**
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
 ### 7.1.3<!--   🟥H3🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">HTML decimal and hexadecimal escape codes
 
 The escape sequences of the previous section are one way of displaying reserved and non-keyboard characters. These escape sequences are intended to be intuitive mnemonics for the symbols they represent *(that said, I usually have to look them up)*. The problem is that not every character has one.
 
 It is possible to use the Unicode value of the character as an *“escape code”* (as opposed to an escape sequence).
 
-Every character that can be displayed has a Unicode value (a number), specifically a value given using the Unicode transformation format-8 (UTF-8<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a>). For example, the letter “A” has a Unicode value of `65`, “B” `66` &c., there is a full list on Wikipedia: https://en.wikipedia.org/wiki/List_of_Unicode_characters. Appendix C contains a spreadsheet with the full character set.
+Every character that can be displayed has a Unicode value (a number), specifically a value given using the Unicode transformation format-8 (UTF-8<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a>). For example, the letter “A” has a Unicode value of `65`, “B” `66` &c., there is a full list on Wikipedia: https://en.wikipedia.org/wiki/List_of_Unicode_characters. <a href="pagennn#idxxx">Appendix&nbsp;C</a> contains a spreadsheet with the full character set.
 
 In HTML and GitHub Flavoured Markdown, any character can be entered by using its Unicode value as an escape code. HTML escape codes are preceded by the ampersand and hash characters `&#` and finished with a semicolon `;`.
 
@@ -235,7 +239,7 @@ In HTML and GitHub Flavoured Markdown, any character can be entered by using its
 <br><br><br>
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
-> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->UTF-8 is a Unicode character set that is backwards compatible with the old 7-bit ASCII char-acters that those of us of a certain age will remember. The 8 means it uses 8-bit blocks (bytes to most people, but octets in the Unicode standard) to represent characters, it can have up to 4 bytes and can represent all Unicode characters *(there is a lot of them — ‘bout a million)*.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->UTF-8 is a Unicode character set that is backwards compatible with the old 7-bit ASCII char-acters that those of us of a certain age will remember. The 8 means it uses 8-bit blocks (bytes to most people, but octets in the Unicode standard) to represent characters, it can have up to 4 bytes and can represent all Unicode characters *(there is a lot of them, ‘bout a million)*.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
 >
 > UTF-8 is the standard character set for web pages and E-mail.
 
