@@ -15,9 +15,7 @@ This escaping process allows the full range of the Segoe UI font characters to b
 
 &emsp;&emsp;&emsp;▛ ▜ ♑ ♞ ♬
 
-There is a spreadsheet with the full Segoe UI character set here:
-
-<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/C-0000/04-data/segou_full_character_set.xlsx">
+There is a spreadsheet with the full Segoe UI character set <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/C-0000/04-data/segou_full_character_set.xlsx">here</a>:
 
 It’s a big list, there are 40,000 characters in it (not all of which render on GitHub, *but 26,684 of them do)*.
 
