@@ -1508,11 +1508,11 @@ This argument falls down with the CLDR: `smiling face with hearts` and the GitHu
 <br><br>
 #### <!--       🟥H4🟥--><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
-<table name="f-07-00a" align="right"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-07-00a" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr>
-                        <td align="center">Well, I’m an engineer and engineers in particular are not at home to emojis *(we’re not generally tainted with emotion)*.<br>
+                        <td width="400" align="center">Well, I’m an engineer and engineers in particular are not at home to emojis *(we’re not generally tainted with emotion)*.<br>
                         Engineer have only one rule for using emojis:<br>
-                        DON’T EVER!
+                        ${\LARGE \color{#C00000}\text{DON'T\ EVER}}$
                         </td>
                         <td>
 <!-- LINK -->         <a href="./07-0000/02-images/sgsmiley.png" title="Use ctrl+click to open image in new tab">
