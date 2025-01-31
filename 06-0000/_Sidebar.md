@@ -144,6 +144,23 @@ licence
 &emsp;&ensp;&hairsp;[5.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Markdown difference between files](05-markdown,-github-markdown-and-html#56markdown-difference-between-files)<br>
 </details><!--               🟩🟩🟩 -->
 
+<details><!-- [SECTION_NAME] 🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./06-basic-markdown-and-text-formatting">6<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Basic Markdown and text formatting</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[0.0&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[0.00&emsp;&emsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[0.0.0&emsp;&nbsp;&nbsp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[0.00.0&emsp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[0.00.00&ensp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+</details><!--               🟩🟩🟩 -->
+
+
+
+
+
+
 
 <hr>
 <hr>
