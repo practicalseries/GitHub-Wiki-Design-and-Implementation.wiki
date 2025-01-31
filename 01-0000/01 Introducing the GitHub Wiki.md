@@ -529,7 +529,8 @@ I.e. the ${\large \color{#1F883D}\text{5.10\ Section}}$ appears before the ${\la
 
 It’s even worse if there are no section numbers and the pages are just given a title. Under these circumstances the pages will appear in alphabetical order and this is probably not the order that is required.
 
-#### <!--       🟥H4🟥-->Listing the pages in the order you want
+<br><br>
+#### <!--       🟥H4🟥--><u>Listing the pages in the order you want&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 This is covered in more detail in <a href="page#heading">section&nbsp;3.3</a>, but for the sake of completeness I summarise it here.
 
