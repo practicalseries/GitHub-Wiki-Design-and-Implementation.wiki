@@ -1382,7 +1382,17 @@ The following tables give the width in pixels of each different type of space ch
                             <td align="center"><p>1.47</p></td>
                             <td align="center"><p>1.33</p></td>
                             <td align="center"><p>1.27</p></td>
-                            <td align="center"><p>7.80</p></td>
+                            <td align="center"><p>1.80</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="right"><p>Two blocks ██</p></th>
+                            <td align="center"><p>3.00</p></td>
+                            <td align="center"><p>2.23</p></td>
+                            <td align="center"><p>1.87</p></td>
+                            <td align="center"><p>1.47</p></td>
+                            <td align="center"><p>1.33</p></td>
+                            <td align="center"><p>1.27</p></td>
+                            <td align="center"><p>1.80</p></td>
                         </tr>
 <!-- CAPTION -->    <tr><th colspan="8" align="left"><sup>
 <!-- CAPTION TEXT -->   Table 7.8 &mdash; Space widths in sidebars and footers (in pixels)
