@@ -175,37 +175,34 @@ There are several of these reserved characters in HTML:
                             <th colspan="4" align="center">html reserved characters</th>
                         </tr>
 <!-- Data row -->       <tr>
-                            <td colspan="4" align="center"><p>The following have special meaning in HTML:</p></td>
-                        </tr>
-<!-- Data row -->       <tr>
                             <td align="left"><p>Less than 	</p></td>
                             <td align="left"><p>&lt;</p></td>
                             <td align="left"><p>Replacement code:</p></td>
-                            <td align="left"><p>&amp;lt;</p></td>
+                            <td align="left"><p><code>&amp;lt;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>Greater than </p></td>
                             <td align="left"><p>&gt;</p></td>
                             <td align="left"><p>Replacement code:</p></td>
-                            <td align="left"><p>&amp;gt;</p></td>
+                            <td align="left"><p><code>&amp;gt;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>Ampersand </p></td>
                             <td align="left"><p>&amp;</p></td>
                             <td align="left"><p>Replacement code:</p></td>
-                            <td align="left"><p>&amp;amp;</p></td>
+                            <td align="left"><p><code>&amp;amp;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>Double quotation mark</p></td>
                             <td align="left"><p>&quot;</p></td>
                             <td align="left"><p>Replacement code:</p></td>
-                            <td align="left"><p>&amp;quot;</p></td>
+                            <td align="left"><p><code>&amp;quot;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>Single quotation mark</p></td>
                             <td align="left"><p>&apos;</p></td>
                             <td align="left"><p>Replacement code:</p></td>
-                            <td align="left"><p>&amp;apos;</p></td>
+                            <td align="left"><p><code>&amp;apos;</code></p></td>
                         </tr>
 <!-- CAPTION -->    <tr><th colspan="3" align="left"><sup>
 <!-- CAPTION TEXT -->Table 7.2 &mdash; HTML reserved characters and escape sequences 
