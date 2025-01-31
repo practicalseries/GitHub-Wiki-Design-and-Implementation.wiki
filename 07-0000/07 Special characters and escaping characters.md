@@ -1077,8 +1077,8 @@ Markdown supports several such space characters; this is a full list — the spa
 <!-- Header row -->     <tr>
                             <th width="120" align="center">Single Space</th>
                             <th width="130" align="center">Four Spaces</th>
-                            <th width="200" align="center">Name</th>
-                            <th width="200" align="center">Escape sequence</th>
+                            <th width="180" align="center">Name</th>
+                            <th width="180" align="center">Escape sequence</th>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>█&emsp;█</p></td>
