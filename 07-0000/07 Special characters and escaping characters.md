@@ -1506,7 +1506,7 @@ This argument falls down with the CLDR: `smiling face with hearts` and the GitHu
 <a href="pagennn#idxxx">Appendix&nbsp;B</a> contains a full list of all the emojis. For completeness, it shows both the GitHub short name and the standardised CDLR short name, the decimal escape code and the hexadecimal escape code.
 
 <br><br>
-#### <!--       🟥H4🟥--><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>A note by the Author<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 <table name="f-07-00a" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr>
@@ -1520,13 +1520,6 @@ This argument falls down with the CLDR: `smiling face with hearts` and the GitHu
                         </a></td>
                     </tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
-
-Well, I’m an engineer and engineers in particular are not at home to emojis *(we’re not generally tainted with emotion)*.
-
-Engineer have only one rule for using emojis:
-
-DON’T EVER!
-
 
 
 
