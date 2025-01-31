@@ -2,7 +2,7 @@
 
 <table align="center"><tr><!-- NAVIGATION BAR -->
         <td align="center"><!-- PREVIOUS PAGE -->
-                <a class="hlink" href="05-markdown,-github-markdown-and-html">
+                <a class="hlink" href="06-basic-markdown-and-text-formatting">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center"><!-- PREVIOUS CHAPTER -->
                 <a class="hlink" href="05-markdown,-github-markdown-and-html">
@@ -14,7 +14,7 @@
                 <a class="hlink" href="07-special-characters-and-escaping-characters">
                 <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center"><!-- NEXT PAGE -->
-                <a class="hlink" href="06.04-basic-markdown-and-text-formatting">
+                <a class="hlink" href="06.07-basic-markdown-and-text-formatting">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
