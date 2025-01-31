@@ -175,6 +175,7 @@ licence
 &emsp;&ensp;&hairsp;[6.5.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Italic text examples](06.04-basic-markdown-and-text-formatting#652italic-text-examples)<br>
 &emsp;&ensp;&hairsp;[6.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with bold and italics](06.04-basic-markdown-and-text-formatting#66emphasis-with-both-bold-and-italics)<br>
 &emsp;&ensp;&hairsp;[6.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for bold and italics](06.04-basic-markdown-and-text-formatting#661markdown-rules-for-both-bold-and-italics)<br>
+
 &emsp;&ensp;&hairsp;[6.6.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Bold and italic text examples](06.04-basic-markdown-and-text-formatting#662both-bold-and-italic-text-examples)<br>
 &emsp;&ensp;&hairsp;[6.7&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emphasis with underlining](06.07-basic-markdown-and-text-formatting#67emphasis-with-underlining)<br>
 &emsp;&ensp;&hairsp;[6.7.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for underlining](06.07-basic-markdown-and-text-formatting#671markdown-rules-for-underlining)<br>
