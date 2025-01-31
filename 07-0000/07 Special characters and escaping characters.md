@@ -177,7 +177,7 @@ ${\large \color{#0050C0}\text{< >}}$
 
 ${\large \color{#0050C0}\text{( )}}$
 
-${ \char"0020 }$
+${ \symbol{"0020} }$
 
 ${\large \color{#0050C0}\text{+}}$
 
