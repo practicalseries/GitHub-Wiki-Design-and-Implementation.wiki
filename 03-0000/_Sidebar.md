@@ -32,6 +32,8 @@ licence
 06.04-basic markdown and text formatting
 06.07-basic markdown and text formatting
 06.10-basic markdown and text formatting
+07-special-characters-and-escaping-characters
+08-block-quotes,-lists-and-alerts
 -->
 
 <details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
@@ -188,6 +190,22 @@ licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Alternatives for heading 1 and 2](06.10-basic-markdown-and-text-formatting#alternatives-for-heading-1-and-2)<br>
 &emsp;&ensp;&hairsp;[6.10.1&emsp;&nbsp;&nbsp;Headings Markdown rules](06.10-basic-markdown-and-text-formatting#6101headings-markdown-rules)<br>
 &emsp;&ensp;&hairsp;[6.10.2&emsp;&nbsp;&nbsp;Heading properties](06.10-basic-markdown-and-text-formatting#6102heading-properties)<br>
+</details><!--               🟩🟩🟩 -->
+
+<details><!-- [SECTION 07]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./07-special-characters-and-escaping-characters">7<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Special characters and escaping characters</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[7.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Escape characters and codes](07-special-characters-and-escaping-characters#71escape-characters-and-character-codes)<br>
+&emsp;&ensp;&hairsp;[7.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown escape sequences](07-special-characters-and-escaping-characters#711markdown-escape-sequences)<br>
+&emsp;&ensp;&hairsp;[7.1.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;HTML escape sequences](07-special-characters-and-escaping-characters#712html-escape-sequences)<br>
+&emsp;&ensp;&hairsp;[7.1.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Decimal and hexadecimal codes](07-special-characters-and-escaping-characters#713html-decimal-and-hexadecimal-escape-codes)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Hexadecimal escape codes](07-special-characters-and-escaping-characters#hexadecimal-escape-codes)<br>
+&emsp;&ensp;&hairsp;[7.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Special space characters](07-special-characters-and-escaping-characters#72special-space-characters)<br>
+&emsp;&ensp;&hairsp;[7.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Escape sequence restrictions](07-special-characters-and-escaping-characters#721escape-sequence-restrictions-in-github-html)<br>
+&emsp;&ensp;&hairsp;[7.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emojis and emoticons](07-special-characters-and-escaping-characters#73emojis-and-emoticons)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author about emojis](07-special-characters-and-escaping-characters#a-note-by-the-author-about-emojis)<br>
+&emsp;&ensp;&hairsp;[7.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Comments](07-special-characters-and-escaping-characters#74comments)<br>
 </details><!--               🟩🟩🟩 -->
 
 <table align="center"><tr><!-- 🟣END OF PAG🟣E -->
