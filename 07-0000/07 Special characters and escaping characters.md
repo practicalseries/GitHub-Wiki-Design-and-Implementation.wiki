@@ -1479,6 +1479,47 @@ The alternate decimal and hexadecimal escape codes work everywhere.
 
 Other escape sequences are affected, see <a href="pagennn#idxxx">Appendix&nbsp;A.2</a> for a full list.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 7.3<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Emojis and emoticons
+
+Emojis and emoticons are pictograms that can be embedded in text to convey some form of emotion, smiley face symbols, that sort of thing. They are popular with teenagers and the intellectually challenged.
+
+GitHub supports a full set of Unicode emojis and these can be pasted directly into a Wiki or Markdown page, they can be entered using short name abbreviations or they can be entered as either decimal escape codes `&#…;` or hexadecimal escape codes `&#x…;`.
+
+There is a standard version of the short names that can be used for emojis, these are managed by the Unicode CLDR (Common Locale Data Repository), available here: https://cldr.unicode.org/. 
+
+The Unicode CLDR provides a full list of all emoji characters, their Unicode character (or string of characters) and the formal short form name, the list is available here: https://unicode.org/emoji/charts/full-emoji-list.html.
+
+GitHub allows short names to be used, these are surrounded by a colon `:` before and after, thus, the crossed fingers emoji is displayed in Markdown with the short name:
+
+&emsp;&emsp;&emsp;`:crossed_fingers:` it looks like this: 🤞
+
+The problem with this approach is that GitHub, *in its wisdom,* decided not to use the standardised (Unicode CDLR) short names, it uses its own versions with slightly different names.
+
+I thought at first this was so that GitHub could use shorter names than the standard CLDR, for example where the CLDR has the name `grinning face` (😀)and GitHub just has `:grinning:`. 
+
+This argument falls down with the CLDR: `smiling face with hearts` and the GitHub `:smiling_face_with_three_hearts:` (🥰). So I’ve no idea why GitHub have differed.
+
+<a href="pagennn#idxxx">Appendix&nbsp;B</a> contains a full list of all the emojis. For completeness, it shows both the GitHub short name and the standardised CDLR short name, the decimal escape code and the hexadecimal escape code.
+
+<br><br>
+#### <!--       🟥H4🟥--><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table name="f-07-00a" align="right"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./07-0000/02-images/sgsmiley.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./07-0000/02-images/sgsmiley.png" alt="Smiley">
+                    </a></td></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
