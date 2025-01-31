@@ -19,19 +19,12 @@ In some cases there are alternative syntax options. I list these alternatives wh
 
 Body text in Markdown is whatever text is on a line that is not formatted by some other instruction. The following paragraph is body text and is rendered in the main GitHub Wiki window as shown below:
 
-<p name="f-06-01" align="center">🔽🔽 <strong>🔽🔽<sub>🔽🔽Figure 6.1 &mdash; Body text on a GitHub Wiki page below</sub></strong> 🔽🔽</p>
+<p name="f-06-01" align="center"><strong><sub>🔽🔽🔽🔽🔽🔽Figure 6.1 &mdash; Body text on a GitHub Wiki page below🔽🔽🔽🔽🔽🔽</sub></strong></p>
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum.                    </td></tr>
 
 
-<p align="center">🔼🔼 <strong><sup>Figure 6.1 &mdash; Body text on a GitHub Wiki page above</sup></strong> 🔼🔼</p>
-
-
-<table name="f-06-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- CAPTION -->    <tr><th align="center" width="896"><sup>
-<!-- CAPTION TEXT -->   Figure 6.1 &mdash; Body text on a GitHub Wiki page
-                    </sup></th></tr>
-</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+<p align="center"><strong><sup>🔼🔼🔼🔼🔼🔼Figure 6.1 &mdash; Body text on a GitHub Wiki page above🔼🔼🔼🔼🔼🔼</sup></strong></p>
 
 The GitHub site is responsive in terms of screen width and sidebar (the sidebar drops to the bottom of the page at lower resolutions), the text narrows and line-wraps as the screen narrows. It does not however, change point size.
 
