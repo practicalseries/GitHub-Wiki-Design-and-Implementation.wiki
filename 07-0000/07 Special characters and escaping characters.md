@@ -1005,7 +1005,7 @@ The escape codes can also be given in hexadecimal format and this will work with
 `&#65;` and `&#x41;` both display the “A” character.
 
 > [!TIP]<!-- TIP ALERT -->
-> *Being able to use hexadecimal notation is useful; simply because Unicode char-acters are generally given in hexadecimal format. `U+0041` is Unicode for “A”.*
+> *Being able to use hexadecimal notation is useful; simply because Unicode char-acters are generally given in hexadecimal format.* `U+0041` *is Unicode for* “A”.
 
 
 
