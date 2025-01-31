@@ -228,9 +228,771 @@ The escape sequences of the previous section are one way of displaying reserved 
 
 It is possible to use the Unicode value of the character as an *“escape code”* (as opposed to an escape sequence).
 
-Every character that can be displayed has a Unicode value (a number), specifically a value given using the Unicode transformation format-8 (UTF-8<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a>). For example, the letter “A” has a Unicode value of `65`, “B” `66` &c., there is a full list on Wikipedia: https://en.wikipedia.org/wiki/List_of_Unicode_characters. <a href="pagennn#idxxx">Appendix&nbsp;C</a> contains a spreadsheet with the full character set.
+Every character that can be displayed has a Unicode value (a number), specifically a value given using the Unicode transformation format-8 (UTF-8<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a>). For example, the letter “A” has a Unicode value of `65`, “B” `66` &c., there is a full list on Wikipedia: https://en.wikipedia.org/wiki/List_of_Unicode_characters. 
+
+<a href="pagennn#idxxx">Appendix&nbsp;C</a> contains a spreadsheet with the full character set.
 
 In HTML and GitHub Flavoured Markdown, any character can be entered by using its Unicode value as an escape code. HTML escape codes are preceded by the ampersand and hash characters `&#` and finished with a semicolon `;`.
+
+Continuing the previous example Unicode value for the letter “A” is `65` (decimal). To enter the letter “A” in HTML using an escape code, use the following:
+
+&emsp;&emsp;&emsp;`&#65;`
+
+**GitHub Markdown accepts the use of both HTML escape sequence and escape codes.**
+
+The following tables gives a list of common escape sequence and escape codes <a href="pagennn#idxxx">Appendix&nbsp;A.1</a> has a complete list of all HTML escape sequences and codes (they mostly all work in GitHub Markdown, there are some exceptions though, these are listed in <a href="pagennn#idxxx">Appendix&nbsp;A.2</a>).
+
+<table name="t-07-03" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row -->     <tr>
+                            <th colspan="2">Mathematical</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                            <th colspan="2">athematical</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0215;</td>
+                            <td align="left">Multiplication sign</td>
+                            <td align="center">&amp;times;</td>
+                            <td align="center">&amp;#0215;</td>
+                            <td align="center">&#8745;</td>
+                            <td align="left">Intersection</td>
+                            <td align="center">&amp;cap;</td>
+                            <td align="center">&amp;#8745;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0247;</td>
+                            <td align="left">Division sign</td>
+                            <td align="center">&amp;divide;</td>
+                            <td align="center">&amp;#0247;</td>
+                            <td align="center">&#8747;</td>
+                            <td align="left">Integral</td>
+                            <td align="center">&amp;int;</td>
+                            <td align="center">&amp;#8747;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8722;</td>
+                            <td align="left">Minus sign</td>
+                            <td align="center">&amp;minus;</td>
+                            <td align="center">&amp;#8722;</td>
+                            <td align="center">&#8776;</td>
+                            <td align="left">Almost equal to</td>
+                            <td align="center">&amp;asymp;</td>
+                            <td align="center">&amp;#8776;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0177;</td>
+                            <td align="left">Plus/minus sign</td>
+                            <td align="center">&amp;plusmn;</td>
+                            <td align="center">&amp;#0177;</td>
+                            <td align="center">&#8800;</td>
+                            <td align="left">Not equal to</td>
+                            <td align="center">&amp;ne;</td>
+                            <td align="center">&amp;#8800;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8260;</td>
+                            <td align="left">Fraction slash</td>
+                            <td align="center">&amp;frasl;</td>
+                            <td align="center">&amp;#8260;</td>
+                            <td align="center">&#8801;</td>
+                            <td align="left">Identical to</td>
+                            <td align="center">&amp;equiv;</td>
+                            <td align="center">&amp;#8801;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8719;</td>
+                            <td align="left">N-array product</td>
+                            <td align="center">&amp;prod;</td>
+                            <td align="center">&amp;#8719;</td>
+                            <td align="center">&#0060;</td>
+                            <td align="left">Less than </td>
+                            <td align="center">&amp;lt;</td>
+                            <td align="center">&amp;#0060;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8721;</td>
+                            <td align="left">N-array summation</td>
+                            <td align="center">&amp;sum;</td>
+                            <td align="center">&amp;#8721;</td>
+                            <td align="center">&#0062;</td>
+                            <td align="left">Greater than</td>
+                            <td align="center">&amp;gt;</td>
+                            <td align="center">&amp;#0062;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8730;</td>
+                            <td align="left">Square root</td>
+                            <td align="center">&amp;radic;</td>
+                            <td align="center">&amp;#8730;</td>
+                            <td align="center">&#8804;</td>
+                            <td align="left">Less than or equal to</td>
+                            <td align="center">&amp;le;</td>
+                            <td align="center">&amp;#8804;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8734;</td>
+                            <td align="left">Infinity</td>
+                            <td align="center">&amp;infin;</td>
+                            <td align="center">&amp;#8734;</td>
+                            <td align="center">&#8805;</td>
+                            <td align="left">Greater than or equal to</td>
+                            <td align="center">&amp;ge;</td>
+                            <td align="center">&amp;#8805;</td>
+                        </tr>
+<!-- Header row -->     <tr valign="bottom">
+                            <th colspan="2"><br><br><br>HTML reserved</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                            <th colspan="2">HTML reserved</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0060;</td>
+                            <td align="left">Less than </td>
+                            <td align="center">&amp;lt;</td>
+                            <td align="center">&amp;#0060;</td>
+                            <td align="center">&#0034;</td>
+                            <td align="left">Quotation mark</td>
+                            <td align="center">&amp;quot;</td>
+                            <td align="center">&amp;#0034;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0062;</td>
+                            <td align="left">Greater than</td>
+                            <td align="center">&amp;gt;</td>
+                            <td align="center">&amp;#0062;</td>
+                            <td align="center">&#0039;</td>
+                            <td align="left">Single quote</td>
+                            <td align="center">&amp;apos;</td>
+                            <td align="center">&amp;#0039;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0038;</td>
+                            <td align="left">Ampersand</td>
+                            <td align="center">&amp;amp;</td>
+                            <td align="center">&amp;#0038;</td>
+                            <td align="center"></td>
+                            <td align="left"></td>
+                            <td align="center"></td>
+                            <td align="center"></td>
+                        </tr>
+<!-- Header row -->     <tr valign="bottom">
+                            <th colspan="2"><br><br><br>Miscellaneous</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                            <th colspan="2">Miscellaneous</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8592;</td>
+                            <td align="left">Leftwards arrow</td>
+                            <td align="center">&amp;larr;</td>
+                            <td align="center">&amp;#8592;</td>
+                            <td align="center">&#0166;</td>
+                            <td align="left">Broken vertical bar</td>
+                            <td align="center">&amp;brvbar;</td>
+                            <td align="center">&amp;#0166;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8593;</td>
+                            <td align="left">Upwards arrow</td>
+                            <td align="center">&amp;uarr;</td>
+                            <td align="center">&amp;#8593;</td>
+                            <td align="center">&#0176;</td>
+                            <td align="left">Degree sign</td>
+                            <td align="center">&amp;deg;</td>
+                            <td align="center">&amp;#0176;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8594;</td>
+                            <td align="left">Rightwards arrow</td>
+                            <td align="center">&amp;rarr;</td>
+                            <td align="center">&amp;#8594;</td>
+                            <td align="center">&#0183;</td>
+                            <td align="left">Middle dot</td>
+                            <td align="center">&amp;middot;</td>
+                            <td align="center">&amp;#0183;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8595;</td>
+                            <td align="left">Downwards arrow</td>
+                            <td align="center">&amp;darr;</td>
+                            <td align="center">&amp;#8595;</td>
+                            <td align="center">&#8226;</td>
+                            <td align="left">Bullet</td>
+                            <td align="center">&amp;bull;</td>
+                            <td align="center">&amp;#8226;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8596;</td>
+                            <td align="left">Left right arrow</td>
+                            <td align="center">&amp;harr;</td>
+                            <td align="center">&amp;#8596;</td>
+                            <td align="center"></td>
+                            <td align="left"></td>
+                            <td align="center"></td>
+                            <td align="center"></td>
+                        </tr>
+<!-- Header row -->     <tr valign="bottom">
+                            <th>&emsp;&emsp;&emsp;</th>
+                            <th><br><br><br>Spacing</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                            <th>&emsp;&emsp;&emsp;</th>
+                            <th>Spacing</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">█&emsp;█</td>
+                            <td align="left">Em space</td>
+                            <td align="center">&amp;emsp;</td>
+                            <td align="center">&amp;#8195;</td>
+                            <td align="center">█ █</td>
+                            <td align="left">Space</td>
+                            <td align="center"> </td>
+                            <td align="center">&amp;#0032;</td>
+                        </tr>
+<!-- Data row -->       <tr>                            
+                            <td align="center">█&#8199;█</td>
+                            <td align="left">Number space</td>
+                            <td align="center">&amp;numsp;</td>
+                            <td align="center">&amp;#8199;</td>
+                            <td align="center">█&#8197;█</td>
+                            <td align="left">Em/4 space</td>
+                            <td align="center">&amp;emsp14;</td>
+                            <td align="center">&amp;#8197;</td>
+                        </tr>
+<!-- Data row -->       <tr>                            
+                            <td align="center">█&#8194;█</td>
+                            <td align="left">En space</td>
+                            <td align="center">&amp;ensp;</td>
+                            <td align="center">&amp;#8194;</td>
+                            <td align="center">█&#8200;█</td>
+                            <td align="left">Punctuation space</td>
+                            <td align="center">&amp;puncsp;</td>
+                            <td align="center">&amp;#8200;</td>
+                        </tr>
+<!-- Data row -->       <tr>                            
+                            <td align="center">█&#8196;█</td>
+                            <td align="left">Em/3 space</td>
+                            <td align="center">&amp;emsp13;</td>
+                            <td align="center">&amp;#8196;</td>
+                            <td align="center">█&#8201;█</td>
+                            <td align="left">Thin space</td>
+                            <td align="center">&amp;thinsp;</td>
+                            <td align="center">&amp;#8201;</td>
+                        </tr>
+<!-- Data row -->       <tr>                            
+                            <td align="center">█&#0160;█</td>
+                            <td align="left">Non-breaking space</td>
+                            <td align="center">&amp;nbsp;</td>
+                            <td align="center">&amp;#0160;</td>
+                            <td align="center">█&#8202;█</td>
+                            <td align="left">Hair space</td>
+                            <td align="center">&amp;hairsp;</td>
+                            <td align="center">&amp;#8202;</td>
+                        </tr>
+<!-- Header row -->     <tr valign="bottom">
+                            <th colspan="2"><br><br><br>Currency</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                            <th colspan="2">Currency</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0036;</td>
+                            <td align="left">Dollar</td>
+                            <td align="center">&amp;dollar;</td>
+                            <td align="center">&amp;#0036;</td>
+                            <td align="center">&#0162;</td>
+                            <td align="left">Cent sign</td>
+                            <td align="center">&amp;cent;</td>
+                            <td align="center">&amp;#0162;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                           <td align="center">&#0163;</td>
+                            <td align="left">Pound sign</td>
+                            <td align="center">&amp;pound;</td>
+                            <td align="center">&amp;#0163;</td>
+                            <td align="center">&yen;</td>
+                            <td align="left">Yen</td>
+                            <td align="center">&amp;yen;</td>
+                            <td align="center">&amp;#0165;</td>
+                         </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&euro;</td>
+                            <td align="left">Euro sign</td>
+                            <td align="center">&amp;euro;</td>
+                            <td align="center">&amp;#0128;</td>
+                            <td align="center">&curren;</td>
+                            <td align="left">Curren</td>
+                            <td align="center">&amp;curren;</td>
+                            <td align="center">&amp;#0164;</td>
+                        </tr>
+<!-- Header row -->     <tr valign="bottom">
+                            <th colspan="2"><br><br><br>Numbers</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                            <th colspan="2">Numbers</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0185;</td>
+                            <td align="left">Superscript one</td>
+                            <td align="center">&amp;sup1;</td>
+                            <td align="center">&amp;#0185;</td>
+                            <td align="center">&#0189;</td>
+                            <td align="left">Fraction one half</td>
+                            <td align="center">&amp;frac12;</td>
+                            <td align="center">&amp;#0189;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0178;</td>
+                            <td align="left">Superscript two</td>
+                            <td align="center">&amp;sup2;</td>
+                            <td align="center">&amp;#0178;</td>
+                            <td align="center">&#0188;</td>
+                            <td align="left">Fraction one quarter</td>
+                            <td align="center">&amp;frac14</td>
+                            <td align="center">&amp;#0188;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0179;</td>
+                            <td align="left">Superscript three</td>
+                            <td align="center">&amp;sup3;</td>
+                            <td align="center">&amp;#0179;</td>
+                            <td align="center">&#0190;</td>
+                            <td align="left">Fraction three quarters</td>
+                            <td align="center">&amp;frac34</td>
+                            <td align="center">&amp;#0190;</td>
+                        </tr>
+<!-- Header row -->     <tr valign="bottom">
+                            <th colspan="2"><br><br><br>Punctuation</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                            <th colspan="2">Punctuation</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0161;</td>
+                            <td align="left">Inverted exclamation mark</td>
+                            <td align="center">&amp;iexcl;</td>
+                            <td align="center">&amp;#0161;</td>
+                            <td align="center">&#8230;</td>
+                            <td align="left">Horizontal ellipsis</td>
+                            <td align="center">&amp;hellip;</td>
+                            <td align="center">&amp;#8230;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0191;</td>
+                            <td align="left">Inverted question mark</td>
+                            <td align="center">&amp;iquest;</td>
+                            <td align="center">&amp;#0191;</td>
+                            <td align="center">&#8254;</td>
+                            <td align="left">Overline</td>
+                            <td align="center">&amp;oline;</td>
+                            <td align="center">&amp;#8254;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8220;</td>
+                            <td align="left">Left double quote</td>
+                            <td align="center">&amp;ldquo;</td>
+                            <td align="center">&amp;#8220;</td>
+                            <td align="center">&#0167;</td>
+                            <td align="left">Section sign</td>
+                            <td align="center">&amp;sect;</td>
+                            <td align="center">&amp;#0167;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8221;</td>
+                            <td align="left">Right double quote</td>
+                            <td align="center">&amp;rdquo;</td>
+                            <td align="center">&amp;#8221;</td>
+                            <td align="center">&#0182;</td>
+                            <td align="left">Paragraph sign</td>
+                            <td align="center">&amp;para;</td>
+                            <td align="center">&amp;#0182;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8222;</td>
+                            <td align="left">Double low-9 quote</td>
+                            <td align="center">&amp;bdquo;</td>
+                            <td align="center">&amp;#8222;</td>
+                            <td align="center">&#0169;</td>
+                            <td align="left">Copyright sign</td>
+                            <td align="center">&amp;copy;</td>
+                            <td align="center">&amp;#0169;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8216;</td>
+                            <td align="left">Left single quote</td>
+                            <td align="center">&amp;lsquo;</td>
+                            <td align="center">&amp;#8216;</td>
+                            <td align="center">&#0174;</td>
+                            <td align="left">Registered trademark sign</td>
+                            <td align="center">&amp;reg;</td>
+                            <td align="center">&amp;#0174;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8217;</td>
+                            <td align="left">Right single quote</td>
+                            <td align="center">&amp; rsquo;</td>
+                            <td align="center">&amp;#8217;</td>
+                            <td align="center">&#8482;</td>
+                            <td align="left">Trademark sign</td>
+                            <td align="center">&amp;trade;</td>
+                            <td align="center">&amp;#8482;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8218;</td>
+                            <td align="left">Single low-9 quote</td>
+                            <td align="center">&amp;sbquo;</td>
+                            <td align="center">&amp;#8218;</td>
+                            <td align="center">&#0172;</td>
+                            <td align="left">Not sign</td>
+                            <td align="center">&amp;not;</td>
+                            <td align="center">&amp;#0172;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#9674;</td>
+                            <td align="left">Lozenge</td>
+                            <td align="center">&amp;loz;</td>
+                            <td align="center">&amp;#9674;</td>
+                            <td align="center">&#0181;</td>
+                            <td align="left">Micro sign</td>
+                            <td align="center">&amp;micro;</td>
+                            <td align="center">&amp;#0181;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0171;</td>
+                            <td align="left">Left double angle quote</td>
+                            <td align="center">&amp;laquo;</td>
+                            <td align="center">&amp;#0171;</td>
+                            <td align="center">&#8240;</td>
+                            <td align="left">Per mille sign</td>
+                            <td align="center">&amp;permil;</td>
+                            <td align="center">&amp;#8240;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0187;</td>
+                            <td align="left">Right double angle quote</td>
+                            <td align="center">&amp;raquo;</td>
+                            <td align="center">&amp;#0187;</td>
+                            <td align="center">&#8242;</td>
+                            <td align="left">Prime (straight quote)</td>
+                            <td align="center">&amp;prime;</td>
+                            <td align="center">&amp;#8242;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8249;</td>
+                            <td align="left">Single left angle quote</td>
+                            <td align="center">&amp;lsaquo;</td>
+                            <td align="center">&amp;#8249;</td>
+                            <td align="center">&#8243;</td>
+                            <td align="left">Double prime (straight quote)</td>
+                            <td align="center">&amp;Prime;</td>
+                            <td align="center">&amp;#8243;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8250;</td>
+                            <td align="left">Single right angle quote</td>
+                            <td align="center">&amp;rsaquo;</td>
+                            <td align="center">&amp;#8250;</td>
+                            <td align="center">&#8224;</td>
+                            <td align="left">Dagger</td>
+                            <td align="center">&amp;dagger;</td>
+                            <td align="center">&amp;#8224;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8211;</td>
+                            <td align="left">En dash</td>
+                            <td align="center">&amp;ndash;</td>
+                            <td align="center">&amp;#8211;</td>
+                            <td align="center">&#8225;</td>
+                            <td align="left">Double dagger</td>
+                            <td align="center">&amp;Dagger;</td>
+                            <td align="center">&amp;#8225;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#8212;</td>
+                            <td align="left">Em dash</td>
+                            <td align="center">&amp;mdash;</td>
+                            <td align="center">&amp;#8212;</td>
+                            <td align="center"></td>
+                            <td align="left"></td>
+                            <td align="center"></td>
+                            <td align="center"></td>
+                        </tr>
+<!-- Header row -->     <tr valign="bottom">
+                            <th colspan="2"><br><br><br>Greek small letters</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                            <th colspan="2">Greek capital letters</th>
+                            <th>HTML</th>
+                            <th>Code</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0945;</td>
+                            <td align="left">Alpha</td>
+                            <td align="center">&amp;alpha</td>
+                            <td align="center">&amp;#0945;</td>
+                            <td align="center">&#0913;</td>
+                            <td align="left">Alpha</td>
+                            <td align="center">&amp;Alpha</td>
+                            <td align="center">&amp;#0913;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0946;</td>
+                            <td align="left">Beta</td>
+                            <td align="center">&amp;beta;</td>
+                            <td align="center">&amp;#0946;</td>
+                            <td align="center">&#0914;</td>
+                            <td align="left">Beta</td>
+                            <td align="center">&amp;Beta;</td>
+                            <td align="center">&amp;#0914;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0947;</td>
+                            <td align="left">Gamma</td>
+                            <td align="center">&amp;gamma;</td>
+                            <td align="center">&amp;#0947;</td>
+                            <td align="center">&#0915;</td>
+                            <td align="left">Gamma</td>
+                            <td align="center">&amp;Gamma;</td>
+                            <td align="center">&amp;#0915;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0948;</td>
+                            <td align="left">Delta</td>
+                            <td align="center">&amp;delta;</td>
+                            <td align="center">&amp;#0948;</td>
+                            <td align="center">&#0916;</td>
+                            <td align="left">Delta</td>
+                            <td align="center">&amp;Delta;</td>
+                            <td align="center">&amp;#0916;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0949;</td>
+                            <td align="left">Epsilon</td>
+                            <td align="center">&amp;epsilon;</td>
+                            <td align="center">&amp;#0949;</td>
+                            <td align="center">&#0917;</td>
+                            <td align="left">Epsilon</td>
+                            <td align="center">&amp;Epsilon;</td>
+                            <td align="center">&amp;#0917;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0950;</td>
+                            <td align="left">Zeta</td>
+                            <td align="center">&amp;zeta;</td>
+                            <td align="center">&amp;#0950;</td>
+                            <td align="center">&#0918;</td>
+                            <td align="left">Zeta</td>
+                            <td align="center">&amp;Zeta;</td>
+                            <td align="center">&amp;#0918;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0951;</td>
+                            <td align="left">Eta</td>
+                            <td align="center">&amp;eta;</td>
+                            <td align="center">&amp;#0951;</td>
+                            <td align="center">&#0919;</td>
+                            <td align="left">Eta</td>
+                            <td align="center">&amp;Eta;</td>
+                            <td align="center">&amp;#0919;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0952;</td>
+                            <td align="left">Theta</td>
+                            <td align="center">&amp;theta;</td>
+                            <td align="center">&amp;#0952;</td>
+                            <td align="center">&#0920;</td>
+                            <td align="left">Theta</td>
+                            <td align="center">&amp;Theta;</td>
+                            <td align="center">&amp;#0920;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0953;</td>
+                            <td align="left">Iota</td>
+                            <td align="center">&amp;iota;</td>
+                            <td align="center">&amp;#0953;</td>
+                            <td align="center">&#0921;</td>
+                            <td align="left">Iota</td>
+                            <td align="center">&amp;Iota;</td>
+                            <td align="center">&amp;#0921;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0954;</td>
+                            <td align="left">Kappa</td>
+                            <td align="center">&amp;kappa;</td>
+                            <td align="center">&amp;#0954;</td>
+                            <td align="center">&#0922;</td>
+                            <td align="left">Kappa</td>
+                            <td align="center">&amp;Kappa;</td>
+                            <td align="center">&amp;#0922;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0955;</td>
+                            <td align="left">Lambda</td>
+                            <td align="center">&amp;lambda;</td>
+                            <td align="center">&amp;#0955;</td>
+                            <td align="center">&#0923;</td>
+                            <td align="left">Lambda</td>
+                            <td align="center">&amp;Lambda;</td>
+                            <td align="center">&amp;#0923;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0956;</td>
+                            <td align="left">Mu</td>
+                            <td align="center">&amp;mu;</td>
+                            <td align="center">&amp;#0956;</td>
+                            <td align="center">&#0924;</td>
+                            <td align="left">Mu</td>
+                            <td align="center">&amp;Mu;</td>
+                            <td align="center">&amp;#0924;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0957;</td>
+                            <td align="left">Nu</td>
+                            <td align="center">&amp;nu;</td>
+                            <td align="center">&amp;#0957;</td>
+                            <td align="center">&#0925;</td>
+                            <td align="left">Nu</td>
+                            <td align="center">&amp;Nu;</td>
+                            <td align="center">&amp;#0925;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0958;</td>
+                            <td align="left">Xi</td>
+                            <td align="center">&amp;xi;</td>
+                            <td align="center">&amp;#0958;</td>
+                            <td align="center">&#0926;</td>
+                            <td align="left">Xi</td>
+                            <td align="center">&amp;Xi;</td>
+                            <td align="center">&amp;#0926;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0959;</td>
+                            <td align="left">Omicron</td>
+                            <td align="center">&amp;omicron;</td>
+                            <td align="center">&amp;#0959;</td>
+                            <td align="center">&#0927;</td>
+                            <td align="left">Omicron</td>
+                            <td align="center">&amp;Omicron;</td>
+                            <td align="center">&amp;#0927;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0960;</td>
+                            <td align="left">Pi</td>
+                            <td align="center">&amp;pi;</td>
+                            <td align="center">&amp;#0960;</td>
+                            <td align="center">&#0928;</td>
+                            <td align="left">Pi</td>
+                            <td align="center">&amp;Pi;</td>
+                            <td align="center">&amp;#0928;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0961;</td>
+                            <td align="left">Rho</td>
+                            <td align="center">&amp;rho;</td>
+                            <td align="center">&amp;#0961;</td>
+                            <td align="center">&#0929;</td>
+                            <td align="left">Rho</td>
+                            <td align="center">&amp;Rho;</td>
+                            <td align="center">&amp;#0929;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0962;</td>
+                            <td align="left">Sigma 1</td>
+                            <td align="center">&amp;sigmaf;</td>
+                            <td align="center">&amp;#0962;</td>
+                            <td align="center">&#0931;</td>
+                            <td align="left">Sigma</td>
+                            <td align="center">&amp;Sigma;</td>
+                            <td align="center">&amp;#0931;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0963;</td>
+                            <td align="left">Sigma 2</td>
+                            <td align="center">&amp;sigma;</td>
+                            <td align="center">&amp;#0963;</td>
+                            <td align="center"></td>
+                            <td align="left"></td>
+                            <td align="center"></td>
+                            <td align="center"></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0964;</td>
+                            <td align="left">Tau</td>
+                            <td align="center">&amp;tau;</td>
+                            <td align="center">&amp;#0964;</td>
+                            <td align="center">&#0932;</td>
+                            <td align="left">Tau</td>
+                            <td align="center">&amp;Tau;</td>
+                            <td align="center">&amp;#0932;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0965;</td>
+                            <td align="left">Upsilon</td>
+                            <td align="center">&amp;upsilon;</td>
+                            <td align="center">&amp;#0965;</td>
+                            <td align="center">&#0933;</td>
+                            <td align="left">Upsilon</td>
+                            <td align="center">&amp;Upsilon;</td>
+                            <td align="center">&amp;#0933;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0966;</td>
+                            <td align="left">Phi</td>
+                            <td align="center">&amp;phi;</td>
+                            <td align="center">&amp;#0966;</td>
+                            <td align="center">&#0934;</td>
+                            <td align="left">Phi</td>
+                            <td align="center">&amp;Phi;</td>
+                            <td align="center">&amp;#0934;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0967;</td>
+                            <td align="left">Chi</td>
+                            <td align="center">&amp;chi;</td>
+                            <td align="center">&amp;#0967;</td>
+                            <td align="center">&#0935;</td>
+                            <td align="left">Chi</td>
+                            <td align="center">&amp;Chi;</td>
+                            <td align="center">&amp;#0935;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0968;</td>
+                            <td align="left">Psi</td>
+                            <td align="center">&amp;psi;</td>
+                            <td align="center">&amp;#0968;</td>
+                            <td align="center">&#0936;</td>
+                            <td align="left">Psi</td>
+                            <td align="center">&amp;Psi;</td>
+                            <td align="center">&amp;#0936;</td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center">&#0969;</td>
+                            <td align="left">Omega</td>
+                            <td align="center">&amp;omega;</td>
+                            <td align="center">&amp;#0969;</td>
+                            <td align="center">&#0937;</td>
+                            <td align="left">Omega</td>
+                            <td align="center">&amp;Omega;</td>
+                            <td align="center">&amp;#0937;</td>
+                        </tr>
+<!-- CAPTION -->    <tr><th colspan="8" align="left"><sup>
+<!-- CAPTION TEXT -->Table 7.3 &mdash; HTML common escape sequences and codes
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
