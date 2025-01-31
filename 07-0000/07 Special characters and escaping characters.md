@@ -1149,6 +1149,125 @@ The width of each type of space depends where the space is used. The space in a 
 The following tables give the width in pixels of each different type of space character for all headings and body text in both the main page area and sidebars/footers *(there is no difference between space sizes in sidebars and in footers, they are the same)*.
 
 
+<table name="t-07-07" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row -->     <tr>
+                            <th colspan="8" align="center">Space witdths in pixels for the main page</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="center"><p></p></th>
+                            <th align="center"><p>H1</p></th>
+                            <th align="center"><p>H2</p></th>
+                            <th align="center"><p>H3</p></th>
+                            <th align="center"><p>H4</p></th>
+                            <th align="center"><p>H5</p></th>
+                            <th align="center"><p>H6</p></th>
+                            <th align="center"><p>Body text</p></th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="right"><p>Em space</p></th>
+                            <td align="center"><p>32.00</p></td>
+                            <td align="center"><p>24.00</p></td>
+                            <td align="center"><p>20.00</p></td>
+                            <td align="center"><p>16.00</p></td>
+                            <td align="center"><p>14.00</p></td>
+                            <td align="center"><p>13.60</p></td>
+                            <td align="center"><p>16.00</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="right"><p>Number space</p></th>
+                            <td align="center"><p>17.77</p></td>
+                            <td align="center"><p>13.33</p></td>
+                            <td align="center"><p>11.10</p></td>
+                            <td align="center"><p>8.87</p></td>
+                            <td align="center"><p>7.77</p></td>
+                            <td align="center"><p>7.53</p></td>
+                            <td align="center"><p>8.63</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="right"><p>En space</p></th>
+                            <td align="center"><p>16.00</p></td>
+                            <td align="center"><p>12.00</p></td>
+                            <td align="center"><p>10.00</p></td>
+                            <td align="center"><p>8.00</p></td>
+                            <td align="center"><p>7.00</p></td>
+                            <td align="center"><p>6.80</p></td>
+                            <td align="center"><p>8.00</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="right"><p>Em/3 space</p></th>
+                            <td align="center"><p>10.63</p></td>
+                            <td align="center"><p>8.00</p></td>
+                            <td align="center"><p>6.63</p></td>
+                            <td align="center"><p>5.33</p></td>
+                            <td align="center"><p>4.67</p></td>
+                            <td align="center"><p>4.53</p></td>
+                            <td align="center"><p>5.33</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="right"><p>Normal space</p></th>
+                            <td align="center"><p>8.80</p></td>
+                            <td align="center"><p>6.60</p></td>
+                            <td align="center"><p>5.47</p></td>
+                            <td align="center"><p>4.40</p></td>
+                            <td align="center"><p>3.87</p></td>
+                            <td align="center"><p>3.73</p></td>
+                            <td align="center"><p>4.37</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="right"><p>Non-breaking space</p></th>
+                            <td align="center"><p>8.80</p></td>
+                            <td align="center"><p>6.60</p></td>
+                            <td align="center"><p>5.47</p></td>
+                            <td align="center"><p>4.40</p></td>
+                            <td align="center"><p>3.87</p></td>
+                            <td align="center"><p>3.73</p></td>
+                            <td align="center"><p>4.37</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="right"><p>Em/4 space</p></th>
+                            <td align="center"><p>8.00</p></td>
+                            <td align="center"><p>6.00</p></td>
+                            <td align="center"><p>5.00</p></td>
+                            <td align="center"><p>4.00</p></td>
+                            <td align="center"><p>3.50</p></td>
+                            <td align="center"><p>3.40</p></td>
+                            <td align="center"><p>4.00</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="right"><p>Punctuation space</p></th>
+                            <td align="center"><p>7.70</p></td>
+                            <td align="center"><p>5.80</p></td>
+                            <td align="center"><p>4.80</p></td>
+                            <td align="center"><p>3.87</p></td>
+                            <td align="center"><p>3.37</p></td>
+                            <td align="center"><p>3.27</p></td>
+                            <td align="center"><p>3.47</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="right"><p>Thin space</p></th>
+                            <td align="center"><p>6.40</p></td>
+                            <td align="center"><p>4.83</p></td>
+                            <td align="center"><p>4.00</p></td>
+                            <td align="center"><p>3.20</p></td>
+                            <td align="center"><p>2.80</p></td>
+                            <td align="center"><p>2.70</p></td>
+                            <td align="center"><p>3.20</p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <th align="right"><p>Hair space</p></th>
+                            <td align="center"><p>4.00</p></td>
+                            <td align="center"><p>3.00</p></td>
+                            <td align="center"><p>2.50</p></td>
+                            <td align="center"><p>2.00</p></td>
+                            <td align="center"><p>1.77</p></td>
+                            <td align="center"><p>1.70</p></td>
+                            <td align="center"><p>2.00</p></td>
+                        </tr>
+<!-- CAPTION -->    <tr><th colspan="8" align="left"><sup>
+<!-- CAPTION TEXT -->   Table 7.6 &mdash; Space widths in the main page (in pixels)
+                    </sup></th></tr>
+</table>
+<br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 
