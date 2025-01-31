@@ -25,7 +25,7 @@ These are also listed in <a href="pagennn#idxxx">Appendix&nbsp;C</a> of this Wik
 
 Markdown has a mechanism for displaying characters that would otherwise be use to format text *(asterisks for example)*, this mechanism is called *“escaping the character”*. It is also possible to use a Unicode value to display a specific character (in either decimal or hexadecimal format), plus all the HTML symbol codes (the ones that begin with an ampersand) are also supported.
 
-### 7.1.1<!--   🟥H3🟥--><img width="083" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
+### 7.1.1<!--   🟥H3🟥--><img width="083" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown escape sequences
 
 With Markdown, to display a literal character (i.e. to make the character appear in the text rather than format the text), precede it with a backslash character `\`.
 
