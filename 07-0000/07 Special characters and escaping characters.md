@@ -1427,12 +1427,12 @@ Mainly this affects some of the special space characters:
 
 <table name="t-07-09" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row -->     <tr>
-                            <th width="200" align="center">Name</th>
-                            <th width="200" align="center">Non-functional<br>esc sequence
+                            <th width="200" valign="bottom" align="center">Name</th>
+                            <th width="200" align="center">Non-functional<br>Esc sequence
 </th>
-                            <th width="180" align="center">Replacement<br>esc code (dec)
+                            <th width="180" align="center">Replacement<br>Esc code (dec)
 </th>
-                            <th width="180" align="center">Replacement<br>esc code (hex)</th>
+                            <th width="180" align="center">Replacement<br>Esc code (hex)</th>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>Number space</p></td>
