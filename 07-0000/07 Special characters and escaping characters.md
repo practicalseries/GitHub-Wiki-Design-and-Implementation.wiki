@@ -25,8 +25,33 @@ These are also listed in <a href="pagennn#idxxx">Appendix&nbsp;C</a> of this Wik
 
 Markdown has a mechanism for displaying characters that would otherwise be use to format text *(asterisks for example)*, this mechanism is called *“escaping the character”*. It is also possible to use a Unicode value to display a specific character (in either decimal or hexadecimal format), plus all the HTML symbol codes (the ones that begin with an ampersand) are also supported.
 
+### 7.1.1<!--   🟥H3🟥--><img width="083" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 
+With Markdown, to display a literal character (i.e. to make the character appear in the text rather than format the text), precede it with a backslash character `\`.
 
+For example if the Markdown text were used:
+
+<table name="t-07-00a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+* Without a backslash this is rendered as a list.
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+* Without a backslash this is rendered as a list.
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
