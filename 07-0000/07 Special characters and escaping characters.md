@@ -1134,7 +1134,7 @@ Markdown supports several such space characters; this is a full list — the spa
                             <td align="center"><p>Hair space</p></td>
                             <td align="center"><p><code>&amp;hairsp;</code></p></td>
                         </tr>
-<!-- CAPTION -->    <tr><th colspan="8" align="left"><sup>
+<!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
 <!-- CAPTION TEXT -->   Table 7.6 &mdash; Different spaces and relative widths
                     </sup></th></tr>
 </table>
@@ -1392,7 +1392,7 @@ The following tables give the width in pixels of each different type of space ch
                             <td align="center"><p>1.47</p></td>
                             <td align="center"><p>1.33</p></td>
                             <td align="center"><p>1.27</p></td>
-                            <td align="center"><p>1.80</p></td>
+                            <td align="center"><p>1.50</p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <th align="right"><p>Two blocks ██</p></th>
@@ -1413,7 +1413,71 @@ The following tables give the width in pixels of each different type of space ch
 > [!NOTE]<!-- NOTE ALERT -->
 > *All widths in the above tables are measured using the Edge browser with page magnification set to 100% on a monitor set to its native resolution (2560 × 1440 px).*
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 7.2.1<!--   🟥H3🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">Escape sequence restrictions in GitHub HTML
+
+For some reason, some HTML escape sequences do not work in GitHub Wiki Markdown.
+
+This is true only when the escape sequences are between HTML tags, i.e. in a table `<table>…</table>` or between `<p>…</p>` tags for example.
+
+Mainly this affects some of the special space characters:
+
+<table name="t-07-09" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row -->     <tr>
+                            <th width="120" align="center">Name</th>
+                            <th width="130" align="center">Non-functional<br>esc sequence
+</th>
+                            <th width="180" align="center">Replacement<br>esc code (dec)
+</th>
+                            <th width="180" align="center">Replacement<br>esc code (hex)</th>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center"><p>Number space</p></td>
+                            <td align="center"><p><code>&numsp;</code></p></td>
+                            <td align="center"><p><code>&#8199;</code></p></td>
+                            <td align="center"><p><code>&#x2007;</code></p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center"><p>Em/3 space</p></td>
+                            <td align="center"><p><code>&emsp13;</code></p></td>
+                            <td align="center"><p><code>&#8196;</code></p></td>
+                            <td align="center"><p><code>&#x2004;</code></p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center"><p>Em/4 space</p></td>
+                            <td align="center"><p><code>&emsp14;</code></p></td>
+                            <td align="center"><p><code>&#8197;</code></p></td>
+                            <td align="center"><p><code>&#x2005;</code></p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center"><p>Punctuation space</p></td>
+                            <td align="center"><p><code>&puncsp;</code></p></td>
+                            <td align="center"><p><code>&#8200;</code></p></td>
+                            <td align="center"><p><code>&#x2008;</code></p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="center"><p>Hair space</p></td>
+                            <td align="center"><p><code>&hairsp;</code></p></td>
+                            <td align="center"><p><code>&#8202;</code></p></td>
+                            <td align="center"><p><code>&#x200A;</code></p></td>
+                        </tr>
+<!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
+<!-- CAPTION TEXT -->   Table 7.9 &mdash; Escape sequences that do not work in GitHub Markdown HTML
+                    </sup></th></tr>
+</table>
+<br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
+
+The alternate decimal and hexadecimal escape codes work everywhere.
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *The above escape sequences work perfectly well with just Markdown, it is only when they are inside an HTML tag that problems occur.*
+>
+> *To complicate things, it is only Wiki Markdown that is affected, all the escape sequences work perfectly well in repository Markdown, see*<a href="pagennn#idxxx">section&nbsp;5.6</a>.
+
+Other escape sequences are affected, see <a href="pagennn#idxxx">Appendix&nbsp;A.2</a> for a full list.
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
