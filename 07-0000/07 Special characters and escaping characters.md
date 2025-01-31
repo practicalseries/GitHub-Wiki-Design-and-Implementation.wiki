@@ -1455,7 +1455,7 @@ Mainly this affects some of the special space characters:
 <!-- Data row -->       <tr>
                             <td align="center"><p>Punctuation space</p></td>
                             <td align="center"><p><code>&puncsp;</code></p></td>
-                            <td align="center"><p><code>&#8200;</code></p></td>
+                            <td align="center"><p><code>&amp;#8200;</code></p></td>
                             <td align="center"><p><code>&#x2008;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
