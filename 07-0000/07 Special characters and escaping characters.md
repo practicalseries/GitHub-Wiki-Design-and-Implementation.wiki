@@ -177,7 +177,7 @@ ${\large \color{#0050C0}\text{< >}}$
 
 ${\large \color{#0050C0}\text{( )}}$
 
-${ \hash B}$
+${ \texthash B}$
 
 ${\large \color{#0050C0}\text{+}}$
 
