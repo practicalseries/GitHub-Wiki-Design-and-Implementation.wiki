@@ -163,7 +163,7 @@ licence
 &emsp;&ensp;&hairsp;[6.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Forced line break](06-basic-markdown-and-text-formatting#621forced-line-break)<br>
 &emsp;&ensp;&hairsp;[6.2.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Blank line and a line break](06-basic-markdown-and-text-formatting#622blank-line-and-a-line-break)<br>
 &emsp;&ensp;&hairsp;[6.2.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Trailing space line break](06-basic-markdown-and-text-formatting#623trailing-space-line-break)<br>
-&emsp;&ensp;&hairsp;[6.2.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Paragraph and line break Markdown rules](06-basic-markdown-and-text-formatting#624paragraph-and-line-break-markdown-rules)<br>
+&emsp;&ensp;&hairsp;[6.2.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Paragraph and line break rules](06-basic-markdown-and-text-formatting#624paragraph-and-line-break-markdown-rules)<br>
 &emsp;&ensp;&hairsp;[6.2.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Paragraph and line break examples](06-basic-markdown-and-text-formatting#625paragraph-and-line-break-examples)<br>
 &emsp;&ensp;&hairsp;[6.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Horizontal line](06-basic-markdown-and-text-formatting#63horizontal-line)<br>
 &emsp;&ensp;&hairsp;[6.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for horizontal lines](06-basic-markdown-and-text-formatting#631markdown-rules-for-horizontal-lines)<br>
