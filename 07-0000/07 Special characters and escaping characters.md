@@ -1084,55 +1084,55 @@ Markdown supports several such space characters; this is a full list — the spa
                             <td align="center"><p>█&emsp;█</p></td>
                             <td align="center"><p>█&emsp;&emsp;&emsp;&emsp;█</p></td>
                             <td align="center"><p>Em space</p></td>
-                            <td align="center"><p>&amp;emsp;</p></td>
+                            <td align="center"><p><code>&amp;emsp;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>█&#8199;█</p></td>
                             <td align="center"><p>█&#8199;&#8199;&#8199;&#8199;█</p></td>
                             <td align="center"><p>Number space</p></td>
-                            <td align="center"><p>&amp;numsp;</p></td>
+                            <td align="center"><p><code>&amp;numsp;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>█&ensp;█</p></td>
                             <td align="center"><p>█&ensp;&ensp;&ensp;&ensp;█</p></td>
                             <td align="center"><p>En space</p></td>
-                            <td align="center"><p>&amp;ensp;</p></td>
+                            <td align="center"><p><code>&amp;ensp;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>█&#8196;█</p></td>
                             <td align="center"><p>█&#8196;&#8196;&#8196;&#8196;█</p></td>
                             <td align="center"><p>Em/3 space</p></td>
-                            <td align="center"><p>&amp;emsp13;</p></td>
+                            <td align="center"><p><code>&amp;emsp13;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>█&nbsp;█</p></td>
                             <td align="center"><p>█&nbsp;&nbsp;&nbsp;&nbsp;█</p></td>
                             <td align="center"><p>Non-breaking space</p></td>
-                            <td align="center"><p>&amp;nbsp;</p></td>
+                            <td align="center"><p><code>&amp;nbsp;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>█&#8197;█</p></td>
                             <td align="center"><p>█&#8197;&#8197;&#8197;&#8197;█</p></td>
                             <td align="center"><p>Em/4 space</p></td>
-                            <td align="center"><p>&amp;emsp14;</p></td>
+                            <td align="center"><p><code>&amp;emsp14;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>█&#8200;█</p></td>
                             <td align="center"><p>█&#8200;&#8200;&#8200;&#8200;█</p></td>
                             <td align="center"><p>Punctuation space</p></td>
-                            <td align="center"><p>&amp;puncsp;</p></td>
+                            <td align="center"><p><code>&amp;puncsp;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>█&thinsp;█</p></td>
                             <td align="center"><p>█&thinsp;&thinsp;&thinsp;&thinsp;█</p></td>
                             <td align="center"><p>Thin space</p></td>
-                            <td align="center"><p>&amp;thinsp;</p></td>
+                            <td align="center"><p><code>&amp;thinsp;</code></p></td>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>█&#8202;█</p></td>
                             <td align="center"><p>█&#8202;&#8202;&#8202;&#8202;█</p></td>
                             <td align="center"><p>Hair space</p></td>
-                            <td align="center"><p>&amp;hairsp;</p></td>
+                            <td align="center"><p><code>&amp;hairsp;</code></p></td>
                         </tr>
 <!-- CAPTION -->    <tr><th colspan="8" align="left"><sup>
 <!-- CAPTION TEXT -->   Table 7.n &mdash; Different spaces and relative widths
