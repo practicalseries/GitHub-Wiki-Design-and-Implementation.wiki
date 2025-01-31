@@ -83,7 +83,7 @@ The following characters can all be *“escaped”* by placing a backslash befor
 <!-- Header row -->     <tr>
                             <th width="100" align="center">Character</th>
                             <th width="400" align="left">Name</th>
-                            <th width="200" align="center">Escape symbol</th>
+                            <th width="150" align="center">Escape symbol</th>
                         </tr>
 <!-- Data row -->       <tr>
                             <td align="center"><p>\</p></td>
