@@ -24,7 +24,7 @@ Body text in Markdown is whatever text is on a line that is not formatted by som
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum.                    </td></tr>
 
 
-<p name="f-06-01" align="center">🔼🔼 Figure 6.1 &mdash; Body text on a GitHub Wiki page above 🔼🔼</p>
+<p name="f-06-01" align="center">🔼🔼 <sup>Figure 6.1 &mdash; Body text on a GitHub Wiki page above</sup> 🔼🔼</p>
 
 
 <table name="f-06-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
