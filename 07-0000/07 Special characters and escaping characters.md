@@ -256,7 +256,7 @@ The following tables gives a list of common escape sequence and escape codes <a 
                             <td width="184" align="left">Multiplication sign</td>
                             <td width="102" align="center">&amp;times;</td>
                             <td width="87" align="center">&amp;#0215;</td>
-                            <td width="70" align="center">&#8745;</td>
+                            <td width="75" align="center">&#8745;</td>
                             <td width="184" align="left">Intersection</td>
                             <td width="87" align="center">&amp;cap;</td>
                             <td width="75" align="center">&amp;#8745;</td>
@@ -993,6 +993,28 @@ The following tables gives a list of common escape sequence and escape codes <a 
 <!-- CAPTION TEXT -->Table 7.3 &mdash; HTML common escape sequences and codes
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+The escape codes listed above use decimal numbers for the Unicode characters `&#65;` where `65` is the decimal value of the Unicode number for “A”. 
+
+The escape codes can also be given in hexadecimal format and this will work within GitHub Markdown and Wiki pages. The hexadecimal equivalent of `65` is `41`. To use the hexadecimal number in an escape code, precede it with `&#x` and follow it with a semicolon `;`. Thus:
+
+<!---🟡ENTER URL🟡-->https://docs.github.com/en/enterprise-cloud@latest
+`&#65;` and `&#x41;` both display the “A” character.
+
+> [!TIP]<!-- TIP ALERT -->
+> *Being able to use hexadecimal notation is useful; simply because Unicode char-acters are generally given in hexadecimal format. `U+0041` is Unicode for “A”.*
+
+
+
+
+
+
+
+
+
 
 
 
