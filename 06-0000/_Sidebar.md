@@ -2,10 +2,10 @@
 
 <table align="center"><tr><!-- NAVIGATION BAR -->
         <td align="center"><!-- PREVIOUS PAGE -->
-                <a class="hlink" href="05-markdown-github-markdown-and-html">
+                <a class="hlink" href="05-markdown,-github-markdown-and-html">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center"><!-- PREVIOUS CHAPTER -->
-                <a class="hlink" href="05-markdown-github-markdown-and-html">
+                <a class="hlink" href="05-markdown,-github-markdown-and-html">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><!-- HOME -->
                 <a class="hlink" href="home">
