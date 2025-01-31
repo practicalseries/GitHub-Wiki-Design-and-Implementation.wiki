@@ -171,9 +171,6 @@ Like Markdown, HTML has reserved characters, mostly the less than `<` and greate
 There are several of these reserved characters in HTML:
 
 <table name="t-07-02" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Header row -->     <tr>
-                            <th colspan="4" align="center">html reserved characters</th>
-                        </tr>
 <!-- Data row -->       <tr>
                             <td align="left"><p>Less than 	</p></td>
                             <td align="left"><p>&lt;</p></td>
