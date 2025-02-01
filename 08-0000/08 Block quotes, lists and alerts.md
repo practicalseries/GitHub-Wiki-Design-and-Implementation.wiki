@@ -26,50 +26,49 @@ GitHub displays block quotations with a 4 px wide grey bar on the left-hand side
 
 Block quotations are created in Markdown by starting the line with a single greater than sign `>` followed by a space:
 
-<table name="t-08-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+<table name="t-08-01" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
-                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                    </tr>
-<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
 > First line
 > 
 > Second line
-
 ```
-<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
-                    </tr>
-<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+<p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
 <blockquote>
   <p>First line</p>
   <p>Second line</p>
 </blockquote>
-
 ```
-<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-                    </tr>
-<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 <blockquote>
   <p>First line</p>
   <p>Second line</p>
 </blockquote>
 
-
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- CAPTION -->    <tr><th align="left"><sup>
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
 <!-- CAPTION TEXT -->Table 8.1 &mdash; Block quotes
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
 
 A blank line with a leading greater than `>` can be used to separate paragraphs in a block quotation.
 
@@ -82,82 +81,6 @@ A blank line with a leading greater than `>` can be used to separate paragraphs 
 Block quotes can be nested by adding extra (>) at the start of the text:
 
 <table name="t-08-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
-                    </sup></th></tr>
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                    </tr>
-<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-```md
-> First level
->
->> Second level
->>
->>> Third level
->>>
->>>> Fourth level
->>>
->>> Third level
->>
->> Second level
->
-> First level
-```
-<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
-                    </tr>
-<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
-
-```html
-<blockquote>
-  <p>First level</p>
-  <blockquote>
-    <p>Second level</p>
-    <blockquote>
-      <p>Third level</p>
-      <blockquote>
-        <p>Fourth level</p>
-      </blockquote>
-      <p>Third level</p>
-    </blockquote>
-    <p>Second level</p>
-  </blockquote>
-  <p>first level</p>
-</blockquote>
-```
-<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-                    </tr>
-<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-<blockquote>
-  <p>First level</p>
-  <blockquote>
-    <p>Second level</p>
-    <blockquote>
-      <p>Third level</p>
-      <blockquote>
-        <p>Fourth level</p>
-      </blockquote>
-      <p>Third level</p>
-    </blockquote>
-    <p>Second level</p>
-  </blockquote>
-  <p>first level</p>
-</blockquote>
-
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 8.2 &mdash; Nested block quotes
-                    </sup></th></tr>
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-
-
-<table name="t-cc-nn" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
@@ -225,7 +148,7 @@ Block quotes can be nested by adding extra (>) at the start of the text:
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
 <!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
-<!-- CAPTION TEXT -->Table c.n &mdash; Standard_Markdown_HTML_Output_table_3_Col
+<!-- CAPTION TEXT -->Table 8.2 &mdash; Nested block quotes
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
