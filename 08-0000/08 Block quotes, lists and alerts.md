@@ -755,9 +755,9 @@ Unordered lists can contain other Markdown elements such as headings, emphasis (
 
 <table name="l-08-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
-    <td><!-- TEXT -->Always use the same delimiter in an unordered list, don’t mix the `*`, `-` or `+` in the same list.</td></tr>
+    <td><!-- TEXT -->Always use the same delimiter in an unordered list, don’t mix the <code>*</code>, <code>-</code> or <code>+</code> in the same list.</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
-    <td><!-- TEXT -->If starting with a number followed by a full stop, escape the full stop by using `\.`</td></tr>
+    <td><!-- TEXT -->If starting with a number followed by a full stop, escape the full stop by using <code>\.</code></td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
     <td><!-- TEXT -->Nest lists by indenting the levels by at least two additional paces before the delimiter</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
