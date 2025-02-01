@@ -306,6 +306,8 @@ Or
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+> [!TIP]<!-- TIP ALERT -->
+> *Don’t mix and match the delimiters `*`, `+`, or `-`; if you do, GitHub will interpret it as the start of a new list and will change the line spacing, pick one and stick to it throughout the list.*
 
 
 
