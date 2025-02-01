@@ -281,7 +281,7 @@ Or
 + Third point
 ```
 <p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
-<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+<!-- HTML cell --> <td valign="top" align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
 <ul>
@@ -291,7 +291,7 @@ Or
 </ul>
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT cell -->   <td valign="top" align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 <ul>
   <li>First point</li>
