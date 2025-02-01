@@ -833,11 +833,9 @@ Or
 <p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
 <!-- GIT cell -->   <td valign="top" align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-<ol>
-  <li>First point</li>
-  <li>Second point</li>
-  <li>Third point</li>
-</ol>
+1. First point
+10. Second point
+3. Third point
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
