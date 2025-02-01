@@ -739,7 +739,7 @@ It is possible to add an additional paragraph to an unordered list by indenting 
   Additional paragraph
 
 * Second point
-* Third point
+* Third point 
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
