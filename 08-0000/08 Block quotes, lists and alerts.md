@@ -66,10 +66,6 @@ Block quotations are created in Markdown by starting the line with a single grea
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
-
-
-
 A blank line with a leading greater than `>` can be used to separate paragraphs in a block quotation.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
@@ -153,11 +149,68 @@ Block quotes can be nested by adding extra (>) at the start of the text:
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
+### 8.1.2<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Other elements inside block quotes
+
+Block quotes can contain other Markdown elements such as headings, emphasis (bold, italic, underline &c.), they can also contain lists (GitHub supports lists in block quotes). The lists can be ordered or unordered (see <a href="#idxxx">section&nbsp;8.3</a> and <a href="#idxxx">section&nbsp;8.2</a>). The following shows some examples:
 
 
 
+<table name="t-08-03" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+> # Block Quotes
+>
+> With lists
+>
+> * List point 1
+> * List point 2
+>
+> *Last **line***
+```
+<p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<blockquote>
+  <h1> Block Quotes </h1>
+  <p> With lists</p>
+  <ul>
+    <li> List point 1</li>
+    <li> List point 2</li>
+  </ul>
+  <p><em>Last <strong>line</strong></em></p>
+</blockquote>
+
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<blockquote>
+  <h1> Block Quotes </h1>
+  <p> With lists</p>
+  <ul>
+    <li> List point 1</li>
+    <li> List point 2</li>
+  </ul>
+  <p><em>Last <strong>line</strong></em></p>
+</blockquote>
 
 
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
+<!-- CAPTION TEXT -->Table 8.3 &mdash; Markdown elements in block code
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
