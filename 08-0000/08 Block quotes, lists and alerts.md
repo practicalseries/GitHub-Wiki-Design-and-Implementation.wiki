@@ -309,11 +309,17 @@ Or
 > [!TIP]<!-- TIP ALERT -->
 > *Don’t mix and match the delimiters `*`, `+`, or `-`; if you do, GitHub will interpret it as the start of a new list and will change the line spacing, pick one and stick to it throughout the list.*
 
+Whichever delimiter you use, it must be the first character on the line (spaces in front of it will be ignored), any non-space character that precedes it will cause the line to render as normal text.
 
+It is possible to nest unordered lists:
 
-
-
-
+* Level 1 point 1
+* Level 1 point 2
+    * Level 2 point 1
+    * Level 2 point 2
+        * Level 3 point 1
+* Level 1 point 3
+* Level 1 point 4
 
 
 
