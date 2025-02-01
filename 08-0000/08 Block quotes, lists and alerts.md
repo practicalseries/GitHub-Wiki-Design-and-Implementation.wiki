@@ -74,7 +74,7 @@ A blank line with a leading greater than `>` can be used to separate paragraphs 
 
 ### 8.1.1<!--   🟥H3🟥--><img width="082" height="1" src="https://psop.uk/wi-s" alt="Spacer">Nested block quotes
 
-Block quotes can be nested by adding extra (>) at the start of the text:
+Block quotes can be nested by adding extra `>` at the start of the text:
 
 <table name="t-08-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
