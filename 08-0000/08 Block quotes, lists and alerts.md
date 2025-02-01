@@ -844,6 +844,9 @@ Or
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+In the above table, all the Markdown options produce the same result (a list numbered `1`, `2` and `3`), this is because the first number in each list is the number `1`. The numbers for each subsequent point in a list are calculated automatically by GitHub when it renders the page, the actual numbers in the Markdown text are ignored.
+
+Whichever delimiter you use, it must be the first character on the line (spaces in front of it will be ignored), any non-space character that precedes it will cause the line to render as normal text.
 
 
 
