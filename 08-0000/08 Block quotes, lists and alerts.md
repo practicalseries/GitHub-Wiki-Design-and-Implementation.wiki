@@ -148,6 +148,9 @@ Block quotes can be nested by adding extra `>` at the start of the text:
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
 ### 8.1.2<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Other elements inside block quotes
 
@@ -211,6 +214,27 @@ Block quotes can contain other Markdown elements such as headings, emphasis (bol
 <!-- CAPTION TEXT -->Table 8.3 &mdash; Markdown elements in block code
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 8.1.3<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Rules for block quotes
+
+<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
+    <td><!-- TEXT -->Always leave a blank line before and after block quotes</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
+    <td><!-- TEXT -->Separate paragraphs with a `>` on a blank line</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
+    <td><!-- TEXT -->Block quotes can be nested without limit</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
+    <td><!-- TEXT -->Block quotes are the same point size as body text</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 8.1 &mdash; Markdown rules for block quotes
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 
 
