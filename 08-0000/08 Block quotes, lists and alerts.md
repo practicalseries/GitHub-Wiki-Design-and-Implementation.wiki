@@ -751,7 +751,7 @@ Unordered lists can contain other Markdown elements such as headings, emphasis (
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 8.2.7<!--   🟥H3🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown rules for unordered lists Markdown rules
+### 8.2.7<!--   🟥H3🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown rules for unordered lists
 
 <table name="l-08-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
@@ -762,7 +762,7 @@ Unordered lists can contain other Markdown elements such as headings, emphasis (
     <td><!-- TEXT -->Nest lists by indenting the levels by at least two additional paces before the delimiter</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="798"><sup>
-<!-- CAPTION TEXT --><!-- TEXT -->List 8.2 &mdash; Markdown rules for unordered lists Markdown rules
+<!-- CAPTION TEXT --><!-- TEXT -->List 8.2 &mdash; Markdown rules for unordered lists
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
