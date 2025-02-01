@@ -244,9 +244,9 @@ Block quotes can contain other Markdown elements such as headings, emphasis (bol
 
 Unordered or unnumbered lists are the simplest form of list, they appear as indented lines with a point (•) at the start of the line:
 
-*∘First point
-*∘Second point
-*∘Third point
+* First point
+* Second point
+* Third point
 
 Unordered lists are created in Markdown by starting the line with a single asterisk `*` followed by a space, a single dash `-` followed by a space or a single plus `+` followed by a space.
 
