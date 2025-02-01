@@ -317,10 +317,6 @@ Whichever delimiter you use, it must be the first character on the line (spaces 
 
 ### 8.2.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Nested unordered lists
 
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
-<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
-
 It is possible to nest unordered lists:
 
 * Level 1 point 1
@@ -331,7 +327,7 @@ It is possible to nest unordered lists:
 * Level 1 point 3
 * Level 1 point 4
 
-Unordered lists are nested by indenting each list by four spaces before the delimiter for each additional level. The above is generated as follows:
+Unordered lists are nested by indenting each list by at least two spaces *(four is more conventional)* before the delimiter for each additional level. The above is generated as follows:
 
 <table name="t-08-05" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
@@ -402,6 +398,20 @@ Nesting uses different bullet marks for the first three levels: black circle: ${
          * Level 3
            * Level 4
              * Level 5 
+
+Unordered lists can be indented as far as you like.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 8.2.2<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
+
+The type of bullet point used is fixed in Markdown: a black circle (⏺) for the first level, open circle (⭘) for the second and black square (⯀) for all other layers.
+
+HTML allows the type of bullet point to be selected (within limits) with the use of the type attribute. The `type` attribute can specify a `disk`, a `circle`, a `square`, or `none`.
+
+
 
 
 
