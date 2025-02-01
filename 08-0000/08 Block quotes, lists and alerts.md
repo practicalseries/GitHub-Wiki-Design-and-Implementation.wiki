@@ -219,7 +219,7 @@ Block quotes can contain other Markdown elements such as headings, emphasis (bol
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 8.1.3<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Rules for block quotes
+### 8.1.3<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown rules for block quotes
 
 <table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
@@ -236,8 +236,75 @@ Block quotes can contain other Markdown elements such as headings, emphasis (bol
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 8.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Unordered (unnumbered) lists
 
+Unordered or unnumbered lists are the simplest form of list, they appear as indented lines with a point (•) at the start of the line:
+
+*∘First point
+*∘Second point
+*∘Third point
+
+Unordered lists are created in Markdown by starting the line with a single asterisk `*` followed by a space, a single dash `-` followed by a space or a single plus `+` followed by a space.
+
+The following all work:
+
+<table name="t-08-04" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+* First point
+* Second point
+* Third point
+```
+Or
+```md
+- First point
+- Second point
+- Third point
+```
+Or
+```md
++ First point
++ Second point
++ Third point
+```
+<p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<ul>
+  <li>First point</li>
+  <li>Second point</li>
+  <li>Third point</li>
+</ul>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<ul>
+  <li>First point</li>
+  <li>Second point</li>
+  <li>Third point</li>
+</ul>
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
+<!-- CAPTION TEXT -->Table 8.4 &mdash; Unordered list
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
