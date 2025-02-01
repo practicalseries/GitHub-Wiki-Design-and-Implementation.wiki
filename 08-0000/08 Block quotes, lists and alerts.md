@@ -523,6 +523,61 @@ If the line of text following the point wraps at the end of a line, the text wil
 * Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum.
 * Point 3
 
+Here the second point wraps at the end of the line, but maintains the correct indentation.
+
+Each nested level indents the list by a further seven spaces before the bullet point, the text following the bullet point is always indented two spaces.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 8.2.4<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Numbers in an unordered list
+
+*A slightly misleading heading.*
+
+
+If you start an unordered list with a number let’s say:
+
+
+
+<table name="t-08-07" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```md
+* 2004, Markdown invented
+* 2008, GitHub adds Wiki support
+```
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+* 2004, Markdown invented
+* 2008, GitHub adds Wiki support
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
+<!-- CAPTION TEXT -->Table 8.7 &mdash; Numbers at the start of an unordered list
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
