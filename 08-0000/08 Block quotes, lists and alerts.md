@@ -311,6 +311,12 @@ Or
 
 Whichever delimiter you use, it must be the first character on the line (spaces in front of it will be ignored), any non-space character that precedes it will cause the line to render as normal text.
 
+### 8.2.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Nested unordered lists
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
 It is possible to nest unordered lists:
 
 * Level 1 point 1
@@ -321,7 +327,69 @@ It is possible to nest unordered lists:
 * Level 1 point 3
 * Level 1 point 4
 
+Unordered lists are nested by indenting each list by four spaces before the delimiter for each additional level. The above is generated as follows:
 
+<table name="t-08-05" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+* Level 1 point 1
+* Level 1 point 2
+    * Level 2 point 1
+    * Level 2 point 2
+        * Level 3 point 1
+* Level 1 point 3
+* Level 1 point 4
+```
+<p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<ul>
+  <li>Level 1 point 1</li>
+  <li>Level 1 point 2</li>
+  <ul>
+    <li>Level 2 point 1</li>
+    <li>Level 2 point 2</li>
+    <ul>
+      <li>Level 3 point 1</li>
+    </ul>
+  </ul>
+  <li>Level 1 point 3</li>
+  <li>Level 1 point 4</li>
+</ul>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<ul>
+  <li>Level 1 point 1</li>
+  <li>Level 1 point 2</li>
+  <ul>
+    <li>Level 2 point 1</li>
+    <li>Level 2 point 2</li>
+    <ul>
+      <li>Level 3 point 1</li>
+    </ul>
+  </ul>
+  <li>Level 1 point 3</li>
+  <li>Level 1 point 4</li>
+</ul>
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
+<!-- CAPTION TEXT -->Table 8.5 &mdash; Nested unordered list
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
