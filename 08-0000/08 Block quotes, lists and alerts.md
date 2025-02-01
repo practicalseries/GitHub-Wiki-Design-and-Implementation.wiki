@@ -397,6 +397,11 @@ Unordered lists are nested by indenting each list by four spaces before the deli
 
 Nesting uses different bullet marks for the first three levels: black circle: ${\color{#000000}\text{⏺}}$, open circle: ${\color{#000000}\text{⭘}}$ and black square: ${\color{#000000}\text{⯀}}$. All subsequent nesting levels just use the black square:
 
+* Level 1
+    * Level 2
+         * Level 3
+           * Level 4
+             * Level 5 
 
 
 
