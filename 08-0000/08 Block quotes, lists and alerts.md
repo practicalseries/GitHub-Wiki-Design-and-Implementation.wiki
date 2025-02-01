@@ -18,7 +18,7 @@ Block quotations are areas of text that are highlighted to make them distinct fr
 
 Block quotations are so called because they often contain quotes or references to other works. In practice, block quotations can be used for any purpose. 
 
-GitHub displays block quotations with a 4 px wide grey bar on the left-hand side of the text area. The text is indented by 4.5 spaces and is in a grey colour: #59636E or rgb(89,99,110) that is lighter than the body text colour. Block quotation text is the same point size as body text.
+GitHub displays block quotations with a 4 px wide grey bar on the left-hand side of the text area. The text is indented by 4.5 spaces and is in a grey colour: `#59636E` or `rgb(89,99,110)` that is lighter than the body text colour. Block quotation text is the same point size as body text.
 
 Block quotations are created in Markdown by starting the line with a single greater than sign `>` followed by a space:
 
