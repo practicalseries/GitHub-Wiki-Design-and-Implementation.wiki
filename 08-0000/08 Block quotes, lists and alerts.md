@@ -635,66 +635,6 @@ To make the list display properly, we need to escape the full stop (see <a href=
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 8.2.6<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Other elements inside an unordered list
-
-Unordered lists can contain other Markdown elements such as headings, emphasis (bold, italic, underline &c.) and block quotes. The following shows some examples:
-
-<table name="t-08-11" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
-                    </sup></th></tr>
-<!-- Header row --> <tr>
-                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                        <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
-                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-<!-- Header end --> </tr>
-<!-- Data row -->   <tr>
-<!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-```md
-* ### First point
-
-  > Block quote
-
-* *Second point*
-* Third point
-```
-<p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
-<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
-
-```html
-<ul>
-  <li><h3>First point</h3></li>
-  <blockquote>
-    Block quote
-  </blockquote>
-  <li><em>Second point</em></li>
-  <li>Third point</li>
-</ul>
-```
-<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-* ### First point
-
-  > Block quote
-
-* *Second point*
-* Third point
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
-<!-- CAPTION TEXT -->Table 8.11 &mdash; Unordered list with additional elements
-                    </sup></th></tr>
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-The additional paragraph must have a blank line before and after.
-
-
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
-<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
-
 ### 8.2.5<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Adding paragraphs to an unordered list
 
 It is possible to add an additional paragraph to an unordered list by indenting it by at least two spaces:
@@ -745,6 +685,65 @@ It is possible to add an additional paragraph to an unordered list by indenting 
 <!-- Data row end--></tr>
 <!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
 <!-- CAPTION TEXT -->Table 8.10 &mdash; Unordered list with an additional paragraph
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The additional paragraph must have a blank line before and after.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 8.2.6<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Other elements inside an unordered list
+
+Unordered lists can contain other Markdown elements such as headings, emphasis (bold, italic, underline &c.) and block quotes. The following shows some examples:
+
+<table name="t-08-11" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+* ### First point
+
+  > Block quote
+
+* *Second point*
+* Third point
+```
+<p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<ul>
+  <li><h3>First point</h3></li>
+  <blockquote>
+    Block quote
+  </blockquote>
+  <li><em>Second point</em></li>
+  <li>Third point</li>
+</ul>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+* ### First point
+
+  > Block quote
+
+* *Second point*
+* Third point
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
+<!-- CAPTION TEXT -->Table 8.11 &mdash; Unordered list with additional elements
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
