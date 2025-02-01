@@ -395,7 +395,7 @@ Unordered lists are nested by indenting each list by four spaces before the deli
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-Nesting uses different bullet marks for the first three levels: black circle (${\large \color{#000000}\text{•}}$) , open circle (${\large \color{#000000}\text{◦}}$) and black square (${\large \color{#000000}\text{▪}}$). All subsequent nesting levels just use the black square:
+Nesting uses different bullet marks for the first three levels: black circle: ${\large \color{#000000}\text{•}}$ , open circle: ${\large \color{#000000}\text{◦}}$ and black square: ${\large \color{#000000}\text{▪}}$. All subsequent nesting levels just use the black square:
 
 
 
