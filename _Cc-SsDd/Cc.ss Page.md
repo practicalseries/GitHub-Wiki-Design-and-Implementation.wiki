@@ -363,7 +363,7 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
 
 
 <table name="t-cc-nn" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown, HTML equivalence and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
@@ -392,7 +392,7 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
 ## 🟥 2 side-by-side columns MARKDOWN and Output
 
 <table name="t-cc-nn" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown, HTML equivalence and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
