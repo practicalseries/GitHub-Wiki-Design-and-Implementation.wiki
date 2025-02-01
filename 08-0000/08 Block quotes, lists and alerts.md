@@ -571,7 +571,6 @@ Then everything is fine, the list displays as you would expect: bullet point fol
 
 If however, the number was followed by a full stop:
 
-
 <table name="t-08-08" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown and GitHub output
                     </sup></th></tr>
@@ -599,6 +598,38 @@ If however, the number was followed by a full stop:
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+It converts the list to an ordered list (numbers followed by a full stop are interpreted as an ordered list, see <a href="#idxxx">section&nbsp;8.3</a>) and displays the number in roman numerals (again see <a href="#idxxx">section&nbsp;8.3</a> for details). This is GitHub trying to make sense of the conflicting information we have supplied it.
+
+It’s the full stop after the number that cause the problem, GitHub thinks were trying to create an ordered list starting at 2004, it displays it as roman numerals because it is preceded by an asterisk (see <a href="#idxxx">section&nbsp;8.3.3</a> for details).
+
+To make the list display properly, we need to escape the full stop (see <a href="07-special-characters-and-escaping-characters#t-07-01">Table&nbsp;7.1</a>) by putting a backslash in front of it:
+
+<table name="t-08-09" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```md
+* 2004\. Markdown invented
+* 2008\. GitHub adds Wiki support
+```
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+* 2004\. Markdown invented
+* 2008\. GitHub adds Wiki support
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
+<!-- CAPTION TEXT -->Table 8.9 &mdash; Numbers with an escaped full stop at the start of an unordered list
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
