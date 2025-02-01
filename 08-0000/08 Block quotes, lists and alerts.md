@@ -759,7 +759,7 @@ Unordered lists can contain other Markdown elements such as headings, emphasis (
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
     <td><!-- TEXT -->If starting with a number followed by a full stop, escape the full stop by using <code>\.</code></td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
-    <td><!-- TEXT -->Nest lists by indenting the levels by at least two additional paces before the delimiter</td></tr>
+    <td><!-- TEXT -->Nest lists by indenting the levels by at least two additional spaces before the delimiter</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="798"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 8.2 &mdash; Markdown rules for unordered lists
