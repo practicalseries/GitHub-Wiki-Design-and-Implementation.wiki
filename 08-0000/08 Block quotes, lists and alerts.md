@@ -1658,7 +1658,7 @@ The Markdown for the above is:
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 > [!NOTE]
-> Alerts cannot be used inside any form of HTML tag `<p>`, `<table>` &c.
+> *Alerts cannot be used inside any form of HTML tag* `<p>`, `<table>` *&c.*
 
 
 The Markdown is fairly self-explanatory and is very similar to block quotes. 
