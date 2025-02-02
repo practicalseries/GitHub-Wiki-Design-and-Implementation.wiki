@@ -1172,123 +1172,23 @@ As more digits are added (going from point 9 to point 10 or from point 99 to poi
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+In the above diagram the blue dashes show the position of the full stop following the number (these always line up), the black squares start at the left edge of the page (where the body text starts), the orange line shows the left edge of the body text area.
 
-
-
-
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
-<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
-<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
-
-### 8.2.4<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Numbers in an unordered list
-
-*A slightly misleading heading.*
-
-
-If you start an unordered list with a number let’s say:
-
-
-
-<table name="t-08-07" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown and GitHub output
-                    </sup></th></tr>
-<!-- Header row --> <tr>
-                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-<!-- Header end --> </tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
-
-```md
-* 2004, Markdown invented
-* 2008, GitHub adds Wiki support
-```
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-* 2004, Markdown invented
-* 2008, GitHub adds Wiki support
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
-<!-- CAPTION TEXT -->Table 8.7 &mdash; Numbers at the start of an unordered list
-                    </sup></th></tr>
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-Then everything is fine, the list displays as you would expect: bullet point followed by the text.
-
-If however, the number was followed by a full stop:
-
-<table name="t-08-08" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown and GitHub output
-                    </sup></th></tr>
-<!-- Header row --> <tr>
-                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-<!-- Header end --> </tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
-
-```md
-* 2004. Markdown invented
-* 2008. GitHub adds Wiki support
-```
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-* 2004. Markdown invented
-* 2008. GitHub adds Wiki support
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
-<!-- CAPTION TEXT -->Table 8.8 &mdash; Numbers with a full stop at the start of an unordered list
-                    </sup></th></tr>
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-It converts the list to an ordered list (numbers followed by a full stop are interpreted as an ordered list, see <a href="#idxxx">section&nbsp;8.3</a>) and displays the number in roman numerals (again see <a href="#idxxx">section&nbsp;8.3</a> for details). This is GitHub trying to make sense of the conflicting information we have supplied it.
-
-It’s the full stop after the number that cause the problem, GitHub thinks were trying to create an ordered list starting at 2004, it displays it as roman numerals because it is preceded by an asterisk (see <a href="#idxxx">section&nbsp;8.3.3</a> for details).
-
-To make the list display properly, we need to escape the full stop (see <a href="07-special-characters-and-escaping-characters#t-07-01">Table&nbsp;7.1</a>) by putting a backslash in front of it:
-
-<table name="t-08-09" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown and GitHub output
-                    </sup></th></tr>
-<!-- Header row --> <tr>
-                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-<!-- Header end --> </tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
-
-```md
-* 2004\. Markdown invented
-* 2008\. GitHub adds Wiki support
-```
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-* 2004\. Markdown invented
-* 2008\. GitHub adds Wiki support
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
-<!-- CAPTION TEXT -->Table 8.9 &mdash; Numbers with an escaped full stop at the start of an unordered list
-                    </sup></th></tr>
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+It can be seen that one and two-digit numbers are indented from the left-hand side of the text area, three-digit numbers start at exactly the edge of the text area and any number with more than three digit expands beyond the left edge of the text area (into the margin area).
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 8.2.5<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Adding paragraphs to an unordered list
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-It is possible to add an additional paragraph to an unordered list by indenting it by at least two spaces:
+### 8.3.5<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Adding paragraphs to an ordered list
 
-<table name="t-08-10" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+It is possible to add an additional paragraph to an ordered list by indenting it four spaces:
+
+<table name="t-08-16" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
@@ -1300,40 +1200,40 @@ It is possible to add an additional paragraph to an unordered list by indenting 
 <!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-* First point
+1. First point
 
   Additional paragraph
 
-* Second point
-* Third point
+1. Second point
+1. Third point
 
 ```
 <p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
 <!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<ul>
+<ol>
   <li>First point</li>
   <p>Additional paragraph</p>
   <li>Second point</li>
   <li>Third point</li>
-</ul>
+</ol>
 
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
 <!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-* First point
+1. First point
 
   Additional paragraph
 
-* Second point
-* Third point 
+1. Second point
+1. Third point
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
 <!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
-<!-- CAPTION TEXT -->Table 8.10 &mdash; Unordered list with an additional paragraph
+<!-- CAPTION TEXT -->Table 8.16 &mdash; Ordered list with an additional paragraph
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -1450,7 +1350,6 @@ Unordered lists can contain other Markdown elements such as headings, emphasis (
     - [8.3.2Nested ordered lists](#832nested-ordered-lists)
     - [8.3.3Type of numbering](#833type-of-numbering)
     - [8.3.4Indents and spacing](#834indents-and-spacing)
-    - [8.2.4Numbers in an unordered list](#824numbers-in-an-unordered-list-1)
-    - [8.2.5Adding paragraphs to an unordered list](#825adding-paragraphs-to-an-unordered-list-1)
+    - [8.3.5Adding paragraphs to an ordered list](#835adding-paragraphs-to-an-ordered-list)
     - [8.2.6Other elements inside an unordered list](#826other-elements-inside-an-unordered-list-1)
     - [8.2.7Markdown rules for unordered lists](#827markdown-rules-for-unordered-lists-1)
