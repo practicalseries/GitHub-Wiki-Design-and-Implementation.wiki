@@ -950,7 +950,7 @@ Unordered lists are nested by indenting each list by at least two spaces *(four 
 ```md
 1. Level 1 point 1
 1. Level 1 point 2
-    *. Level 2 point 1
+    1.. Level 2 point 1
     1. Level 2 point 2
         1. Level 3 point 1
 1. Level 1 point 3
@@ -980,13 +980,13 @@ Unordered lists are nested by indenting each list by at least two spaces *(four 
 <ol>
   <li>Level 1 point 1</li>
   <li>Level 1 point 2</li>
-  <ul>
+  <ol>
     <li>Level 2 point 1</li>
     <li>Level 2 point 2</li>
-    <ul>
+    <ol>
       <li>Level 3 point 1</li>
-    </ul>
-  </ul>
+    </ol>
+  </ol>
   <li>Level 1 point 3</li>
   <li>Level 1 point 4</li>
 </ol>
