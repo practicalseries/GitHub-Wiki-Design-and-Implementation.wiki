@@ -1165,7 +1165,7 @@ As more digits are added (going from point 9 to point 10 or from point 99 to poi
 <table name="f-08-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./08-0000/02-images/figm-08-01.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./08-0000/02-images/figm-08-01.png" alt="Ordered list indentations ">
+<!-- FIGURE -->         <img width="187" src="./08-0000/02-images/figm-08-01.png" alt="Ordered list indentations ">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 8.1 &mdash; Ordered list indentations 
