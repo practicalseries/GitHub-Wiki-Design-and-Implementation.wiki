@@ -1674,7 +1674,7 @@ Alerts use the following colours:
 <table name="t-8-23" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- HEADER ROW --> <tr>
                         <th width="150" align="left">Alert</th>
-                        <th width="250" align="left">Colour</th>
+                        <th width="300" align="left">Colour</th>
                     </tr>
 <!-- DATA ROW -->   <tr>
                         <td align="left">${\large \color{#0969DA}\text{Note}}$</td>
