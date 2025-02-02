@@ -216,7 +216,7 @@ licence
 
 &emsp;&ensp;&hairsp;[8.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Block quotes](08-block-quotes,-lists-and-alerts#81block-quotes)<br>
 &emsp;&ensp;&hairsp;[8.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Nested block quotes](08-block-quotes,-lists-and-alerts#811nested-block-quotes)<br>
-&emsp;&ensp;&hairsp;[8.1.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Other elements inside block quotes](08-block-quotes,-lists-and-alerts#812other-elements-inside-block-quotes)<br>
+&emsp;&ensp;&hairsp;[8.1.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Adding other elements](08-block-quotes,-lists-and-alerts#812other-elements-inside-block-quotes)<br>
 &emsp;&ensp;&hairsp;[8.1.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for block quotes](08-block-quotes,-lists-and-alerts#813markdown-rules-for-block-quotes)<br>
 &emsp;&ensp;&hairsp;[8.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Unordered (unnumbered) lists](08-block-quotes,-lists-and-alerts#82unordered-unnumbered-lists)<br>
 &emsp;&ensp;&hairsp;[8.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Nested unordered lists](08-block-quotes,-lists-and-alerts#821nested-unordered-lists)<br>
