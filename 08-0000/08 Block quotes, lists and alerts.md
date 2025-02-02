@@ -1395,7 +1395,7 @@ It is possible to nest together ordered and unordered lists. This usually involv
 
 They can also be the other way round (unordered list with nested ordered list):
 
-<table name="t-08-18" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-08-19" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
@@ -1468,14 +1468,61 @@ They can also be the other way round (unordered list with nested ordered list):
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *In both cases, the nested list start with the numerical arrangement or point style for that level of indentation (circles for the unordered list in the first example, Roman numerals for the ordered list in the second example).*
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 8.5<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Task lists (check boxes)
 
+Task lists are a special form of list with checkboxes:
 
+- [ ]∘General Points
+- [x]∘Wiki structures
+- [X] ∘Managing a Wiki
 
+Task lists are created in Markdown by starting the line with a single dash `-` followed by a space, followed by an open bracket `[` followed by a space followed by a close bracket `]` followed by a space: `- [ ] `.
 
+If the checkbox is to be shown ticked, put an `x` between the brackets (the `x` can be lower or uppercase).
 
+The above image is generated with the following Markdown:
 
+<table name="t-08-20" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+- [ ]∘General Points
+- [x]∘Wiki structures
+- [X] ∘Managing a Wiki
+```
+<p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+Not possible with HTML
+
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+- [ ]∘General Points
+- [x]∘Wiki structures
+- [X] ∘Managing a Wiki
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
+<!-- CAPTION TEXT -->Table 8.20 &mdash; Task list Markdown
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -1523,3 +1570,4 @@ They can also be the other way round (unordered list with nested ordered list):
     - [8.3.6Other elements inside an ordered list](#836other-elements-inside-an-ordered-list)
     - [8.2.7Markdown rules for ordered lists](#827markdown-rules-for-ordered-lists)
   - [2.4Mixing ordered and unordered lists](#24mixing-ordered-and-unordered-lists)
+  - [8.5Task lists (check boxes)](#85task-lists-check-boxes)
