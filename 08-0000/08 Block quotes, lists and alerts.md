@@ -1136,24 +1136,45 @@ HTML allows the type of numbering to be selected *(within limits)* with the use 
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+> [!TIP]<!-- TIP ALERT -->
+> *There is no `none` option for the type attribute when used with ordered lists (unlike the unordered list, see <a href="#822type-of-bullet-point">section&nbsp;8.2.2</a>).*
+
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 8.2.3<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Indents and spacing
+### 8.3.4<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Indents and spacing
 
-In terms of spacing, the point mark (•) is indented three spaces from the left edge of the text area, the text following the point mark is indented a further two spaces.
+In terms of spacing, the number mark is indented two normal spaces and a thin space (see <a href="07-special-characters-and-escaping-characters#72special-space-characters">section&nbsp;7.2</a>) from the left edge of the text area<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a>, the text following the point mark is indented a further single space.
+
+With nested levels, the text of each nested level is indented a further seven normal spaces.
 
 If the line of text following the point wraps at the end of a line, the text will maintain the correct indentation as follows:
 
-* Point 1
-* Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum.
-* Point 3
+1. Point 1
+1. Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum.
+1. Point 3
 
 Here the second point wraps at the end of the line, but maintains the correct indentation.
 
-Each nested level indents the list by a further seven spaces before the bullet point, the text following the bullet point is always indented two spaces.
+The full stop following the number is always in the same position from the left-hand edge of the screen.
+
+As more digits are added (going from point 9 to point 10 or from point 99 to point 100 &c.) the left indentation becomes less. This can be seen in the following lists:
+
+<table name="f-08-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./08-0000/02-images/figm-08-01.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./08-0000/02-images/figm-08-01.png" alt="Ordered list indentations ">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 8.1 &mdash; Ordered list indentations 
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
@@ -1400,7 +1421,36 @@ Unordered lists can contain other Markdown elements such as headings, emphasis (
 
 
 
+<hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
+<a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
+<br><br><br>
+
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->For the unordered list, the bullet point was indented three spaces, the thin space instead of the last space in the ordered list allows for the additional full stop character (leaving the actual text for the list indented to the same point as for an unordered list, everything lines up).<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
+
+- [8Block quotes, lists and alerts](#8block-quotes-lists-and-alerts)
+  - [8.1Block quotes](#81block-quotes)
+    - [8.1.1Nested block quotes](#811nested-block-quotes)
+    - [8.1.2Other elements inside block quotes](#812other-elements-inside-block-quotes)
+    - [8.1.3Markdown rules for block quotes](#813markdown-rules-for-block-quotes)
+  - [8.2Unordered (unnumbered) lists](#82unordered-unnumbered-lists)
+    - [8.2.1Nested unordered lists](#821nested-unordered-lists)
+    - [8.2.2Type of bullet point](#822type-of-bullet-point)
+    - [8.2.3Indents and spacing](#823indents-and-spacing)
+    - [8.2.4Numbers in an unordered list](#824numbers-in-an-unordered-list)
+    - [8.2.5Adding paragraphs to an unordered list](#825adding-paragraphs-to-an-unordered-list)
+    - [8.2.6Other elements inside an unordered list](#826other-elements-inside-an-unordered-list)
+    - [8.2.7Markdown rules for unordered lists](#827markdown-rules-for-unordered-lists)
+  - [8.3Ordered (numbered) lists](#83ordered-numbered-lists)
+    - [8.3.1Starting at a different number](#831starting-at-a-different-number)
+    - [8.3.2Nested ordered lists](#832nested-ordered-lists)
+    - [8.3.3Type of numbering](#833type-of-numbering)
+    - [8.3.4Indents and spacing](#834indents-and-spacing)
+    - [8.2.4Numbers in an unordered list](#824numbers-in-an-unordered-list-1)
+    - [8.2.5Adding paragraphs to an unordered list](#825adding-paragraphs-to-an-unordered-list-1)
+    - [8.2.6Other elements inside an unordered list](#826other-elements-inside-an-unordered-list-1)
+    - [8.2.7Markdown rules for unordered lists](#827markdown-rules-for-unordered-lists-1)

@@ -1230,7 +1230,7 @@ Text with a footnote<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><
 <br><br><br>
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
-> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->This is the footnote itself. The number at the start of the footnote and the reverse arrow link at the end both navigate back to the footnote indictor point.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->This is the footnote itself. The number at the start of the footnote and the reverse arrow link at the end both navigate back to the footnote indictor point.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
 
 <br><br><br>
