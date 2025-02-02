@@ -1368,16 +1368,23 @@ It is possible to nest together ordered and unordered lists. This usually involv
 <p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
 <!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-1. General Points
-    * Max page length
-    * Comments
-    * Keyboard shortcuts
-1. Wiki structures
-    * Folder structures
-    * Conventions
-1. Managing a Wiki
-    * Revision control
-    * Managing commits
+<ol>
+  <li>General Points</li>
+  <ul>
+    <li>Max page length</li>
+    <li>Keyboard shortcuts</li>
+  </ul>
+  <li>Wiki structures</li>
+  <ul>
+    <li>Folder structures</li>
+    <li>Conventions</li>
+  </ul>
+  <li>Managing a Wiki</li>
+  <ul>
+    <li>Revision control</li>
+    <li>Managing commits</li>
+  </ul>
+</ol>
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
@@ -1436,16 +1443,23 @@ They can also be the other way round (unordered list with nested ordered list):
 <p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
 <!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-* General Points
-    1. Max page length
-    1. Comments
-    1. Keyboard shortcuts
-* Wiki structures
-    1. Folder structures
-    1. Conventions
-* Managing a Wiki
-    1. Revision control
-    1. Managing commits
+<ul>
+  <li> General Points </li>
+  <ol>
+    <li>Max page length</li>
+    <li>Keyboard shortcuts</li>
+  </ol>
+  <li>Wiki structures </li>
+  <ol>
+    <li>Folder structures</li>
+    <li>Conventions</li>
+  </ol>
+  <li>Managing a Wiki</li>
+  <ol>
+    <li>Revision control</li>
+    <li>Managing commits</li>
+  </ol>
+</ul>
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
