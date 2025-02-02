@@ -1479,9 +1479,9 @@ They can also be the other way round (unordered list with nested ordered list):
 
 Task lists are a special form of list with checkboxes:
 
-- [ ]∘General Points
-- [x]∘Wiki structures
-- [X] ∘Managing a Wiki
+- [ ] General Points
+- [x] Wiki structures
+- [X] Managing a Wik
 
 Task lists are created in Markdown by starting the line with a single dash `-` followed by a space, followed by an open bracket `[` followed by a space followed by a close bracket `]` followed by a space: `- [ ] `.
 
@@ -1501,9 +1501,9 @@ The above image is generated with the following Markdown:
 <!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-- [ ]∘General Points
-- [x]∘Wiki structures
-- [X] ∘Managing a Wiki
+- [ ] General Points
+- [x] Wiki structures
+- [X] Managing a Wik
 ```
 <p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
 <!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
@@ -1513,9 +1513,9 @@ Not possible with HTML
 <p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
 <!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-- [ ]∘General Points
-- [x]∘Wiki structures
-- [X] ∘Managing a Wiki
+- [ ] General Points
+- [x] Wiki structures
+- [X] Managing a Wiki
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
