@@ -1257,7 +1257,7 @@ Ordered lists can contain other Markdown elements such as headings, emphasis (bo
 ```md
 1. ### First point
 
-  > Block quote
+    > Block quote
 
 1. *Second point*
 1. Third point
@@ -1280,7 +1280,7 @@ Ordered lists can contain other Markdown elements such as headings, emphasis (bo
 
 1. ### First point
 
-  > Block quote
+    > Block quote
 
 1. *Second point*
 1. Third point
