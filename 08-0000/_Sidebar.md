@@ -236,7 +236,7 @@ licence
 &emsp;&ensp;&hairsp;[8.3.7&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for ordered lists](08-block-quotes,-lists-and-alerts#837markdown-rules-for-ordered-lists)<br>
 &emsp;&ensp;&hairsp;[8.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Mixing ordered and unordered lists](08-block-quotes,-lists-and-alerts#84mixing-ordered-and-unordered-lists)<br>
 &emsp;&ensp;&hairsp;[8.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Task lists (check boxes](08-block-quotes,-lists-and-alerts#85task-lists-check-boxes)<br>
-&emsp;&ensp;&hairsp;[8.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Nested task lists](08-block-quotes,-lists-and-alerts#851nested-task-lists))<br>
+&emsp;&ensp;&hairsp;[8.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Nested task lists](08-block-quotes,-lists-and-alerts#851nested-task-lists)<br>
 &emsp;&ensp;&hairsp;[8.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Alerts](08-block-quotes,-lists-and-alerts#86alerts)<br>
 &emsp;&ensp;&hairsp;[8.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for alerts](08-block-quotes,-lists-and-alerts##861markdown-rules-for-alerts)<br>
 </details><!--               🟩🟩🟩 -->
