@@ -1524,8 +1524,26 @@ Not possible with HTML
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *There is no HTML equivalent for task lists..*
 
+### 8.5.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Nested task lists
 
+It is possible to nest task lists:
+
+- [ ] General Points
+    - [ ] Max page length
+    - [x] Comments
+    - [x] Keyboard shortcuts
+- [ ] Wiki structures
+    - [ ] Sidebars and Footnotes
+    - [x] Folder structures
+    - [ ] Conventions
+        - [ ] PracticalSeries
+        - [x] Standard
+- [x] Managing a Wiki
+    - [x] Revision control
+    - [x] Managing commits
 
 
 
@@ -1571,3 +1589,4 @@ Not possible with HTML
     - [8.2.7Markdown rules for ordered lists](#827markdown-rules-for-ordered-lists)
   - [2.4Mixing ordered and unordered lists](#24mixing-ordered-and-unordered-lists)
   - [8.5Task lists (check boxes)](#85task-lists-check-boxes)
+    - [8.5.1Nested task lists](#851nested-task-lists)
