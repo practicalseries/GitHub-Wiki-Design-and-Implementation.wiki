@@ -1521,6 +1521,10 @@ The above image is generated with the following Markdown:
 > [!NOTE]<!-- NOTE ALERT -->
 > *There is no HTML equivalent for task lists..*
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
 ### 8.5.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Nested task lists
 
 It is possible to nest task lists:
@@ -1590,11 +1594,93 @@ Task lists are nested by indenting each list by four spaces before the delimiter
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+Task lists can be indented as far as you like.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 8.6<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Alerts
 
+Alerts are similar to block quotes (see <a href="#81block-quotes">section&nbsp;8.1</a>) and are used to highlight specific information. GitHub supports five different types of alert:
 
+> [!NOTE]<!-- NOTE ALERT -->
+> Sidenotes and footnotes for reference
 
+> [!TIP]<!-- TIP ALERT -->
+> Advice or guidance for doing something
+
+> [!IMPORTANT]<!-- IMPORTANT ALERT -->
+> Essential information
+
+> [!WARNING]<!-- WARNING ALERT -->
+> Information for avoiding problems
+
+> [!CAUTION]<!-- CAUTION ALERT -->
+> Potential risks associated with specific actions
+
+Alerts show a different coloured icon for each type and a similarly coloured 4 px wide bar at the left-hand edge of the text.
+
+There is no HTML equivalent for alerts.
+
+<table name="t-08-22" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```md
+> [!NOTE]
+> Sidenotes and footnotes for reference
+
+> [!TIP]
+> Advice or guidance for doing something
+
+> [!IMPORTANT]
+> Essential information
+
+> [!WARNING]
+> Information for avoiding problems
+
+> [!CAUTION]
+> Potential risks associated with specific actions
+```
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+> [!NOTE]
+> Sidenotes and footnotes for reference
+
+> [!TIP]
+> Advice or guidance for doing something
+
+> [!IMPORTANT]
+> Essential information
+
+> [!WARNING]
+> Information for avoiding problems
+
+> [!CAUTION]
+> Potential risks associated with specific actions
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
+<!-- CAPTION TEXT -->Table 8.22 &mdash; Alert Markdown
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The Markdown is fairly self-explanatory and is very similar to block quotes. 
+
+Alerts begin with a greater than sign followed by a space, an open bracket and an exclamation mark `> [!`. 
+
+It then has one of five words (in either upper or lowercase, it doesn’t matter): `NOTE`, `TIP`, `IMPORTANT`, `WARNIN`G or `CAUTION` (any other word will render the line as a block quote). This is followed by a closing bracket `]`. There must be no further text on this line.
+
+Subsequent lines in the alert begin with a greater than sign followed by a space `> `. If a blank line is needed in the alert, simply start it with a greater than sign `>` and leave the rest of the line blank.
 
 
 
@@ -1633,3 +1719,4 @@ Task lists are nested by indenting each list by four spaces before the delimiter
   - [2.4Mixing ordered and unordered lists](#24mixing-ordered-and-unordered-lists)
   - [8.5Task lists (check boxes)](#85task-lists-check-boxes)
     - [8.5.1Nested task lists](#851nested-task-lists)
+  - [8.6Alerts](#86alerts)
