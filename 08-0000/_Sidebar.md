@@ -223,7 +223,7 @@ licence
 &emsp;&ensp;&hairsp;[8.2.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Type of bullet point](08-block-quotes,-lists-and-alerts#822type-of-bullet-point)<br>
 &emsp;&ensp;&hairsp;[8.2.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Indents and spacing](08-block-quotes,-lists-and-alerts#823indents-and-spacing)<br>
 &emsp;&ensp;&hairsp;[8.2.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Numbers in an unordered list](08-block-quotes,-lists-and-alerts#824numbers-in-an-unordered-list)<br>
-&emsp;&ensp;&hairsp;[8.2.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Adding paragraphs to an unordered list](08-block-quotes,-lists-and-alerts#825adding-paragraphs-to-an-unordered-list)<br>
+&emsp;&ensp;&hairsp;[8.2.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Adding paragraphs](08-block-quotes,-lists-and-alerts#825adding-paragraphs-to-an-unordered-list)<br>
 &emsp;&ensp;&hairsp;[8.2.6&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Other elements inside an unordered list](08-block-quotes,-lists-and-alerts#826other-elements-inside-an-unordered-list)<br>
 &emsp;&ensp;&hairsp;[8.2.7&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for unordered lists](08-block-quotes,-lists-and-alerts#827markdown-rules-for-unordered-lists)<br>
 &emsp;&ensp;&hairsp;[8.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Ordered (numbered) lists](08-block-quotes,-lists-and-alerts#83ordered-numbered-lists)<br>
@@ -231,7 +231,7 @@ licence
 &emsp;&ensp;&hairsp;[8.3.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Nested ordered lists](08-block-quotes,-lists-and-alerts#832nested-ordered-lists)<br>
 &emsp;&ensp;&hairsp;[8.3.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Type of numbering](08-block-quotes,-lists-and-alerts#833type-of-numbering)<br>
 &emsp;&ensp;&hairsp;[8.3.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Indents and spacing](08-block-quotes,-lists-and-alerts#834indents-and-spacing)<br>
-&emsp;&ensp;&hairsp;[8.3.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Adding paragraphs to an ordered list](08-block-quotes,-lists-and-alerts#835adding-paragraphs-to-an-ordered-list)<br>
+&emsp;&ensp;&hairsp;[8.3.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Adding paragraphs](08-block-quotes,-lists-and-alerts#835adding-paragraphs-to-an-ordered-list)<br>
 &emsp;&ensp;&hairsp;[8.3.6&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Other elements inside an ordered list](08-block-quotes,-lists-and-alerts#836other-elements-inside-an-ordered-list)<br>
 &emsp;&ensp;&hairsp;[8.3.7&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Markdown rules for ordered lists](08-block-quotes,-lists-and-alerts#837markdown-rules-for-ordered-lists)<br>
 &emsp;&ensp;&hairsp;[8.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Mixing ordered and unordered lists](08-block-quotes,-lists-and-alerts#84mixing-ordered-and-unordered-lists)<br>
