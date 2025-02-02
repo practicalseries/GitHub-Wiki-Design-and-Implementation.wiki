@@ -1673,16 +1673,32 @@ Alerts use the following colours:
 
 <table name="t-8-23" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- HEADER ROW --> <tr>
-                        <th width="400" align="center">Alert</th>
-                        <th width="400" align="center">Colour</th>
+                        <th width="200" align="left">Alert</th>
+                        <th width="200" align="left">Colour</th>
                     </tr>
 <!-- DATA ROW -->   <tr>
                         <td align="left">${\large \color{#0969DA}\text{Note}}$</td>
                         <td align="left"><code>rgb(009, 105, 218) #0969DA</code></td>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left">Text</td>
-                        <td align="left">Text</td>
+                        <td align="left">${\large \color{#1A7F37}\text{Tip}}$</td>
+                        <td align="left"><code>rgb(026, 127, 055) #1A7F37</code></td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">${\large \color{#8250DF}\text{Important}}$</td>
+                        <td align="left"><code>rgb(130, 080, 223) #8250DF</code></td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">${\large \color{#9A6700}\text{Warning}}$</td>
+                        <td align="left"><code>rgb(154, 103, 000) #9A6700</code></td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">${\large \color{#1A7F37}\text{Caution}}$</td>
+                        <td align="left"><code>rgb(207, 034, 046) #1A7F37</code></td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">${\large \color{#0969DA}\text{Note}}$</td>
+                        <td align="left"><code>rgb(009, 105, 218) #0969DA</code></td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
 <!-- CAPTION TEXT -->Table 8.23 &mdash; Alert colours
