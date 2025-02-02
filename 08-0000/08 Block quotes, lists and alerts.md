@@ -1739,31 +1739,4 @@ Alerts use the following colours:
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->For the unordered list, the bullet point was indented three spaces, the thin space instead of the last space in the ordered list allows for the additional full stop character (leaving the actual text for the list indented to the same point as for an unordered list, everything lines up).<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
-<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
-
-- [8Block quotes, lists and alerts](#8block-quotes-lists-and-alerts)
-  - [8.1Block quotes](#81block-quotes)
-    - [8.1.1Nested block quotes](#811nested-block-quotes)
-    - [8.1.2Other elements inside block quotes](#812other-elements-inside-block-quotes)
-    - [8.1.3Markdown rules for block quotes](#813markdown-rules-for-block-quotes)
-  - [8.2Unordered (unnumbered) lists](#82unordered-unnumbered-lists)
-    - [8.2.1Nested unordered lists](#821nested-unordered-lists)
-    - [8.2.2Type of bullet point](#822type-of-bullet-point)
-    - [8.2.3Indents and spacing](#823indents-and-spacing)
-    - [8.2.4Numbers in an unordered list](#824numbers-in-an-unordered-list)
-    - [8.2.5Adding paragraphs to an unordered list](#825adding-paragraphs-to-an-unordered-list)
-    - [8.2.6Other elements inside an unordered list](#826other-elements-inside-an-unordered-list)
-    - [8.2.7Markdown rules for unordered lists](#827markdown-rules-for-unordered-lists)
-  - [8.3Ordered (numbered) lists](#83ordered-numbered-lists)
-    - [8.3.1Starting at a different number](#831starting-at-a-different-number)
-    - [8.3.2Nested ordered lists](#832nested-ordered-lists)
-    - [8.3.3Type of numbering](#833type-of-numbering)
-    - [8.3.4Indents and spacing](#834indents-and-spacing)
-    - [8.3.5Adding paragraphs to an ordered list](#835adding-paragraphs-to-an-ordered-list)
-    - [8.3.6Other elements inside an ordered list](#836other-elements-inside-an-ordered-list)
-    - [8.2.7Markdown rules for ordered lists](#827markdown-rules-for-ordered-lists)
-  - [2.4Mixing ordered and unordered lists](#24mixing-ordered-and-unordered-lists)
-  - [8.5Task lists (check boxes)](#85task-lists-check-boxes)
-    - [8.5.1Nested task lists](#851nested-task-lists)
-  - [8.6Alerts](#86alerts)
-    - [8.6.1Markdown rules for alerts](#861markdown-rules-for-alerts)
+<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      --> 
