@@ -1001,10 +1001,10 @@ Ordered lists are nested by indenting each list by at least two spaces *(four is
 Nesting uses different numbering mechanisms for the first three levels: Arabic numerals (1, 2, 3…), lower case Roaman numerals (i, ii, iii…) and lowercase letters (a, b, c…). All subsequent nesting levels use the lowercase letters.
 
 1. Level 1
- 1. Level 2
-   1. Level 3
-     1. Level 4
-       1. Level 5 
+  1. Level 2
+    1. Level 3
+      1. Level 4
+        1. Level 5 
 
 Ordered lists can be indented as far as you like.
 
