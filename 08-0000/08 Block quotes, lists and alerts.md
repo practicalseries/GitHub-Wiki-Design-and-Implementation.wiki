@@ -1673,8 +1673,8 @@ Alerts use the following colours:
 
 <table name="t-8-23" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- HEADER ROW --> <tr>
-                        <th width="200" align="left">Alert</th>
-                        <th width="200" align="left">Colour</th>
+                        <th width="150" align="left">Alert</th>
+                        <th width="250" align="left">Colour</th>
                     </tr>
 <!-- DATA ROW -->   <tr>
                         <td align="left">${\large \color{#0969DA}\text{Note}}$</td>
@@ -1695,10 +1695,6 @@ Alerts use the following colours:
 <!-- DATA ROW -->   <tr>
                         <td align="left">${\large \color{#1A7F37}\text{Caution}}$</td>
                         <td align="left"><code>rgb(207, 034, 046) #1A7F37</code></td>
-                    </tr>
-<!-- DATA ROW -->   <tr>
-                        <td align="left">${\large \color{#0969DA}\text{Note}}$</td>
-                        <td align="left"><code>rgb(009, 105, 218) #0969DA</code></td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
 <!-- CAPTION TEXT -->Table 8.23 &mdash; Alert colours
