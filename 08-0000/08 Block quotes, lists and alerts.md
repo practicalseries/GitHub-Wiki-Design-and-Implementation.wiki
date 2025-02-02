@@ -1198,7 +1198,7 @@ It is possible to add an additional paragraph to an ordered list by indenting it
 ```md
 1. First point
 
-  Additional paragraph
+    Additional paragraph
 
 1. Second point
 1. Third point
@@ -1221,7 +1221,7 @@ It is possible to add an additional paragraph to an ordered list by indenting it
 
 1. First point
 
-  Additional paragraph
+    Additional paragraph
 
 1. Second point
 1. Third point
