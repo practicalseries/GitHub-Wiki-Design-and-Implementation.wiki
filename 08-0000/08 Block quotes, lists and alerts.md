@@ -1669,6 +1669,25 @@ It then has one of five words (in either upper or lowercase, it doesn’t matter
 
 Subsequent lines in the alert begin with a greater than sign followed by a space `> `. If a blank line is needed in the alert, simply start it with a greater than sign `>` and leave the rest of the line blank.
 
+Alerts use the following colours:
+
+<table name="t-8-23" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --> <tr>
+                        <th width="400" align="center">Alert</th>
+                        <th width="400" align="center">Colour</th>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">${\large \color{#0969DA}\text{Note}}$</td>
+                        <td align="left"><code>rgb(009, 105, 218) #0969DA</code></td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
+<!-- CAPTION TEXT -->Table 8.23 &mdash; Alert colours
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
