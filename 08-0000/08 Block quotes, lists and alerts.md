@@ -920,6 +920,464 @@ Or
 > [!NOTE]<!-- NOTE ALERT -->
 > *It is not possible to skip numbers in an ordered list.*
 
+🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥
+
+### 8.2.2<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Nested ordered lists
+
+It is possible to nest ordered lists:
+
+1. Level 1 point 1
+1. Level 1 point 2
+    *. Level 2 point 1
+    1. Level 2 point 2
+        1. Level 3 point 1
+1. Level 1 point 3
+1 Level 1 point 4
+
+Unordered lists are nested by indenting each list by at least two spaces *(four is more conventional)* before the delimiter for each additional level. The above is generated as follows:
+
+<table name="t-08-14" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+1. Level 1 point 1
+1. Level 1 point 2
+    *. Level 2 point 1
+    1. Level 2 point 2
+        1. Level 3 point 1
+1. Level 1 point 3
+1 Level 1 point 4
+```
+<p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<ol>
+  <li>Level 1 point 1</li>
+  <li>Level 1 point 2</li>
+  <ul>
+    <li>Level 2 point 1</li>
+    <li>Level 2 point 2</li>
+    <ul>
+      <li>Level 3 point 1</li>
+    </ul>
+  </ul>
+  <li>Level 1 point 3</li>
+  <li>Level 1 point 4</li>
+</ol>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<ol>
+  <li>Level 1 point 1</li>
+  <li>Level 1 point 2</li>
+  <ul>
+    <li>Level 2 point 1</li>
+    <li>Level 2 point 2</li>
+    <ul>
+      <li>Level 3 point 1</li>
+    </ul>
+  </ul>
+  <li>Level 1 point 3</li>
+  <li>Level 1 point 4</li>
+</ol>
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
+<!-- CAPTION TEXT -->Table 8.14 &mdash; Nested ordered list
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+Nesting uses different bullet marks for the first three levels: black circle: ${\color{#000000}\text{⏺}}$, open circle: ${\color{#000000}\text{⭘}}$ and black square: ${\color{#000000}\text{⯀}}$. All subsequent nesting levels just use the black square:
+
+* Level 1
+    * Level 2
+         * Level 3
+           * Level 4
+             * Level 5 
+
+Unordered lists can be indented as far as you like.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 8.2.2<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Type of bullet point
+
+The type of bullet point used is fixed in Markdown: a black circle for the first level, open circle for the second and black square for all other layers.
+
+HTML allows the type of bullet point to be selected (within limits) with the use of the type attribute. The `type` attribute can specify a `disk`, a `circle`, a `square`, or `none`.
+
+<table name="t-08-06" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<ul type = "disk">
+  <li>First point</li>
+  <li>Second point</li>
+  <li>Third point</li>
+</ul>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<ul type = "disk">
+  <li>First point</li>
+  <li>Second point</li>
+  <li>Third point</li>
+</ul>
+
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<ul type = "circle">
+  <li>First point</li>
+  <li>Second point</li>
+  <li>Third point</li>
+</ul>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<ul type = "circle">
+  <li>First point</li>
+  <li>Second point</li>
+  <li>Third point</li>
+</ul>
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<ul type = "square">
+  <li>First point</li>
+  <li>Second point</li>
+  <li>Third point</li>
+</ul>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<ul type = "square">
+  <li>First point</li>
+  <li>Second point</li>
+  <li>Third point</li>
+</ul>
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<ul type = "none">
+  <li>First point</li>
+  <li>Second point</li>
+  <li>Third point</li>
+</ul>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<ul type = "none">
+  <li>First point</li>
+  <li>Second point</li>
+  <li>Third point</li>
+</ul>
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
+<!-- CAPTION TEXT -->Table 8.6 &mdash; HTML bullet types
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 8.2.3<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Indents and spacing
+
+In terms of spacing, the point mark (•) is indented three spaces from the left edge of the text area, the text following the point mark is indented a further two spaces.
+
+If the line of text following the point wraps at the end of a line, the text will maintain the correct indentation as follows:
+
+* Point 1
+* Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum.
+* Point 3
+
+Here the second point wraps at the end of the line, but maintains the correct indentation.
+
+Each nested level indents the list by a further seven spaces before the bullet point, the text following the bullet point is always indented two spaces.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 8.2.4<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Numbers in an unordered list
+
+*A slightly misleading heading.*
+
+
+If you start an unordered list with a number let’s say:
+
+
+
+<table name="t-08-07" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```md
+* 2004, Markdown invented
+* 2008, GitHub adds Wiki support
+```
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+* 2004, Markdown invented
+* 2008, GitHub adds Wiki support
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
+<!-- CAPTION TEXT -->Table 8.7 &mdash; Numbers at the start of an unordered list
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+Then everything is fine, the list displays as you would expect: bullet point followed by the text.
+
+If however, the number was followed by a full stop:
+
+<table name="t-08-08" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```md
+* 2004. Markdown invented
+* 2008. GitHub adds Wiki support
+```
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+* 2004. Markdown invented
+* 2008. GitHub adds Wiki support
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
+<!-- CAPTION TEXT -->Table 8.8 &mdash; Numbers with a full stop at the start of an unordered list
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+It converts the list to an ordered list (numbers followed by a full stop are interpreted as an ordered list, see <a href="#idxxx">section&nbsp;8.3</a>) and displays the number in roman numerals (again see <a href="#idxxx">section&nbsp;8.3</a> for details). This is GitHub trying to make sense of the conflicting information we have supplied it.
+
+It’s the full stop after the number that cause the problem, GitHub thinks were trying to create an ordered list starting at 2004, it displays it as roman numerals because it is preceded by an asterisk (see <a href="#idxxx">section&nbsp;8.3.3</a> for details).
+
+To make the list display properly, we need to escape the full stop (see <a href="07-special-characters-and-escaping-characters#t-07-01">Table&nbsp;7.1</a>) by putting a backslash in front of it:
+
+<table name="t-08-09" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```md
+* 2004\. Markdown invented
+* 2008\. GitHub adds Wiki support
+```
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+* 2004\. Markdown invented
+* 2008\. GitHub adds Wiki support
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
+<!-- CAPTION TEXT -->Table 8.9 &mdash; Numbers with an escaped full stop at the start of an unordered list
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 8.2.5<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Adding paragraphs to an unordered list
+
+It is possible to add an additional paragraph to an unordered list by indenting it by at least two spaces:
+
+<table name="t-08-10" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+* First point
+
+  Additional paragraph
+
+* Second point
+* Third point
+
+```
+<p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<ul>
+  <li>First point</li>
+  <p>Additional paragraph</p>
+  <li>Second point</li>
+  <li>Third point</li>
+</ul>
+
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+* First point
+
+  Additional paragraph
+
+* Second point
+* Third point 
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
+<!-- CAPTION TEXT -->Table 8.10 &mdash; Unordered list with an additional paragraph
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The additional paragraph must have a blank line before and after.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 8.2.6<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Other elements inside an unordered list
+
+Unordered lists can contain other Markdown elements such as headings, emphasis (bold, italic, underline &c.) and block quotes. The following shows some examples:
+
+<table name="t-08-11" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+* ### First point
+
+  > Block quote
+
+* *Second point*
+* Third point
+```
+<p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<ul>
+  <li><h3>First point</h3></li>
+  <blockquote>
+    Block quote
+  </blockquote>
+  <li><em>Second point</em></li>
+  <li>Third point</li>
+</ul>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+* ### First point
+
+  > Block quote
+
+* *Second point*
+* Third point
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
+<!-- CAPTION TEXT -->Table 8.11 &mdash; Unordered list with additional elements
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 8.2.7<!--   🟥H3🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown rules for unordered lists
+
+<table name="l-08-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
+    <td><!-- TEXT -->Always use the same delimiter in an unordered list, don’t mix the <code>*</code>, <code>-</code> or <code>+</code> in the same list.</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
+    <td><!-- TEXT -->If starting with a number followed by a full stop, escape the full stop by using <code>\.</code></td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
+    <td><!-- TEXT -->Nest lists by indenting the levels by at least two additional spaces before the delimiter</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 8.2 &mdash; Markdown rules for unordered lists
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) --
+
+
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
