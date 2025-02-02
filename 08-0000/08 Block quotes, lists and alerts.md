@@ -1623,12 +1623,13 @@ Alerts show a different coloured icon for each type and a similarly coloured 4 p
 
 There is no HTML equivalent for alerts.
 
+The Markdown for the above is:
+
 <table name="t-08-22" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
-                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                        <th align="left" width="480">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
 <!-- Header end --> </tr>
 <!-- Data row -->   <tr>
 <!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
@@ -1650,29 +1651,15 @@ There is no HTML equivalent for alerts.
 > Potential risks associated with specific actions
 ```
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-> [!NOTE]
-> Sidenotes and footnotes for reference
-
-> [!TIP]
-> Advice or guidance for doing something
-
-> [!IMPORTANT]
-> Essential information
-
-> [!WARNING]
-> Information for avoiding problems
-
-> [!CAUTION]
-> Potential risks associated with specific actions
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
-<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
+<!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 8.22 &mdash; Alert Markdown
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+> [!NOTE]
+> Alerts cannot be used inside any form of HTML tag `<p>`, `<table>` &c.
+
 
 The Markdown is fairly self-explanatory and is very similar to block quotes. 
 
