@@ -154,7 +154,7 @@ Block quotes can be nested by adding extra `>` at the start of the text:
 
 ### 8.1.2<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Other elements inside block quotes
 
-Block quotes can contain other Markdown elements such as headings, emphasis (bold, italic, underline &c.), they can also contain lists (GitHub supports lists in block quotes). The lists can be ordered or unordered (see <a href="#idxxx">section&nbsp;8.3</a> and <a href="#idxxx">section&nbsp;8.2</a>). The following shows some examples:
+Block quotes can contain other Markdown elements such as headings, emphasis (bold, italic, underline &c.), they can also contain lists (GitHub supports lists in block quotes). The lists can be ordered or unordered (see <a href="#83ordered-numbered-lists">section&nbsp;8.3</a> and <a href="#idxxx">section&nbsp;8.2</a>). The following shows some examples:
 
 
 
@@ -598,9 +598,9 @@ If however, the number was followed by a full stop:
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-It converts the list to an ordered list (numbers followed by a full stop are interpreted as an ordered list, see <a href="#idxxx">section&nbsp;8.3</a>) and displays the number in roman numerals (again see <a href="#idxxx">section&nbsp;8.3</a> for details). This is GitHub trying to make sense of the conflicting information we have supplied it.
+It converts the list to an ordered list (numbers followed by a full stop are interpreted as an ordered list, see <a href="#83ordered-numbered-lists">section&nbsp;8.3</a>) and displays the number in roman numerals (again see <a href="#83ordered-numbered-lists">section&nbsp;8.3</a> for details). This is GitHub trying to make sense of the conflicting information we have supplied it.
 
-It’s the full stop after the number that cause the problem, GitHub thinks were trying to create an ordered list starting at 2004, it displays it as roman numerals because it is preceded by an asterisk (see <a href="#idxxx">section&nbsp;8.3.3</a> for details).
+It’s the full stop after the number that cause the problem, GitHub thinks were trying to create an ordered list starting at 2004, it displays it as roman numerals because it is preceded by an asterisk (see <a href="#83ordered-numbered-lists">section&nbsp;8.3.3</a> for details).
 
 To make the list display properly, we need to escape the full stop (see <a href="07-special-characters-and-escaping-characters#t-07-01">Table&nbsp;7.1</a>) by putting a backslash in front of it:
 
@@ -1714,7 +1714,7 @@ Alerts use the following colours:
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
     <td><!-- TEXT -->Always leave a blank line before and after alerts</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
-    <td><!-- TEXT -->Alerts always have a header line: <code>[!type]</code>, where type is <code>NOTE</code>, <code>TIP</code>, <code>IMPORTANT</code>, <code>WARNING</code> or <code>CAUTION</code></td></tr>
+    <td><!-- TEXT -->Alerts always have a header line: <code>[!type]</code>, where type is: <code>NOTE</code>, <code>TIP</code>, <code>IMPORTANT</code>, <code>WARNING</code> or <code>CAUTION</code></td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
     <td><!-- TEXT -->Each line of text in an alert starts with <code>></code> followed by a space</td></tr>
 <!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
