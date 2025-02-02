@@ -1239,11 +1239,11 @@ The additional paragraph must have a blank line before and after.
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 8.2.6<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Other elements inside an unordered list
+### 8.3.6<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Other elements inside an ordered list
 
-Unordered lists can contain other Markdown elements such as headings, emphasis (bold, italic, underline &c.) and block quotes. The following shows some examples:
+Ordered lists can contain other Markdown elements such as headings, emphasis (bold, italic, underline &c.) and block quotes. The following shows some examples:
 
-<table name="t-08-11" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-08-17" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
@@ -1255,40 +1255,40 @@ Unordered lists can contain other Markdown elements such as headings, emphasis (
 <!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-* ### First point
+1. ### First point
 
   > Block quote
 
-* *Second point*
-* Third point
+1. *Second point*
+1. Third point
 ```
 <p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
 <!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<ul>
+<ol>
   <li><h3>First point</h3></li>
   <blockquote>
     Block quote
   </blockquote>
   <li><em>Second point</em></li>
   <li>Third point</li>
-</ul>
+</ol>
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
 <!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-* ### First point
+1. ### First point
 
   > Block quote
 
-* *Second point*
-* Third point
+1. *Second point*
+1. Third point
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
 <!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
-<!-- CAPTION TEXT -->Table 8.11 &mdash; Unordered list with additional elements
+<!-- CAPTION TEXT -->Table 8.17 &mdash; Ordered list with additional elements
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -1347,5 +1347,5 @@ Unordered lists can contain other Markdown elements such as headings, emphasis (
     - [8.3.3Type of numbering](#833type-of-numbering)
     - [8.3.4Indents and spacing](#834indents-and-spacing)
     - [8.3.5Adding paragraphs to an ordered list](#835adding-paragraphs-to-an-ordered-list)
-    - [8.2.6Other elements inside an unordered list](#826other-elements-inside-an-unordered-list-1)
+    - [8.3.6Other elements inside an ordered list](#836other-elements-inside-an-ordered-list)
     - [8.2.7Markdown rules for unordered lists](#827markdown-rules-for-unordered-lists-1)
