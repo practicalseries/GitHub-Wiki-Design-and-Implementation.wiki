@@ -1693,8 +1693,8 @@ Alerts use the following colours:
                         <td align="left"><code>rgb(154, 103, 000) #9A6700</code></td>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left">${\large \color{#1A7F37}\text{Caution}}$</td>
-                        <td align="left"><code>rgb(207, 034, 046) #1A7F37</code></td>
+                        <td align="left">${\large \color{#CF222E}\text{Caution}}$</td>
+                        <td align="left"><code>rgb(207, 034, 046) #CF222E</code></td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
 <!-- CAPTION TEXT -->Table 8.23 &mdash; Alert colours
