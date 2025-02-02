@@ -934,7 +934,7 @@ It is possible to nest ordered lists:
 1. Level 1 point 3
 1 Level 1 point 4
 
-Ordered lists are nested by indenting each list by at least two spaces *(four is more conventional)* before the delimiter for each additional level. The above is generated as follows:
+Ordered lists are nested by indenting each list by four spaces before the number for each additional level. The above is generated as follows:
 
 <table name="t-08-14" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
@@ -1012,13 +1012,13 @@ Ordered lists can be indented as far as you like.
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 8.3.3<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Type of bullet point
+### 8.3.3<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Type of numbering
 
-The type of bullet point used is fixed in Markdown: a black circle for the first level, open circle for the second and black square for all other layers.
+The type of numbering used in ordered lists is fixed in Markdown: Arabic numerals (1, 2, 3…), lower case Roaman numerals (i, ii, iii…) and lowercase letters (a, b, c…) for all other layers.
 
-HTML allows the type of bullet point to be selected (within limits) with the use of the type attribute. The `type` attribute can specify a `disk`, a `circle`, a `square`, or `none`.
+HTML allows the type of numbering to be selected *(within limits)* with the use of the `type` attribute. The type attribute can specify Arabic numerals `type = "1"`, lowercase alphabetically ordered `type = "a"`, uppercase alphabetically ordered `type = "A"`, lowercase Roman numerals `type = "i"` or uppercase Roman numerals `type = "I"`. 
 
-<table name="t-08-06" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-08-15" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
@@ -1029,20 +1029,20 @@ HTML allows the type of bullet point to be selected (within limits) with the use
 <!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<ul type = "disk">
+<ol type = "1">
   <li>First point</li>
   <li>Second point</li>
   <li>Third point</li>
-</ul>
+</ol>
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
 <!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-<ul type = "disk">
+<ol type = "1">
   <li>First point</li>
   <li>Second point</li>
   <li>Third point</li>
-</ul>
+</ol>
 
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
@@ -1051,20 +1051,20 @@ HTML allows the type of bullet point to be selected (within limits) with the use
 <!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<ul type = "circle">
+<ol type = "a">
   <li>First point</li>
   <li>Second point</li>
   <li>Third point</li>
-</ul>
+</ol>
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
 <!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-<ul type = "circle">
+<ol type = "a">
   <li>First point</li>
   <li>Second point</li>
   <li>Third point</li>
-</ul>
+</ol>
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
@@ -1072,20 +1072,20 @@ HTML allows the type of bullet point to be selected (within limits) with the use
 <!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<ul type = "square">
+<ol type = "A">
   <li>First point</li>
   <li>Second point</li>
   <li>Third point</li>
-</ul>
+</ol>
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
 <!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-<ul type = "square">
+<ol type = "A">
   <li>First point</li>
   <li>Second point</li>
   <li>Third point</li>
-</ul>
+</ol>
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
@@ -1093,25 +1093,46 @@ HTML allows the type of bullet point to be selected (within limits) with the use
 <!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<ul type = "none">
+<ol type = "i">
   <li>First point</li>
   <li>Second point</li>
   <li>Third point</li>
-</ul>
+</ol>
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
 <!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-<ul type = "none">
+<ol type = "i">
   <li>First point</li>
   <li>Second point</li>
   <li>Third point</li>
-</ul>
+</ol>
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<ol type = "I">
+  <li>First point</li>
+  <li>Second point</li>
+  <li>Third point</li>
+</ol>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<ol type = "I">
+  <li>First point</li>
+  <li>Second point</li>
+  <li>Third point</li>
+</ol>
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
 <!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
-<!-- CAPTION TEXT -->Table 8.6 &mdash; HTML bullet types
+<!-- CAPTION TEXT -->Table 8.15 &mdash; HTML ordered list numeral types
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
