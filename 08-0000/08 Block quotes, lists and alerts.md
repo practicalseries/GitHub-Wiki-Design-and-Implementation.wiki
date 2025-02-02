@@ -1296,15 +1296,15 @@ Ordered lists can contain other Markdown elements such as headings, emphasis (bo
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 8.2.7<!--   🟥H3🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown rules for unordered lists
+### 8.2.7<!--   🟥H3🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown rules for ordered lists
 
 <table name="l-08-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
-    <td><!-- TEXT -->Always use the same delimiter in an unordered list, don’t mix the <code>*</code>, <code>-</code> or <code>+</code> in the same list.</td></tr>
+    <td><!-- TEXT -->The first number on the first line of a list is the starting number for the list</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
-    <td><!-- TEXT -->If starting with a number followed by a full stop, escape the full stop by using <code>\.</code></td></tr>
+    <td><!-- TEXT -->Nest lists by indenting the levels by four spaces before the number</td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
-    <td><!-- TEXT -->Nest lists by indenting the levels by at least two additional spaces before the delimiter</td></tr>
+    <td><!-- TEXT -->3	Lists are always Arabic numerals (1, 2, 3…), nested lists use lowercase Roman numerals (i, ii, iii…) followed by lowercase letters for all other nesting levels (a, b, c…).</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="798"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 8.2 &mdash; Markdown rules for unordered lists
@@ -1348,4 +1348,4 @@ Ordered lists can contain other Markdown elements such as headings, emphasis (bo
     - [8.3.4Indents and spacing](#834indents-and-spacing)
     - [8.3.5Adding paragraphs to an ordered list](#835adding-paragraphs-to-an-ordered-list)
     - [8.3.6Other elements inside an ordered list](#836other-elements-inside-an-ordered-list)
-    - [8.2.7Markdown rules for unordered lists](#827markdown-rules-for-unordered-lists-1)
+    - [8.2.7Markdown rules for ordered lists](#827markdown-rules-for-ordered-lists)
