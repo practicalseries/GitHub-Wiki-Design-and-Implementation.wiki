@@ -1304,7 +1304,7 @@ Ordered lists can contain other Markdown elements such as headings, emphasis (bo
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
     <td><!-- TEXT -->Nest lists by indenting the levels by four spaces before the number</td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
-    <td><!-- TEXT -->3	Lists are always Arabic numerals (1, 2, 3…), nested lists use lowercase Roman numerals (i, ii, iii…) followed by lowercase letters for all other nesting levels (a, b, c…).</td></tr>
+    <td><!-- TEXT -->Lists are always Arabic numerals (1, 2, 3…), nested lists use lowercase Roman numerals (i, ii, iii…) followed by lowercase letters for all other nesting levels (a, b, c…).</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="798"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 8.2 &mdash; Markdown rules for unordered lists
@@ -1314,6 +1314,100 @@ Ordered lists can contain other Markdown elements such as headings, emphasis (bo
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) --
+
+## 2.4<!--      🟥H2🟥--><img width="086" height="1" src="https://psop.uk/wi-s" alt="Spacer">Mixing ordered and unordered lists
+
+It is possible to nest together ordered and unordered lists. This usually involves having an unordered list within an ordered list:
+
+
+<table name="t-08-18" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+1. General Points
+    * Max page length
+    * Comments
+    * Keyboard shortcuts
+1. Wiki structures
+    * Folder structures
+    * Conventions
+1. Managing a Wiki
+    * Revision control
+    * Managing commits
+```
+<p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<ol>
+  <li>General Points</li>
+  <ul>
+    <li>Max page length</li>
+    <li>Keyboard shortcuts</li>
+  </ul>
+  <li>Wiki structures</li>
+  <ul>
+    <li>Folder structures</li>
+    <li>Conventions</li>
+  </ul>
+  <li>Managing a Wiki</li>
+  <ul>
+    <li>Revision control</li>
+    <li>Managing commits</li>
+  </ul>
+</ol>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+1. General Points
+    * Max page length
+    * Comments
+    * Keyboard shortcuts
+1. Wiki structures
+    * Folder structures
+    * Conventions
+1. Managing a Wiki
+    * Revision control
+    * Managing commits
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
+<!-- CAPTION TEXT -->Table 8.18 &mdash; Ordered list with nested unordered lists
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+They can also be the other way round (unordered list with nested ordered list):
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1349,3 +1443,4 @@ Ordered lists can contain other Markdown elements such as headings, emphasis (bo
     - [8.3.5Adding paragraphs to an ordered list](#835adding-paragraphs-to-an-ordered-list)
     - [8.3.6Other elements inside an ordered list](#836other-elements-inside-an-ordered-list)
     - [8.2.7Markdown rules for ordered lists](#827markdown-rules-for-ordered-lists)
+  - [2.4Mixing ordered and unordered lists](#24mixing-ordered-and-unordered-lists)
