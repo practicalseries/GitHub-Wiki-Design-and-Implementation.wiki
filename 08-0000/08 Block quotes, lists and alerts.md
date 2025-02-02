@@ -1388,6 +1388,71 @@ It is possible to nest together ordered and unordered lists. This usually involv
 
 They can also be the other way round (unordered list with nested ordered list):
 
+<table name="t-08-18" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+* General Points
+    1. Max page length
+    1. Comments
+    1. Keyboard shortcuts
+* Wiki structures
+    1. Folder structures
+    1. Conventions
+* Managing a Wiki
+    1. Revision control
+    1. Managing commits
+```
+<p> </p></td><!-- 🟢MARKDOWN END OF CELL🟢 -->
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<ul>
+  <li> General Points </li>
+  <ol>
+    <li>Max page length</li>
+    <li>Keyboard shortcuts</li>
+  </ol>
+  <li>Wiki structures </li>
+  <ol>
+    <li>Folder structures</li>
+    <li>Conventions</li>
+  </ol>
+  <li>Managing a Wiki</li>
+  <ol>
+    <li>Revision control</li>
+    <li>Managing commits</li>
+  </ol>
+</ul>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+* General Points
+    1. Max page length
+    1. Comments
+    1. Keyboard shortcuts
+* Wiki structures
+    1. Folder structures
+    1. Conventions
+* Managing a Wiki
+    1. Revision control
+    1. Managing commits
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
+<!-- CAPTION TEXT -->Table 8.19 &mdash; Unordered list with nested ordered lists
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
