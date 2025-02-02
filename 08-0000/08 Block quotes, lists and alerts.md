@@ -154,7 +154,7 @@ Block quotes can be nested by adding extra `>` at the start of the text:
 
 ### 8.1.2<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Other elements inside block quotes
 
-Block quotes can contain other Markdown elements such as headings, emphasis (bold, italic, underline &c.), they can also contain lists (GitHub supports lists in block quotes). The lists can be ordered or unordered (see <a href="#83ordered-numbered-lists">section&nbsp;8.3</a> and <a href="#idxxx">section&nbsp;8.2</a>). The following shows some examples:
+Block quotes can contain other Markdown elements such as headings, emphasis (bold, italic, underline &c.), they can also contain lists (GitHub supports lists in block quotes). The lists can be ordered or unordered (see <a href="#83ordered-numbered-lists">section&nbsp;8.3</a> and <a href="#82unordered-unnumbered-lists">section&nbsp;8.2</a>). The following shows some examples:
 
 
 
