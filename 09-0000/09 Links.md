@@ -235,7 +235,7 @@ The Markdown for this is in the form:
 
 
 <table name="t-cc-nn" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<tr><td width="850" height="80" valign="middle">
+<tr><td width="850" height="60" valign="middle">
 
 &emsp;&emsp;&nbsp;&nbsp; ${\large \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{URL}\color{#0050C0}\text{\)}}$
 
