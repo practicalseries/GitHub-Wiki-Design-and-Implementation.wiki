@@ -332,7 +332,7 @@ Search engine [Google](https://Google.co.uk "Link to Google UK").
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-Search engine <a href="https://google.co.uk" title="Link to Google UK">here</a>.
+Search engine <a href="https://google.co.uk" title="Link to Google UK">Google</a>.
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- Header row --> <tr>
@@ -340,7 +340,7 @@ Search engine <a href="https://google.co.uk" title="Link to Google UK">here</a>.
                     </tr>
 <!-- GIT row -->    <tr><td align="left" height="80" valign="middle"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-Search engine <a href="https://google.co.uk" title="Link to Google UK">here</a>.
+Search engine [Google](https://Google.co.uk "Link to Google UK").
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
