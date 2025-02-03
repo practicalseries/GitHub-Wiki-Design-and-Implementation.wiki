@@ -186,6 +186,40 @@ Links are always displayed in blue `rgb(009,105,218) #0969DA` and underlined.
 
 Links are always the same size as body text and can be emphasised with bold or italic by putting the appropriate number of asterisks before and after them (see **<a href="06.04-basic-markdown-and-text-formatting#64emphasis-with-bold">section&nbsp;6.4</a>** and *<a href="06.04-basic-markdown-and-text-formatting#65emphasis-with-italics">section&nbsp;6.5</a>)*. For example:
 
+<table name="t-09-03" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="3"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+<!-- Header end --> </tr>
+<!-- Data row -->   <tr>
+<!-- MD cell -->   <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+This is a link to **https://google.co.uk**.
+```
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+This is a link to <strong><a href="https://www.google.co.uk">
+https://www.google.co.uk</a></strong>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+This is a link to **https://google.co.uk**.
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
+<!-- CAPTION TEXT -->Table 9.3 &mdash; A basic link in bold
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
 
 
 
