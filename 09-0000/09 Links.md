@@ -234,11 +234,10 @@ The word **here** is displayed in place of the full URL, but clicking the word n
 The Markdown for this is in the form:
 
 <table name="t-09-03a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-            <tr><td>
+<tr><td>
 
-${\large \color{#0050C0}\text{\[}\color{#ED7D31}\text{Substitute\ Text}\color{#0050C0}\text{\]\)}}$
-
-            </td></tr>
+${\large \color{#0050C0}\text{\[}\color{#ED7D31}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{URL}\color{#0050C0}\text{\)}}$
+</td></tr>
 
 
 </table>
