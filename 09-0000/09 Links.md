@@ -348,14 +348,38 @@ Search engine [Google](https://Google.co.uk "Link to Google UK").
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 9.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Linking to another page in the same Wiki
+
+Linking to pages in the same Wiki doesn’t require a full web address (URL), GitHub accepts relative addresses<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a> (this is true for both Markdown and HTML).
+
+Let’s say that a Wiki exists with three pages in a folder structure as follows:
+
+
+<table name="f-09-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./09-0000/02-images/figm-09-02.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="385" src="./09-0000/02-images/figm-09-02.png" alt="Link with tooltip">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 9.1 &mdash; Link to a web page with substitute text and tooltip
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
 
 
 
+<hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
+<a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
+<br><br><br>
 
-
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->A relative address, or relative file path, identifies the location of a file *relative* to the location of the current page. It is common practice for websites to use relative addressing (see <a href="pagennn#idxxx">section&nbsp;9.8</a> for details).<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
 
 
