@@ -180,7 +180,7 @@ www.google.co.uk</a>
 GitHub will render anything that starts `https://`, `http://` or `www.` as a link.
 
 > [!NOTE]<!-- NOTE ALERT -->
-> *GitHub does not check the format of the link beyond the starting characters, it would think* `www.google` *was a perfectly good link (even though the domain suffix is missing), it would also think* `https://🌳🌳🌳🌳` *is a link despite the fact the characters in it are not valid for URLs.*
+> *GitHub does not check the format of the link beyond the starting characters, it would think* `www.google` *was a perfectly good link (even though the domain suffix is missing), it would also think* https://🌳🌳🌳🌳 *is a link despite the fact the characters in it are not valid for URLs.*
 
 
 
