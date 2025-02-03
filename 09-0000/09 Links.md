@@ -275,6 +275,49 @@ The PracticalSeries website can be accessed [here](https://practicalseries.com).
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
+### 9.1.3<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">A link using substitute text with tooltip
+
+A tooltip is a small box that opens up to display some information about the link whenever the mouse hovers over the link:
+
+Try it by hovering the mouse over the link below:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->Search engine [Google](https://Google.co.uk "Link to Google UK").
+
+The following figure shows the effect:
+
+<table name="f-09-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./09-0000/02-images/figm-09-01.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./09-0000/02-images/figm-09-01.png" alt="Link with tooltip">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 9.1 &mdash; Link to a web page with substitute text and tooltip
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
