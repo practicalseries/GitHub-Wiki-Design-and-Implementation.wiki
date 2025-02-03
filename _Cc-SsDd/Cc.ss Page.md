@@ -399,7 +399,7 @@ This is a link to <a href="#t-cc-01">Table cc.1</a>.
                         <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
 <!-- Header end --> </tr>
 <!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+<!-- HTML cell --> <td align="left"><br><!-- 🔴HTML BELOW🔴 -->
 
 ```md
 🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
