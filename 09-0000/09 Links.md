@@ -72,11 +72,11 @@ This is a link to https://google.co.uk.
 The Markdown for this is very easy *(in fact there is no Markdown)*, GitHub automatically detects URLs and converts them to a web link: 
 
 <table name="t-09-01" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>Markdown and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                        <th align="left" width="350">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
 <!-- Header end --> </tr>
 <!-- Data row -->   <tr>
 <!-- HTML cell --> <td align="left"><br><!-- 🔴HTML BELOW🔴 -->
