@@ -182,6 +182,9 @@ GitHub will render anything that starts `https://`, `http://` or `www.` as a lin
 > [!NOTE]<!-- NOTE ALERT -->
 > *GitHub does not check the format of the link beyond the starting characters, it would think* www.google *was a perfectly good link (even though the domain suffix is missing), it would also think* https://🌳🌳🌳🌳 *is a link despite the fact the characters in it are not valid for URLs.*
 
+Links are always displayed in blue `rgb(009,105,218) #0969DA` and underlined.
+
+Links are always the same size as body text and can be emphasised with bold or italic by putting the appropriate number of asterisks before and after them (see <a href="06.04-basic-markdown-and-text-formatting#64emphasis-with-bold">section&nbsp;6.4</a> and <a href="06.04-basic-markdown-and-text-formatting#65emphasis-with-italics">section&nbsp;6.5</a>). For example:
 
 
 
