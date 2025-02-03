@@ -269,7 +269,7 @@ here</a>
 
 The PracticalSeries website can be accessed [here](https://practicalseries.com).
 
-<br></td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 9.4 &mdash; A basic link with substitute text
                     </sup></th></tr>
