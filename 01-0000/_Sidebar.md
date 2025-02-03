@@ -208,6 +208,37 @@ licence
 &emsp;&ensp;&hairsp;[7.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Comments](07-special-characters-and-escaping-characters#74comments)<br>
 </details><!--               🟩🟩🟩 -->
 
+<details><!-- [SECTION 08]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./08-block-quotes,-lists-and-alerts">8<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Block quotes, lists and alerts</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[8.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Block quotes](08-block-quotes,-lists-and-alerts#81block-quotes)<br>
+&emsp;&ensp;&hairsp;[8.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Nested block quotes](08-block-quotes,-lists-and-alerts#811nested-block-quotes)<br>
+&emsp;&ensp;&hairsp;[8.1.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Adding other elements](08-block-quotes,-lists-and-alerts#812other-elements-inside-block-quotes)<br>
+&emsp;&ensp;&hairsp;[8.1.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for block quotes](08-block-quotes,-lists-and-alerts#813markdown-rules-for-block-quotes)<br>
+&emsp;&ensp;&hairsp;[8.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Unordered (unnumbered) lists](08-block-quotes,-lists-and-alerts#82unordered-unnumbered-lists)<br>
+&emsp;&ensp;&hairsp;[8.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Nested unordered lists](08-block-quotes,-lists-and-alerts#821nested-unordered-lists)<br>
+&emsp;&ensp;&hairsp;[8.2.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Type of bullet point](08-block-quotes,-lists-and-alerts#822type-of-bullet-point)<br>
+&emsp;&ensp;&hairsp;[8.2.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Indents and spacing](08-block-quotes,-lists-and-alerts#823indents-and-spacing)<br>
+&emsp;&ensp;&hairsp;[8.2.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Numbers in an unordered list](08-block-quotes,-lists-and-alerts#824numbers-in-an-unordered-list)<br>
+&emsp;&ensp;&hairsp;[8.2.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Adding paragraphs](08-block-quotes,-lists-and-alerts#825adding-paragraphs-to-an-unordered-list)<br>
+&emsp;&ensp;&hairsp;[8.2.6&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Adding other elements](08-block-quotes,-lists-and-alerts#826other-elements-inside-an-unordered-list)<br>
+&emsp;&ensp;&hairsp;[8.2.7&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for unordered lists](08-block-quotes,-lists-and-alerts#827markdown-rules-for-unordered-lists)<br>
+&emsp;&ensp;&hairsp;[8.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Ordered (numbered) lists](08-block-quotes,-lists-and-alerts#83ordered-numbered-lists)<br>
+&emsp;&ensp;&hairsp;[8.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Starting at a different number](08-block-quotes,-lists-and-alerts#831starting-at-a-different-number)<br>
+&emsp;&ensp;&hairsp;[8.3.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Nested ordered lists](08-block-quotes,-lists-and-alerts#832nested-ordered-lists)<br>
+&emsp;&ensp;&hairsp;[8.3.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Type of numbering](08-block-quotes,-lists-and-alerts#833type-of-numbering)<br>
+&emsp;&ensp;&hairsp;[8.3.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Indents and spacing](08-block-quotes,-lists-and-alerts#834indents-and-spacing)<br>
+&emsp;&ensp;&hairsp;[8.3.5&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Adding paragraphs](08-block-quotes,-lists-and-alerts#835adding-paragraphs-to-an-ordered-list)<br>
+&emsp;&ensp;&hairsp;[8.3.6&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Adding other elements](08-block-quotes,-lists-and-alerts#836other-elements-inside-an-ordered-list)<br>
+&emsp;&ensp;&hairsp;[8.3.7&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for ordered lists](08-block-quotes,-lists-and-alerts#837markdown-rules-for-ordered-lists)<br>
+&emsp;&ensp;&hairsp;[8.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Mixing ordered and unordered lists](08-block-quotes,-lists-and-alerts#84mixing-ordered-and-unordered-lists)<br>
+&emsp;&ensp;&hairsp;[8.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Task lists (check boxes)](08-block-quotes,-lists-and-alerts#85task-lists-check-boxes)<br>
+&emsp;&ensp;&hairsp;[8.5.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Nested task lists](08-block-quotes,-lists-and-alerts#851nested-task-lists)<br>
+&emsp;&ensp;&hairsp;[8.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Alerts](08-block-quotes,-lists-and-alerts#86alerts)<br>
+&emsp;&ensp;&hairsp;[8.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for alerts](08-block-quotes,-lists-and-alerts#861markdown-rules-for-alerts)<br>
+</details><!--               🟩🟩🟩 -->
+
 <table align="center"><tr><!-- 🟣END OF PAG🟣E -->
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
 </tr></table>
