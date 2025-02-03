@@ -233,7 +233,7 @@ The word **here** is displayed in place of the full URL, but clicking the word n
 
 The Markdown for this is in the form:
 
-&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{URL}\color{#0050C0}\text{\)}}$
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{URL}\color{#0050C0}\text{\)}}$
 
 
 
