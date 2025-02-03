@@ -27,7 +27,7 @@ Direct links can do the following:
 <!-- LIST ROW 07  --><tr><td valign="top">&#x25CF;</td>
     <td><!-- TEXT -->Download a file</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="600"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 9.1 &mdash; Various types of links
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
