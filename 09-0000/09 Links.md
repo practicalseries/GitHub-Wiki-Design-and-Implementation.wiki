@@ -204,7 +204,8 @@ This is a link to **https://google.co.uk**.
 <!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-This is a link to <strong><a href="https://www.google.co.uk">
+This is a link to <strong>
+    <a href="https://www.google.co.uk">
 https://www.google.co.uk</a></strong>
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
