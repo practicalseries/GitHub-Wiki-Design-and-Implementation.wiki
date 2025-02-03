@@ -165,7 +165,7 @@ This is a link to <a href="www.google.co.uk">
 www.google.co.uk</a>
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL🟢 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT cell -->   <td align="left" height="80" valign="middle"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 This is a link to <a href="www.google.co.uk">
 www.google.co.uk</a>
@@ -208,7 +208,7 @@ This is a link to <strong><a href="https://www.google.co.uk">https://www.google.
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- Header row --> <tr>
-                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                        <th align="left" height="80" valign="middle">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
