@@ -340,7 +340,7 @@ Search engine <a href="https://google.co.uk" title="Link to Google UK">here</a>
                     </tr>
 <!-- GIT row -->    <tr><td align="left" height="80" valign="middle"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-Search engine [Google](https://Google.co.uk "Link to Google UK").
+Search engine <a href="https://google.co.uk" title="Link to Google UK">here</a>
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
