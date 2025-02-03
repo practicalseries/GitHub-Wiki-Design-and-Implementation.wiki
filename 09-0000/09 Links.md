@@ -123,7 +123,7 @@ This is a link to www.google.co.uk.
 The equivalent HTML for the above is:
 
 <table name="t-09-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>HTML and GitHub output
+<!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
