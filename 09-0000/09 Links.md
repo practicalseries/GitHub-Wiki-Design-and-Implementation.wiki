@@ -52,7 +52,7 @@ This is the easiest *(and probably most common)* type of link, there are differe
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
     <td><!-- TEXT -->A link to a URL using substitute text and with a tooltip box that explains the link when the mouse hovers over it: e.g. <a href="https://google.co.uk" title="Link to Google UK">Google UK</a></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="600"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 9.2 &mdash; Links to an external web page
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
