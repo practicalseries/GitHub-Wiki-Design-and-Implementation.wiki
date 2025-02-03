@@ -75,7 +75,7 @@ The Markdown for this is very easy *(in fact there is no Markdown)*, GitHub auto
 <!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>Markdown and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
-                        <th align="left" width="456">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th align="left" width="500">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                         <th align="left" width="350">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
 <!-- Header end --> </tr>
 <!-- Data row -->   <tr>
@@ -126,7 +126,7 @@ The equivalent HTML for the above is:
 <!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
-                        <th align="left" width="456">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th align="left" width="500">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
                         <th align="left" width="350">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
 <!-- Header end --> </tr>
 <!-- Data row -->   <tr>
