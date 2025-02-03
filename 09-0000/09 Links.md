@@ -3,6 +3,8 @@
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0900--ebC-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
+# 9<!--         🟥H1🟥--><img width="100" height="1" src="https://psop.uk/wi-s" alt="Spacer">Links
+
 Links are used to jump to a particular page or heading within a Wiki, they can also be used to navigate to other websites or to download files *(just like links on any web page).*
 
 Markdown links can be direct (normal type) links or can be reference-style links. Reference style links do exactly the same as direct links but make the Markdown easier to read (but in turn are more complicated to implement). 
@@ -34,6 +36,28 @@ Direct links can do the following:
 
 All of these are covered in the next sections:
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 9.1<!--      🟥H2🟥--><img width="090" height="1" src="https://psop.uk/wi-s" alt="Spacer">Linking to an external web page
+
+This is the easiest *(and probably most common)* type of link, there are different versions:
+
+<table name="l-09-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
+    <td><!-- TEXT -->A straight forward link to a URL: https://google.co.uk</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
+    <td><!-- TEXT -->A link to a URL using substitute text e.g. <a href="https://google.co.uk">Google UK</a></td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
+    <td><!-- TEXT -->A link to a URL using substitute text and with a tooltip box that explains the link when the mouse ho vers over it: e.g. <a href="https://google.co.uk" title="Link to Google UK">Google UK</a></td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 9.2 &mdash; Links to an external web page
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+Taking each in turn:
 
 
 
@@ -47,21 +71,6 @@ All of these are covered in the next sections:
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-<br><br><br>
-<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
-#   🟥🟥🟥🟥🟥           END OF PAGE
-<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
