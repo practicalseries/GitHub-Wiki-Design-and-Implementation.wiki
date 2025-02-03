@@ -414,7 +414,7 @@ Thus if `Page02.md` required a link to `Page01.md` it would simply have the foll
 > [!NOTE]<!-- NOTE ALERT -->
 > *The important thing to remember is that the* `.md` *extension **must not be included** in the relative link. Only use the filename that precedes the extension (it is not case sensitive).*
 
-All that is needed for a link to any other page in the Wiki is simply the filename of the page that is to be navigated to (**always without the file extension**<a name="rn-02" href="#fn-02"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a>)
+All that is needed for a link to any other page in the Wiki is simply the filename of the page that is to be navigated to (**always without the file extension**<a name="rn-02" href="#fn-02"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠2</sup></a>)
 
 
 
