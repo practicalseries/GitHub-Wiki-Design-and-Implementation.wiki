@@ -792,6 +792,39 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 <br>
 
+
+## 🟥 Reversed, unnumbered 2-column
+
+<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 05  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 06  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 07  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 08  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 09  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 10  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List c.n &mdash; Reversed_unnumbered_2-column
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+<br>
+
+
 ## 🟥 Staged, indexed mixed list
 
 <table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->

@@ -1,0 +1,69 @@
+<a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
+
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0900--ebC-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
+
+Links are used to jump to a particular page or heading within a Wiki, they can also be used to navigate to other websites or to download files *(just like links on any web page).*
+
+Markdown links can be direct (normal type) links or can be reference-style links. Reference style links do exactly the same as direct links but make the Markdown easier to read (but in turn are more complicated to implement). 
+
+This section concerns itself with direct links (these are by far the most widely used) <a href="pagennn#idxxx">section&nbsp;9.7</a> covers reference-style links.
+
+Direct links can do the following:
+
+<table name="l-09-01" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Link to an external web page (a web page that is not associated with a particular Wiki or repository)</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Link to another page in the same Wiki</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Link to headings on the current Wiki page</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Link to headings on a different Wiki page</td></tr>
+<!-- LIST ROW 05  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Link to a named element on the same Wiki page</td></tr>
+<!-- LIST ROW 06  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Link to a named element on a different Wiki page</td></tr>
+<!-- LIST ROW 07  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Download a file</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 9.1 &mdash; Various types of links
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+All of these are covered in the next sections:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br><br>
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+#   🟥🟥🟥🟥🟥           END OF PAGE
+<!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
+
+
+<br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
