@@ -46,7 +46,7 @@ This is the easiest *(and probably most common)* type of link, there are differe
 
 <table name="l-09-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
-    <td><!-- TEXT -->A straight forward link to a URL: https://google.co.uk</td></tr>
+    <td><!-- TEXT -->A straight forward link to a URL: <a href="https://google.co.uk">https://google.co.uk</a></td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
     <td><!-- TEXT -->A link to a URL using substitute text e.g. <a href="https://google.co.uk">Google UK</a></td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
