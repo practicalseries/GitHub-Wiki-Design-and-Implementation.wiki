@@ -219,6 +219,18 @@ This is a link to **https://google.co.uk**.
 <!-- CAPTION TEXT -->Table c.n &mdash; Standard_Markdown_HTML_Output_tableTable 9.3 &mdash; A basic link in bold/sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 9.1.2<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">A link using substitute text
+
+It is possible to use substitute text which is displayed in place of the URL. Things like:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->The PracticalSeries website can be accessed [here](https://practicalseries.com).
+
+The word “here” is displayed in place of the full URL, but clicking the word navigates to the URL: https://practicalseries.com.
+
 
 
 
