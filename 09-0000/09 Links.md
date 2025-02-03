@@ -362,12 +362,57 @@ Let’s say that a Wiki exists with three pages in a folder structure as follows
 <table name="f-09-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./09-0000/02-images/figm-09-02.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="385" src="./09-0000/02-images/figm-09-02.png" alt="Link with tooltip">
+<!-- FIGURE -->         <img width="345" src="./09-0000/02-images/figm-09-02.png" alt="Simple Wiki structure">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 9.1 &mdash; Link to a web page with substitute text and tooltip
+<!-- CAPTION TEXT -->   Figure 9.1 &mdash; Simple Wiki structure
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+Here there are three pages: `Home.md` in the root directory, `Page01.md` in folder `01_Page1` and `Page02.md` in folder `02_Page2`. The `.md` files are shown in red in the above figure.
+
+All Wiki pages are `.md` files and GitHub ignores the folder structure when navigating the Wiki folder structure for `.md` *(but only for* `.md` *files, all other files must include the correct path to the file).*
+
+To link to any other page in the Wiki, all that is necessary is to include the filename, **but not the extension** in the link.
+
+Thus if `Page02.md` required a link to `Page01.md` it would simply have the following Markdown:
+
+<table name="t-09-06" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+[Link to page 1](page01)
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<a href="page01">Link to page 1</a>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" height="80" valign="middle"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+[Link to page 1](page01)
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 9.6 &mdash; Relative link to a page within the same Wiki
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
 
 
 
