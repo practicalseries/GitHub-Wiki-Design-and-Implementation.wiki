@@ -288,7 +288,7 @@ The following figure shows the effect:
 <table name="f-09-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./09-0000/02-images/figm-09-01.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./09-0000/02-images/figm-09-01.png" alt="Link with tooltip">
+<!-- FIGURE -->         <img width="385" src="./09-0000/02-images/figm-09-01.png" alt="Link with tooltip">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 9.1 &mdash; Link to a web page with substitute text and tooltip
