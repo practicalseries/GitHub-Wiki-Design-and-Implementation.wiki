@@ -411,8 +411,10 @@ Thus if `Page02.md` required a link to `Page01.md` it would simply have the foll
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *The important thing to remember is that the* `.md` *extension **must not be included** in the relative link. Only use the filename that precedes the extension (it is not case sensitive).*
 
-
+All that is needed for a link to any other page in the Wiki is simply the filename of the page that is to be navigated to (**always without the file extension**<a name="fn-02" href="#rn-02"><sup>💠2</sup></a>)
 
 
 
@@ -426,6 +428,8 @@ Thus if `Page02.md` required a link to `Page01.md` it would simply have the foll
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->A relative address, or relative file path, identifies the location of a file *relative* to the location of the current page. It is common practice for websites to use relative addressing (see <a href="pagennn#idxxx">section&nbsp;9.8</a> for details).<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
+> <a name="fn-02" href="#rn-02"><sup>💠2</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->The relative link must not include the file extension, if the link in the example were `page01.md`, the link would not work, GitHub will not find the file (I think it adds `.md` to the filename and is now trying to find a file that ends `.md.md` and it can’t).<!--  CONTENT TEXT END --><a href="#rn-02">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
 
 
