@@ -229,9 +229,19 @@ It is possible to use substitute text which is displayed in place of the URL. Th
 
 &emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->The PracticalSeries website can be accessed [here](https://practicalseries.com).
 
-The word “here” is displayed in place of the full URL, but clicking the word navigates to the URL: https://practicalseries.com.
+The word **here** is displayed in place of the full URL, but clicking the word navigates to the URL: https://practicalseries.com.
+
+The Markdown for this is in the form:
+
+<table name="t-09-03a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+            <tr><td>
+
+${\large \color{#0050C0}\text{\[}\color{#ED7D31}\text{Substitute\ Text}\color{#0050C0}\text{\]\)}}$
+
+            </td></tr>
 
 
+</table>
 
 
 
