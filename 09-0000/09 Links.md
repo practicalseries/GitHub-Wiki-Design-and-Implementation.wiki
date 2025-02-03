@@ -127,7 +127,7 @@ The equivalent HTML for the above is:
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left" width="240">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
-                        <th align="left" width="300">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                        <th align="left" width="350">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
 <!-- Header end --> </tr>
 <!-- Data row -->   <tr>
 <!-- HTML cell --> <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
