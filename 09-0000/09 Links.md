@@ -235,10 +235,10 @@ The Markdown for this is in the form:
 
 
 <table name="t-cc-nn" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<tr><td width="850">
+<tr><td width="850"><br>
 
 &emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{URL}\color{#0050C0}\text{\)}}$
-</td></tr>
+<br></td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 The ${\large \color{#C00000}\text{Substitute\ Text}}$ can be anything at all (including spaces, emojis and any other character), the ${\large \color{#1F883D}\text{URL}}$ must be a proper URL. There is no space between the closing bracket and opening parenthesis: ${\large \color{#0050C0}\text{\]\(}}$.
