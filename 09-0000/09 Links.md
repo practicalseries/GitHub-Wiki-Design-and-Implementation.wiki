@@ -1023,21 +1023,80 @@ Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-#### <!--       🟥H4🟥--><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>A note by the Author<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 If you’re wondering about the links to the top and bottom on the PracticalSeries Wiki pages, they look like this (highlighted in orange):
 
-<table name="f-cc-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-09-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./09-0000/02-images/figm-09-04.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./09-0000/02-images/figm-09-04.png" alt="Clone a Wiki">
+<!-- FIGURE -->         <img width="850" src="./09-0000/02-images/figm-09-04.png" alt="Links to top and end of page">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure cc.2 &mdash; Clone a local copy of a Wiki
+<!-- CAPTION TEXT -->   Figure 9.4 &mdash; PracticalSeries links to top and end of page
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+These use emojis (up and down arrows) to create the link.
 
+The Markdown for the top and end of page links is:
+
+<table name="t-09-12" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" colspan="2">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr>
+<!-- MD cell 1 -->    <td width="425" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+**[:arrow_up: Top](#idtop)**
+```
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL 1🔴 -->
+<!-- MD cell 2 -->    <td width="425" align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+**[:arrow_down: End of page](#idend)**
+```
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL 2🔴 -->
+                    </tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left" colspan="2">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr>
+<!-- HTML cell 1 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<a href="#idtop"><strong>⬆ Top</strong></a>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL 1🟢 -->
+<!-- HTML cell 2 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<a href="#idend"><strong>⬇ End of page</strong></a>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL 2🟢 -->
+                    </tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr>
+                        <th align="left" colspan="2">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr>
+<!-- OP cell 1 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+**[:arrow_up: Top](#idtop)**
+
+</td><!-- 🔵OP END CELL 1 (BLANK LINE ABOVE)🔵 -->
+<!-- OP cell 2 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<a href="#idend"><strong>⬇ End of page</strong></a>
+
+</td><!-- 🔵OP END CELL 2 (BLANK LINE ABOVE)🔵 -->
+                    </tr><!-- 🔵GITHUB OUTPUT END🔵 -->
+<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
+<!-- CAPTION TEXT -->Table 9.12 &mdash; Link to top and end of page
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -1073,4 +1132,4 @@ If you’re wondering about the links to the top and bottom on the PracticalSeri
   - [9.4Linking to headings on a different page](#94linking-to-headings-on-a-different-page)
     - [9.4.1An example of a heading link](#941an-example-of-a-heading-link)
   - [9.5Linking to a named element](#95linking-to-a-named-element)
-      - [Heading\_level\_4     ](#heading_level_4)
+      - [A note by the Author     ](#a-note-by-the-author)
