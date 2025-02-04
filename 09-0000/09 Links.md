@@ -291,13 +291,13 @@ Try it by hovering the mouse over the link below:
 
 The following figure shows the effect:
 
-<table name="f-09-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-09-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./09-0000/02-images/figm-09-01.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="385" src="./09-0000/02-images/figm-09-01.png" alt="Link with tooltip">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 9.1 &mdash; Link to a web page with substitute text and tooltip
+<!-- CAPTION TEXT -->   Figure 9.2 &mdash; Link to a web page with substitute text and tooltip
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -537,9 +537,23 @@ Thus:
 > [!NOTE]<!-- NOTE ALERT -->
 > *While it is not necessary to change the name to all lowercase letters, it is best to do so, it gives consistency to the addressing.*
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 9.3<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
 
+GitHub can link to any Markdown heading on a page *(the ones constructed with leading hashes, see <a href="06.10-basic-markdown-and-text-formatting#6102heading-properties">section&nbsp;6.10</a> )*. In fact, GitHub highlights the links and allows them to be copied, these highlights are the small chains that appear when the mouse hovers over the link:
 
+<table name="f-09-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./09-0000/02-images/figm-09-03.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="385" src="./09-0000/02-images/figm-09-03.png" alt="Heading link icon">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 9.3 &mdash; Heading link icon (highlighted)
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -575,3 +589,4 @@ Thus:
     - [9.1.3A link using substitute text with tooltip](#913a-link-using-substitute-text-with-tooltip)
   - [9.2Linking to another page in the same Wiki](#92linking-to-another-page-in-the-same-wiki)
     - [9.2.1Markdown rules for linking to a Wiki page](#921markdown-rules-for-linking-to-a-wiki-page)
+  - [9.3Heading\_level\_2](#93heading_level_2)
