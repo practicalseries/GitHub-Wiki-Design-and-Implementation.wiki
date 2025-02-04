@@ -802,7 +802,7 @@ The Markdown for the heading is this:
 
 This is the same as the heading in <a href="#932an-example-of-a-heading-link">section&nbsp;9.3.2</a>.
 
-The heading becomes the following when coverted to a link (again see <a href="#932an-example-of-a-heading-link">section&nbsp;9.3.2</a>):
+The heading becomes the following when coverted to a link (again see <a href="#932an-example-of-a-heading-link">section&nbsp;9.3.2</a>), the {\large \color{#1F883D}\text{headingName}}$:
 
 <table name="t-09-09b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
