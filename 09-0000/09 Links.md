@@ -911,7 +911,7 @@ This is done by simply adding the ${\large \color{#00B050}\text{name}}$ attribut
 It works for paragraph elements too:
 
 <table name="t-09-10b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
