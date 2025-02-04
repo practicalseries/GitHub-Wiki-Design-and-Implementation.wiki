@@ -548,7 +548,7 @@ GitHub can link to any Markdown heading on a page *(the ones constructed with le
 <table name="f-09-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./09-0000/02-images/figm-09-03.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="385" src="./09-0000/02-images/figm-09-03.png" alt="Heading link icon">
+<!-- FIGURE -->         <img width="850" src="./09-0000/02-images/figm-09-03.png" alt="Heading link icon">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 9.3 &mdash; Heading link icon (highlighted)
