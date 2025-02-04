@@ -495,11 +495,11 @@ The ${\LARGE \color{#1F883D}\text{PageName}}$ in the both the Markdown link and 
 
 For example, the page:
 
-&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->${\LARGE \color{#446FBD}\text{08.02\ Block\ quotes,\ lists\ and\ alerts.md}}$
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--> ${\LARGE \color{#446FBD}\text{08.02\ Block\ quotes,\ lists\ and\ alerts.md}}$
 
 Would becomes the ${\LARGE \color{#1F883D}\text{PageName}}$:
 
-&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->${\LARGE \color{#1F883D}\text{08.02-block-quotes,-lists-and-alerts}}$
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--> ${\LARGE \color{#1F883D}\text{08.02-block-quotes,-lists-and-alerts}}$
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
