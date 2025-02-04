@@ -1098,7 +1098,12 @@ The Markdown for the top and end of page links is:
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+In both these cases, the link is surrounded by double asterisks `**` (`<strong>` in HTML), this is to put the link in bold.
 
+The substitute text starts with either `:arrow_up:` or `:arrow_down:`, these are the emoji characters (⬆) and (⬇) respectively. The text that follows (`Top` or `End of page`) is simply the text that is displayed on the page following the arrow. 
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *The links here use the GitHub short names for the emoji characters, it would also be possible to cut and paste the emoji characters directly into the substitute text area (as is done with the HTML). <a href="07-special-characters-and-escaping-characters#73emojis-and-emoticons">section&nbsp;7.3</a>  give full details of how to use emojis and Appendix B has a full list of all emoji characters. Section 16.5 give more details about how these are used in the PracticalSeries Wikis.*
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
