@@ -1239,7 +1239,7 @@ If the browser does not recognise the file type or is unable to display it (comp
 
 Normally URLs do not have spaces in them, it sometimes leads to confusion, the following is a link to a site that sells pens:
 
-&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->www.penisland.net
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->[www.penisland.net](http://www.penisland.net)
 
 And this one sells plants:
 
