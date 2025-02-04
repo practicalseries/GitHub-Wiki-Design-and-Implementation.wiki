@@ -949,9 +949,9 @@ The Practical Series Wikis use ${\large \color{#1F883D}\text{idtop}}$ and ${\lar
 > [!NOTE]<!-- NOTE ALERT -->
 > *There is no significance to the above identifiers starting with* `id`*, the* `idName` *can be any alphanumeric string at all;* `id` *is just used in the Practical Series Wikis to make it identifiable as a* `name` *code.*
 
+The empty anchor tag above does absolutely nothing on the Wiki page (it does not render as text or a link or manifest itself in any discernible way). It simply defines a point that can be navigated to.
 
-
-
+To link to the anchor point, use the same Markdown or HTML links covered earlier in this section:
 
 
 
@@ -970,6 +970,12 @@ The Practical Series Wikis use ${\large \color{#1F883D}\text{idtop}}$ and ${\lar
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-02" href="#rn-02"><sup>💠2</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->The relative link must not include the file extension, if the link in the example were `page01.md`, the link would not work, GitHub will not find the file (I think it adds `.md` to the filename and is now trying to find a file that ends `.md.md` and it can’t).<!--  CONTENT TEXT END --><a href="#rn-02">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
+<table name="t-09-10d" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
+
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}}$<img width="15" src="./09-0000/02-images/figm-09-03b.png" alt="Hash">${\LARGE \color{#1F883D}\text{idName}\color{#0050C0}\text{\)}}$
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
