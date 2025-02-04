@@ -872,38 +872,6 @@ Thus the whole link become:
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-Let’s examine what has happened to the heading link: ${\large \color{#1F883D}\text{11what-are-github-wiki-pages}}$ by applying the rules in the list in the previous section (<a href="#l-09-03">List&nbsp;9.3</a>):
-
-It is preceded by a single hash `#`, links only use one hash irrespective of the heading level.
-
-The numbers `11` are the numbers in the heading `1.1` without the full stop (all non-alphanumeric characters are ignored).
-
-All the special space characters `&emsp;` &c. are ignored as is the comment field.
-
-Thus, the numbers are immediately followed by the text of the heading in lowercase.
-
-All the spaces between the words in the heading text are replaced with dashes `-`.
-
-Finally, the question mark at the end is missing (all non-alphanumeric characters are ignored).
-
-So the Markdown (or HTML `href` ) for the link to the heading becomes:
-
-<table name="t-09-08a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
-                    </sup></th></tr>
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                    </tr>
-<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-```md
-#11what-are-github-wiki-pages
-```
-<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-
-
 
 
 
