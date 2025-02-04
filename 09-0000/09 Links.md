@@ -1199,7 +1199,7 @@ In this case
 
 ### 9.6.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">The download attribute
 
-You may be wondering why the HTML link above didn’t use the ${\large \color{#00B050}\text{download}}$ attribute to force a download of the file.
+You may be wondering why the HTML link above didn’t use the ${\large \color{#00B050}\text{download}}$ attribute to force the file to download.
 
 The normal HTML for downloading a file would be in the form
 
@@ -1226,6 +1226,26 @@ Unfortunately, the ${\large \color{#00B050}\text{download}}$ attribute is one of
 This means that downloading a file depends to some extent on the browser being used. Some browsers are able to display certain files, and if they can, they will open a new tab and display the file. (for example linking to an image `.png`, `.jpg` &c. will almost certainly result in a new tab opening with the image being displayed).
 
 If the browser does not recognise the file type or is unable to display it (compressed, `ZIP`, files almost always fall into this category), it will download it instead.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 9.6.2<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Spaces in filenames
+
+**Spaces in filename are a bastard**. It leads to endless confusion: sometimes it works if you leave the spaces in, sometime they have to be replaced with dashes `-`, sometimes with a plus `+` and sometimes with the URL code `%20`. 
+
+***It’s a bugger.***
+
+Normally URLs do not have spaces in them, it sometimes leads to confusion, the following is a link to a site that sells pens:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->www.penisland.net
+
+And this one sells plants:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->www.molestationnursery.com
+
+
 
 
 
@@ -1267,3 +1287,4 @@ If the browser does not recognise the file type or is unable to display it (comp
     - [9.5.2Link to a named point on another page](#952link-to-a-named-point-on-another-page)
   - [9.6Downloading a file](#96downloading-a-file)
     - [9.6.1The download attribute](#961the-download-attribute)
+    - [9.6.2Spaces in filenames](#962spaces-in-filenames)
