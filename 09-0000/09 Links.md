@@ -1197,6 +1197,7 @@ practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/A-0000/04-data/html_e
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 9.13 &mdash; Download a file
                     </sup></th></tr>
+</table>                          <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
