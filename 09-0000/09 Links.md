@@ -581,34 +581,30 @@ The ${\large \color{#C00000}\text{Substitute\ Text}}$ can be anything you like; 
 
 The ${\large \color{#00B050}\langle\text{headingName}\rangle}$ is the same as the heading itself with the following changes:
 
-
 <table name="l-09-03" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
-<!-- LIST ROW 01  --><tr><td valign="top">&#x25CF;</td>
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
     <td><!-- TEXT -->There is only one hash `#` before the ${\large \color{#00B050}\langle\text{headingName}\rangle}$ irrespective of the heading level</td></tr>
-<!-- LIST ROW 02  --><tr><td valign="top">&#x25CF;</td>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
     <td><!-- TEXT -->All text is converted to lowercase</td></tr>
-<!-- LIST ROW 03  --><tr><td valign="top">&#x25CF;</td>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
     <td><!-- TEXT -->Spaces are converted to a single dash</td></tr>
-<!-- LIST ROW 04  --><tr><td valign="top">&#x25CF;</td>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
     <td><!-- TEXT -->If multiple consecutive spaces are present, they are converted to a single dash</td></tr>
-<!-- LIST ROW 05  --><tr><td valign="top">&#x25CF;</td>
-    <td><!-- TEXT -->Special space characters (see <a href="07-special-characters-and-escaping-characters#72special-space-characters">section&nbsp;7.2/a>) are ignored</td></tr>
-<!-- LIST ROW 06  --><tr><td valign="top">&#x25CF;</td>
+<!-- LIST ROW 05  --><tr><td valign="top">&#x277A;<!-- 5  --></td>
+    <td><!-- TEXT -->Special space characters (see <a href="07-special-characters-and-escaping-characters#72special-space-characters">section&nbsp;7.2</a>) are ignored</td></tr>
+<!-- LIST ROW 06  --><tr><td valign="top">&#x277B;<!-- 6  --></td>
     <td><!-- TEXT -->Any HTML tags are ignored (tags and attributes between `<>`)</td></tr>
-<!-- LIST ROW 07  --><tr><td valign="top">&#x25CF;</td>
+<!-- LIST ROW 07  --><tr><td valign="top">&#x277C;<!-- 7  --></td>
     <td><!-- TEXT -->Any comments within the heading (text between `<!--  -->`) are ignored</td></tr>
-<!-- LIST ROW 08  --><tr><td valign="top">&#x25CF;</td>
+<!-- LIST ROW 08  --><tr><td valign="top">&#x277D;<!-- 8  --></td>
     <td><!-- TEXT -->Numbers (0 to 9) are included</td></tr>
-<!-- LIST ROW 09  --><tr><td valign="top">&#x25CF;</td>
+<!-- LIST ROW 09  --><tr><td valign="top">&#x277E;<!-- 9  --></td>
     <td><!-- TEXT -->All non-alphanumeric characters are ignored</td></tr>
-<!-- LIST ROW 10  --><tr><td valign="top">&#x25CF;</td>
-    <td><!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="798"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 9.3 &mdash; Rules for converting a heading
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
-
 
 
 
