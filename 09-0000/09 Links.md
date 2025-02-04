@@ -947,7 +947,7 @@ In all these examples, ${\large \color{#1F883D}\text{idName}}$ is a unique alpha
 The Practical Series Wikis use ${\large \color{#1F883D}\text{idtop}}$ and ${\large \color{#1F883D}\text{idend}}$ to specify the top and bottom of the page respectively.
 
 > [!NOTE]<!-- NOTE ALERT -->
-> *There is no significance to the above identifiers starting with ${\large \color{#1F883D}\text{id}}$, the ${\large \color{#1F883D}\text{idName}}$ can be any alphanumeric string at all; ${\large \color{#1F883D}\text{id}}$ is just used in the Practical Series Wikis to make it identifiable as a ${\large \color{#00B050}\text{name}}$ code.*
+> *There is no significance to the above identifiers starting with* `id`*, the* `idName` *can be any alphanumeric string at all;* `id` *is just used in the Practical Series Wikis to make it identifiable as a* `name` *code.*
 
 
 
