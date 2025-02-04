@@ -975,7 +975,10 @@ The following example shows a link to the anchor point at the top of a page:
 ```md
 <a name="idtest"></a>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare,
+non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque 
+placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. 
+Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
 
 [Markdown link to top of page](#idtest)
 ```
@@ -988,7 +991,10 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a
 ```html
 <a name="idtest1"></a>
 
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum</p>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare,
+non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque 
+placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. 
+Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum</p>
 
 <a href="#idtest1">HTML link to top of page</a>
 ```
@@ -1000,7 +1006,10 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a
 
 <a name="idtest"></a>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare,
+non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque 
+placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. 
+Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
 
 [Markdown link to top of page](#idtest)
 
