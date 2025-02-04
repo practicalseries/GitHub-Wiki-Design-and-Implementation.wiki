@@ -773,6 +773,159 @@ The ${\large \color{#C00000}\text{Substitute\ Text}}$ can be anything you like, 
 
 The rules for the ${\large \color{#4B0082}\text{pageName}}$ and ${\large \color{#1F883D}\text{headingName}}$ are given in <a href="#921rules-for-linking-to-a-wiki-page">section&nbsp;9.2.1</a> and <a href="#931rules-for-converting-a-heading-to-a-link">section&nbsp;9.3.1</a>.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 9.4.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">An example of a heading link
+
+Using the same example of <a href="#932an-example-of-a-heading-link">section&nbsp;9.3.2</a> where
+
+The Wiki page: [01 Introducing the GitHub Wiki](01-introducing-the-github-wiki) there is a heading: 
+[1.1. What are GitHub Wiki pages?](01-introducing-the-github-wiki#11what-are-github-wiki-pages).
+
+The Markdown for the heading is this:
+
+<table name="t-09-09a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+## 1.1&ensp;&emsp;&emsp;&ensp;&emsp13;&emsp13;&hairsp;<!-- H2 -->What are GitHub Wiki pages?
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+## 1.1&ensp;&emsp;&emsp;&ensp;&emsp13;&emsp13;&hairsp;<!-- H2 -->What are GitHub Wiki pages?
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+This is the same as the heading in <a href="#932an-example-of-a-heading-link">section&nbsp;9.3.2</a>.
+
+The heading becomes the following when coverted to a link (again see <a href="#932an-example-of-a-heading-link">section&nbsp;9.3.2</a>):
+
+<table name="t-09-09b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+#11what-are-github-wiki-pages
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The ${\large \color{#4B0082}\text{pageName}}$ (using the rules of <a href="#921rules-for-linking-to-a-wiki-page">section&nbsp;9.2.1</a>) becomes:
+
+
+<table name="t-09-09c" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+01-introducing-the-github-wiki
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+Now, this heading is a bit more complicated than the headings in <a href="06.10-basic-markdown-and-text-formatting#610headings">section&nbsp;6.10</a>, but it works in the same way:
+
+It starts as normal, with two hashes `##`, it is a level 2 heading. There is a chapter and section number separated by a full stop `1.1`.
+
+Next, there are various special spacing characters: `&ensp;&emsp;&emsp;&ensp;&emsp13;&emsp13;&hairsp;`, these are used to space the title text from the heading number (see <a href="07-special-characters-and-escaping-characters#72special-space-characters">section&nbsp;7.2</a>). This is followed by a comment field `<!-- H2 -->` that identifies the heading as a level 2 heading.
+
+Finally, there is a question mark `?` at the end.
+
+The link to this heading (from within the same page), would be:
+
+<table name="t-09-08" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+Link to [1.1 What are GitHub Wiki pages?](#11what-are-github-wiki-pages)
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+Link to <a href="#11what-are-github-wiki-pages">1.1 What are GitHub Wiki pages?</a>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td width="850" height="60" valign="middle"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+Link to [1.1 What are GitHub Wiki pages?](01-introducing-the-github-wiki#11what-are-github-wiki-pages)
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 9.8 &mdash; A link to a heading on the same page
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+Let’s examine what has happened to the heading link: ${\large \color{#1F883D}\text{11what-are-github-wiki-pages}}$ by applying the rules in the list in the previous section (<a href="#l-09-03">List&nbsp;9.3</a>):
+
+It is preceded by a single hash `#`, links only use one hash irrespective of the heading level.
+
+The numbers `11` are the numbers in the heading `1.1` without the full stop (all non-alphanumeric characters are ignored).
+
+All the special space characters `&emsp;` &c. are ignored as is the comment field.
+
+Thus, the numbers are immediately followed by the text of the heading in lowercase.
+
+All the spaces between the words in the heading text are replaced with dashes `-`.
+
+Finally, the question mark at the end is missing (all non-alphanumeric characters are ignored).
+
+So the Markdown (or HTML `href` ) for the link to the heading becomes:
+
+<table name="t-09-08a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+#11what-are-github-wiki-pages
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
 
 
 
@@ -805,3 +958,5 @@ The rules for the ${\large \color{#4B0082}\text{pageName}}$ and ${\large \color{
   - [1.1       What are GitHub Wiki pages?](#11what-are-github-wiki-pages)
     - [9.3.3Heading link with tooltips](#933heading-link-with-tooltips)
   - [9.4Linking to headings on a different page](#94linking-to-headings-on-a-different-page)
+    - [9.4.1An example of a heading link](#941an-example-of-a-heading-link)
+  - [1.1       What are GitHub Wiki pages?](#11what-are-github-wiki-pages-1)
