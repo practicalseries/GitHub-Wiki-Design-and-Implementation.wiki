@@ -835,22 +835,10 @@ The ${\large \color{#4B0082}\text{pageName}}$ (using the rules of <a href="#921r
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+Thus the whole link become:
 
 
-
-
-
-Now, this heading is a bit more complicated than the headings in <a href="06.10-basic-markdown-and-text-formatting#610headings">section&nbsp;6.10</a>, but it works in the same way:
-
-It starts as normal, with two hashes `##`, it is a level 2 heading. There is a chapter and section number separated by a full stop `1.1`.
-
-Next, there are various special spacing characters: `&ensp;&emsp;&emsp;&ensp;&emsp13;&emsp13;&hairsp;`, these are used to space the title text from the heading number (see <a href="07-special-characters-and-escaping-characters#72special-space-characters">section&nbsp;7.2</a>). This is followed by a comment field `<!-- H2 -->` that identifies the heading as a level 2 heading.
-
-Finally, there is a question mark `?` at the end.
-
-The link to this heading (from within the same page), would be:
-
-<table name="t-09-08" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-09-10" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
@@ -859,7 +847,7 @@ The link to this heading (from within the same page), would be:
 <!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-Link to [1.1 What are GitHub Wiki pages?](#11what-are-github-wiki-pages)
+Link to [1.1.What are GitHub Wiki pages?](01-introducing-the-github-wiki#11what-are-github-wiki-pages)
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
@@ -868,7 +856,7 @@ Link to [1.1 What are GitHub Wiki pages?](#11what-are-github-wiki-pages)
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-Link to <a href="#11what-are-github-wiki-pages">1.1 What are GitHub Wiki pages?</a>
+Link to <a href="01-introducing-the-github-wiki#11what-are-github-wiki-pages">1.1 What are GitHub Wiki pages?</a>
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- Header row --> <tr>
@@ -878,9 +866,11 @@ Link to <a href="#11what-are-github-wiki-pages">1.1 What are GitHub Wiki pages?<
 
 Link to [1.1 What are GitHub Wiki pages?](01-introducing-the-github-wiki#11what-are-github-wiki-pages)
 
+Link to <a href="01-introducing-the-github-wiki#11what-are-github-wiki-pages">1.1 What are GitHub Wiki pages?</a>
+
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 9.8 &mdash; A link to a heading on the same page
+<!-- CAPTION TEXT -->Table 9.10 &mdash; A link to a heading on a different  page
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
