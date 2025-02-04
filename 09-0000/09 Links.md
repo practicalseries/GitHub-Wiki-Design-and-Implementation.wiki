@@ -465,7 +465,7 @@ For example adding a tooltip to the previous example gives *(to see the effect, 
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 9.2.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown rules for linking to a Wiki page
+### 9.2.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Rules for linking to a Wiki page
 
 The Markdown and HTML forms for linking to a Wiki page are:
 
@@ -489,7 +489,7 @@ The ${\LARGE \color{#1F883D}\text{PageName}}$ in the both the Markdown link and 
     <td><!-- TEXT -->All uppercase letters are made lowercase (optional)</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="798"><sup>
-<!-- CAPTION TEXT --><!-- TEXT -->List c.n &mdash; Reversed, indexed 2-column
+<!-- CAPTION TEXT --><!-- TEXT -->List 9.n &mdash; Reversed, indexed 2-column
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
@@ -568,6 +568,59 @@ Links to a heading on the same page are constructed in a similar way to the dire
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+The ${\large \color{#C00000}\text{Substitute\ Text}}$ can be anything you like; this is what is displayed as the link text.
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *Just inserting the hash and the #headingName directly in the Markdown (like the direct link of <a href="#911a-direct-link-to-a-url">section&nbsp;9.1.1</a>) will not work.*
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 9.3.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Rules for converting a heading to a link
+
+The ${\large \color{#00B050}\langle\text{headingName}\rangle}$ is the same as the heading itself with the following changes:
+
+
+<table name="l-09-03" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->There is only one hash `#` before the ${\large \color{#00B050}\langle\text{headingName}\rangle}$ irrespective of the heading level</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->All text is converted to lowercase</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Spaces are converted to a single dash</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->If multiple consecutive spaces are present, they are converted to a single dash</td></tr>
+<!-- LIST ROW 05  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Special space characters (see <a href="07-special-characters-and-escaping-characters#72special-space-characters">section&nbsp;7.2/a>) are ignored</td></tr>
+<!-- LIST ROW 06  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Any HTML tags are ignored (tags and attributes between `<>`)</td></tr>
+<!-- LIST ROW 07  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Any comments within the heading (text between `<!--  -->`) are ignored</td></tr>
+<!-- LIST ROW 08  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Numbers (0 to 9) are included</td></tr>
+<!-- LIST ROW 09  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->All non-alphanumeric characters are ignored</td></tr>
+<!-- LIST ROW 10  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 9.3 &mdash; Rules for converting a heading
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -596,5 +649,6 @@ Links to a heading on the same page are constructed in a similar way to the dire
     - [9.1.2A link using substitute text](#912a-link-using-substitute-text)
     - [9.1.3A link using substitute text with tooltip](#913a-link-using-substitute-text-with-tooltip)
   - [9.2Linking to another page in the same Wiki](#92linking-to-another-page-in-the-same-wiki)
-    - [9.2.1Markdown rules for linking to a Wiki page](#921markdown-rules-for-linking-to-a-wiki-page)
+    - [9.2.1Rules for linking to a Wiki page](#921rules-for-linking-to-a-wiki-page)
   - [9.3Heading\_level\_2](#93heading_level_2)
+    - [9.3.1Rules for converting a heading to a link](#931rules-for-converting-a-heading-to-a-link)
