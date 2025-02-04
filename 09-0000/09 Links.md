@@ -942,6 +942,19 @@ An empty anchor tag is simply a container to hold the ${\large \color{#00B050}\t
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+In all these examples, ${\large \color{#1F883D}\text{idName}}$ is a unique alphanumeric string (${\large \color{#1F883D}\text{idName}}$ must be unique within a page, there cannot be two ${\large \color{#00B050}\text{name}}$ attributes with the same name).
+
+The Practical Series Wikis use ${\large \color{#1F883D}\text{idtop}}$ and ${\large \color{#1F883D}\text{idend}}$ to specify the top and bottom of the page respectively.
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *There is no significance to the above identifiers starting with ${\large \color{#1F883D}\text{id}}$, the ${\large \color{#1F883D}\text{idName}}$ can be any alphanumeric string at all; ${\large \color{#1F883D}\text{id}}$ is just used in the Practical Series Wikis to make it identifiable as a ${\large \color{#00B050}\text{name}}$ code.*
+
+
+
+
+
+
+
 
 
 
