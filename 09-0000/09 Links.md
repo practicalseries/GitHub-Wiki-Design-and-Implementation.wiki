@@ -606,9 +606,38 @@ The ${\large \color{#00B050}\text{headingName}}$ is the same as the heading itse
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 9.3.2<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">An example of a heading link
 
+For example, on the Wiki page: [01 Introducing the GitHub Wiki](01-introducing-the-github-wiki) there is a heading: 
+[1.1. What are GitHub Wiki pages?](01-introducing-the-github-wiki#11what-are-github-wiki-pages).
 
+The Markdown for the heading is this:
+
+<table name="t-09-07d" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+## 1.1&ensp;&emsp;&emsp;&ensp;&emsp13;&emsp13;&hairsp;<!-- H2 -->What are GitHub Wiki pages?
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+## 1.1&ensp;&emsp;&emsp;&ensp;&emsp13;&emsp13;&hairsp;<!-- H2 -->What are GitHub Wiki pages?
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -648,3 +677,5 @@ The ${\large \color{#00B050}\text{headingName}}$ is the same as the heading itse
     - [9.2.1Rules for linking to a Wiki page](#921rules-for-linking-to-a-wiki-page)
   - [9.3Heading\_level\_2](#93heading_level_2)
     - [9.3.1Rules for converting a heading to a link](#931rules-for-converting-a-heading-to-a-link)
+    - [9.3.2An example of a heading link](#932an-example-of-a-heading-link)
+  - [1.1       What are GitHub Wiki pages?](#11what-are-github-wiki-pages)
