@@ -541,7 +541,7 @@ Thus:
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## 9.3<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
+## 9.3<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Linking to headings on the current page
 
 GitHub can link to any Markdown heading on a page *(the ones constructed with leading hashes, see <a href="06.10-basic-markdown-and-text-formatting#6102heading-properties">section&nbsp;6.10</a> )*. In fact, GitHub highlights the links and allows them to be copied, these highlights are the small chains that appear when the mouse hovers over the link:
 
@@ -752,16 +752,26 @@ Link to [1.1. What are GitHub Wiki pages?](01-introducing-the-github-wiki#11what
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 9.4<!--      🟥H2🟥--><img width="086" height="1" src="https://psop.uk/wi-s" alt="Spacer">Linking to headings on a different page
+
+It is possible to link to any heading on a page within the same Wiki by adding the page name to the Markdown link. Links to a Hheading links to a point on a different page are constructed in a similar way to the heading link on a same page (see <a href="#93linking-to-headings-on-the-current-page">section&nbsp;9.3</a>), but also include the page name:
 
 
 
+<table name="t-09-03a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
+
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#4B0082}\text{PageName\}}$
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 
-
-
-
-
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#4B0082}\text{PageName\}\color{#0050C0}\text{\)}}$ <img width="15" src="./09-0000/02-images/figm-09-03b.png" alt="Hash">
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
@@ -787,8 +797,9 @@ Link to [1.1. What are GitHub Wiki pages?](01-introducing-the-github-wiki#11what
     - [9.1.3A link using substitute text with tooltip](#913a-link-using-substitute-text-with-tooltip)
   - [9.2Linking to another page in the same Wiki](#92linking-to-another-page-in-the-same-wiki)
     - [9.2.1Rules for linking to a Wiki page](#921rules-for-linking-to-a-wiki-page)
-  - [9.3Heading\_level\_2](#93heading_level_2)
+  - [9.3Linking to headings on the current page](#93linking-to-headings-on-the-current-page)
     - [9.3.1Rules for converting a heading to a link](#931rules-for-converting-a-heading-to-a-link)
     - [9.3.2An example of a heading link](#932an-example-of-a-heading-link)
   - [1.1       What are GitHub Wiki pages?](#11what-are-github-wiki-pages)
     - [9.3.3Heading link with tooltips](#933heading-link-with-tooltips)
+  - [9.4Linking to headings on a different page](#94linking-to-headings-on-a-different-page)
