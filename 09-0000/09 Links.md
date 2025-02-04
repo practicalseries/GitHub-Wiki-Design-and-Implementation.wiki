@@ -743,9 +743,8 @@ Link to <a href="#11what-are-github-wiki-pages" title="HEADING LINK">1.1. What a
                     </tr>
 <!-- GIT row -->    <tr><td width="850" height="60" valign="middle"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-Link to [1.1. What are GitHub Wiki pages?](#11what-are-github-wiki-pages "HEADING LINK")
+Link to [1.1. What are GitHub Wiki pages?](01-introducing-the-github-wiki#11what-are-github-wiki-pages "HEADING LINK")
 
-Link to <a href="#11what-are-github-wiki-pages" title="HEADING LINK">1.1. What are GitHub Wiki pages?</a>
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
