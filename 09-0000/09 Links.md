@@ -924,10 +924,23 @@ It works for paragraph elements too:
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+To create an anchor point at some position on a Wiki page that does not have any existing HTML (say the top or bottom of the page), an empty `<a>` anchor tag is the best to use.
 
+An empty anchor tag is simply a container to hold the ${\large \color{#00B050}\text{name}}$ tag. It looks like this:
 
+<table name="t-09-10c" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
-
+```html
+<a name="idName"></a>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 

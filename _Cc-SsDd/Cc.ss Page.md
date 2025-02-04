@@ -1163,6 +1163,8 @@ ${\large \color{#446FBD}\text{pageName}}$ <!-- ⚪Page ID⚪ -->
 
 ${\large \color{#00B050}\text{KeyCode}}$ <!-- ⚪Short key⚪ -->
 
+${\large \color{#00B050}\text{Attribute}}$ <!-- ⚪Attribute⚪ -->
+
 &emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{Indented}}$ <!-- ⚪Indented⚪ -->
 
 <img width="118" height="1" src="https://psop.uk/wi-s" alt="Spacer">${\LARGE \color{#C00000}\text{DO\ NOT\ USE\ TRAILING\ SPACE\ LINE\ BREAKS}}$ <!-- ⚪Indented emphasis⚪ -->
