@@ -769,9 +769,9 @@ It is possible to link to any heading on a page within the same Wiki by adding t
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
-The ${\large \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}}$ can be anything you like, this is displayed as the link text.
+The ${\large \color{#C00000}\text{Substitute\ Text}}$ can be anything you like, this is displayed as the link text.
 
-The rules for the ${\large \color{#4B0082}\text{pageName}}$ and ${\large \color{#0050C0}\text{\[}\color{#1F883D}\text{headingName}}$ are given in <a href="#921rules-for-linking-to-a-wiki-page">section&nbsp;9.2.1</a> and <a href="#931rules-for-converting-a-heading-to-a-link">section&nbsp;9.3.1</a>.
+The rules for the ${\large \color{#4B0082}\text{pageName}}$ and ${\large \color{#1F883D}\text{headingName}}$ are given in <a href="#921rules-for-linking-to-a-wiki-page">section&nbsp;9.2.1</a> and <a href="#931rules-for-converting-a-heading-to-a-link">section&nbsp;9.3.1</a>.
 
 
 
