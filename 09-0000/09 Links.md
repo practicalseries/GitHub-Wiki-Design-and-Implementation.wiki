@@ -1068,13 +1068,13 @@ The Markdown for the top and end of page links is:
 <!-- HTML cell 1 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<a href="#idtop"><strong>⬆ Top</strong></a>
+<a href="#idtop"><strong>&#x2B06; Top</strong></a>
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL 1🟢 -->
 <!-- HTML cell 2 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<a href="#idend"><strong>⬇ End of page</strong></a>
+<a href="#idend"><strong>&#x2B07; End of page</strong></a>
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL 2🟢 -->
                     </tr><!-- 🟢HTML END OF ROW🟢 -->
