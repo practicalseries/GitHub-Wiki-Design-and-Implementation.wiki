@@ -1115,13 +1115,9 @@ The substitute text starts with either `:arrow_up:` or `:arrow_down:`, these are
 
 ### 9.5.2<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Link to a named point on another page
 
-To link to an anchor point on another Wiki page, simply put the name of the page (with all spaces replaced by dashes before the ${\large \color{#4B0082}\text{pageName\}}$<img width="15" src="./09-0000/02-images/figm-09-03b.png" alt="Hash">${\large \color{#1F883D}\text{idName}}$#). 
+To link to an anchor point on another Wiki page, simply put the name of the page (with all spaces replaced by dashes before the ${\large \color{#4B0082}\text{pageName\}}$<img width="15" src="./09-0000/02-images/figm-09-03b.png" alt="Hash">${\large \color{#1F883D}\text{idName}}$): 
 
-
-
-
-
-<table name="t-09-03a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-09-12a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td width="850" height="60" valign="middle">
 
 &emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#4B0082}\text{pageName\}}$<img width="15" src="./09-0000/02-images/figm-09-03b.png" alt="Hash">${\LARGE \color{#1F883D}\text{idName}\color{#0050C0}\text{\)}}$
@@ -1130,20 +1126,27 @@ To link to an anchor point on another Wiki page, simply put the name of the page
 
 The ${\large \color{#C00000}\text{Substitute\ Text}}$ can be anything you like, this is displayed as the link text.
 
-The rules for the ${\large \color{#4B0082}\text{pageName}}$ and ${\large \color{#1F883D}\text{headingName}}$ are given in <a href="#921rules-for-linking-to-a-wiki-page">section&nbsp;9.2.1</a> and <a href="#931rules-for-converting-a-heading-to-a-link">section&nbsp;9.3.1</a>.
+The rules for the ${\large \color{#4B0082}\text{pageName}}$ is given in <a href="#921rules-for-linking-to-a-wiki-page">section&nbsp;9.2.1</a>.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 9.6<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Downloading a file
+
+A link to download a file *(rather than navigating to a web page)* is possible *(sort of)* in both Markdown and HTML.
 
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *I say “sort of” because it depends on the browser used, some files may open in a new browser tab instead of being directly downloaded. This depends on the browser being used, most browsers will open pdf files in a new window. Edge (by Microsoft) also opens Word and Excel files in new tabs (it generally gives the op-tion to then download these files).*
 
+Generally, to download a file stored within a Wiki folder, all that is required is the full path to the file and the **inclusion of the file extension.**
 
+For example, this Wiki has a `zipx` file that contains the HTML escape code list. It is stored in the Wiki folder `/A-0000/04-data/html_escape_codes.zipx`.
 
+The full path to this file (as a URL is):
 
-
-
-
-
-
-
-
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/A-0000/04-data/html_escape_codes.zipx
 
 
 
@@ -1183,3 +1186,4 @@ The rules for the ${\large \color{#4B0082}\text{pageName}}$ and ${\large \color{
   - [9.5Linking to a named element](#95linking-to-a-named-element)
       - [A note by the Author     ](#a-note-by-the-author)
     - [9.5.2Link to a named point on another page](#952link-to-a-named-point-on-another-page)
+  - [9.6Downloading a file](#96downloading-a-file)
