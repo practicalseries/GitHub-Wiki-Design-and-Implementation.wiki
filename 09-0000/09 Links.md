@@ -672,7 +672,7 @@ Link to <a href="#11what-are-github-wiki-pages">1.1 What are GitHub Wiki pages?<
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
-<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT row -->    <tr><td width="850" height="60" valign="middle"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 Link to [1.1 What are GitHub Wiki pages?](#11what-are-github-wiki-pages)
 
