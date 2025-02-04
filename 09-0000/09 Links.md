@@ -872,6 +872,10 @@ Thus the whole link become:
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
 ## 9.5<!--      🟥H2🟥--><img width="086" height="1" src="https://psop.uk/wi-s" alt="Spacer">Linking to a named element
 
 It is possible to link to any heading on a page (see <a href="#93linking-to-headings-on-the-current-page">section&nbsp;9.3</a> and <a href="#94linking-to-headings-on-a-different-page">section&nbsp;9.4</a>). It is also possible to link to any other point on a page by including an *anchor point*.
@@ -1103,7 +1107,47 @@ In both these cases, the link is surrounded by double asterisks `**` (`<strong>`
 The substitute text starts with either `:arrow_up:` or `:arrow_down:`, these are the emoji characters (⬆) and (⬇) respectively. The text that follows (`Top` or `End of page`) is simply the text that is displayed on the page following the arrow. 
 
 > [!NOTE]<!-- NOTE ALERT -->
-> *The links here use the GitHub short names for the emoji characters, it would also be possible to cut and paste the emoji characters directly into the substitute text area (as is done with the HTML). <a href="07-special-characters-and-escaping-characters#73emojis-and-emoticons">section&nbsp;7.3</a>  give full details of how to use emojis and Appendix B has a full list of all emoji characters. Section 16.5 give more details about how these are used in the PracticalSeries Wikis.*
+> *The links here use the GitHub short names for the emoji characters, it would also be possible to cut and paste the emoji characters directly into the substitute text area (as is done with the HTML). <a href="07-special-characters-and-escaping-characters#73emojis-and-emoticons">Section&nbsp;7.3</a>  give full details of how to use emojis and Appendix B has a full list of all emoji characters. Section 16.5 give more details about how these are used in the PracticalSeries Wikis.*
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 9.5.2<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Link to a named point on another page
+
+To link to an anchor point on another Wiki page, simply put the name of the page (with all spaces replaced by dashes before the ${\large \color{#4B0082}\text{pageName\}}$<img width="15" src="./09-0000/02-images/figm-09-03b.png" alt="Hash">${\large \color{#1F883D}\text{idName}}$#). 
+
+
+
+
+
+<table name="t-09-03a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
+
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#4B0082}\text{pageName\}}$<img width="15" src="./09-0000/02-images/figm-09-03b.png" alt="Hash">${\LARGE \color{#1F883D}\text{idName}\color{#0050C0}\text{\)}}$
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
+
+The ${\large \color{#C00000}\text{Substitute\ Text}}$ can be anything you like, this is displayed as the link text.
+
+The rules for the ${\large \color{#4B0082}\text{pageName}}$ and ${\large \color{#1F883D}\text{headingName}}$ are given in <a href="#921rules-for-linking-to-a-wiki-page">section&nbsp;9.2.1</a> and <a href="#931rules-for-converting-a-heading-to-a-link">section&nbsp;9.3.1</a>.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
@@ -1138,3 +1182,4 @@ The substitute text starts with either `:arrow_up:` or `:arrow_down:`, these are
     - [9.4.1An example of a heading link](#941an-example-of-a-heading-link)
   - [9.5Linking to a named element](#95linking-to-a-named-element)
       - [A note by the Author     ](#a-note-by-the-author)
+    - [9.5.2Link to a named point on another page](#952link-to-a-named-point-on-another-page)
