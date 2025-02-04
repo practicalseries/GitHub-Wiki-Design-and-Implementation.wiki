@@ -1144,9 +1144,7 @@ Generally, to download a file stored within a Wiki folder, all that is required 
 
 For example, this Wiki has a `zipx` file that contains the HTML escape code list. It is stored in the Wiki folder `/A-0000/04-data/html_escape_codes.zipx`.
 
-The full path to this file (as a URL is):
-
-&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/A-0000/04-data/html_escape_codes.zipx
+The full path to this file (as a URL is): https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/A-0000/04-data/html_escape_codes.zipx
 
 
 
