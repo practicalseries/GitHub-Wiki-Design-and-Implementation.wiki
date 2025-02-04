@@ -975,9 +975,9 @@ The following example shows a link to the anchor point at the top of a page:
 ```md
 <a name="idtest"></a>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare,
-non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque 
-placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. 
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare,<br>
+non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque<br> 
+placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod.<br> 
 Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
 
 [Markdown link to top of page](#idtest)
@@ -991,9 +991,9 @@ Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
 ```html
 <a name="idtest1"></a>
 
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare,
-non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque 
-placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. 
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare,<br>
+non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque <br>
+placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod.<br>
 Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum</p>
 
 <a href="#idtest1">HTML link to top of page</a>
@@ -1006,9 +1006,9 @@ Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum</p>
 
 <a name="idtest"></a>
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare,
-non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque 
-placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. 
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare,<br>
+non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque<br> 
+placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod.<br> 
 Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
 
 [Markdown link to top of page](#idtest)
