@@ -416,6 +416,23 @@ Thus if `Page02.md` required a link to `Page01.md` it would simply have the foll
 
 All that is needed for a link to any other page in the Wiki is simply the filename of the page that is to be navigated to (**always without the file extension**<a name="rn-02" href="#fn-02"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠2</sup></a>)
 
+Links to other page in the Wiki can also have tooltips (in exactly the same way as links to an external page, see <a href="#913a-link-using-substitute-text-with-tooltip">section&nbsp;9.1.3</a> ), in this form:
+
+
+<table name="t-09-06a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
+
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{URL}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{Tooltip\ Text}\color{#0050C0}\text{"\)}}$
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
 
 
 
@@ -436,3 +453,10 @@ All that is needed for a link to any other page in the Wiki is simply the filena
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
+
+- [9Links](#9links)
+  - [9.1Linking to an external web page](#91linking-to-an-external-web-page)
+    - [9.1.1A direct link to a URL](#911a-direct-link-to-a-url)
+    - [9.1.2A link using substitute text](#912a-link-using-substitute-text)
+    - [9.1.3A link using substitute text with tooltip](#913a-link-using-substitute-text-with-tooltip)
+  - [9.2Linking to another page in the same Wiki](#92linking-to-another-page-in-the-same-wiki)
