@@ -474,7 +474,7 @@ The Markdown and HTML forms for linking to a Wiki page are:
 
 &emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{PageName}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{Tooltip\ Text}\color{#0050C0}\text{"\)}}$ <br><br>
 
-&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{<a href="}\color{#1F883D}\text{PageName}\color{#0050C0}\text{" title="}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{Tooltip\ Text}\color{#0050C0}\text{">)}\color{#C00000}\text{Substitute\ Text}color{#0050C0}\text{</}}$ 
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{<a href="}\color{#1F883D}\text{PageName}\color{#0050C0}\text{" title="}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{Tooltip\ Text}\color{#0050C0}\text{">)}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{</}}$ 
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
