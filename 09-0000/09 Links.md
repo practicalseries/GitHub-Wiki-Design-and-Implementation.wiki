@@ -484,30 +484,18 @@ The ${\LARGE \color{#1F883D}\text{PageName}}$ in the both the Markdown link and 
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
     <td><!-- TEXT -->Do not add the <code>.md</code> extension to the ${\LARGE \color{#1F883D}\text{PageName}}$</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->Any spaces within the ${\LARGE \color{#1F883D}\text{PageName}}$ are replaced with a dash `-`</td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 05  --><tr><td valign="top">&#x277A;<!-- 5  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 06  --><tr><td valign="top">&#x277B;<!-- 6  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 07  --><tr><td valign="top">&#x277C;<!-- 7  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 08  --><tr><td valign="top">&#x277D;<!-- 8  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 09  --><tr><td valign="top">&#x277E;<!-- 9  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 10  --><tr><td valign="top">&#x277F;<!-- 10 --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->All uppercase letters are made lowercase (optional)</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="798"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List c.n &mdash; Reversed, indexed 2-column
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
+For example, the page `08.02 Block quotes, lists and alerts.md`
 
+Would becomes the ${\LARGE \color{#1F883D}\text{PageName}}$ `08.02-block-quotes,-lists-and-alerts`
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
