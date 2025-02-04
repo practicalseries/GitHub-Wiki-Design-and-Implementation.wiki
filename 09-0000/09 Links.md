@@ -579,11 +579,11 @@ The ${\large \color{#C00000}\text{Substitute\ Text}}$ can be anything you like; 
 
 ### 9.3.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Rules for converting a heading to a link
 
-The ${\large \color{#00B050}\langle\text{headingName}\rangle}$ is the same as the heading itself with the following changes:
+The ${\large \color{#00B050}\text{headingName}}$ is the same as the heading itself with the following changes:
 
 <table name="l-09-03" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
-    <td><!-- TEXT -->There is only one hash `#` before the ${\large \color{#00B050}\langle\text{headingName}\rangle}$ irrespective of the heading level</td></tr>
+    <td><!-- TEXT -->There is only one hash `#` before the ${\large \color{#00B050}\text{headingName}}$ irrespective of the heading level</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
     <td><!-- TEXT -->All text is converted to lowercase</td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
