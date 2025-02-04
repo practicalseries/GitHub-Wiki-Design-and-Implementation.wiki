@@ -1193,6 +1193,41 @@ In this case
                     </sup></th></tr>
 </table>                          <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 9.6.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">The download attribute
+
+You may be wondering why the HTML link above didn’t use the ${\large \color{#00B050}\text{download}}$ attribute to force a download of the file.
+
+The normal HTML for downloading a file would be in the form
+
+<table name="t-09-14" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<a href="urlOfFile" download>Click here to download the file</a>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 9.14 &mdash; HTML download attribute
+</table>                          <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The download attribute forces the browser to download the file and not treat it as a link.
+
+Unfortunately, the ${\large \color{#00B050}\text{download}}$ attribute is one of the attributes that is not permitted by GitHub, it is not whitelisted (see <a href="05-markdown,-github-markdown-and-html#551html-with-github-flavoured-markdown">section&nbsp;5.5.1</a>).
+
+This means that downloading a file depends to some extent on the browser being used. Some browsers are able to display certain files, and if they can, they will open a new tab and display the file. (for example linking to an image `.png`, `.jpg` &c. will almost certainly result in a new tab opening with the image being displayed).
+
+If the browser does not recognise the file type or is unable to display it (compressed, `ZIP`, files almost always fall into this category), it will download it instead.
+
+
 
 
 
@@ -1231,3 +1266,4 @@ In this case
       - [A note by the Author     ](#a-note-by-the-author)
     - [9.5.2Link to a named point on another page](#952link-to-a-named-point-on-another-page)
   - [9.6Downloading a file](#96downloading-a-file)
+    - [9.6.1The download attribute](#961the-download-attribute)
