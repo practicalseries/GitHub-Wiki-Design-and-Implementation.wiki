@@ -565,7 +565,6 @@ Links to a heading on the same page are constructed in a similar way to the dire
 <tr><td width="850" height="60" valign="middle">
 
 &emsp;&emsp;&nbsp;&nbsp;&nbsp; <img width="328" src="./09-0000/02-images/figm-09-03a.png" alt="Heading link icon">
-
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
