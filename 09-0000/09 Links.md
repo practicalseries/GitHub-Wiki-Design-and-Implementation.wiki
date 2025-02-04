@@ -889,9 +889,6 @@ This is done by simply adding the ${\large \color{#00B050}\text{name}}$ attribut
 <!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>HTML
                     </sup></th></tr>
 <!-- Header row --> <tr>
-                        <th align="left" colspan="2">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                    </tr>
-<!-- Header row --> <tr>
                         <th align="left" colspan="2">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
                     </tr>
 <!-- HTML row -->   <tr>
