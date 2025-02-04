@@ -872,6 +872,53 @@ Thus the whole link become:
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+## 9.5<!--      🟥H2🟥--><img width="086" height="1" src="https://psop.uk/wi-s" alt="Spacer">Linking to a named element
+
+It is possible to link to any heading on a page (see <a href="#93linking-to-headings-on-the-current-page">section&nbsp;9.3</a> and <a href="#94linking-to-headings-on-a-different-page">section&nbsp;9.4</a>). It is also possible to link to any other point on a page by including an *anchor point*.
+
+Typically *(and particularly with the Practical Series Wikis)*, this can be to link to a figure or table, or to link to the top and bottom of the page.
+
+**It is not possible to set these anchor points entirely within Markdown. HTML is required to establish the anchor point, once this is done, either Markdown or HTML can be used to navigate to it.**
+
+Anchor points are established by specifying a ${\large \color{#00B050}\text{name}}$ attribute for an HTML tag. Most HTML tags can have a ${\large \color{#00B050}\text{name}}$: `<table>` being the most common for Practical Series Wiki pages, but any tag will do (with the exception of the `<img>` tag for some reason).
+
+This is done by simply adding the ${\large \color{#00B050}\text{name}}$ attribute to the opening tag:
+
+
+<table name="t-09-10a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>HTML
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" colspan="2">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- Header row --> <tr>
+                        <th align="left" colspan="2">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr>
+<!-- HTML cell 1 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<table name="idName">...</table>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL 1🟢 -->
+<!-- HTML cell 2 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<figure name="idName">...</figure>
+```
+<p> </p></td><!-- 🟢HTML END OF CELL 2🟢 -->
+                    </tr><!-- 🟢HTML END OF ROW🟢 -->
+                    </tr><!-- 🔵GITHUB OUTPUT END🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
 
 
 
@@ -907,3 +954,4 @@ Thus the whole link become:
     - [9.3.3Heading link with tooltips](#933heading-link-with-tooltips)
   - [9.4Linking to headings on a different page](#94linking-to-headings-on-a-different-page)
     - [9.4.1An example of a heading link](#941an-example-of-a-heading-link)
+  - [9.5Linking to a named element](#95linking-to-a-named-element)
