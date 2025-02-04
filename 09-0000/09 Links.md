@@ -358,7 +358,6 @@ Linking to pages in the same Wiki doesn’t require a full web address (URL), Gi
 
 Let’s say that a Wiki exists with three pages in a folder structure as follows:
 
-
 <table name="f-09-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./09-0000/02-images/figm-09-02.png" title="Use ctrl+click to open image in new tab">
@@ -422,7 +421,7 @@ Links to other page in the Wiki can also have tooltips (in exactly the same way 
 <table name="t-09-06a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td width="850" height="60" valign="middle">
 
-&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{URL}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{Tooltip\ Text}\color{#0050C0}\text{"\)}}$
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{PageName}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{Tooltip\ Text}\color{#0050C0}\text{"\)}}$
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
@@ -475,7 +474,7 @@ The Markdown and HTML forms for linking to a Wiki page are:
 
 &emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{PageName}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{Tooltip\ Text}\color{#0050C0}\text{"\)}}$ <br><br>
 
-&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{<a href="}\color{#1F883D}\text{PageName}\color{#0050C0}\text{" title="}\color{#1F883D}\text{URL}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{Tooltip\ Text}\color{#0050C0}\text{">)}}$ 
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{<a href="}\color{#1F883D}\text{PageName}\color{#0050C0}\text{" title="}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{Tooltip\ Text}\color{#0050C0}\text{">)}\color{#C00000}\text{Substitute\ Text}color{#0050C0}\text{</a>}}$ 
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
