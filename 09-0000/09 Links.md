@@ -478,7 +478,7 @@ The Markdown and HTML forms for linking to a Wiki page are:
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
-
+The ${\LARGE \color{#1F883D}\text{PageName}}$ in the both the Markdown link and the HTML link is the same as the name of the `.md` file with the following changes:
 
 
 
