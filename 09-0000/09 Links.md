@@ -980,7 +980,7 @@ non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendiss
 placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod.<br> 
 Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
 
-[Markdown link to top of text](#idtest)
+[Link to top of text](#idtest)
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
@@ -996,7 +996,7 @@ non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendiss
 placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod.<br>
 Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum</p>
 
-<a href="#idtest">HTML link to top of text</a>
+<a href="#idtest">Link to top of text</a>
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- Header row --> <tr>
@@ -1011,13 +1011,33 @@ non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendiss
 placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod.<br> 
 Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
 
-[Markdown link to top of text](#idtest)
+[Link to top of text](#idtest)
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 9.11 &mdash; Link to a named element (anchor point)
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+#### <!--       🟥H4🟥--><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+If you’re wondering about the links to the top and bottom on the PracticalSeries Wiki pages, they look like this (highlighted in orange):
+
+<table name="f-cc-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./09-0000/02-images/figm-09-04.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./09-0000/02-images/figm-09-04.png" alt="Clone a Wiki">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure cc.2 &mdash; Clone a local copy of a Wiki
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
 
 
 
@@ -1053,3 +1073,4 @@ Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
   - [9.4Linking to headings on a different page](#94linking-to-headings-on-a-different-page)
     - [9.4.1An example of a heading link](#941an-example-of-a-heading-link)
   - [9.5Linking to a named element](#95linking-to-a-named-element)
+      - [Heading\_level\_4     ](#heading_level_4)
