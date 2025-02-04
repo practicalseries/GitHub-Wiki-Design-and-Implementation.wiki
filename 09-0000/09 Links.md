@@ -953,9 +953,62 @@ The empty anchor tag above does absolutely nothing on the Wiki page (it does not
 
 To link to the anchor point, use the same Markdown or HTML links covered earlier in this section:
 
+<table name="t-09-10d" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
 
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}}$<img width="15" src="./09-0000/02-images/figm-09-03b.png" alt="Hash">${\LARGE \color{#1F883D}\text{idName}\color{#0050C0}\text{\)}}$
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+The substitute text can be anything you like (top of page, for example), the ${\large \color{#1F883D}\text{idName}}$ is the same name used in the anchor point and must be preceded by a single hash `#`.
 
+The following example shows a link to the anchor point at the top of a page:
+
+<table name="t-09-11" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<a name="idtest"></a>
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
+
+[Markdown link to top of page](#idtest)
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<a name="idtest1"></a>
+
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum</p>
+
+<a href="#idtest1">HTML link to top of page</a>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<a name="idtest"></a>
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod. Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
+
+[Markdown link to top of page](#idtest)
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 9.11 &mdash; Link to a named element (anchor point)
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -970,12 +1023,6 @@ To link to the anchor point, use the same Markdown or HTML links covered earlier
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-02" href="#rn-02"><sup>💠2</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->The relative link must not include the file extension, if the link in the example were `page01.md`, the link would not work, GitHub will not find the file (I think it adds `.md` to the filename and is now trying to find a file that ends `.md.md` and it can’t).<!--  CONTENT TEXT END --><a href="#rn-02">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
-<table name="t-09-10d" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<tr><td width="850" height="60" valign="middle">
-
-&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}}$<img width="15" src="./09-0000/02-images/figm-09-03b.png" alt="Hash">${\LARGE \color{#1F883D}\text{idName}\color{#0050C0}\text{\)}}$
-</td></tr>
-</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
