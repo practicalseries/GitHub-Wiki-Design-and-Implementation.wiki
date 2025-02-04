@@ -426,7 +426,7 @@ Links to other page in the Wiki can also have tooltips (in exactly the same way 
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
-For example adding a tooltip to the previous example gives (to see the effect, hover the mouse over the link at the bottom):
+For example adding a tooltip to the previous example gives *(to see the effect, hover the mouse over the link at the bottom)*:
 
 <table name="t-09-07" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
@@ -458,13 +458,26 @@ For example adding a tooltip to the previous example gives (to see the effect, h
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 9.6 &mdash; Relative link to a page within the same Wiki
+<!-- CAPTION TEXT -->Table 9.7 &mdash; Relative link to a page within the same Wiki with tooltip
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 9.2.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown rules for linking to a Wiki page
 
+The Markdown and HTML forms for linking to a Wiki page are:
 
+<table name="t-09-07a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
+
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{URL}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{Tooltip\ Text}\color{#0050C0}\text{"\)}}$ <br><br>
+
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{<a href="}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{URL}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{Tooltip\ Text}\color{#0050C0}\text{"\)}}$ 
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -494,3 +507,4 @@ For example adding a tooltip to the previous example gives (to see the effect, h
     - [9.1.2A link using substitute text](#912a-link-using-substitute-text)
     - [9.1.3A link using substitute text with tooltip](#913a-link-using-substitute-text-with-tooltip)
   - [9.2Linking to another page in the same Wiki](#92linking-to-another-page-in-the-same-wiki)
+    - [9.2.1Markdown rules for linking to a Wiki page](#921markdown-rules-for-linking-to-a-wiki-page)
