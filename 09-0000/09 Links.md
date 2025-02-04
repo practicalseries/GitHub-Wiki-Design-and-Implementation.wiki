@@ -895,13 +895,13 @@ This is done by simply adding the ${\large \color{#00B050}\text{name}}$ attribut
                         <th align="left" colspan="2">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
                     </tr>
 <!-- HTML row -->   <tr>
-<!-- HTML cell 1 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+<!-- HTML cell 1 -->  <td align="left" width="425"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
 <table name="idName">...</table>
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL 1🟢 -->
-<!-- HTML cell 2 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+<!-- HTML cell 2 -->  <td align="left" width="425"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
 <figure name="idName">...</figure>
