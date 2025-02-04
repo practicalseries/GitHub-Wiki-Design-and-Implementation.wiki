@@ -1082,12 +1082,12 @@ The Markdown for the top and end of page links is:
                         <th align="left" colspan="2">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr>
-<!-- OP cell 1 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- OP cell 1 -->    <td align="left" height+"60" valign="middle"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 **[:arrow_up: Top](#idtop)**
 
 </td><!-- 🔵OP END CELL 1 (BLANK LINE ABOVE)🔵 -->
-<!-- OP cell 2 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- OP cell 2 -->    <td align="left" valign="middle"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 <a href="#idend"><strong>⬇ End of page</strong></a>
 
