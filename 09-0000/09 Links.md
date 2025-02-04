@@ -801,11 +801,6 @@ The Markdown for the heading is this:
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
-<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-## 1.1&ensp;&emsp;&emsp;&ensp;&emsp13;&emsp13;&hairsp;<!-- H2 -->What are GitHub Wiki pages?
-
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 This is the same as the heading in <a href="#932an-example-of-a-heading-link">section&nbsp;9.3.2</a>.
@@ -959,4 +954,3 @@ So the Markdown (or HTML `href` ) for the link to the heading becomes:
     - [9.3.3Heading link with tooltips](#933heading-link-with-tooltips)
   - [9.4Linking to headings on a different page](#94linking-to-headings-on-a-different-page)
     - [9.4.1An example of a heading link](#941an-example-of-a-heading-link)
-  - [1.1       What are GitHub Wiki pages?](#11what-are-github-wiki-pages-1)
