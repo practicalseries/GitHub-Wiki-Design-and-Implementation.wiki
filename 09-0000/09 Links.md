@@ -779,9 +779,9 @@ The rules for the ${\large \color{#4B0082}\text{pageName}}$ and ${\large \color{
 
 ### 9.4.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">An example of a heading link
 
-Using the same example of <a href="#932an-example-of-a-heading-link">section&nbsp;9.3.2</a> where
+Using the same example of <a href="#932an-example-of-a-heading-link">section&nbsp;9.3.2</a> where:
 
-The Wiki page: [01 Introducing the GitHub Wiki](01-introducing-the-github-wiki) there is a heading: 
+The Wiki page: [01 Introducing the GitHub Wiki](01-introducing-the-github-wiki) has the heading: 
 [1.1. What are GitHub Wiki pages?](01-introducing-the-github-wiki#11what-are-github-wiki-pages).
 
 The Markdown for the heading is this:
