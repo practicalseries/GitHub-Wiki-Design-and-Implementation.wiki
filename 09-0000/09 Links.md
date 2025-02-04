@@ -696,7 +696,7 @@ All the spaces between the words in the heading text are replaced with dashes `-
 
 Finally, the question mark at the end is missing (all non-alphanumeric characters are ignored).
 
-So the Markdown for the link to the heading becomes:  ${\large \color{#1F883D}\text{11what-are-github-wiki-pages}}$
+So the Markdown (or HTML `href``) for the link to the heading becomes:
 
 <table name="t-09-08a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
