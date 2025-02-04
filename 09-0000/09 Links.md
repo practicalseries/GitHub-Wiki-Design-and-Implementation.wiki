@@ -555,10 +555,18 @@ GitHub can link to any Markdown heading on a page *(the ones constructed with le
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+To copy the link, right click and select ${\large \color{#00B050}\langle\text{Copy\ link}\rangle}$ from the drop down *(note, this copies the full URL to the link)*. Left clicking the link will navigate to the heading (i.e. put the heading at the top of the browser page).
 
+Clicking a link to a heading navigates up or down the page until the heading is at the top of the browser window.
 
+Links to a heading on the same page are constructed in a similar way to the direct link using substitute text (see <a href="#912a-link-using-substitute-text">section&nbsp;9.1.2</a>) as follows:
 
+<table name="t-09-07c" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
 
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}#\color{#1F883D}\text{PageName}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{Tooltip\ Text}\color{#0050C0}\text{"\)}}$
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 
