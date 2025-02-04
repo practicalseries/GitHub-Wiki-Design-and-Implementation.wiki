@@ -980,7 +980,7 @@ non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendiss
 placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod.<br> 
 Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
 
-[Markdown link to top of page](#idtest)
+[Markdown link to top of text](#idtest)
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
@@ -989,14 +989,14 @@ Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<a name="idtest1"></a>
+<a name="idtest"></a>
 
 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare,<br>
 non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque <br>
 placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod.<br>
 Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum</p>
 
-<a href="#idtest1">HTML link to top of page</a>
+<a href="#idtest">HTML link to top of text</a>
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- Header row --> <tr>
@@ -1011,7 +1011,7 @@ non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendiss
 placerat orci aliquam, eu sodales dui blandit. Maecenas nec risus vel magna blandit euismod.<br> 
 Suspendisse id finibus purus. Nam ultricies non sapien ac rutrum
 
-[Markdown link to top of page](#idtest)
+[Markdown link to top of text](#idtest)
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
