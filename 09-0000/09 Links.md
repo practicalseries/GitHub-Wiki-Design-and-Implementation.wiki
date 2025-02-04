@@ -765,13 +765,15 @@ It is possible to link to any heading on a page within the same Wiki by adding t
 <table name="t-09-03a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td width="850" height="60" valign="middle">
 
-&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#4B0082}\text{PageName\}}$<img width="15" src="./09-0000/02-images/figm-09-03b.png" alt="Hash">${\LARGE \color{#1F883D}\text{headingName}\color{#0050C0}\text{\)}}$
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#4B0082}\text{pageName\}}$<img width="15" src="./09-0000/02-images/figm-09-03b.png" alt="Hash">${\LARGE \color{#1F883D}\text{headingName}\color{#0050C0}\text{\)}}$
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+The ${\large \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}}$ can be anything you like, this is displayed as the link text.
+
+The rules for the ${\large \color{#0050C0}\text{\[}\color{#4B0082}\text{pageName}}$ and ${\large \color{#0050C0}\text{\[}\color{#1F883D}\text{headingName}}$ are given in <a href="#921rules-for-linking-to-a-wiki-page">section&nbsp;9.2.1</a> and <a href="#931rules-for-converting-a-heading-to-a-link">section&nbsp;9.3.1</a>.
 
 
-&emsp;&emsp;&nbsp;&nbsp; 
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
