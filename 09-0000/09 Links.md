@@ -856,7 +856,7 @@ Link to [1.1.What are GitHub Wiki pages?](01-introducing-the-github-wiki#11what-
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-Link to <a href="01-introducing-the-github-wiki#11what-are-github-wiki-pages">1.1 What are GitHub Wiki pages?</a>
+<a href="01-introducing-the-github-wiki#11what-are-github-wiki-pages">1.1 What are GitHub Wiki pages?</a>
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- Header row --> <tr>
@@ -864,9 +864,7 @@ Link to <a href="01-introducing-the-github-wiki#11what-are-github-wiki-pages">1.
                     </tr>
 <!-- GIT row -->    <tr><td width="850" height="60" valign="middle"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-Link to [1.1 What are GitHub Wiki pages?](01-introducing-the-github-wiki#11what-are-github-wiki-pages)
-
-Link to <a href="01-introducing-the-github-wiki#11what-are-github-wiki-pages">1.1 What are GitHub Wiki pages?</a>
+[1.1 What are GitHub Wiki pages?](01-introducing-the-github-wiki#11what-are-github-wiki-pages)
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
