@@ -564,7 +564,10 @@ Links to a heading on the same page are constructed in a similar way to the dire
 <table name="t-09-07c" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td width="850" height="60" valign="middle">
 
-&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{\ headingName}\color{#0050C0}\text{\)}}$
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{\ headingName}\color{#0050C0}\text{\)}}$<br>
+
+&emsp;&emsp;&nbsp;&nbsp; <img width="100" src="./09-0000/02-images/figm-09-03a.png" alt="Heading link icon">
+
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
