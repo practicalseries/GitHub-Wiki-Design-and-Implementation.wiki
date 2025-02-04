@@ -674,7 +674,7 @@ Link to <a href="#11what-are-github-wiki-pages">1.1 What are GitHub Wiki pages?<
                     </tr>
 <!-- GIT row -->    <tr><td width="850" height="60" valign="middle"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-Link to [1.1 What are GitHub Wiki pages?](#11what-are-github-wiki-pages)
+Link to [1.1 What are GitHub Wiki pages?](01-introducing-the-github-wiki#11what-are-github-wiki-pages)
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
@@ -682,7 +682,7 @@ Link to [1.1 What are GitHub Wiki pages?](#11what-are-github-wiki-pages)
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
+Let’s examine what has happened to the heading link (${\large \color{#1F883D}\text{11what-are-github-wiki-pages}}$) by applying the rules in the list in the previous section:
 
 
 
