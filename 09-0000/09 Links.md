@@ -1290,11 +1290,11 @@ If an image were to be displayed and had the filename ${\large \color{#446FBD}\t
 
 To display or download any file (other than a Wiki page .md file) that has spaces in the name, the spaces must be replaced with ${\large \color{#C00000}\text{20\%}}$<a name="rn-03" href="#fn-03"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠3</sup></a>.
 
+<img width="18" src="./09-0000/02-images/figm-09-05a.png?bx=0911" alt="%">${\large \color{#C00000}\text{20%}}$
 
 
 
-
-
+${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#4B0082}\text{pageName\}}$${\LARGE \color{#1F883D}\text{headingName}\color{#0050C0}\text{\)}}$
 
 
 
