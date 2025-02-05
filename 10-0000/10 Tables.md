@@ -19,6 +19,61 @@ The disadvantage of HTML tables is that they are harder to understand when built
 
 The PracticalSeries Wikis use both types of tables, *but mainly HTML ones*.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 10.1<!--     🟥H2🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown tables
+
+Tables in Markdown are pretty simple; they use the pipe character `|` to separate cells and three or more dashes `---` to identify the column header.
+
+The easiest way to explain it is to show an example:
+
+## 🟥 Standard Markdown, HTML, Output table
+
+<table name="t-10-01" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+| Head 1 | Head 2 | Head 3 |
+|--------|--------|--------|
+| Row 1a | Row 1b | Row 1c |
+| Row 2a | Row 2b | Row 2c |
+| Row 3a | Row 3b | Row 3c |
+| Row 4a | Row 4b | Row 4c |
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+🟢🟢🟢HTML_CODE_RAW🟢🟢🟢
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+| Head 1 | Head 2 | Head 3 |
+|--------|--------|--------|
+| Row 1a | Row 1b | Row 1c |
+| Row 2a | Row 2b | Row 2c |
+| Row 3a | Row 3b | Row 3c |
+| Row 4a | Row 4b | Row 4c |
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.1 &mdash; A simple Markdown table
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
