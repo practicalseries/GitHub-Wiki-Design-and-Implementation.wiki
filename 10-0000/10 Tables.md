@@ -72,6 +72,82 @@ Markdown tables are always left aligned on the page.
 
 There is nothing that can be done about this with Markdown tables (however, there is with HTML tables, see <a href="#idxxx">section&nbsp;10.2</a>).
 
+### 10.1.1<!--  🟥H3🟥--><img width="074" height="1" src="https://psop.uk/wi-s" alt="Spacer">Horizontal alignment
+
+By default the text in the heading cells is centred and the text in the body cells is left aligned:
+
+<table name="t-10-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- 🔴🔴🔴 -->
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+| Head 1      | Head 2      | Head 3      |
+|-------------|-------------|-------------|
+| Row 1a      | Row 1b      | Row 1c      |
+| Row 2a text | Row 2b text | Row 2c text |
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr><!-- 🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+| Head 1      | Head 2      | Head 3      |
+|-------------|-------------|-------------|
+| Row 1a      | Row 1b      | Row 1c      |
+| Row 2a text | Row 2b text | Row 2c text |
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.2 &mdash; Markdown table default alignment
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The horizontal alignment can be changed by adding colons (:) to the row of dashes:
+
+<table name="t-10-03" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- 🔴🔴🔴 -->
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+| Head 1      | Head 2      | Head 3      |
+|:------------|:-----------:|------------:|
+| Left        | Centred     | Right       |
+| Row 2a text | Row 2b text | Row 2c text |
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr><!-- 🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+| Head 1      | Head 2      | Head 3      |
+|:------------|:-----------:|------------:|
+| Left        | Centred     | Right       |
+| Row 2a text | Row 2b text | Row 2c text |
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.3 &mdash; Markdown table modified alignments
+                    </sup></th></tr>
+</table>
+
+
+
+
+
+
+
+
+
 
 
 
