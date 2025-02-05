@@ -1292,7 +1292,6 @@ To display or download any file (other than a Wiki page .md file) that has space
 
 In fact the image above does exist, it is in the folder `99-0000/02-images` of this Wiki.
 
-
 This is the full link to it *(it works if you paste it into a browser)*:
 
 &emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-0000/02-images/fig%2099-01.png
@@ -1647,37 +1646,107 @@ Strictly speaking, the `./` is not necessary and the link would work without it:
 
 [fig 99.01](99-0000/02-images/fig%2099-01.png)
 
-<a href="99-0000/02-images/fig%2099-01.png"> fig 99.01</a>
-
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 9.21 &mdash; Alternative relative address
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *Whilst this works, it is bad form to miss the `./` at the start where a subdirectory is involved. The `./` makes it clear that the path is looking for a subdirectory. The convention is to always use `./` where the file in question is in a subdirectory. If the file is in the current directory then the `./` can be omitted.*
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 9.8.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Relative links from any Wiki page
 
+In the previous example, the link to ${\large \color{#446FBD}\text{fig\ 99-01.png}}$ from the ${\large \color{#446FBD}\text{Homme}}$ was:
 
+<table name="t-09-21a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
+```md
+[fig 99.01](./99-0000/02-images/fig%2099-01.png)
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
+```html
+<a href="./99-0000/02-images/fig%2099-01.png"> fig 99.01</a>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+This makes perfect sense; the ${\large \color{#446FBD}\text{Homme}}$ page is at the top level of the Wiki folder structure so all other elements are in some subdirectory relative to the ${\large \color{#446FBD}\text{Homme}}$ page
 
+Surprisingly, to link to the same image from a Wiki page that is stored in its own subdirectory, say “01 Introducing the GitHub Wiki.md” which is in the subdirectory: `/01-0000/`, the link stays exactly the same:
 
+<table name="t-09-21b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
+```md
+[fig 99.01](./99-0000/02-images/fig%2099-01.png)
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
+```html
+<a href="./99-0000/02-images/fig%2099-01.png"> fig 99.01</a>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+It is surprising because the image is not in a subdirectory of the `01-0000` folder; to get to the `99-0000` folder from the `01-0000` folder we need to go up a level, i.e. the link should be:
 
+<table name="t-09-21b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
+```md
+[fig 99.01](../99-0000/02-images/fig%2099-01.png)
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
+```html
+<a href="../99-0000/02-images/fig%2099-01.png"> fig 99.01</a>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+With `../` at the start to go up a level.
 
+*So what is happening?*
 
+Well, GitHub has a flexible attitude when it comes to `.md` files (the Wiki pages). 
 
+With all Wiki pages (that end `.md)` GitHub ignores all subdirectories, it considers everything to be at the same top-level as the `Home.md` page.
 
-
-
-
+The upshot of this is that when linking from a Wiki page to an element in the same Wiki, that page can be considered (for all practical purposes) to be in the top-level folder of the Wiki (i.e. at the `/wiki/` folder level). All subfolders can thus be accessed using the `./` current directory path terminology.
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
@@ -1720,3 +1789,4 @@ Strictly speaking, the `./` is not necessary and the link would work without it:
     - [9.6.3Downloading a `.md` file](#963downloading-a-md-file)
   - [9.7Reference style links](#97reference-style-links)
   - [9.8Relative links](#98relative-links)
+    - [9.8.1Relative links from any Wiki page](#981relative-links-from-any-wiki-page)
