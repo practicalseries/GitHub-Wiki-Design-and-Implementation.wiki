@@ -77,7 +77,7 @@ There is nothing that can be done about this with Markdown tables (however, ther
 By default the text in the heading cells is centred and the text in the body cells is left aligned:
 
 <table name="t-10-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr><!-- 🔴🔴🔴 -->
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -110,7 +110,7 @@ By default the text in the heading cells is centred and the text in the body cel
 The horizontal alignment can be changed by adding colons (:) to the row of dashes:
 
 <table name="t-10-03" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr><!-- 🔴🔴🔴 -->
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -140,8 +140,29 @@ The horizontal alignment can be changed by adding colons (:) to the row of dashe
                     </sup></th></tr>
 </table>
 
+The colons have the following meanings:
 
-
+<table name="t-10-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --> <tr>
+                        <th width="300" align="center">Symbol</th>
+                        <th width="300" align="center">Alignment</th>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left"><code>:---</code></td>
+                        <td align="left">Align left horizontally</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left"><code>:---:</code></td>
+                        <td align="left">Centred horizontally</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left"><code>---:</code></td>
+                        <td align="left">Align right horizontally</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.4 &mdash; Markdown horizontal alignment
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
