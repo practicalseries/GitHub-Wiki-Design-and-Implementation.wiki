@@ -1447,8 +1447,14 @@ diameter and about four inches thick, weighing 1,000 pounds, called the injector
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+To add a tooltip, the second part becomes:
 
+<table name="t-09-14b" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
 
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#1F883D}\text{Label}\color{#0050C0}\text{\]:}\color{#4B0082}\text{URL}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{toolTip}\color{#0050C0}\text{"}}$
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 
