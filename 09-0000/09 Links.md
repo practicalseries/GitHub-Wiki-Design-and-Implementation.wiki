@@ -1408,8 +1408,38 @@ The ${\large \color{#1F883D}\text{Label}}$ is a unique alphanumeric identifier t
 
 The ${\large \color{#1F883D}\text{Label}}$ must match that in the first part, the ${\large \color{#4B0082}\text{URL}}$ is the URL of the link
 
+Putting all this together in an example:
+
+<table name="t-09-16" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+Developing the pumps was still not as hard as solving the second basic problem of rocket engines: making the propellants burn smoothly once they had reached the combustion chamber. The pumps brought the kerosene and the [LOX][lab01] to a circular metal slab three feet in diameter and about four inches thick, weighing 1,000 pounds, called the injector plate.
+
+[lab01]:https://en.wikipedia.org/wiki/Liquid_oxygen
+
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+Developing the pumps was still not as hard as solving the second basic problem of rocket engines: making the propellants burn smoothly once they had reached the combustion chamber. The pumps brought the kerosene and the [LOX][lab01] to a circular metal slab three feet in diameter and about four inches thick, weighing 1,000 pounds, called the injector plate.
+
+[lab01]:https://en.wikipedia.org/wiki/Liquid_oxygen
 
 
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 9.16 &mdash; Reference link
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
