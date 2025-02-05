@@ -1288,13 +1288,17 @@ In short, replacing spaces with dashes when accessing a Wiki page always works, 
 
 If an image were to be displayed and had the filename ${\large \color{#446FBD}\text{fig\ 99-01.png}}$ (i.e. a space between fig and the 99), and if the space were replaced with a dash (i.e. ${\large \color{#446FBD}\text{fig}\color{#C00000}\text{-}\color{#446FBD}\text{99-01.png}}$), then GitHub would not display it (it would not be able to find it).
 
-To display or download any file (other than a Wiki page .md file) that has spaces in the name, the spaces must be replaced with ${\large \color{#C00000}\text{20\%}}$<a name="rn-03" href="#fn-03"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠3</sup></a>.
-
-<img width="18" src="./09-0000/02-images/figm-09-05a.png?bx=0911" alt="%">${\large \color{#C00000}\text{20%}}$
+To display or download any file (other than a Wiki page .md file) that has spaces in the name, the spaces must be replaced with <img width="18" src="./09-0000/02-images/figm-09-05a.png?bx=0911" alt="%">${\large \color{#C00000}\text{20%}}$<a name="rn-03" href="#fn-03"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠3</sup></a>.
 
 
 
-${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#4B0082}\text{pageName\}}$${\LARGE \color{#1F883D}\text{headingName}\color{#0050C0}\text{\)}}$
+
+
+
+
+
+
+
 
 
 
