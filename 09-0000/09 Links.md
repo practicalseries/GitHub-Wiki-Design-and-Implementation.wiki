@@ -1469,10 +1469,10 @@ Or in the above example:
 ```md
 Developing the pumps was still not as hard as solving the second basic problem of rocket engines: 
 making the propellants burn smoothly once they had reached the combustion chamber. 
-The pumps brought the kerosene and the [LOX][lab01] to a circular metal slab three feet in 
+The pumps brought the kerosene and the [LOX][lab02] to a circular metal slab three feet in 
 diameter and about four inches thick, weighing 1,000 pounds, called the injector plate.
 
-[lab01]:https://en.wikipedia.org/wiki/Liquid_oxygen "Liquid Oxygen"
+[lab02]:https://en.wikipedia.org/wiki/Liquid_oxygen "Liquid Oxygen"
 
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
@@ -1483,10 +1483,10 @@ diameter and about four inches thick, weighing 1,000 pounds, called the injector
 
 Developing the pumps was still not as hard as solving the second basic problem of rocket engines: 
 making the propellants burn smoothly once they had reached the combustion chamber. 
-The pumps brought the kerosene and the [LOX][lab01] to a circular metal slab three feet in 
+The pumps brought the kerosene and the [LOX][lab02] to a circular metal slab three feet in 
 diameter and about four inches thick, weighing 1,000 pounds, called the injector plate.
 
-[lab01]:https://en.wikipedia.org/wiki/Liquid_oxygen "Liquid Oxygen"
+[lab02]:https://en.wikipedia.org/wiki/Liquid_oxygen "Liquid Oxygen"
 
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
