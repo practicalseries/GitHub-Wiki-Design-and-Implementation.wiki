@@ -1447,7 +1447,7 @@ diameter and about four inches thick, weighing 1,000 pounds, called the injector
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-To add a tooltip, the second part becomes:
+To add a tooltip, the second part becomes *(there is a space between the end of the URL and the first quotaion mark)*:
 
 <table name="t-09-14b" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td width="850" height="60" valign="middle">
@@ -1456,8 +1456,44 @@ To add a tooltip, the second part becomes:
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+Or in the above example:
+
+<table name="t-09-17" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+Developing the pumps was still not as hard as solving the second basic problem of rocket engines: 
+making the propellants burn smoothly once they had reached the combustion chamber. 
+The pumps brought the kerosene and the [LOX][lab01] to a circular metal slab three feet in 
+diameter and about four inches thick, weighing 1,000 pounds, called the injector plate.
+
+[lab01]:https://en.wikipedia.org/wiki/Liquid_oxygen "Liquid Oxygen"
+
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+Developing the pumps was still not as hard as solving the second basic problem of rocket engines: 
+making the propellants burn smoothly once they had reached the combustion chamber. 
+The pumps brought the kerosene and the [LOX][lab01] to a circular metal slab three feet in 
+diameter and about four inches thick, weighing 1,000 pounds, called the injector plate.
+
+[lab01]:https://en.wikipedia.org/wiki/Liquid_oxygen "Liquid Oxygen"
 
 
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 9.17 &mdash; Reference link with tooltip
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
