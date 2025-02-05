@@ -144,7 +144,7 @@ The colons have the following meanings:
 
 <table name="t-10-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- HEADER ROW --> <tr>
-                        <th width="300" align="center">Symbol</th>
+                        <th width="100" align="center">Symbol</th>
                         <th width="300" align="center">Alignment</th>
                     </tr>
 <!-- DATA ROW -->   <tr>
