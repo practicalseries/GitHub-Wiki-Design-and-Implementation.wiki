@@ -1312,7 +1312,7 @@ To display or download any file (other than a Wiki page .md file) that has space
 > <a name="fn-02" href="#rn-02"><sup>💠2</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->The relative link must not include the file extension, if the link in the example were `page01.md`, the link would not work, GitHub will not find the file (I think it adds `.md` to the filename and is now trying to find a file that ends `.md.md` and it can’t).<!--  CONTENT TEXT END --><a href="#rn-02">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
-> <a name="fn-03" href="#rn-03"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->The `%` sign in a URL is used to insert a character that is not normally supported, it is in the format: `%nn` where `nn` is a two-digit hexadecimal number that represents the hexadecimal Unicode value of the character. The space character is Unicode decimal character `32`, or in hexadecimal this is character `20`. Entering `%20` in a URL effectively inserts a space character into the URL string.<!--  CONTENT TEXT END --><a href="#rn-03">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
+> <a name="fn-03" href="#rn-03"><sup>💠3</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->The `%` sign in a URL is used to insert a character that is not normally supported, it is in the format: `%nn` where `nn` is a two-digit hexadecimal number that represents the hexadecimal Unicode value of the character. The space character is Unicode decimal character `32`, or in hexadecimal this is character `20`. Entering `%20` in a URL effectively inserts a space character into the URL string.<!--  CONTENT TEXT END --><a href="#rn-03">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
