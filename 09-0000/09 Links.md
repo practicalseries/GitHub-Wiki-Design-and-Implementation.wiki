@@ -1344,8 +1344,17 @@ This is the link to the page above, it will open in a browser with the raw Markd
 
 &emsp;&emsp;&emsp;<sup><!---🟡ENTER URL🟡-->https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/01%20Introducing%20the%20GitHub%20Wiki.md</sup>
 
+It opens the raw Markdown for the file, the first part looks like this:
 
-
+<table name="f-09-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./09-0000/02-images/figm-09-06.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./09-0000/02-images/figm-09-06.png" alt="Raw Markdown">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 9.6 &mdash; The raw Markdown displayed in a browser
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
