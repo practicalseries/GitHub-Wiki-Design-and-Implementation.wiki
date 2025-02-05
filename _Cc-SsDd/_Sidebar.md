@@ -266,7 +266,7 @@ licence
 &emsp;&ensp;&hairsp;[8.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for alerts](08-block-quotes,-lists-and-alerts#861markdown-rules-for-alerts)<br>
 </details><!--               🟩🟩🟩 -->
 
-<details><!-- [SECTION 08]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details><!-- [SECTION 09]   🟢🟢🟢 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./09-links">9<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Links</a>
 </summary><!-- BLANK LINE BELOW -->
 
