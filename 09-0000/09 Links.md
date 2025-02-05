@@ -1286,7 +1286,7 @@ This works for GitHub Wikis (and other Markdown pages) because GitHub is creatin
 
 In short, replacing spaces with dashes when accessing a Wiki page always works, but only for the page itself (the thing with the `.md` extension).
 
-If an image were to be displayed and had the filename ${\large \color{#446FBD}\text{fig\ 99-01.png}}$ (i.e. a space between fig and the 99) and if the space were replaced with a dash (i.e. ${\large \color{#446FBD}\text{fig-99-01.png}}$) then GitHub would not display it (it would not be able to find it).
+If an image were to be displayed and had the filename ${\large \color{#446FBD}\text{fig\ 99-01.png}}$ (i.e. a space between fig and the 99) and if the space were replaced with a dash (i.e. ${\large \color{#446FBD}\text{fig}\color{#C00000}\text{-}\color{#446FBD}\text{99-01.png}}$) then GitHub would not display it (it would not be able to find it).
 
 
 
