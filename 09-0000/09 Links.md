@@ -1316,7 +1316,7 @@ It’s a picture of my dog Henry:
 
 Interestingly, the <img width="18" src="./09-0000/02-images/figm-09-05a.png?bx=0911" alt="%">${\large \color{#C00000}\text{20}}$ thing also works for the Wiki pages *(where we normally replace spaces with dashes)*. This is a link to the introductory page of this Wiki:
 
-&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-Introducing-the-GitHub-Wiki
+&emsp;&emsp;&emsp;<sup><!---🟡ENTER URL🟡-->https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-Introducing-the-GitHub-Wiki</sup>
 
 It also works if I replace the dashes in the page name with <img width="18" src="./09-0000/02-images/figm-09-05a.png?bx=0911" alt="%">${\large \color{#C00000}\text{20}}$:
 
