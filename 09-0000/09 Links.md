@@ -1382,7 +1382,7 @@ or
 
 Are the most common types of links.
 
-Reference style links *(I’m just going to call them reference links)* are intended as a way to make the text in a Markdown file clearer. Reference links have two parts, the first part, the reference, appears in-line with the text in the Markdown (in a paragraph for example), the second part, the URL, is somewhere else in the file (usually at the end) and contains the URL, this second part does not get displayed.
+**Reference style links** *(I’m just going to call them reference links)* are intended as a way to make the text in a Markdown file clearer. Reference links have two parts, the first part, the reference, appears in-line with the text in the Markdown (in a paragraph for example), the second part, the URL, is somewhere else in the file (usually at the end) and contains the URL, this second part does not get displayed.
 
 **The first part, the reference, has the form:**
 
@@ -1405,6 +1405,31 @@ The ${\large \color{#1F883D}\text{Label}}$ is a unique alphanumeric identifier t
 &emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#1F883D}\text{Label}\color{#0050C0}\text{\]:}\color{#4B0082}\text{URL}}$
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
+
+The ${\large \color{#1F883D}\text{Label}}$ must match that in the first part, the ${\large \color{#4B0082}\text{URL}}$ is the URL of the link
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
