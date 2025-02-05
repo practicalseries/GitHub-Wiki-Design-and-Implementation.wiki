@@ -148,15 +148,15 @@ The colons have the following meanings:
                         <th width="300" align="center">Alignment</th>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left"><code>:---</code></td>
+                        <td align="center"><code>:---</code></td>
                         <td align="left">Align left horizontally</td>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left"><code>:---:</code></td>
+                        <td align="center"><code>:---:</code></td>
                         <td align="left">Centred horizontally</td>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left"><code>---:</code></td>
+                        <td align="center"><code>---:</code></td>
                         <td align="left">Align right horizontally</td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
