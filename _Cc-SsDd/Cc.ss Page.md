@@ -1159,6 +1159,8 @@ ${\large \color{#1F883D}\text{Text}}$ <!-- ⚪inline colour⚪ -->
 
 ${\large \color{#00B050}\langle\text{menuCommand}\rangle}$ <!-- ⚪Menu command⚪ -->
 
+${\large \color{#00B050}\text{Link}}$ <!-- ⚪Link⚪ -->
+
 ${\large \color{#446FBD}\text{pageName}}$ <!-- ⚪Page ID⚪ -->
 
 ${\large \color{#00B050}\text{KeyCode}}$ <!-- ⚪Short key⚪ -->

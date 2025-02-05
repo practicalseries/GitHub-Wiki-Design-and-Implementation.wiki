@@ -1324,7 +1324,27 @@ It also works if I replace the dashes in the page name with <img width="18" src=
 
 
 > [!NOTE]<!-- NOTE ALERT -->
-> *The Wiki name itself* `GitHub-Wiki-Design-and-Implementation` *always has dashes, this is the name of the repository in GitHub containing the Wiki and it is created with those dashes.*
+> *The Wiki name itself* `GitHub-Wiki-Design-and-Implementation` *always has dashes, this is the name of the repository in GitHub containing the Wiki and it was created with those dashes.*
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 9.6.3<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Downloading a `.md` file
+
+This is a slightly esoteric point and I include it only for completeness *(and to satisfy my own internal OCD-ness).*
+
+In all the above sections, when linking to another page in the Wiki, the `.md` extension has been removed from the Wiki page name in the URL. To access the ${\large \color{#446FBD}\text{01\ Introducing\ the\ GitHub\ Wiki.md}}$ page, the link is simply ${\large \color{#00B050}\text{01-Introducing-the-GitHub-Wiki}}$, no `.md` at the end *(and spaces replace by dashes).*
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1369,3 +1389,4 @@ It also works if I replace the dashes in the page name with <img width="18" src=
   - [9.6Downloading a file](#96downloading-a-file)
     - [9.6.1The download attribute](#961the-download-attribute)
     - [9.6.2Spaces in filenames](#962spaces-in-filenames)
+    - [9.6.3Downloading a `.md` file](#963downloading-a-md-file)
