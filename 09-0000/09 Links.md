@@ -1286,9 +1286,9 @@ This works for GitHub Wikis (and other Markdown pages) because GitHub is creatin
 
 In short, replacing spaces with dashes when accessing a Wiki page always works, but only for the page itself (the thing with the `.md` extension).
 
-If an image were to be displayed and had the filename ${\large \color{#446FBD}\text{fig\ 99-01.png}}$ (i.e. a space between fig and the 99) and if the space were replaced with a dash (i.e. ${\large \color{#446FBD}\text{fig}\color{#C00000}\text{-}\color{#446FBD}\text{99-01.png}}$) then GitHub would not display it (it would not be able to find it).
+If an image were to be displayed and had the filename ${\large \color{#446FBD}\text{fig\ 99-01.png}}$ (i.e. a space between fig and the 99), and if the space were replaced with a dash (i.e. ${\large \color{#446FBD}\text{fig}\color{#C00000}\text{-}\color{#446FBD}\text{99-01.png}}$), then GitHub would not display it (it would not be able to find it).
 
-
+To display or download any file (other than a Wiki page .md file) that has spaces in the name, the spaces must be replaced with %20<a name="rn-03" href="#fn-03"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠3</sup></a>.
 
 
 
@@ -1311,6 +1311,8 @@ If an image were to be displayed and had the filename ${\large \color{#446FBD}\t
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-02" href="#rn-02"><sup>💠2</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->The relative link must not include the file extension, if the link in the example were `page01.md`, the link would not work, GitHub will not find the file (I think it adds `.md` to the filename and is now trying to find a file that ends `.md.md` and it can’t).<!--  CONTENT TEXT END --><a href="#rn-02">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
+> <a name="fn-03" href="#rn-03"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->The `%` sign in a URL is used to insert a character that is not normally supported, it is in the format: `%nn` where `nn` is a two-digit hexadecimal number that represents the hexadecimal Unicode value of the character. The space character is Unicode decimal character `32`, or in hexadecimal this is character `20`. Entering `%20` in a URL effectively inserts a space character into the URL string.<!--  CONTENT TEXT END --><a href="#rn-03">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
