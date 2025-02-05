@@ -715,7 +715,7 @@ So the Markdown (or HTML `href` ) for the link to the heading becomes:
 
 ### 9.3.3<!--   🟥H3🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading link with tooltips
 
-Tooltips can also be applied to links to headings, this is exactly the same as shown in <a href="##913a-link-using-substitute-text-with-tooltip">section&nbsp;9.1.3</a> *(hover the mouse over the link at the bottom to see the tooltip)*:
+Tooltips can also be applied to links to headings, this is exactly the same as shown in <a href="#913a-link-using-substitute-text-with-tooltip">section&nbsp;9.1.3</a> *(hover the mouse over the link at the bottom to see the tooltip)*:
 
 <table name="t-09-09" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
