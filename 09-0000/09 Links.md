@@ -1305,7 +1305,7 @@ It’s a picture of my dog Henry:
 <table name="f-09-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./99-0000/02-images/fig%2099-01.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./99-0000/02-images/fig%2099-01.png" alt="Wiki page title">
+<!-- FIGURE -->         <img width="800" src="./99-0000/02-images/fig%2099-01.png" alt="Wiki page title">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 9.6 &mdash; Henry
