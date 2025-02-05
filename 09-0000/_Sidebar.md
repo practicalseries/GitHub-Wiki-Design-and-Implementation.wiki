@@ -247,26 +247,26 @@ licence
 </summary><!-- BLANK LINE BELOW -->
 
 
-&emsp;&ensp;&hairsp;[9.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Linking to an external web page](09-links#91linking-to-an-external-web-page)<br>
+&emsp;&ensp;&hairsp;[9.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Link to an external web page](09-links#91linking-to-an-external-web-page)<br>
 &emsp;&ensp;&hairsp;[9.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;A direct link to a URL](09-links#911a-direct-link-to-a-url)<br>
 &emsp;&ensp;&hairsp;[9.1.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;A link using substitute text](09-links#912a-link-using-substitute-text)<br>
-&emsp;&ensp;&hairsp;[9.1.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;A link using substitute text with tooltip](09-links#913a-link-using-substitute-text-with-tooltip)<br>
+&emsp;&ensp;&hairsp;[9.1.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;A link using tooltips](09-links#913a-link-using-substitute-text-with-tooltip)<br>
 
 
-&emsp;&ensp;&hairsp;[9.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Linking to another page in the same Wiki](09-links#92linking-to-another-page-in-the-same-wiki)<br>
+&emsp;&ensp;&hairsp;[9.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Link to another page in the Wiki](09-links#92linking-to-another-page-in-the-same-wiki)<br>
 &emsp;&ensp;&hairsp;[9.2.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for linking to a Wiki page](09-links#921rules-for-linking-to-a-wiki-page)<br>
 
-&emsp;&ensp;&hairsp;[9.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Linking to headings on the current page](09-links#93linking-to-headings-on-the-current-page)<br>
-&emsp;&ensp;&hairsp;[9.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Rules for converting a heading to a link](09-links#931rules-for-converting-a-heading-to-a-link)<br>
+&emsp;&ensp;&hairsp;[9.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Link to headings on the current page](09-links#93linking-to-headings-on-the-current-page)<br>
+&emsp;&ensp;&hairsp;[9.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Converting a heading to a link](09-links#931rules-for-converting-a-heading-to-a-link)<br>
 &emsp;&ensp;&hairsp;[9.3.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;An example of a heading link](09-links#932an-example-of-a-heading-link)<br>
 &emsp;&ensp;&hairsp;[9.3.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Heading link with tooltips](09-links#933heading-link-with-tooltips)<br>
 
-&emsp;&ensp;&hairsp;[9.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Linking to headings on a different page](09-links#94linking-to-headings-on-a-different-page)<br>
+&emsp;&ensp;&hairsp;[9.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Link to headings on a different page](09-links#94linking-to-headings-on-a-different-page)<br>
 &emsp;&ensp;&hairsp;[9.4.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;An example of a heading link](09-links#941an-example-of-a-heading-link)<br>
 
-&emsp;&ensp;&hairsp;[9.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Linking to a named element](09.05-links#95linking-to-a-named-element)<br>
+&emsp;&ensp;&hairsp;[9.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Link to a named element](09.05-links#95linking-to-a-named-element)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author](09.05-links#a-note-by-the-author)<br>
-&emsp;&ensp;&hairsp;[9.5.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Link to a named point on another page](09.05-links#951link-to-a-named-point-on-another-page)<br>
+&emsp;&ensp;&hairsp;[9.5.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Link to a point on another page](09.05-links#951link-to-a-named-point-on-another-page)<br>
 
 &emsp;&ensp;&hairsp;[9.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Downloading a file](09.05-links#96downloading-a-file)<br>
 &emsp;&ensp;&hairsp;[9.6.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The download attribute](09.05-links#961the-download-attribute)<br>
