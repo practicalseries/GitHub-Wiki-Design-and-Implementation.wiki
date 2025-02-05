@@ -1592,9 +1592,9 @@ The other similar path commands are:
 
 <table name="t-09-20" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th width="200" align="left">Path Command</th>
-                        <th width="200" align="left">Meaning</th>
-                        <th width="200" align="left">Notes</th>
+                        <th width="150" align="left">Path Command</th>
+                        <th width="300" align="left">Meaning</th>
+                        <th width="400" align="left">Notes</th>
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="left"><code>/</code></td>
