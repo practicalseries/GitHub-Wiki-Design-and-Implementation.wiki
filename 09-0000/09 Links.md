@@ -1312,6 +1312,19 @@ It’s a picture of my dog Henry:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+*I’m pretty sure he’s smiling.*
+
+Interestingly, the <img width="18" src="./09-0000/02-images/figm-09-05a.png?bx=0911" alt="%">${\large \color{#C00000}\text{20}}$ thing also works for the Wiki pages *(where we normally replace spaces with dashes)*. This is a link to the introductory page of this Wiki:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-Introducing-the-GitHub-Wiki
+
+It also works if I replace the dashes in the page name with <img width="18" src="./09-0000/02-images/figm-09-05a.png?bx=0911" alt="%">${\large \color{#C00000}\text{20}}$:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01%20Introducing%20the%20GitHub%20Wiki
+
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *The Wiki name itself* `GitHub-Wiki-Design-and-Implementation` *always has dashes, this is the name of the repository in GitHub containing the Wiki and it is created with those dashes.*
 
 
 
