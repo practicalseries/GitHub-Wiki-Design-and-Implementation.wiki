@@ -1686,7 +1686,7 @@ In the previous example, the link to ${\large \color{#446FBD}\text{fig\ 99-01.pn
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-This makes perfect sense; the ${\large \color{#446FBD}\text{Homme}}$ page is at the top level of the Wiki folder structure so all other elements are in some subdirectory relative to the ${\large \color{#446FBD}\text{Homme}}$ page
+This makes perfect sense; the ${\large \color{#446FBD}\text{Home}}$ page is at the top level of the Wiki folder structure so all other elements are in some subdirectory relative to the ${\large \color{#446FBD}\text{Home}}$ page
 
 Surprisingly, to link to the same image from a Wiki page that is stored in its own subdirectory, say “01 Introducing the GitHub Wiki.md” which is in the subdirectory: `/01-0000/`, the link stays exactly the same:
 
