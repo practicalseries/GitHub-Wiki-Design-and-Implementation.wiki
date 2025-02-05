@@ -480,7 +480,7 @@ The Markdown and HTML forms for linking to a Wiki page are:
 
 The ${\LARGE \color{#1F883D}\text{PageName}}$ in the both the Markdown link and the HTML link is the same as the name of the `.md` file with the following changes:
 
-<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-09-03" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
     <td><!-- TEXT -->Do not add the <code>.md</code> extension to the ${\LARGE \color{#1F883D}\text{PageName}}$</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
@@ -489,7 +489,7 @@ The ${\LARGE \color{#1F883D}\text{PageName}}$ in the both the Markdown link and 
     <td><!-- TEXT -->All uppercase letters are made lowercase (optional)</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="798"><sup>
-<!-- CAPTION TEXT --><!-- TEXT -->List 9.n &mdash; Reversed, indexed 2-column
+<!-- CAPTION TEXT --><!-- TEXT -->List 9.3 &mdash; RRules for converting a page name to a link
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
@@ -581,7 +581,7 @@ The ${\large \color{#C00000}\text{Substitute\ Text}}$ can be anything you like; 
 
 The ${\large \color{#00B050}\text{headingName}}$ is the same as the heading itself with the following changes:
 
-<table name="l-09-03" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-09-04" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
     <td><!-- TEXT -->There is only one hash `#` before the ${\large \color{#00B050}\text{headingName}}$ irrespective of the heading level</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
@@ -602,7 +602,7 @@ The ${\large \color{#00B050}\text{headingName}}$ is the same as the heading itse
     <td><!-- TEXT -->All non-alphanumeric characters are ignored</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="798"><sup>
-<!-- CAPTION TEXT --><!-- TEXT -->List 9.3 &mdash; Rules for converting a heading
+<!-- CAPTION TEXT --><!-- TEXT -->List 9.4 &mdash; Rules for converting a heading
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
@@ -1254,6 +1254,46 @@ This is the page ${\large \color{#446FBD}\text{01\ Introducing\ the\ GitHub\ Wik
 <!-- CAPTION TEXT -->   Figure 9.5 &mdash; Wiki page title
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+The title (at the top) is derived from the filename of the page, in this case it is:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER PAGENAME🟡-->${\large \color{#446FBD}\text{01\ Introducing\ the\ GitHub\ Wiki}}$
+
+It has spaces in it.
+
+We also want to be able to link to this page using Markdown and HTML from other pages within the Wiki, we may also want to link to it from external websites.
+
+In all the previous examples in this section, where we have linked to other Wiki pages, the rules have been as follows:
+
+The Wiki ${\large \color{#446FBD}\text{pageName}}$ used in the both the Markdown link and the HTML link is the same as the name of the `.md` file with the following changes:
+
+<table name="l-09-05" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
+    <td><!-- TEXT -->Do not add the <code>.md</code> extension to the ${\LARGE \color{#1F883D}\text{PageName}}$</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
+    <td><!-- TEXT -->Any spaces within the ${\LARGE \color{#1F883D}\text{PageName}}$ are replaced with a dash `-`</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
+    <td><!-- TEXT -->All uppercase letters are made lowercase (optional)</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 9.5 &mdash; Rules for converting a page name to a link
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+The main point being: spaces are replaced with a dash `-`.
+
+This works for GitHub Wikis (and other Markdown pages) because GitHub is creating the webpage itself from the Markdown that is supplied to it. In doing so, it is automatically replacing the spaces with dashes in the web address. GitHub also has control of any redirections that may occur when different formats are used for the space character.
+
+In short, replacing spaces with dashes when accessing a Wiki page always works, but only for the page itself (the thing with the `.md` extension).
+
+If an image were to be displayed and had the filename ${\large \color{#446FBD}\text{fig\ 99-01.png}}$ (i.e. a space between fig and the 99) and if the space were replaced with a dash (i.e. ${\large \color{#446FBD}\text{fig-99-01.png}}$) then GitHub would not display it (it would not be able to find it).
+
+
+
+
+
+
+
 
 
 
