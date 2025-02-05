@@ -1599,7 +1599,7 @@ The other similar path commands are:
 <!-- Data row -->   <tr>
                         <td align="left"><code>/</code></td>
                         <td align="left">Move to the root directory </td>
-                        <td align="left">In terms of the Wiki, this is github.com</td>
+                        <td align="left">*In terms of the Wiki, this is* <code>github.com</code></td>
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="left"><code>./</code></td>
@@ -1609,7 +1609,7 @@ The other similar path commands are:
 <!-- Data row -->   <tr>
                         <td align="left"><code>../</code></td>
                         <td align="left">The parent directory</td>
-                        <td align="left">Moves the directory level up one</td>
+                        <td align="left">*Moves the directory level up one*</td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="3" align="left"><sup>
 <!-- CAPTION TEXT -->   Table 9.20 &mdash; Path commands
