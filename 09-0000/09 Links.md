@@ -1534,6 +1534,104 @@ diameter and about four inches thick, weighing 1,000 pounds, called the injector
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 9.8<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Relative links
+
+This was discussed briefly in <a href="#92linking-to-another-page-in-the-same-wiki">section&nbsp;9.2</a>, but is covered in more detail here.
+
+When creating links to different elements in the same Wiki, it is possible to use relative links. This means that it is not necessary to enter the whole URL to link to a given element.
+
+For example, consider the link to the picture of Henry in <a href="#962spaces-in-filenames">section&nbsp;9.6.2</a>, the full URL for this image was:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-0000/02-images/fig%2099-01.png
+
+To access this image from any other page in the same Wiki, it is not necessary to use the full URL, all the pages in the given Wiki are in the subdirectory `/wiki/` or in a subdirectory of a subdirectory.
+
+This means that it is only necessary to include that part of the path from the current page to the image. If the image was to be displayed on the ${\large \color{#446FBD}\text{Home}}$ page for example, the link becomes:
+
+<table name="t-09-19" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+[fig 99.01](./99-0000/02-images/fig%2099-01.png)
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<a href="./99-0000/02-images/fig%2099-01.png"> fig 99.01</a>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+[fig 99.01](./99-0000/02-images/fig%2099-01.png)
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 9.19 &mdash; Link to an image using a relative address
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The `./` at the start of the link is old school command line path terminology that means *“the current directory”*. 
+
+The other similar path commands are:
+
+<table name="t-09-20" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th width="200" align="left">Path Command</th>
+                        <th width="200" align="left">Meaning</th>
+                        <th width="200" align="left">Notes</th>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left"><code>/</code></td>
+                        <td align="left">Move to the root directory </td>
+                        <td align="left">In terms of the Wiki, this is github.com</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left"><code>./</code></td>
+                        <td align="left">The current directory</td>
+                        <td align="left"></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left"><code>../</code></td>
+                        <td align="left">The parent directory</td>
+                        <td align="left">Moves the directory level up one</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="3" align="left"><sup>
+<!-- CAPTION TEXT -->   Table 9.20 &mdash; Path commands
+                    </sup></th></tr>
+</table>
+<br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1586,3 +1684,4 @@ diameter and about four inches thick, weighing 1,000 pounds, called the injector
     - [9.6.2Spaces in filenames](#962spaces-in-filenames)
     - [9.6.3Downloading a `.md` file](#963downloading-a-md-file)
   - [9.7Reference style links](#97reference-style-links)
+  - [9.8Relative links](#98relative-links)
