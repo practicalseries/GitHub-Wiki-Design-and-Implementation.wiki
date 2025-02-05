@@ -889,18 +889,3 @@ Thus the whole link become:
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
-
-- [9Links](#9links)
-  - [9.1Linking to an external web page](#91linking-to-an-external-web-page)
-    - [9.1.1A direct link to a URL](#911a-direct-link-to-a-url)
-    - [9.1.2A link using substitute text](#912a-link-using-substitute-text)
-    - [9.1.3A link using substitute text with tooltip](#913a-link-using-substitute-text-with-tooltip)
-  - [9.2Linking to another page in the same Wiki](#92linking-to-another-page-in-the-same-wiki)
-    - [9.2.1Rules for linking to a Wiki page](#921rules-for-linking-to-a-wiki-page)
-  - [9.3Linking to headings on the current page](#93linking-to-headings-on-the-current-page)
-    - [9.3.1Rules for converting a heading to a link](#931rules-for-converting-a-heading-to-a-link)
-    - [9.3.2An example of a heading link](#932an-example-of-a-heading-link)
-  - [1.1       What are GitHub Wiki pages?](#11what-are-github-wiki-pages)
-    - [9.3.3Heading link with tooltips](#933heading-link-with-tooltips)
-  - [9.4Linking to headings on a different page](#94linking-to-headings-on-a-different-page)
-    - [9.4.1An example of a heading link](#941an-example-of-a-heading-link)
