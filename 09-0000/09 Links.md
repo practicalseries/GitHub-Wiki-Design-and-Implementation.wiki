@@ -1237,14 +1237,23 @@ If the browser does not recognise the file type or is unable to display it (comp
 
 ***It’s a bugger.***
 
-Normally URLs do not have spaces in them, it sometimes leads to confusion, the following is a link to a site that sells pens:
+Normal URLs, the ones you type into a web browser, do not have spaces in them.
 
-&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->[www.penisland.net](http://www.penisland.net)
+Once you get past the top level domain `.com`, `.co.uk` &c. and into subdirectories, then file names can have spaces in them.
 
-And this one sells plants:
+In terms of Wiki pages, we need the filenames for the page to have spaces in them. It is this filename that is used to display the main title for the page on the GitHub site.
 
-&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->[www.molestationnursery.com](https://www.molestationnursery.com)
+This is the page ${\large \color{#446FBD}\text{01\ Introducing\ the\ GitHub\ Wiki}}$:
 
+<table name="f-09-05" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./09-0000/02-images/figm-09-05.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./09-0000/02-images/figm-09-05.png" alt="Wiki page title">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 9.5 &mdash; Wiki page title
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
