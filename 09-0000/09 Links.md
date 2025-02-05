@@ -1338,9 +1338,11 @@ In all the above sections, when linking to another page in the Wiki, the `.md` e
 
 Now let’s say that instead of navigating to the page, you want to download it (or display the source Markdown, *sometime referred to as the raw file*, in a browser), then this is possible.
 
-To do this, the full path to the file must be included (subdirectories &c.), the spaces in the filename must be replaced with <img width="18" src="./09-0000/02-images/figm-09-05a.png?bx=0911" alt="%">${\large \color{#C00000}\text{20}}$ and the `.md` extension must be included. This is the link to the page above, it will open in a browser with the raw Markdown being displayed:
+To do this, the full path to the file must be included (subdirectories &c.), the spaces in the filename must be replaced with <img width="18" src="./09-0000/02-images/figm-09-05a.png?bx=0911" alt="%">${\large \color{#C00000}\text{20}}$ and the `.md` extension must be included. 
 
-&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/01%20Introducing%20the%20GitHub%20Wiki.md
+This is the link to the page above, it will open in a browser with the raw Markdown being displayed:
+
+https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/01%20Introducing%20the%20GitHub%20Wiki.md
 
 
 
