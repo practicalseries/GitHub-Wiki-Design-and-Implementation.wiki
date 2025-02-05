@@ -1419,7 +1419,10 @@ Putting all this together in an example:
 <!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-Developing the pumps was still not as hard as solving the second basic problem of rocket engines: making the propellants burn smoothly once they had reached the combustion chamber. The pumps brought the kerosene and the [LOX][lab01] to a circular metal slab three feet in diameter and about four inches thick, weighing 1,000 pounds, called the injector plate.
+Developing the pumps was still not as hard as solving the second basic problem of rocket engines: 
+making the propellants burn smoothly once they had reached the combustion chamber. 
+The pumps brought the kerosene and the [LOX][lab01] to a circular metal slab three feet in 
+diameter and about four inches thick, weighing 1,000 pounds, called the injector plate.
 
 [lab01]:https://en.wikipedia.org/wiki/Liquid_oxygen
 
@@ -1430,7 +1433,10 @@ Developing the pumps was still not as hard as solving the second basic problem o
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-Developing the pumps was still not as hard as solving the second basic problem of rocket engines: making the propellants burn smoothly once they had reached the combustion chamber. The pumps brought the kerosene and the [LOX][lab01] to a circular metal slab three feet in diameter and about four inches thick, weighing 1,000 pounds, called the injector plate.
+Developing the pumps was still not as hard as solving the second basic problem of rocket engines: 
+making the propellants burn smoothly once they had reached the combustion chamber. 
+The pumps brought the kerosene and the [LOX][lab01] to a circular metal slab three feet in 
+diameter and about four inches thick, weighing 1,000 pounds, called the injector plate.
 
 [lab01]:https://en.wikipedia.org/wiki/Liquid_oxygen
 
