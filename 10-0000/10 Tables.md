@@ -1069,7 +1069,7 @@ What this means is that it is possible to wrap text around a table and this can 
 
 
 <table name="f-10-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Figure row --> <tr><td width="850">
+<!-- Figure row --> <tr><td>
 <table align="right">
   <tr>
     <th>Table 1 H1</th><th> Table 1 H2</th><th> Table 1 H3</th>
@@ -1100,7 +1100,7 @@ tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
 And, as we saw earlier, it also allows two tables to be side by side:
 
 <table name="f-10-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Figure row --> <tr><td>
+<!-- Figure row --> <tr><td width="850">
 <table align="left">
   <tr>
     <th>Table 1 H1</th><th> Table 1 H2</th><th> Table 1 H3</th>
