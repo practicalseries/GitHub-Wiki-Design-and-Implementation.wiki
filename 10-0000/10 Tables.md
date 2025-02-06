@@ -1398,9 +1398,9 @@ This is it between a left aligned table and right aligned table:
 <!-- HTML cell 1 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-1<br>
-1<br>
-1<br>
+1
+1
+1
 1<br>
 1<br>
 1<br>
