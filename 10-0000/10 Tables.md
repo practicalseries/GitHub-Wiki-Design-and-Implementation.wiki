@@ -1586,9 +1586,60 @@ The first cell in row 1 is left-aligned, the second centred and the third right-
 > [!NOTE]<!-- NOTE ALERT -->
 > *The* `align` *attribute can also be applied to a whole row from within the* `<tr>` *tag. E.g.* `<tr align="center">`. *Under these circumstances, the row alignment will be overridden for a particular cell, if that cell has its own* `align` *attribute.*
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 10.2.7<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Vertical alignment
 
+Vertical alignment wasn’t possible with Markdown tables. HTML tables, however, do support vertical alignment with the use of the ${\large \color{#00B050}\text{valign}}$ attribute. 
 
+The ${\large \color{#00B050}\text{valign}}$ attribute works just like the ${\large \color{#00B050}\text{align}}$ attribute but has the values ${\large \color{#00B050}\text{top}}$, ${\large \color{#00B050}\text{middle}}$ and ${\large \color{#00B050}\text{bottom}}$. It works with the `<th>` and `<td>` tags:
+
+<table name="t-10-23" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<table>
+  <tr>
+    <th>Wide Heading 1</th><th>Wide Heading 2</th><th>Wide Heading 3</th>
+  </tr>
+  <tr>
+    <td height="100" valign="top">Row 1a</td><td valign="middle"> Row 1b</td><td valign="bottom"> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+</table>
+```
+<p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table>
+  <tr>
+    <th>Wide Heading 1</th><th>Wide Heading 2</th><th>Wide Heading 3</th>
+  </tr>
+  <tr>
+    <td height="100" valign="top">Row 1a</td><td valign="middle"> Row 1b</td><td valign="bottom"> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+</table>
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.22 &mdash; HTML setting the vertical alignment of a cell
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -1625,3 +1676,4 @@ The first cell in row 1 is left-aligned, the second centred and the third right-
     - [10.2.4Setting the width of a table column](#1024setting-the-width-of-a-table-column)
     - [10.2.5Setting the height of a table row](#1025setting-the-height-of-a-table-row)
     - [10.2.6Horizontal alignment](#1026horizontal-alignment)
+    - [10.2.7Vertical alignment](#1027vertical-alignment)
