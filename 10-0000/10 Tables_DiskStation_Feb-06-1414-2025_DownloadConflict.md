@@ -1,0 +1,459 @@
+<a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
+
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-1000--ebe-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
+
+# 10<!--        🟥H1🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Tables
+
+Tables can be constructed in both Markdown and HTML.
+
+It is fair to say that Markdown tables are very simplistic in nature and do not offer a great deal of flexibility: they always have a heading across the top (vertical headings cannot be accommodated), they have limited alignment capabilities (horizontal alignment is possible, but vertical alignments are not. Similarly the table alignment on the page is not possible) and they do not support the merging of cells.
+
+Markdown tables are only suitable for very straight forward tables.
+
+That said, Markdown tables have the appearance of tables in the Markdown and are easy to understand.
+
+HTML tables on the other hand offer a very great deal of flexibility (they can do all the things listed in the Markdown limitations above) and allow the tables to be used as containers for other things: images, ordered and unordered lists, text blocks &c.
+
+The disadvantage of HTML tables is that they are harder to understand when built in Markdown (each cell is on its own line, it’s harder to identify rows and columns). A second disadvantage is that HTML tables do not lend themselves to the direct import of spreadsheet cells *(this may seem a slightly odd point, but it is a common activity to copy data from a spreadsheet to a Wiki page)* the data has to be manipulated before it can be copied to the Markdown file.
+
+The PracticalSeries Wikis use both types of tables, *but mainly HTML ones*.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 10.1<!--     🟥H2🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown tables
+
+Tables in Markdown are pretty simple; they use the pipe character `|` to separate cells and three or more dashes `---` to identify the column header.
+
+The easiest way to explain it is to show an example:
+
+<table name="t-10-01" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- 🔴🔴🔴 -->
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+| Head 1 | Head 2 | Head 3 |
+|--------|--------|--------|
+| Row 1a | Row 1b | Row 1c |
+| Row 2a | Row 2b | Row 2c |
+| Row 3a | Row 3b | Row 3c |
+| Row 4a | Row 4b | Row 4c |
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr><!-- 🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+| Head 1 | Head 2 | Head 3 |
+|--------|--------|--------|
+| Row 1a | Row 1b | Row 1c |
+| Row 2a | Row 2b | Row 2c |
+| Row 3a | Row 3b | Row 3c |
+| Row 4a | Row 4b | Row 4c |
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.1 &mdash; A simple Markdown table
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The header row is always in bold, and alternate table body rows are shaded light grey `rgb (246,248,250)`, `#F6F8FA`.
+
+Markdown tables are always left aligned on the page.
+
+There is nothing that can be done about this with Markdown tables (however, there is with HTML tables, see <a href="#idxxx">section&nbsp;10.2</a>).
+
+### 10.1.1<!--  🟥H3🟥--><img width="074" height="1" src="https://psop.uk/wi-s" alt="Spacer">Horizontal alignment
+
+By default the text in the heading cells is centred and the text in the body cells is left aligned:
+
+<table name="t-10-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- 🔴🔴🔴 -->
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+| Head 1      | Head 2      | Head 3      |
+|-------------|-------------|-------------|
+| Row 1a      | Row 1b      | Row 1c      |
+| Row 2a text | Row 2b text | Row 2c text |
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr><!-- 🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+| Head 1      | Head 2      | Head 3      |
+|-------------|-------------|-------------|
+| Row 1a      | Row 1b      | Row 1c      |
+| Row 2a text | Row 2b text | Row 2c text |
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.2 &mdash; Markdown table default alignment
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The horizontal alignment can be changed by adding colons (:) to the row of dashes:
+
+<table name="t-10-03" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- 🔴🔴🔴 -->
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+| Head 1      | Head 2      | Head 3      |
+|:------------|:-----------:|------------:|
+| Left        | Centred     | Right       |
+| Row 2a text | Row 2b text | Row 2c text |
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr><!-- 🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+| Head 1      | Head 2      | Head 3      |
+|:------------|:-----------:|------------:|
+| Left        | Centred     | Right       |
+| Row 2a text | Row 2b text | Row 2c text |
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.3 &mdash; Markdown table modified alignments
+                    </sup></th></tr>
+</table>
+
+The colons have the following meanings:
+
+<table name="t-10-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --> <tr>
+                        <th width="100" align="center">Symbol</th>
+                        <th width="300" align="center">Alignment</th>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="center"><code>:---</code></td>
+                        <td align="left">Align left horizontally</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="center"><code>:---:</code></td>
+                        <td align="left">Centred horizontally</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="center"><code>---:</code></td>
+                        <td align="left">Align right horizontally</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.4 &mdash; Markdown horizontal alignment
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+**If the alignment is changed, the heading cells will follow the same alignment.**
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 10.1.2<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Table construction
+
+In the previous example, everything was nicely lined up. Most people do this when building Markdown tables *(I think it’s an inherent sense of neatness)*.
+
+It is not however, necessary. The following works perfectly well:
+
+<table name="t-10-05" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- MARKDOWN HEADER 🔴🔴🔴 -->
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+|Head 1|Head 2|Head 3|
+|:---|:---:|---:|
+|Left| Centred|Right|
+|Row 2a text|Row 2b text|Row 2c text|
+```
+<p> </p></td></tr><!-- MARKDOWN END OF ROW   🔴🔴🔴 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+|Head 1|Head 2|Head 3|
+|:---|:---:|---:|
+|Left| Centred|Right|
+|Row 2a text|Row 2b text|Row 2c text|
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.5 &mdash; Minimalist Markdown table
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The only requirement is that there must be at least three dashes between the pipes in the column header row.
+
+The first and last pipes on each row are not technically needed, GitHub works it out:
+
+<table name="t-10-06" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- MARKDOWN HEADER 🔴🔴🔴 -->
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+Head 1|Head 2|Head 3
+:---|:---:|---:
+Left| Centred|Right
+Row 2a text|Row 2b text|Row 2c text
+```
+<p> </p></td></tr><!-- MARKDOWN END OF ROW   🔴🔴🔴 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+Head 1|Head 2|Head 3
+:---|:---:|---:
+Left| Centred|Right
+Row 2a text|Row 2b text|Row 2c text
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.6 &mdash; Minimalist Markdown table without start and end pipes
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+*Even so, **don’t do this**, other Markdown parsers do need the start and end pipes, plus it makes the table look better in Markdown.*
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 10.1.3<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Vertical line breaks and alignment
+
+It is possible to add additional lines to a cell by using the <br> element (see <a href="06-basic-markdown-and-text-formatting#621forced-line-break">section&nbsp;6.2.1</a>):
+
+<table name="t-10-07" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- MARKDOWN HEADER 🔴🔴🔴 -->
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+| Head 1 | Head 2 | Head 3 |
+|--------|--------|--------|
+| Line 1<br>Line 2<br>Line 3 | Row 1b | Row 1c |
+| Row 2a | Row 2b | Row 2c |
+```
+<p> </p></td></tr><!-- MARKDOWN END OF ROW   🔴🔴🔴 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+| Head 1 | Head 2 | Head 3 |
+|--------|--------|--------|
+| Line 1<br>Line 2<br>Line 3 | Row 1b | Row 1c |
+| Row 2a | Row 2b | Row 2c |
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.7 &mdash; Line breaks in a Markdown table
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The `<br>` forces a line break within the cell.
+
+**The vertical alignment of cells in a Markdown table is always centred**, this can be seen in the alignment of text in the cells Row&nbsp;1b and Row&nbsp;1c. There is nothing that can be done about this alignment in Markdown (**vertical alignment can be changed in HTML tables**, see <a href="#idxxx">section&nbsp;10.2.7</a>).
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 10.1.4<!--  🟥H3🟥--><img width="070" height="1" src="https://psop.uk/wi-s" alt="Spacer">Making columns wider
+
+By default, the width of a column in a table is determined by the longest text in any cell in the column.
+
+It is possible to force a column to a given width by adding special space characters (see <a href="07-special-characters-and-escaping-characters#72special-space-characters">section&nbsp;7.2</a>) such as the em-space `&emsp;` to cells in the header row *(it works in the body text too, but the header row is the most obvious place)*:
+
+<table name="t-10-08" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- MARKDOWN HEADER 🔴🔴🔴 -->
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+| Wide 1 &emsp;&emsp;&emsp; | Head 2 | Head 3 |
+|--------|--------|--------|
+| Row 1a | Row 1b | Row 1c |
+| Row 2a | Row 2b | Row 2c |
+```
+<p> </p></td></tr><!-- MARKDOWN END OF ROW   🔴🔴🔴 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+| Wide 1 &emsp;&emsp;&emsp; | Head 2 | Head 3 |
+|--------|--------|--------|
+| Row 1a | Row 1b | Row 1c |
+| Row 2a | Row 2b | Row 2c |
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.8 &mdash; Changing the width of a column
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+It has to be the special space characters, if the cell is padded with multiple spaces (from the space bar), these will be ignored (see <a href="06-basic-markdown-and-text-formatting#613body-text-markdown-rules">section&nbsp;6.1.3</a>)
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 10.1.5<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Other elements in a table
+
+All the normal forms of emphasis (bold, italic &c.) can be used in tables. Block quotes and alerts however, cannot.
+
+All escape characters, emojis and escape sequences can also be used, as can code fragments (see <a href="pagennn#idxxx">section&nbsp;13</a>) and footnotes (see <a href="pagennn#idxxx">section&nbsp;12.6</a>).
+
+All types of links (see <a href="09-links">section&nbsp;9</a>) and figures (see <a href="pagennn#idxxx">section&nbsp;11</a>) can be used in tables.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 10.1.6<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown table restrictions
+
+This is a list of the things you **can’t do** with Markdown tables:
+
+<table name="l-10-01" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
+    <td><!-- TEXT -->The header row cannot be absent (Markdown tables always have a header row)</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
+    <td><!-- TEXT -->Headers cannot be arranged down a column</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
+    <td><!-- TEXT -->Cells cannot be merged together or spanned</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
+    <td><!-- TEXT -->The table cannot be centred on a page (always left-aligned)</td></tr>
+<!-- LIST ROW 05  --><tr><td valign="top">&#x277A;<!-- 5  --></td>
+    <td><!-- TEXT -->Cells cannot be vertically aligned</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 10.1 &mdash; Markdown table restrictions
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+**HTML tables do not have any of these restrictions** and generally offer much more flexi-bility.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 10.2<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">HTML tables
+
+HTML tables are very dated now *(in HTML terms)*, they have largely been overtaken by grids and flexbox arrangements, unfortunately both of these require CSS and that is forbidden on GitHub markdown pages.
+
+This leaves us with the old-fashioned HTML `<table>`, this has been around pretty much from the start of HTML *(sometime in the 90s)* and has remained largely unchanged ever since. GitHub operates a restricted version of the HTML `<table>` tag (there are something it can’t do, such as change fonts or colours), **but even with these restrictions HTML tables are much more flexible than Markdown tables.**
+
+I’m going to assume a degree of knowledge about HTML tables and how they work, just the basics. If you are completely unfamiliar with HTML tables, I have a website that explains them: [PracticalSeries Basic Guide to HTML tables](https://www.practicalseries.com/1001-webdevelopment/14-01-tables.html#js--140100).
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 10.2.1<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">A basic HTML table
+
+Tables are defined with the `<table>...</table>` element. Each row of a table is enclosed in `<tr>...</tr>` elements and these are stacked one on top of the other. Within a given row, each cell is enclosed in either `<th>...</th>` tags or `<td>...</td>` tags.
+
+The `<th>` tags contain a single cell that acts as a header (*table header* is what it stands for) or label for the column. The `<td`> tags *(table data)* are standard cells within a table that contain some information.
+
+Look at this table for example:
+
+<table name="f-10-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+  <tr>
+    <th>Mileage</th><th>Birmingham</th><th>Liverpool</th><th>London</th><th>Manchester</th><th>Newcastle</th>
+  </tr>
+  <tr align="center">
+    <th>Birmingham</th><td>0</td><td>113</td><td>126</td><td>87</td><td>146</td>
+  </tr>
+  <tr align="center">
+    <th>Liverpool</th><td>113</td><td>0</td><td>221</td><td>34</td><td>174</td>
+  </tr>
+  <tr align="center">
+    <th>London</th><td>126</td><td>221</td><td>0</td><td>209</td><td>283</td>
+  </tr>
+  <tr align="center">
+    <th>Manchester</th><td>87</td><td>34</td><td>209</td><td>0</td><td>145</td>
+  </tr>
+  <tr align="center">
+    <th>Newcastle</th><td>146</td><td>174</td><td>283</td><td>145</td><td>0</td>
+  </tr>
+<!-- CAPTION -->    <tr><th align="center" colspan="6"><sup>
+<!-- CAPTION TEXT -->   Figure 10.1 &mdash; A basic table
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+This table has 6 rows and each row has 6 cells (it’s a 6×6 table). The top row is acting as a header for each of the columns and the first cell in each row is also a header.
+
+At the most basic level, the HTML would be constructed as follows:
+
+<table name="f-10-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./10-0000/02-images/figm-10-02.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="751" src="./10-0000/02-images/figm-10-02.png?bxno=1410" alt="A basic table">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 10.2 &mdash; HTML structure for a basic table
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->

@@ -429,6 +429,71 @@ At the most basic level, the HTML would be constructed as follows:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The HTML for the above table is:
+
+<table name="t-10-09" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+
+<!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<table>
+  <tr>
+    <th>Mileage</th><th>Birmingham</th><th>Liverpool</th><th>London</th><th>Manchester</th><th>Newcastle</th>
+  </tr>
+  <tr>
+    <th>Birmingham</th><td>0</td><td>113</td><td>126</td><td>87</td><td>146</td>
+  </tr>
+  <tr>
+    <th>Liverpool</th><td>0113</td><td>0</td><td>221</td><td>34</td><td>174</td>
+  </tr>
+  <tr>
+    <th>London</th><td>126</td><td>221</td><td>0</td><td>209</td><td>283</td>
+  </tr>
+  <tr>
+    <th>Manchester</th><td>87</td><td>34</td><td>209</td><td>0</td><td>145</td>
+  </tr>
+  <tr>
+    <th>Newcastle</th><td>146</td><td>174</td><td>283</td><td>145</td><td>0</td>
+  </tr>
+</table>
+```
+<p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table>
+  <tr>
+    <th>Mileage</th><th>Birmingham</th><th>Liverpool</th><th>London</th><th>Manchester</th><th>Newcastle</th>
+  </tr>
+  <tr>
+    <th>Birmingham</th><td>0</td><td>113</td><td>126</td><td>87</td><td>146</td>
+  </tr>
+  <tr>
+    <th>Liverpool</th><td>0113</td><td>0</td><td>221</td><td>34</td><td>174</td>
+  </tr>
+  <tr>
+    <th>London</th><td>126</td><td>221</td><td>0</td><td>209</td><td>283</td>
+  </tr>
+  <tr>
+    <th>Manchester</th><td>87</td><td>34</td><td>209</td><td>0</td><td>145</td>
+  </tr>
+  <tr>
+    <th>Newcastle</th><td>146</td><td>174</td><td>283</td><td>145</td><td>0</td>
+  </tr>
+</table>
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.9 &mdash; HTML for a basic table
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
