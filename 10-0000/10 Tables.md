@@ -1513,7 +1513,7 @@ Looking at this table in detail:
 <table name="f-10-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./10-0000/02-images/figm-10-06.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="763" src="./10-0000/02-images/figm-10-06.png" alt="Setting column width">
+<!-- FIGURE -->         <img width="296" src="./10-0000/02-images/figm-10-06.png" alt="Setting column width">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 10.6 &mdash; Measured width of table columns in pixels
