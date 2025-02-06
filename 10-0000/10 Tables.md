@@ -1584,7 +1584,7 @@ The wide headings are just to make the columns wider and the effects more visibl
 The first cell in row 1 is left-aligned, the second centred and the third right-aligned.
 
 > [!NOTE]<!-- NOTE ALERT -->
-> *The* `align` *attribute can also be applied to a whole row from within the* `<tr>` *tag. E.g.* `<tr align="center">`. *Under these circumstances, the row alignment will be overridden for a particular cell, if that cell has its own* `align` *attribute. *
+> *The* `align` *attribute can also be applied to a whole row from within the* `<tr>` *tag. E.g.* `<tr align="center">`. *Under these circumstances, the row alignment will be overridden for a particular cell, if that cell has its own* `align` *attribute.*
 
 
 
