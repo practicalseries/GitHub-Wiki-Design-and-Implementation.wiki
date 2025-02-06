@@ -1087,7 +1087,6 @@ incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostr
 exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute 
 irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat 
 nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa 
-qui officia deserunt mollit anim id est laborum
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
 a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium 
@@ -1098,44 +1097,6 @@ tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-
-
-
-
-
-
-
-
-
-
-
-
-<table name="f-10-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Figure row --> <tr><td>
-<table align="right">
-  <tr>
-    <th>Table 1 H1</th><th> Table 1 H2</th><th> Table 1 H3</th>
-  </tr>
-  <tr>
-    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
-  </tr>
-  <tr>
-    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
-  </tr>
-</table>
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
-a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium 
-tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
-a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium 
-tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
-                    </td></tr>
-<!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 10.3 &mdash; HTML text wrap around a table
-                    </sup></th></tr>
-</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
