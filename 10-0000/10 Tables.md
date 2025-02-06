@@ -410,8 +410,8 @@ Look at this table for example:
   <tr>
     <th>Newcastle</th><td>146</td><td>174</td><td>283</td><td>145</td><td>0</td>
   </tr>
-<!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure cc.1 &mdash; Matilda
+<!-- CAPTION -->    <tr><th align="center" colspan="6"><sup>
+<!-- CAPTION TEXT -->   Figure 10.1 &mdash; A basic table
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
