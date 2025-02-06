@@ -1092,7 +1092,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor
 a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium 
 tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
 </td></tr>
-<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION -->    <tr><th width="850" align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 10.3 &mdash; HTML text wrap around a table
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
