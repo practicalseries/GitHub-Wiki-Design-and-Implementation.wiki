@@ -1130,7 +1130,7 @@ And, as we saw earlier, it also allows two tables to be side by side:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-
+The Table 1 has the ${\large \color{#00B050}\text{align="left"}}$ attribute, Table two has the ${\large \color{#00B050}\text{align="right"}}$ attribute.
 
 
 
