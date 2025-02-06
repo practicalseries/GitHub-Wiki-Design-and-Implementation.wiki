@@ -1385,6 +1385,81 @@ This is it between a left aligned table and right aligned table:
 
 
 
+
+
+<table name="t-cc-nn" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>MHTML and GitHub output
+                    </sup></th></tr>
+                    </tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left" colspan="2">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr>
+<!-- HTML cell 1 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+🟢🟢🟢HTML_CODE_RAW🟢🟢🟢
+```
+<p> </p></td><!-- 🟢HTML END OF CELL 1🟢 -->
+<!-- HTML cell 2 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+🟢🟢🟢HTML_CODE_RAW🟢🟢🟢
+```
+<p> </p></td><!-- 🟢HTML END OF CELL 2🟢 -->
+                    </tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr>
+                        <th align="left" colspan="2">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr>
+<!-- OP cell 1 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+🔵🔵🔵GITHUB_CODE🔵🔵🔵
+
+</td><!-- 🔵OP END CELL 1 (BLANK LINE ABOVE)🔵 -->
+<!-- OP cell 2 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+🔵🔵🔵GITHUB_CODE🔵🔵🔵
+
+</td><!-- 🔵OP END CELL 2 (BLANK LINE ABOVE)🔵 -->
+                    </tr><!-- 🔵GITHUB OUTPUT END🔵 -->
+<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
+<!-- CAPTION TEXT -->Table c.n &mdash; Standard_Markdown_HTML_Output_table_2_COL
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
