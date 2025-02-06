@@ -1231,7 +1231,7 @@ To stop text wrapping around a floating inline object, use a special form of the
 The `<br`> tag supports the ${\large \color{#00B050}\text{clear}}$ attribute. The clear attribute forces a gap until either the ${\large \color{#00B050}\text{left}}$ side, the ${\large \color{#00B050}\text{right}}$ side or ${\large \color{#00B050}\text{all}}$ sides are clear. The ${\large \color{#00B050}\text{all}}$ option is the best one to use: 
 
 
-${\LARGE \color{#00B050}\text{,br\ clear="all">}}$
+&emsp;&emsp;&emsp;<!---🟡🟡-->${\LARGE \color{#00B050}\text{<br\ clear="all">}}$
 
 
 
