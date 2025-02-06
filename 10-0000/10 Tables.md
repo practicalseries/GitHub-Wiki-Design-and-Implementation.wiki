@@ -392,8 +392,6 @@ The `<th>` tags contain a single cell that acts as a header (*table header* is w
 Look at this table for example:
 
 <table name="f-10-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Figure row --> <tr><td>
-<table>
   <tr>
     <th>Mileage</th><th>Birmingham</th><th>Liverpool</th><th>London</th><th>Manchester</th><th>Newcastle</th>
   </tr>
@@ -412,8 +410,6 @@ Look at this table for example:
   <tr>
     <th>Newcastle</th><td>146</td><td>174</td><td>283</td><td>145</td><td>0</td>
   </tr>
-</table>
-                    </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure cc.1 &mdash; Matilda
                     </sup></th></tr>
