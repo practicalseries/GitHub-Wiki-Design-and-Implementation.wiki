@@ -813,7 +813,7 @@ It is possible to have two (or more) tables side by side on the page. Look at th
 
 Two tables one above the other. *Pretty much what you would expect.*
 
-Now change the `<table>` tab for the first table to include the {\large \color{#00B050}\text{align="right"}}$ attribute:
+Now change the `<table>` tab for the first table to include the ${\large \color{#00B050}\text{align="right"}}$ attribute:
 
 <table name="t-10-15" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
@@ -941,7 +941,7 @@ tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
+Changing ${\large \color{#00B050}\text{align="right"}}$ to ${\large \color{#00B050}\text{align="left"}}$ does this:
 
 
 
