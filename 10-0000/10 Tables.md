@@ -1049,8 +1049,49 @@ tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
 </td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+*So what is going on?*
 
+It seems that when the ${\large \color{#00B050}\text{align}}$ attribute is used, it makes the table into a *floating object* (what in HTML terms is called an *inline block element)*.
 
+Normally, when defining a table it starts on a new line and anything that follows it starts on the next new line after the table. HTML elements like this are called *block elements.*
+
+*Inline block elements* do not do this. Inline block elements only take up as much space on a line as they need for their width, the remaining space on the line is taken up with whatever follows the inline block element (I have a website explaining this [here](https://www.practicalseries.com/1001-webdevelopment/06-00-box.html#js--060100)).
+
+It seems that when we use the ${\large \color{#00B050}\text{align}}$ attribute, the table is turning from a block element to an inline block element and then *floating* to whichever position is requested.
+
+At first, I thought this was a peculiarity of GitHub *(I thought GitHub might be doing something either intentionally or unintentionally to make the table an inline object)*, but it is not. When I created my own web page *(a proper web page, not anything to do with GitHub or Markdown)* with a table and did the same experiment, the browser did exactly the same thing. Without the ${\large \color{#00B050}\text{align}}$ attribute, the table is a block element and with it, it is an inline element. *Go figure.*
+
+With ${\large \color{#00B050}\text{align="center"}}$ the table remains an inline element and nothing wraps around it *(I guess this may be because the browser doesn’t know which side to wrap the text to).*
+
+**What this means in practice**
+
+What this means is that it is possible to wrap text around a table and this can look quite nice if that is what you want to do:
+
+<table name="f-10-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table align="right">
+  <tr>
+    <th>Table 1 H1</th><th> Table 1 H2</th><th> Table 1 H3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+</table>
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
+a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium 
+tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
+a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium 
+tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
+
+<!-- CAPTION -->    <tr><th align="center" colspan="6"><sup>
+<!-- CAPTION TEXT -->   Figure 10.3 &mdash; HTML text wrap around a table
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
