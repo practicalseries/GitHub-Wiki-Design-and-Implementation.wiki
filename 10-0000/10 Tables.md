@@ -1087,7 +1087,6 @@ tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
 a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium 
 tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
-
 <!-- CAPTION -->    <tr><th align="center" colspan="6"><sup>
 <!-- CAPTION TEXT -->   Figure 10.3 &mdash; HTML text wrap around a table
                     </sup></th></tr>
