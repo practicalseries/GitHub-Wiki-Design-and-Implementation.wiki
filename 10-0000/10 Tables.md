@@ -1524,6 +1524,8 @@ Row 1 (middle) is exactly 100&nbsp;px high.
 
 > [!NOTE]<!-- NOTE ALERT -->
 > *There is no restriction on the height of a cell (unlike the width where the table has a maximum width to fit on a page), the web page just gets longer to accommodate it.*
+> 
+> *The* `height` *attribute can also be applied to a whole row from within the* `<tr>` *tag. E.g.* `<tr height="100">`. *Under these circumstances, the row height will be overridden if a particular cell, has its own* `height` *attribute with a greater height value.*
 
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
@@ -1630,7 +1632,7 @@ The ${\large \color{#00B050}\text{valign}}$ attribute works just like the ${\lar
   <tr>
     <td height="100" valign="top">Row 1a</td><td valign="middle"> Row 1b</td><td valign="bottom"> Row 1c</td>
   </tr>
-  <tr height="100" valign="top">
+  <tr>
     <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
   </tr>
 </table>
@@ -1649,6 +1651,8 @@ It is perfectly possible to mix horizontal and vertical alignments:
 
 &emsp;&emsp;&emsp;<!---🟡🟡--> ${\large \color{#0050C0}\text{<td\ }\color{#C00000}\text{valign="middle"\ }\color{#1F883D}\text{align="center"}\color{#0050C0}\text{>\ Row\ 1b<}\text{td>}}$
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *The* `valign` *attribute can also be applied to a whole row from within the* `<tr>` *tag. E.g.* `<tr valign="top">`. *Under these circumstances, the row alignment will be overridden for a particular cell, if that cell has its own* `valign` *attribute.*
 
 
 
