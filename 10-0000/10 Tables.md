@@ -164,6 +164,51 @@ The colons have the following meanings:
 
 **If the alignment is changed, the heading cells will follow the same alignment.**
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 10.1.2<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Table construction
+
+In the previous example, everything was nicely lined up. Most people do this when building Markdown tables *(I think it’s an inherent sense of neatness)*.
+
+It is not however, necessary. The following works perfectly well:
+
+<table name="t-10-05" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- MARKDOWN HEADER 🔴🔴🔴 -->
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+|Head 1|Head 2|Head 3|
+|:---|:---:|---:|
+|Left| Centred|Right|
+|Row 2a text|Row 2b text|Row 2c text|
+```
+<p> </p></td></tr><!-- MARKDOWN END OF ROW   🔴🔴🔴 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+|Head 1|Head 2|Head 3|
+|:---|:---:|---:|
+|Left| Centred|Right|
+|Row 2a text|Row 2b text|Row 2c text|
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.5 &mdash; Minimalist Markdown table
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
 
 
 
