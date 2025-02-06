@@ -29,8 +29,6 @@ Tables in Markdown are pretty simple; they use the pipe character `|` to separat
 
 The easiest way to explain it is to show an example:
 
-## 🟥 Standard Markdown, HTML, Output table
-
 <table name="t-10-01" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
                     </sup></th></tr>
@@ -164,7 +162,7 @@ The colons have the following meanings:
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
+**If the alignment is changed, the heading cells will follow the same alignment.**
 
 
 
