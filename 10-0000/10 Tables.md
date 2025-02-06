@@ -1398,7 +1398,7 @@ This is it between a left aligned table and right aligned table:
 <!-- HTML cell 1 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-🟢🟢🟢HTML_CODE_RAW🟢🟢🟢
+1 2 4
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL 1🟢 -->
 <!-- HTML cell 2 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
