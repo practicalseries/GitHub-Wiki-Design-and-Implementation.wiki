@@ -240,7 +240,7 @@ Row 2a text|Row 2b text|Row 2c text
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-Even so, don’t do this, other Markdown parsers do need the start and end pipes, plus it makes the table look better in Markdown.
+*Even so, **don’t do this**, other Markdown parsers do need the start and end pipes, plus it makes the table look better in Markdown.*
 
 
 
