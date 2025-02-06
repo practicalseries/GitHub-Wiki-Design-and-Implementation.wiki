@@ -1630,7 +1630,7 @@ The ${\large \color{#00B050}\text{valign}}$ attribute works just like the ${\lar
   <tr>
     <td height="100" valign="top">Row 1a</td><td valign="middle"> Row 1b</td><td valign="bottom"> Row 1c</td>
   </tr>
-  <tr height="100">
+  <tr height="100" valign="top">
     <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
   </tr>
 </table>
