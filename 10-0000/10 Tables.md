@@ -1069,7 +1069,7 @@ What this means is that it is possible to wrap text around a table and this can 
 
 
 <table name="f-10-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Figure row --> <tr><td>
+<!-- Figure row --> <tr><td width="850">
 <table align="right">
   <tr>
     <th>Table 1 H1</th><th> Table 1 H2</th><th> Table 1 H3</th>
