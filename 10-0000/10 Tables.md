@@ -242,6 +242,49 @@ Row 2a text|Row 2b text|Row 2c text
 
 *Even so, **don’t do this**, other Markdown parsers do need the start and end pipes, plus it makes the table look better in Markdown.*
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 10.1.3<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Vertical line breaks and alignment
+
+It is possible to add additional lines to a cell by using the <br> element (see <a href="06-basic-markdown-and-text-formatting#621forced-line-break">section&nbsp;6.2.1</a>):
+
+<table name="t-10-07" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- MARKDOWN HEADER 🔴🔴🔴 -->
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+| Head 1 | Head 2 | Head 3 |
+|--------|--------|--------|
+| Line 1<br>Line 2<br>Line 3 | Row 1b | Row 1c |
+| Row 2a | Row 2b | Row 2c |
+```
+<p> </p></td></tr><!-- MARKDOWN END OF ROW   🔴🔴🔴 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+| Head 1 | Head 2 | Head 3 |
+|--------|--------|--------|
+| Line 1<br>Line 2<br>Line 3 | Row 1b | Row 1c |
+| Row 2a | Row 2b | Row 2c |
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.7 &mdash; Line breaks in a Markdown table
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The `<br>` forces a line break within the cell.
+
+The vertical alignment of cells in a Markdown table is always centred, this can be seen in the alignment of text in the cells Row 1B and Row 1c. There is nothing that can be done about this alignment in Markdown **(vertical alignment can be changed in HTML tables, see <a href="#idxxx">section&nbsp;10.2.7</a>).**
+
 
 
 
