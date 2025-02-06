@@ -1063,7 +1063,8 @@ At first, I thought this was a peculiarity of GitHub *(I thought GitHub might be
 
 With ${\large \color{#00B050}\text{align="center"}}$ the table remains an inline element and nothing wraps around it *(I guess this may be because the browser doesn’t know which side to wrap the text to).*
 
-**What this means in practice**
+<br><br>
+#### <!--       🟥H4🟥--><u>What this means in practice<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 What this means is that it is possible to wrap text around a table and this can look quite nice if that is what you want to do:
 
@@ -1132,6 +1133,7 @@ And, as we saw earlier, it also allows two tables to be side by side:
 
 The Table 1 has the ${\large \color{#00B050}\text{align="left"}}$ attribute, Table 2 has the ${\large \color{#00B050}\text{align="right"}}$ attribute.
 
+<br><br>
 #### <!--       🟥H4🟥--><u>The problem with the align attribute<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 **Yes, there is a problem.** Once you open up the inline block elements and have them floating left and right, things get a bit carried away. Look at the following:
@@ -1213,19 +1215,23 @@ tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
                     </sup></th></tr>
 </table> 
 
+This is the code for the side-by-side, but with some lorem ipsum text afterwards.
+
+**It probably isn’t what is wanted.**
+
+**The problem is that once you start down the route of making elements float (turn them into inline elements), it’s hard to put the genie back in the bottle.**
+
+<br><br>
+#### <!--       🟥H4🟥--><u>How to stop text wrapping<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+Fortunately it is quite easy to stop the text (and anything else) from wrapping around these floating inline objects *(although it took me ages to find out how).*
+
+To stop text wrapping around a floating inline object, use a special form of the line break command `<br>`.
+
+The `<br`> tag supports the ${\large \color{#00B050}\text{clear}}$ attribute. The clear attribute forces a gap until either the ${\large \color{#00B050}\text{left}}$ side, the ${\large \color{#00B050}\text{right}}$ side or ${\large \color{#00B050}\text{all}}$ sides are clear. The ${\large \color{#00B050}\text{all}}$ option is the best one to use: 
 
 
-
-
-
-
-
-
-
-
-
-
-
+${\LARGE \color{#00B050}\text{,br\ clear="all">}}$
 
 
 
