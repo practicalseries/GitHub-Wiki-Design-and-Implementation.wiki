@@ -1319,12 +1319,31 @@ Using the ${\large \color{#C00000}\text{<br\ clear="all">}}$ tag after any float
 This is it between a left aligned table and right aligned table:
 
 <table name="t-10-19" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+<!-- TOP & WIDTH --><tr><th colspan="2" width="850" align="right"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
-                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th colspan="2" align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
                     </tr>
-<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+<!-- HTML row -->   <tr><td>
+```
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17</td>
+<td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
 <table align="left">
@@ -1347,9 +1366,9 @@ This is it between a left aligned table and right aligned table:
 ```
 <p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
 <!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
-                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                        <th colspan="2" align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
-<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT row -->    <tr><td colspan="2" align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 <table align="left">
   <tr>
@@ -1370,7 +1389,7 @@ This is it between a left aligned table and right aligned table:
 </table>
 
 </td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
-<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
 <!-- CAPTION TEXT -->Table 10.19 &mdash; HTML left and right align table without wrap
                     </sup></th></tr>
 </table>
