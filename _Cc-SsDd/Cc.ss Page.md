@@ -71,7 +71,7 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 ### 2.2.10<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 10.1.1<!--  🟥H3🟥--><img width="074" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 10.1.2<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
-### 10.1.4<!--  🟥H3🟥--><img width="069" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
+### 10.1.4<!--  🟥H3🟥--><img width="070" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 12.1.2<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 12.13.5<!-- 🟥H3🟥--><img width="060" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### 14.18.21<!--🟥H3🟥--><img width="052" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
@@ -1121,6 +1121,15 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 ## 🟥 Offsite direct link
 
 &emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://docs.github.com/en/enterprise-cloud@latest
+
+
+## 🟥 Configured link
+
+<!--  6.2.1   --> <a href="06-basic-markdown-and-text-formatting#621forced-line-break">section&nbsp;6.2.1</a>
+<!--  7.2     --> <a href="07-special-characters-and-escaping-characters#72special-space-characters">section&nbsp;7.2</a>
+
+
+
 
 
 <br><br><br>
