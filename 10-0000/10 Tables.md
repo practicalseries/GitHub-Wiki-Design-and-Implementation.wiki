@@ -1661,7 +1661,7 @@ ${\large \color{#00B050}\text{<td\ valign="middle"\ align="center">\ Row\ 1b</td
 
 
 
-${\large \color{#00B050}\text{<td\ valign="middle"\ align="center">\ Row\ 1b</td>}}$
+
 
 Would centre the text both horizontally and vertically.
 
