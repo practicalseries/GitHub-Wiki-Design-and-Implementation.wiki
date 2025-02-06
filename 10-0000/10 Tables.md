@@ -445,19 +445,19 @@ The HTML for the above table is:
   <tr>
     <th>Mileage</th><th>Birmingham</th><th>Liverpool</th><th>London</th><th>Manchester</th><th>Newcastle</th>
   </tr>
-  <tr>
+  <tr align="center">
     <th>Birmingham</th><td>0</td><td>113</td><td>126</td><td>87</td><td>146</td>
   </tr>
-  <tr>
-    <th>Liverpool</th><td>0113</td><td>0</td><td>221</td><td>34</td><td>174</td>
+  <tr align="center">
+    <th>Liverpool</th><td>113</td><td>0</td><td>221</td><td>34</td><td>174</td>
   </tr>
-  <tr>
+  <tr align="center">
     <th>London</th><td>126</td><td>221</td><td>0</td><td>209</td><td>283</td>
   </tr>
-  <tr>
+  <tr align="center">
     <th>Manchester</th><td>87</td><td>34</td><td>209</td><td>0</td><td>145</td>
   </tr>
-  <tr>
+  <tr align="center">
     <th>Newcastle</th><td>146</td><td>174</td><td>283</td><td>145</td><td>0</td>
   </tr>
 </table>
@@ -472,19 +472,19 @@ The HTML for the above table is:
   <tr>
     <th>Mileage</th><th>Birmingham</th><th>Liverpool</th><th>London</th><th>Manchester</th><th>Newcastle</th>
   </tr>
-  <tr>
+  <tr align="center">
     <th>Birmingham</th><td>0</td><td>113</td><td>126</td><td>87</td><td>146</td>
   </tr>
-  <tr>
-    <th>Liverpool</th><td>0113</td><td>0</td><td>221</td><td>34</td><td>174</td>
+  <tr align="center">
+    <th>Liverpool</th><td>113</td><td>0</td><td>221</td><td>34</td><td>174</td>
   </tr>
-  <tr>
+  <tr align="center">
     <th>London</th><td>126</td><td>221</td><td>0</td><td>209</td><td>283</td>
   </tr>
-  <tr>
+  <tr align="center">
     <th>Manchester</th><td>87</td><td>34</td><td>209</td><td>0</td><td>145</td>
   </tr>
-  <tr>
+  <tr align="center">
     <th>Newcastle</th><td>146</td><td>174</td><td>283</td><td>145</td><td>0</td>
   </tr>
 </table>
