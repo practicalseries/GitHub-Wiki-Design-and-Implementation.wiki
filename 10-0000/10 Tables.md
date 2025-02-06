@@ -398,16 +398,16 @@ Look at this table for example:
   <tr align="center">
     <th>Birmingham</th><td>0</td><td>113</td><td>126</td><td>87</td><td>146</td>
   </tr>
-  <tr>
+  <tr align="center">
     <th>Liverpool</th><td>113</td><td>0</td><td>221</td><td>34</td><td>174</td>
   </tr>
-  <tr>
+  <tr align="center">
     <th>London</th><td>126</td><td>221</td><td>0</td><td>209</td><td>283</td>
   </tr>
-  <tr>
+  <tr align="center">
     <th>Manchester</th><td>87</td><td>34</td><td>209</td><td>0</td><td>145</td>
   </tr>
-  <tr>
+  <tr align="center">
     <th>Newcastle</th><td>146</td><td>174</td><td>283</td><td>145</td><td>0</td>
   </tr>
 <!-- CAPTION -->    <tr><th align="center" colspan="6"><sup>
