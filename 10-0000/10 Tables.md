@@ -1395,26 +1395,28 @@ This is it between a left aligned table and right aligned table:
                         <th align="left" colspan="2">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
                     </tr>
 <!-- HTML row -->   <tr>
-<!-- HTML cell 1 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+<!-- HTML cell 1 -->  <td align="right"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-1
-1
-1
-1<br>
-1<br>
-1<br>
-1<br>
-1<br>
-1<br>
-1<br>
-1<br>
-1<br>
-1<br>
-1<br>
-1<br>
-1<br>
-1<br>
+ 1
+ 2
+ 3
+ 4
+ 5
+ 6
+ 7
+ 8
+ 9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL 1🟢 -->
 <!-- HTML cell 2 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
