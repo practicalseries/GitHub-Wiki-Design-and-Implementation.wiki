@@ -1125,7 +1125,7 @@ And, as we saw earlier, it also allows two tables to be side by side:
   </tr>
 </table>
 </td></tr>
-<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION -->    <tr><th width="850" align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 10.4 &mdash; HTML two tables side by side
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
