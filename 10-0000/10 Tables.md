@@ -379,9 +379,13 @@ This leaves us with the old-fashioned HTML `<table>`, this has been around prett
 
 I’m going to assume a degree of knowledge about HTML tables and how they work, just the basics. If you are completely unfamiliar with HTML tables, I have a website that explains them: [PracticalSeries Basic Guide to HTML tables](https://www.practicalseries.com/1001-webdevelopment/14-01-tables.html#js--140100).
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 10.2.1<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">A basic HTML table
 
-
+Tables are defined with the `<table>...</table>` element. Each row of a table is enclosed in `<tr>...</tr>` elements and these are stacked one on top of the other. Within a given row, each cell is enclosed in either `<th>...</th>` tags or `<td>...</td>` tags.
 
 
 
