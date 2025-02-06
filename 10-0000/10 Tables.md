@@ -1213,7 +1213,7 @@ tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 10.17 &mdash; HTML problems with floating tables
                     </sup></th></tr>
-</table> 
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) --> 
 
 This is the code for the side-by-side, but with some lorem ipsum text afterwards.
 
@@ -1373,7 +1373,7 @@ This is it between a left aligned table and right aligned table:
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 10.19 &mdash; HTML left and right align table without wrap
                     </sup></th></tr>
-</table>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 > [!NOTE]<!-- NOTE ALERT -->
 > *There doesn’t have to be blank lines around the* `<br clear="all">` *tag.*
@@ -1388,8 +1388,50 @@ With Markdown tables the width of the table could only be adjusted by adding spe
 
 With HTML things are a bit more sophisticated, the `<th>` and `<td>` tags support the ${\large \color{#00B050}\text{width}}$ attribute, this can be used to specify the width of the cell (and thus the column) in pixels . The ${\large \color{#00B050}\text{width}}$ attribute is in the form ${\large \color{#00B050}\text{width="w"}}$ where he ${\large \color{#00B050}\text{w}}$ is the required width in pixels:
 
+<table name="t-10-20" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
+```html
+<table>
+  <tr>
+    <th width="300">Head 1</th><th width="250">Head 2</th><th width="200">Head 3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+</table>
+```
+<p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
+<table>
+  <tr>
+    <th width="300">Head 1</th><th width="250">Head 2</th><th width="200">Head 3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+</table>
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.20 &mdash; Setting the width of table columns in pixels
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
