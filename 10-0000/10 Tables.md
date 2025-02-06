@@ -1516,7 +1516,7 @@ Looking at this table in detail:
 <!-- FIGURE -->         <img width="296" src="./10-0000/02-images/figm-10-06.png" alt="Setting column width">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 10.6 &mdash; Measured width of table columns in pixels
+<!-- CAPTION TEXT -->   Figure 10.6 &mdash; Measured height of table rows in pixels
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
