@@ -1085,7 +1085,7 @@ What this means is that it is possible to wrap text around a table and this can 
 "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor 
 incididunt ut labore et dolore magna aliqua. Ut enim minim veniam, quis nostrud 
 exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute 
-irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat 
+irure dolor in reprehenderit voluptate velit esse cillum dolore eu fugiat 
 nulla pariatur. Excepteur sint occaecat cupidatat proident. 
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
