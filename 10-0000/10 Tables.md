@@ -1378,98 +1378,13 @@ This is it between a left aligned table and right aligned table:
 > [!NOTE]<!-- NOTE ALERT -->
 > *There doesn’t have to be blank lines around the* `<br clear="all">` *tag.*
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 10.2.2<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 
 
-
-
-
-
-
-
-
-<table name="t-cc-nn" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>MHTML and GitHub output
-                    </sup></th></tr>
-                    </tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-<!-- Header row --> <tr>
-                        <th width="50" align="left" colspan="2">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
-                    </tr>
-<!-- HTML row -->   <tr>
-<!-- HTML cell 1 -->  <td align="right"><br><!-- 🟢HTML BELOW🟢 -->
-
-` 1`<br>
-` 2`<br>
-` 3`<br>
-` 4`<br>
-` 5`<br>
-` 6`<br>
-` 7`<br>
-` 8`<br>
-` 9`<br>
-`10`<br>
-`11`<br>
-`12`<br>
-`13`<br>
-`14`<br>
-`15`<br>
-`16`<br>
-`17`<br>
-`18`<br>
-
-<p> </p></td><!-- 🟢HTML END OF CELL 1🟢 -->
-<!-- HTML cell 2 -->  <td width="800" align="left"><br><!-- 🟢HTML BELOW🟢 -->
-
-```html
-<table align="left">
-  <tr>
-    <th>Table 1 H1</th><th> Table 1 H2</th><th> Table 1 H3</th>
-  </tr>
-  <tr>
-    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
-  </tr>
-</table>
-<br clear="all">
-<table align="right">
-  <tr>
-    <th>Table 2 H1</th><th> Table 2 H2</th><th> Table 2 H3</th>
-  </tr>
-  <tr>
-    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
-  </tr>
-</table>
-```
-<p> </p></td><!-- 🟢HTML END OF CELL 2🟢 -->
-                    </tr><!-- 🟢HTML END OF ROW🟢 -->
-<!-- Header row --> <tr>
-                        <th align="left" colspan="2">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-                    </tr>
-<!-- GIT row -->    <tr>
-<!-- OP cell 1 -->    <td colspan="2" align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-<table align="left">
-  <tr>
-    <th>Table 1 H1</th><th> Table 1 H2</th><th> Table 1 H3</th>
-  </tr>
-  <tr>
-    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
-  </tr>
-</table>
-<br clear="all">
-<table align="right">
-  <tr>
-    <th>Table 2 H1</th><th> Table 2 H2</th><th> Table 2 H3</th>
-  </tr>
-  <tr>
-    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
-  </tr>
-</table>
-
-</td><!-- 🔵OP END CELL 1 (BLANK LINE ABOVE)🔵 -->
-                    </tr><!-- 🔵GITHUB OUTPUT END🔵 -->
-<!-- CAPTION -->    <tr><th width="850" align="left" colspan="2"><sup>
-<!-- CAPTION TEXT -->Table c.n &mdash; Standard_Markdown_HTML_Output_table_2_COL
-                    </sup></th></tr>
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
