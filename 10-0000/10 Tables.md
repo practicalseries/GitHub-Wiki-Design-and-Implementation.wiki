@@ -1067,7 +1067,9 @@ With ${\large \color{#00B050}\text{align="center"}}$ the table remains an inline
 
 What this means is that it is possible to wrap text around a table and this can look quite nice if that is what you want to do:
 
+
 <table name="f-10-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
 <table align="right">
   <tr>
     <th>Table 1 H1</th><th> Table 1 H2</th><th> Table 1 H3</th>
@@ -1087,7 +1089,47 @@ tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
 a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium 
 tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
-<!-- CAPTION -->    <tr><th align="center" colspan="6"><sup>
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 10.3 &mdash; HTML text wrap around a table
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table name="f-10-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<table align="right">
+  <tr>
+    <th>Table 1 H1</th><th> Table 1 H2</th><th> Table 1 H3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+</table>
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
+a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium 
+tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
+a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium 
+tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 10.3 &mdash; HTML text wrap around a table
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
