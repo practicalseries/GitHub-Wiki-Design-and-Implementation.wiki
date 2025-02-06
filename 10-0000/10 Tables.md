@@ -1342,7 +1342,9 @@ This is it between a left aligned table and right aligned table:
 14
 15
 16
-17</td>
+17
+```
+</td>
 <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
