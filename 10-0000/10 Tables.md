@@ -1416,7 +1416,6 @@ This is it between a left aligned table and right aligned table:
 16
 17
 18
-
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL 1🟢 -->
 <!-- HTML cell 2 -->  <td width="450" align="left"><br><!-- 🟢HTML BELOW🟢 -->
@@ -1468,7 +1467,7 @@ This is it between a left aligned table and right aligned table:
 
 </td><!-- 🔵OP END CELL 1 (BLANK LINE ABOVE)🔵 -->
                     </tr><!-- 🔵GITHUB OUTPUT END🔵 -->
-<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
+<!-- CAPTION -->    <tr><th width="850" align="left" colspan="2"><sup>
 <!-- CAPTION TEXT -->Table c.n &mdash; Standard_Markdown_HTML_Output_table_2_COL
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
