@@ -1641,7 +1641,15 @@ The ${\large \color{#00B050}\text{valign}}$ attribute works just like the ${\lar
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The ${\large \color{#00B050}\text{height="100"}}$ just makes the row higher so the effects can be seen. This results in the following table:
 
+The first cell is top-aligned, the second aligned in the middle and the third bottom-aligned.
+
+It is perfectly possible to mix horizontal and vertical alignments:
+
+&emsp;&emsp;&emsp;<!---🟡🟡--> ${\large \color{#00B050}\text{<td\ valign="middle"\ align="center">\ Row\ 1b</td>}}$
+
+Would centre the text both horizontally and vertically.
 
 
 
