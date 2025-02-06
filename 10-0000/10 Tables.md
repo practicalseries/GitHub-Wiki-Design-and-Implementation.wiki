@@ -624,6 +624,10 @@ The `<table>` tag accepts the ${\large \color{#00B050}\text{align}}$ attribute a
 
 The ${\large \color{#00B050}\text{align="center"}}$ in the first line of the above centres the table on the page.
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *Center uses the American spelling*
+
+
 Using ${\large \color{#00B050}\text{align="right"}}$ positions the table on the right of the page:
 
 <table name="t-10-12" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
@@ -993,7 +997,7 @@ tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
 </td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
+And finally, ${\large \color{#00B050}\text{align="center"}}$ gives:
 
 
 
