@@ -1647,7 +1647,7 @@ The first cell is top-aligned, the second aligned in the middle and the third bo
 
 It is perfectly possible to mix horizontal and vertical alignments:
 
-${\large \color{#00B050}\text{<td\ valign="middle"\ align="center">\ Row\ 1b<}}$
+${\large \color{#00B050}\text{<td\ valign="middle"\ align="center">\ Row\ 1b<}\text{td>}}$
 
 
 
