@@ -1386,7 +1386,7 @@ This is it between a left aligned table and right aligned table:
 
 With Markdown tables the width of the table could only be adjusted by adding special space characters to for the columns to be wider.
 
-With HTML things are a bit more sophisticated, the `<th>` and `<td>` tags support the ${\large \color{#00B050}\text{width}}$ attribute, this can be used to specify the width of the cell (and thus the column) in pixels . The ${\large \color{#00B050}\text{width}}$ attribute is in the form ${\large \color{#00B050}\text{width="w"}}$ where he ${\large \color{#00B050}\text{w}}$ is the required width in pixels:
+With HTML things are a bit more sophisticated, the `<th>` and `<td>` tags support the ${\large \color{#00B050}\text{width}}$ attribute, this can be used to specify the width of the cell (and thus the column) in pixels<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a>. The ${\large \color{#00B050}\text{width}}$ attribute is in the form ${\large \color{#00B050}\text{width="w"}}$ where he ${\large \color{#00B050}\text{w}}$ is the required width in pixels:
 
 <table name="t-10-20" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
@@ -1445,6 +1445,8 @@ Looking at this table in detail:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *The maximum width of a table is 896 px (see <a href="06-basic-markdown-and-text-formatting#611body-text-responsive-design">section&nbsp;6.1.1</a>). If the width values add up to more than this, then the widths will reduce in proportion (ish) until they fit the page area . This reduction feature is done by the browser rather than GitHub and the exact result depends on the browser being used.*
 
 
 
@@ -1467,11 +1469,12 @@ Looking at this table in detail:
 
 
 
+<hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
+<a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
+<br><br><br>
 
-
-
-
-
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->TThe width attribute usually sets the width of the element in pixels, this is the default. It can also set the width as a percentage of the containing element width. This percentage measure is no longer supported *(it was very confusing)* and only the default pixel measurement is now used.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
