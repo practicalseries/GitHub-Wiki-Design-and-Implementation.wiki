@@ -1375,6 +1375,8 @@ This is it between a left aligned table and right aligned table:
                     </sup></th></tr>
 </table>
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *There doesn’t have to be blank lines around the* `<br clear="all">` *tag.*
 
 
 
