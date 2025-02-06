@@ -1397,7 +1397,7 @@ This is it between a left aligned table and right aligned table:
 <!-- HTML row -->   <tr>
 <!-- HTML cell 1 -->  <td align="right"><br><!-- 🟢HTML BELOW🟢 -->
 
-```html
+`
  1
  2
  3
@@ -1416,7 +1416,7 @@ This is it between a left aligned table and right aligned table:
 16
 17
 18
-```
+`
 <p> </p></td><!-- 🟢HTML END OF CELL 1🟢 -->
 <!-- HTML cell 2 -->  <td width="800" align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
