@@ -678,6 +678,59 @@ Using ${\large \color{#00B050}\text{align="right"}}$ positions the table on the 
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+Finally ${\large \color{#00B050}\text{align="left"}}$ is the same as the default arrangement:
+
+<table name="t-10-13" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<table align="left">
+  <tr>
+    <th>Head 1</th><th>Head 2</th><th>Head 3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+  <tr>
+    <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
+  </tr>
+</table>
+
+```
+<p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table align="left">
+  <tr>
+    <th>Head 1</th><th>Head 2</th><th>Head 3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+  <tr>
+    <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
+  </tr>
+</table>
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.13 &mdash; HTML left aligned table
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
