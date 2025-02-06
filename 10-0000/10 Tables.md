@@ -367,13 +367,17 @@ This is a list of the things you **can’t do** with Markdown tables:
 
 **HTML tables do not have any of these restrictions** and generally offer much more flexi-bility.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 10.2<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">HTML tables
 
+HTML tables are very dated now *(in HTML terms)*, they have largely been overtaken by grids and flexbox arrangements, unfortunately both of these require CSS and that is forbidden on GitHub markdown pages.
 
+This leaves us with the old-fashioned HTML `<table>`, this has been around pretty much from the start of HTML *(sometime in the 90s)* and has remained largely unchanged ever since. GitHub operates a restricted version of the HTML `<table>` tag (there are something it can’t do, such as change fonts or colours), **but even with these restrictions HTML tables are much more flexible than Markdown tables.**
 
-
-
-
+I’m going to assume a degree of knowledge about HTML tables and how they work, just the basics. If you are completely unfamiliar with HTML tables, I have a website that explains them: [PracticalSeries Basic Guide to HTML tables](https://www.practicalseries.com/1001-webdevelopment/14-01-tables.html#js--140100).
 
 
 
