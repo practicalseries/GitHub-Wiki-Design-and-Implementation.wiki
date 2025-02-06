@@ -629,7 +629,6 @@ Using ${\large \color{#00B050}\text{align="right"}}$ positions the table on the 
 <table name="t-10-12" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
                     </sup></th></tr>
-
 <!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
                         <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
                     </tr>
