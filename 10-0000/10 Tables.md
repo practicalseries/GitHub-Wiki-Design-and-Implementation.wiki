@@ -422,7 +422,7 @@ At the most basic level, the HTML would be constructed as follows:
 <table name="f-10-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./10-0000/02-images/figm-10-02.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="751" src="./10-0000/02-images/figm-10-02.png" alt="A basic table">
+<!-- FIGURE -->         <img width="751" src="./10-0000/02-images/figm-10-02.png?bxno=1410" alt="A basic table">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 10.2 &mdash; HTML structure for a basic table
