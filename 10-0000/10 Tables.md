@@ -1113,7 +1113,7 @@ And, as we saw earlier, it also allows two tables to be side by side:
   </tr>
 </table>
 
-<table align="left">
+<table align="right">
   <tr>
     <th>Table 2 H1</th><th> Table 2 H2</th><th> Table 2 H3</th>
   </tr>
