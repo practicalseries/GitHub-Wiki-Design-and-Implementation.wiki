@@ -1477,7 +1477,7 @@ The height attribute is in the form ${\large \color{#00B050}\text{height="h"}}$ 
     <th>Head 1</th><th>Head 2</th><th>Head 3</th>
   </tr>
   <tr>
-    <td height="300">Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+    <td height="100">Row 1a</td><td> Row 1b</td><td> Row 1c</td>
   </tr>
   <tr>
     <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
@@ -1495,7 +1495,7 @@ The height attribute is in the form ${\large \color{#00B050}\text{height="h"}}$ 
     <th>Head 1</th><th>Head 2</th><th>Head 3</th>
   </tr>
   <tr>
-    <td height="300">Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+    <td height="100">Row 1a</td><td> Row 1b</td><td> Row 1c</td>
   </tr>
   <tr>
     <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
