@@ -1526,11 +1526,65 @@ Row 1 (middle) is exactly 100&nbsp;px high.
 > *There is no restriction on the height of a cell (unlike the width where the table has a maximum width to fit on a page), the web page just gets longer to accommodate it.*
 
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 10.2.6<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Horizontal alignment
 
+The ${\large \color{#00B050}\text{align="left"}}$, ${\large \color{#00B050}\text{align="center"}}$ and ${\large \color{#00B050}\text{align="right"}}$ attributes of <a href="#1022aligning-a-table-on-a-page">section&nbsp;10.2.2</a> and <a href="#1023text-wrap-and-side-by-side-tables">section&nbsp;10.2.3</a> that were used to align the table on the page can also be used in the <th> and <td> tags to align text within a cell:
 
+<table name="t-10-22" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
+```html
+<table>
+  <tr>
+    <th>Wide Heading 1</th><th>Wide Heading 2</th><th>Wide Heading 3</th>
+  </tr>
+  <tr>
+    <td td align="left">Row 1a</td><td align="center"> Row 1b</td><td align="right"> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+</table>
+```
+<p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
+<table>
+  <tr>
+    <th>Wide Heading 1</th><th>Wide Heading 2</th><th>Wide Heading 3</th>
+  </tr>
+  <tr>
+    <td td align="left">Row 1a</td><td align="center"> Row 1b</td><td align="right"> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+</table>
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.22 &mdash; HTML setting the horizontal alignment of text in a cell
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The wide headings are just to make the columns wider and the effects more visible.
+
+The first cell in row 1 is left-aligned, the second centred and the third right-aligned.
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *The `align` attribute can also be applied to a whole row from within the `<tr>` tag. E.g. `<tr align="center">`*
 
 
 
@@ -1552,3 +1606,22 @@ Row 1 (middle) is exactly 100&nbsp;px high.
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
+
+- [10Tables](#10tables)
+  - [10.1Markdown tables](#101markdown-tables)
+    - [10.1.1Horizontal alignment](#1011horizontal-alignment)
+    - [10.1.2Table construction](#1012table-construction)
+    - [10.1.3Vertical line breaks and alignment](#1013vertical-line-breaks-and-alignment)
+    - [10.1.4Making columns wider](#1014making-columns-wider)
+    - [10.1.5Other elements in a table](#1015other-elements-in-a-table)
+    - [10.1.6Markdown table restrictions](#1016markdown-table-restrictions)
+  - [10.2HTML tables](#102html-tables)
+    - [10.2.1A basic HTML table](#1021a-basic-html-table)
+    - [10.2.2Aligning a table on a page](#1022aligning-a-table-on-a-page)
+    - [10.2.3Text wrap and side-by-side tables](#1023text-wrap-and-side-by-side-tables)
+      - [What this means in practice     ](#what-this-means-in-practice)
+      - [The problem with the align attribute     ](#the-problem-with-the-align-attribute)
+      - [How to stop text wrapping     ](#how-to-stop-text-wrapping)
+    - [10.2.4Setting the width of a table column](#1024setting-the-width-of-a-table-column)
+    - [10.2.5Setting the height of a table row](#1025setting-the-height-of-a-table-row)
+    - [10.2.6Horizontal alignment](#1026horizontal-alignment)
