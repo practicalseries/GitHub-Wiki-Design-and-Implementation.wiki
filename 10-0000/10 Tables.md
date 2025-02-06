@@ -1326,6 +1326,7 @@ This is it between a left aligned table and right aligned table:
                     </tr>
 <!-- HTML row -->   <tr><td>
 ```md
+
 1
 2
 3
@@ -1343,6 +1344,7 @@ This is it between a left aligned table and right aligned table:
 15
 16
 17
+
 ```
 </td>
 <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
