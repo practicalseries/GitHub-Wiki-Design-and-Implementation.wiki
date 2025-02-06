@@ -1433,6 +1433,17 @@ With HTML things are a bit more sophisticated, the `<th>` and `<td>` tags suppor
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+Looking at this table in detail:
+
+<table name="f-10-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./10-0000/02-images/figm-10-05.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./10-0000/02-images/figm-10-05.png" alt="Setting column width">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 10.6 &mdash; Setting the width of table columns in pixels
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
