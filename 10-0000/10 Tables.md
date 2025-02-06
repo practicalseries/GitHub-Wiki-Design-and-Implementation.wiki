@@ -392,14 +392,14 @@ The `<th>` tags contain a single cell that acts as a header (*table header* is w
 Look at this table for example:
 
 <table name="f-10-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
-  <tr>
+  <tr align="center">
     <th>Mileage</th><th>Birmingham</th><th>Liverpool</th><th>London</th><th>Manchester</th><th>Newcastle</th>
   </tr>
   <tr>
     <th>Birmingham</th><td>0</td><td>113</td><td>126</td><td>87</td><td>146</td>
   </tr>
   <tr>
-    <th>Liverpool</th><td>0113</td><td>0</td><td>221</td><td>34</td><td>174</td>
+    <th>Liverpool</th><td>113</td><td>0</td><td>221</td><td>34</td><td>174</td>
   </tr>
   <tr>
     <th>London</th><td>126</td><td>221</td><td>0</td><td>209</td><td>283</td>
