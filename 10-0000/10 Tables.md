@@ -387,8 +387,37 @@ I’m going to assume a degree of knowledge about HTML tables and how they work,
 
 Tables are defined with the `<table>...</table>` element. Each row of a table is enclosed in `<tr>...</tr>` elements and these are stacked one on top of the other. Within a given row, each cell is enclosed in either `<th>...</th>` tags or `<td>...</td>` tags.
 
+The `<th>` tags contain a single cell that acts as a header (*table header* is what it stands for) or label for the column. The `<td`> tags *(table data)* are standard cells within a table that contain some information.
 
+Look at this table for example:
 
+<table name="f-10-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<table>
+  <tr>
+    <th>Mileage</th><th>Birmingham</th><th>Liverpool</th><th>London</th><th>Manchester</th><th>Newcastle</th>
+  </tr>
+  <tr>
+    <th>Birmingham</th><td>0</td><td>113</td><td>126</td><td>87</td><td>146</td>
+  </tr>
+  <tr>
+    <th>Liverpool</th><td>0113</td><td>0</td><td>221</td><td>34</td><td>174</td>
+  </tr>
+  <tr>
+    <th>London</th><td>126</td><td>221</td><td>0</td><td>209</td><td>283</td>
+  </tr>
+  <tr>
+    <th>Manchester</th><td>87</td><td>34</td><td>209</td><td>0</td><td>145</td>
+  </tr>
+  <tr>
+    <th>Newcastle</th><td>146</td><td>174</td><td>283</td><td>145</td><td>0</td>
+  </tr>
+</table>
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure cc.1 &mdash; Matilda
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
