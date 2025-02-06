@@ -1396,27 +1396,24 @@ This is it between a left aligned table and right aligned table:
                     </tr>
 <!-- HTML row -->   <tr>
 <!-- HTML cell 1 -->  <td align="right"><br><!-- 🟢HTML BELOW🟢 -->
-
-`
- 1
- 2
- 3
- 4
- 5
- 6
- 7
- 8
- 9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-`
+` 1`<br>
+` 2`<br>
+` 3`<br>
+` 4`<br>
+` 5`<br>
+` 6`<br>
+` 7`<br>
+` 8`<br>
+` 9`<br>
+`10`<br>
+`11`<br>
+`12`<br>
+`13`<br>
+`14`<br>
+`15`<br>
+`16`<br>
+`17`<br>
+`18`<br>
 <p> </p></td><!-- 🟢HTML END OF CELL 1🟢 -->
 <!-- HTML cell 2 -->  <td width="800" align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
