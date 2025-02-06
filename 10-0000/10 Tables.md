@@ -359,16 +359,6 @@ This is a list of the things you **can’t do** with Markdown tables:
     <td><!-- TEXT -->The table cannot be centred on a page (always left-aligned)</td></tr>
 <!-- LIST ROW 05  --><tr><td valign="top">&#x277A;<!-- 5  --></td>
     <td><!-- TEXT -->Cells cannot be vertically aligned</td></tr>
-<!-- LIST ROW 06  --><tr><td valign="top">&#x277B;<!-- 6  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 07  --><tr><td valign="top">&#x277C;<!-- 7  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 08  --><tr><td valign="top">&#x277D;<!-- 8  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 09  --><tr><td valign="top">&#x277E;<!-- 9  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 10  --><tr><td valign="top">&#x277F;<!-- 10 --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="798"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 10.1 &mdash; Markdown table restrictions
