@@ -495,8 +495,12 @@ The HTML for the above table is:
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+Once again, we can see that GitHub does certain things: the headings (everything within a `<th>` tag) is in bold and centred, the data cells (everything within a `<td>` tag) are left-aligned and alternate rows are shaded just like the Markdown table.
 
-
+> [!NOTE]<!-- NOTE ALERT -->
+> *One slight difference between the Markdown table and the HTML table; with a Markdown table the heading row always has a white background and so does the first row of the cells below the heading. With HTML, the first row (irrespective of whether it is a header row or not) is always white and the second row always shaded. I.e. with a Markdown table the shading starts on the third row, with HTML tables, the shading starts on the second row.*
+>
+> *There is no requirement for a table to have any heading* `<th>` *cells, the whole thing could be constructed using* `<td>` *cells.*
 
 
 
