@@ -205,12 +205,42 @@ It is not however, necessary. The following works perfectly well:
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The only requirement is that there must be at least three dashes between the pipes in the column header row.
 
+The first and last pipes on each row are not technically needed, GitHub works it out:
 
+<table name="t-10-06" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- MARKDOWN HEADER 🔴🔴🔴 -->
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
+```md
+Head 1|Head 2|Head 3
+:---|:---:|---:
+Left| Centred|Right
+Row 2a text|Row 2b text|Row 2c text
+```
+<p> </p></td></tr><!-- MARKDOWN END OF ROW   🔴🔴🔴 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
+Head 1|Head 2|Head 3
+:---|:---:|---:
+Left| Centred|Right
+Row 2a text|Row 2b text|Row 2c text
 
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.6 &mdash; Minimalist Markdown table without start and end pipes
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+Even so, don’t do this, other Markdown parsers do need the start and end pipes, plus it makes the table look better in Markdown.
 
 
 
