@@ -1433,7 +1433,6 @@ This is it between a left aligned table and right aligned table:
 </table>
 
 </td><!-- 🔵OP END CELL 1 (BLANK LINE ABOVE)🔵 -->
-
                     </tr><!-- 🔵GITHUB OUTPUT END🔵 -->
 <!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
 <!-- CAPTION TEXT -->Table c.n &mdash; Standard_Markdown_HTML_Output_table_2_COL
