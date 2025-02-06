@@ -1382,9 +1382,11 @@ This is it between a left aligned table and right aligned table:
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 10.2.2<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
+### 10.2.4<!--  🟥H3🟥--><img width="067" height="1" src="https://psop.uk/wi-s" alt="Spacer">Setting the width of a table column
 
+With Markdown tables the width of the table could only be adjusted by adding special space characters to for the columns to be wider.
 
+With HTML things are a bit more sophisticated, the `<th>` and `<td>` tags support the ${\large \color{#00B050}\text{width}}$ attribute, this can be used to specify the width of the cell (and thus the column) in pixels . The ${\large \color{#00B050}\text{width}}$ attribute is in the form ${\large \color{#00B050}\text{width="w"}}$ where he ${\large \color{#00B050}\text{w}}$ is the required width in pixels:
 
 
 
