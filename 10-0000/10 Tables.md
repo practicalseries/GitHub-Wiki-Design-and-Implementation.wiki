@@ -1392,7 +1392,7 @@ This is it between a left aligned table and right aligned table:
                     </sup></th></tr>
                     </tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
-                        <th width="400" align="left" colspan="2">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                        <th width="100" align="left" colspan="2">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
                     </tr>
 <!-- HTML row -->   <tr>
 <!-- HTML cell 1 -->  <td align="right"><br><!-- 🟢HTML BELOW🟢 -->
@@ -1418,7 +1418,7 @@ This is it between a left aligned table and right aligned table:
 18
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL 1🟢 -->
-<!-- HTML cell 2 -->  <td width="450" align="left"><br><!-- 🟢HTML BELOW🟢 -->
+<!-- HTML cell 2 -->  <td width="750" align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
 <table align="left">
