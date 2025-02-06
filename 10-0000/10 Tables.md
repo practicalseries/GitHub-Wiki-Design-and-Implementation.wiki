@@ -840,7 +840,7 @@ Now change the `<table>` tab for the first table to include the ${\large \color{
   </tr>
 </table>
 
-<table
+<table>
   <tr>
     <th>Table 2 H1</th><th> Table 2 H2</th><th> Table 2 H3</th>
   </tr>
@@ -870,7 +870,7 @@ Now change the `<table>` tab for the first table to include the ${\large \color{
   </tr>
 </table>
 
-<table
+<table>
   <tr>
     <th>Table 2 H1</th><th> Table 2 H2</th><th> Table 2 H3</th>
   </tr>
@@ -1097,8 +1097,38 @@ tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+And, as we saw earlier, it also allows two tables to be side by side:
 
+<table name="f-10-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<table align="left">
+  <tr>
+    <th>Table 1 H1</th><th> Table 1 H2</th><th> Table 1 H3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+</table>
 
+<table align="left">
+  <tr>
+    <th>Table 2 H1</th><th> Table 2 H2</th><th> Table 2 H3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+</table>
+</td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 10.4 &mdash; HTML two tables side by side
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
