@@ -1445,6 +1445,9 @@ Looking at this table in detail:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The first column (left side) is exactly 300&nbsp;px wide, the second (middle) is exactly 250&nbsp;px wide and the third (right side) column is exactly 200&nbsp;px wide.
+
+
 > [!NOTE]<!-- NOTE ALERT -->
 > *The maximum width of a table is 896 px (see <a href="06-basic-markdown-and-text-formatting#611body-text-responsive-design">section&nbsp;6.1.1</a>). If the width values add up to more than this, then the widths will reduce in proportion (ish) until they fit the page area . This reduction feature is done by the browser rather than GitHub and the exact result depends on the browser being used.*
 
