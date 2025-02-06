@@ -283,7 +283,7 @@ It is possible to add additional lines to a cell by using the <br> element (see 
 
 The `<br>` forces a line break within the cell.
 
-**The vertical alignment of cells in a Markdown table is always centred**, this can be seen in the alignment of text in the cells Row&nbsp;1B and Row&nbsp;1c. There is nothing that can be done about this alignment in Markdown (**vertical alignment can be changed in HTML tables**, see <a href="#idxxx">section&nbsp;10.2.7</a>).
+**The vertical alignment of cells in a Markdown table is always centred**, this can be seen in the alignment of text in the cells Row&nbsp;1b and Row&nbsp;1c. There is nothing that can be done about this alignment in Markdown (**vertical alignment can be changed in HTML tables**, see <a href="#idxxx">section&nbsp;10.2.7</a>).
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
