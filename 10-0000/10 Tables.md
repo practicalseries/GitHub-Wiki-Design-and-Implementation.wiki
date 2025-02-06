@@ -1414,7 +1414,23 @@ This is it between a left aligned table and right aligned table:
 <!-- GIT row -->    <tr>
 <!-- OP cell 1 -->    <td colspan="2" align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-🔵🔵🔵GITHUB_CODE🔵🔵🔵
+<table align="left">
+  <tr>
+    <th>Table 1 H1</th><th> Table 1 H2</th><th> Table 1 H3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+</table>
+<br clear="all">
+<table align="right">
+  <tr>
+    <th>Table 2 H1</th><th> Table 2 H2</th><th> Table 2 H3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+</table>
 
 </td><!-- 🔵OP END CELL 1 (BLANK LINE ABOVE)🔵 -->
 
