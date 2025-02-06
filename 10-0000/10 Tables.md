@@ -1651,6 +1651,8 @@ It is perfectly possible to mix horizontal and vertical alignments:
 
 &emsp;&emsp;&emsp;<!---🟡🟡--> ${\large \color{#0050C0}\text{<td\ }\color{#C00000}\text{valign="middle"\ }\color{#1F883D}\text{align="center"}\color{#0050C0}\text{>\ Row\ 1b<}\text{td>}}$
 
+Would centre the text both horizontally and vertically.
+
 > [!NOTE]<!-- NOTE ALERT -->
 > *The* `valign` *attribute can also be applied to a whole row from within the* `<tr>` *tag. E.g.* `<tr valign="top">`. *Under these circumstances, the row alignment will be overridden for a particular cell, if that cell has its own* `valign` *attribute.*
 
@@ -1666,8 +1668,6 @@ It is perfectly possible to mix horizontal and vertical alignments:
 
 
 
-
-Would centre the text both horizontally and vertically.
 
 
 
