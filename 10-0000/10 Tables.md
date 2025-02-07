@@ -1639,7 +1639,7 @@ The ${\large \color{#00B050}\text{valign}}$ attribute works just like the ${\lar
 
 </td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 10.22 &mdash; HTML setting the vertical alignment of a cell
+<!-- CAPTION TEXT -->Table 10.23 &mdash; HTML setting the vertical alignment of a cell
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -1666,6 +1666,56 @@ With HTML tables, it is possible to make a cell span multiple columns or multipl
 
 The `<th>` and `<td>` tags support the ${\large \color{#00B050}\text{colspan}}$ and ${\large \color{#00B050}\text{rowspan}}$ attributes, these can be used to specify the how many rows or columns the cell is to span. The colspan attribute is in the form ${\large \color{#00B050}\text{colspan="n"}}$ and roespan attribute is in the form ${\large \color{#00B050}\text{rowspan="n"}}$ where ${\large \color{#00B050}\text{n}}$ is number of rows or columns the cell is to span:
 
+<table name="t-10-24" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<table>
+  <tr>
+    <th>Heading 1</th><th>Heading 2</th><th>Heading 3</th><th>Heading 3</th>
+  </tr>
+  <tr>
+    <td colspan="2">Row 1a/b</td><td>Row 1c</td><td rowspan="2">Row 1d/2d</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td>Row 2b</td><td>Row 2c</td>
+  </tr>
+  <tr>
+    <td>Row 3a</td><td colspan="3">Row 3b/c/d</td>
+  </tr>
+</table>
+```
+<p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table>
+  <tr>
+    <th>Heading 1</th><th>Heading 2</th><th>Heading 3</th><th>Heading 3</th>
+  </tr>
+  <tr>
+    <td colspan="2">Row 1a/b</td><td>Row 1c</td><td rowspan="2">Row 1d/2d</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td>Row 2b</td><td>Row 2c</td>
+  </tr>
+  <tr>
+    <td>Row 3a</td><td colspan="3">Row 3b/c/d</td>
+  </tr>
+</table>
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.24 &mdash; HTML merging cells in a table
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
