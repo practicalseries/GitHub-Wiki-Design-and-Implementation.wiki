@@ -1656,10 +1656,15 @@ Would centre the text both horizontally and vertically.
 > [!NOTE]<!-- NOTE ALERT -->
 > *The* `valign` *attribute can also be applied to a whole row from within the* `<tr>` *tag. E.g.* `<tr valign="top">`. *Under these circumstances, the row alignment will be overridden for a particular cell, if that cell has its own* `valign` *attribute.*
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 10.2.8<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Spanning columns and rows
 
+With HTML tables, it is possible to make a cell span multiple columns or multiple rows using either the ${\large \color{#00B050}\text{colspan}}$ or ${\large \color{#00B050}\text{rowspan}}$ attributes:
 
-
+The `<th>` and `<td>` tags support the ${\large \color{#00B050}\text{colspan}}$ and ${\large \color{#00B050}\text{rowspan}}$ attributes, these can be used to specify the how many rows or columns the cell is to span. The colspan attribute is in the form ${\large \color{#00B050}\text{colspan="n"}}$ and roespan attribute is in the form ${\large \color{#00B050}\text{rowspan="n"}}$ where ${\large \color{#00B050}\text{n}}$ is number of rows or columns the cell is to span:
 
 
 
@@ -1703,3 +1708,4 @@ Would centre the text both horizontally and vertically.
     - [10.2.5Setting the height of a table row](#1025setting-the-height-of-a-table-row)
     - [10.2.6Horizontal alignment](#1026horizontal-alignment)
     - [10.2.7Vertical alignment](#1027vertical-alignment)
+    - [10.2.8Spanning columns and rows](#1028spanning-columns-and-rows)
