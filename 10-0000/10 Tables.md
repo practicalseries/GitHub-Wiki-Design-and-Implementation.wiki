@@ -1950,7 +1950,7 @@ The HTML tags used in all the previous examples are:
 
 <table name="t-cc-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- HEADER ROW --> <tr>
-                        <th width="400" align="center">HTML tag</th>
+                        <th width="200" align="center">HTML tag</th>
                         <th width="400" align="center">Meaning</th>
                     </tr>
 <!-- DATA ROW -->   <tr>
