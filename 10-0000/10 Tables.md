@@ -1895,7 +1895,7 @@ This is a worked example:
     <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
   </tr>
   <tr>
-    <td colspan="3">Table 10.11</td>
+    <td colspan="3">Table 10.51</td>
   </tr>
 </table>
 
@@ -1923,7 +1923,7 @@ This is a link to [Table 10.11](#t-10-11)
     <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
   </tr>
   <tr>
-    <td colspan="3">Table 10.11</td>
+    <td colspan="3">Table 10.51</td>
   </tr>
 </table>
 
