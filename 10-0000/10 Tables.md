@@ -1881,7 +1881,7 @@ This is a worked example:
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<table name="t-10-11">
+<table name="t-10-51">
   <tr>
     <th>Head 1</th><th>Head 2</th><th>Head 3</th>
   </tr>
@@ -1909,7 +1909,7 @@ This is a link to [Table 10.11](#t-10-11)
                     </tr>
 <!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-<table name="t-10-11">
+<table name="t-10-51">
   <tr>
     <th>Head 1</th><th>Head 2</th><th>Head 3</th>
   </tr>
@@ -1929,7 +1929,7 @@ This is a link to [Table 10.11](#t-10-11)
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
-This is a link to [Table 10.11](#t-10-11)
+This is a link to [Table 10.51](#t-10-51)
 
 
 </td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
