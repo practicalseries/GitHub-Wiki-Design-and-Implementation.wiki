@@ -1844,6 +1844,30 @@ Setting border="0" just puts the table back how it was.
 
 That is it, that is all that can be done in terms of modifying the border of a table.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 10.2.10<!-- 🟥H3🟥--><img width="060" height="1" src="https://psop.uk/wi-s" alt="Spacer">Giving a table a navigable name
+
+It is often useful to be able to navigate to a table if it is reference elsewhere in the Wiki, this was explained in <a href="09.05-links#95linking-to-a-named-element">section&nbsp;9.5</a>, but is covered here specifically in terms of a table.
+
+To make a table a navigable point (something that can be linked to from another point in the Wiki or even from an external website), the `<table>` tag is assigned a ${\large \color{#00B050}\text{name}}$. Like this:
+
+<table name="t-10-26a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<table name="idName"></a>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
 
 
 
@@ -1880,3 +1904,4 @@ That is it, that is all that can be done in terms of modifying the border of a t
     - [10.2.7Vertical alignment](#1027vertical-alignment)
     - [10.2.8Spanning columns and rows](#1028spanning-columns-and-rows)
     - [10.2.9Table border](#1029table-border)
+    - [10.2.10Giving a table a navigable name](#10210giving-a-table-a-navigable-name)
