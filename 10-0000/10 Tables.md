@@ -1940,6 +1940,66 @@ This is a link to [Table 10.51](#t-10-51)
 
 The link: `[Table 10.51](#t-10-51)` is the standard form of Markdown link covered in detail in <a href="09.05-links#95linking-to-a-named-element">section&nbsp;9.5</a>.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 10.2.11<!-- 🟥H3🟥--><img width="063" height="1" src="https://psop.uk/wi-s" alt="Spacer">Additional HTML tags
+
+The HTML tags used in all the previous examples are:
+
+<table name="t-cc-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --> <tr>
+                        <th width="400" align="center">HTML tag</th>
+                        <th width="400" align="center">Meaning</th>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left"><code>&lt;table&gt;…&lt;/table&gt;</code></td>
+                        <td align="left">Defines the start and end of a table</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left"><code>&lt;tr&gt;…&lt;/tr&gt;</code></td>
+                        <td align="left">Defines the start and end of a table row</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left"><code>&lt;th&gt;…&lt;/th&gt;</code></td>
+                        <td align="left">Defines the start and end of a table heading cell</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left"><code>&lt;td&gt;…&lt;/td&gt;</code></td>
+                        <td align="left">Defines the start and end of a table data cell</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.28 &mdash; Standard HTML table tags
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 <br><br><br>
@@ -1973,3 +2033,4 @@ The link: `[Table 10.51](#t-10-51)` is the standard form of Markdown link covere
     - [10.2.8Spanning columns and rows](#1028spanning-columns-and-rows)
     - [10.2.9Table border](#1029table-border)
     - [10.2.10Giving a table a navigable name](#10210giving-a-table-a-navigable-name)
+    - [10.2.11Additional HTML tags](#10211additional-html-tags)
