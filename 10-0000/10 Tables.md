@@ -1785,7 +1785,7 @@ Generally, all tables in a Wiki look the same when rendered by GitHub:
 
 Headings in bold, alternate rows shaded and all cells have a 1-pixel border in a slightly darker shade of grey than the shading `rgb (209,217,224) #D1D9E0`.
 
-There is a very old HTML tag called border (it is either set to 1 or 0, 1 for a border, 0 for no border). If it is added to the table tag and set to 1, like this:
+There is a very old HTML tag called ${\large \color{#00B050}\text{border}}$ (it is either set to 1 or 0, 1 for a border, 0 for no border). If it is added to the table tag and set to 1, like this:
 
 <table name="t-10-26" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
