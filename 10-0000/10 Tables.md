@@ -1938,7 +1938,7 @@ This is a link to [Table 10.51](#t-10-51)
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
+The link: `[Table 10.51](#t-10-51)` is the standard form of Markdown link covered in detail in <a href="09.05-links#95linking-to-a-named-element">section&nbsp;9.5</a>.
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
