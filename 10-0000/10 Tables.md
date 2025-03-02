@@ -1998,6 +1998,9 @@ A typical table *(exactly like all the ones we have used so far)* would have the
   <tr>
     <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
   </tr>
+    <tr>
+      <td colspan="3">Table 10.52</td>
+    </tr>
 </table>
 
 ```
@@ -2020,6 +2023,9 @@ A typical table *(exactly like all the ones we have used so far)* would have the
   <tr>
     <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
   </tr>
+    <tr>
+      <td colspan="3">Table 10.52</td>
+    </tr>
 </table>
 
 </td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
@@ -2028,8 +2034,76 @@ A typical table *(exactly like all the ones we have used so far)* would have the
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+Using the additional tags, this would become:
 
+<table name="t-10-30" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
+```html
+<table>
+  <thead>
+    <tr>
+      <th>Head 1</th><th>Head 2</th><th>Head 3</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+    </tr>
+    <tr>
+      <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+    </tr>
+    <tr>
+      <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="3">Table 10.52</td>
+    </tr>
+  </tfoot>
+</table>
+```
+<p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table>
+  <thead>
+    <tr>
+      <th>Head 1</th><th>Head 2</th><th>Head 3</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+    </tr>
+    <tr>
+      <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+    </tr>
+    <tr>
+      <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="3">Table 10.52</td>
+    </tr>
+  </tfoot>
+</table>
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.30 &mdash; HTML a typical type of table
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
