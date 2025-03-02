@@ -1839,6 +1839,10 @@ There is a very old HTML tag called ${\large \color{#00B050}\text{border}}$ (it 
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The table gets a darker border `rgb (44,44,44) #2C2C2C` around the outside.
+Setting border="0" just puts the table back how it was.
+
+That is it, that is all that can be done in terms of modifying the border of a table.
 
 
 
