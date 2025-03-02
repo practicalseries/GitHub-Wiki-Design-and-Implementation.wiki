@@ -1954,7 +1954,7 @@ The HTML tags used in all the previous examples are:
                         <th width="400" align="center">Meaning</th>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left"><code>&lt;table&gt;…&lt;/table&gt;</code></td>
+                        <td align="left"><code>&lt;table&gt;...&lt;/table&gt;</code></td>
                         <td align="left">Defines the start and end of a table</td>
                     </tr>
 <!-- DATA ROW -->   <tr>
