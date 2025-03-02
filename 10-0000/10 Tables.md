@@ -1948,7 +1948,7 @@ The link: `[Table 10.51](#t-10-51)` is the standard form of Markdown link covere
 
 The HTML tags used in all the previous examples are:
 
-<table name="t-cc-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-10-28" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- HEADER ROW --> <tr>
                         <th width="200" align="center">HTML tag</th>
                         <th width="400" align="center">Meaning</th>
@@ -1974,67 +1974,31 @@ The HTML tags used in all the previous examples are:
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+HTML supports some additional table tags:
+
+<table name="t-10-29" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --> <tr>
+                        <th width="200" align="center">HTML tag</th>
+                        <th width="400" align="center">Meaning</th>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left"><code>&lt;thead&gt;...&lt;/thead&gt;</code></td>
+                        <td align="left">Used to group the heading content of a table</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left"><code>&lt;tbody&gt;...&lt;/tbody&gt;</code></td>
+                        <td align="left">Used to group the body of a table</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left"><code>&lt;tfoot&gt;...&lt;/tfoot&gt;</code></td>
+                        <td align="left">Identifies any footer that the table may have</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.29 &mdash; Additional HTML table tags
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
 A typical table *(exactly like all the ones we have used so far)* would have the code:
-
-<table name="t-10-29" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
-                    </sup></th></tr>
-<!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
-                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
-                    </tr>
-<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
-
-```html
-<table>
-  <tr>
-    <th>Head 1</th><th>Head 2</th><th>Head 3</th>
-  </tr>
-  <tr>
-    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
-  </tr>
-  <tr>
-    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
-  </tr>
-  <tr>
-    <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
-  </tr>
-    <tr>
-      <td colspan="3">Table 10.52</td>
-    </tr>
-</table>
-
-```
-<p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
-<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
-                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-                    </tr>
-<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-<table>
-  <tr>
-    <th>Head 1</th><th>Head 2</th><th>Head 3</th>
-  </tr>
-  <tr>
-    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
-  </tr>
-  <tr>
-    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
-  </tr>
-  <tr>
-    <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
-  </tr>
-    <tr>
-      <td colspan="3">Table 10.52</td>
-    </tr>
-</table>
-
-</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
-<!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 10.29 &mdash; HTML a typical type of table
-                    </sup></th></tr>
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-Using the additional tags, this would become:
 
 <table name="t-10-30" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
@@ -2046,6 +2010,66 @@ Using the additional tags, this would become:
 
 ```html
 <table>
+  <tr>
+    <th>Head 1</th><th>Head 2</th><th>Head 3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+  <tr>
+    <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
+  </tr>
+    <tr>
+      <td colspan="3">Table 10.52</td>
+    </tr>
+</table>
+
+```
+<p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table>
+  <tr>
+    <th>Head 1</th><th>Head 2</th><th>Head 3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+  <tr>
+    <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
+  </tr>
+    <tr>
+      <td colspan="3">Table 10.52</td>
+    </tr>
+</table>
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.30 &mdash; HTML a typical type of table
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+Using the additional tags, this would become:
+
+<table name="t-10-31" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<table>
   <thead>
     <tr>
       <th>Head 1</th><th>Head 2</th><th>Head 3</th>
@@ -2101,10 +2125,15 @@ Using the additional tags, this would become:
 
 </td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 10.30 &mdash; HTML a typical type of table
+<!-- CAPTION TEXT -->Table 10.31 &mdash; A table with the additional tags
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+These additional tags were introduced to better define the different areas of the table to make the HTML more definitive.
+
+These additional tags make absolutely no difference to how the table looks.
+
+Use them if you wish *(it’s probably better HTML)*. The PracticalSeries Wikis does not use them, more for historical reasons rather than anything else.
 
 
 
