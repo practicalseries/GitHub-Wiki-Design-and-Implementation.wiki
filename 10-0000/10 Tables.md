@@ -1863,12 +1863,80 @@ To make a table a navigable point (something that can be linked to from another 
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<table name="idName"></a>
+<table name="idName">
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The ${\large \color{#00B050}\text{t-10-09}}$ in this case is just a text string, it could be anything you want, the only restriction being that it must be unique within the page. The format above is the PracticalSeries format, the t- indicates that it is a table (as opposed, say, to a figure) and the two numbers reflect the table number (table 10.9 in this case).
 
+This is a worked example:
+
+<table name="t-10-27" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<table name="t-10-11">
+  <tr>
+    <th>Head 1</th><th>Head 2</th><th>Head 3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+  <tr>
+    <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
+  </tr>
+  <tr>
+    <td colspan="3">Table 10.11</td>
+  </tr>
+</table>
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+This is a link to [Table 10.11](#t-10-11)
+```
+<p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table name="t-10-11">
+  <tr>
+    <th>Head 1</th><th>Head 2</th><th>Head 3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+  <tr>
+    <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
+  </tr>
+  <tr>
+    <td colspan="3">Table 10.11</td>
+  </tr>
+</table>
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+This is a link to [Table 10.11](#t-10-11)
+
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.27 &mdash; HTML assigning a name to a table
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
