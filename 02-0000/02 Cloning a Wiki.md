@@ -138,15 +138,15 @@ First, we must give it a user name *(this should be the same as the username for
 
 In my case my username is `mgledhill` so I enter:
 
-   git config --global user.name "mgledhill"
+&emsp;&emsp;&emsp;<!---🟡ENTER CODE🟡-->`git config --global user.name "mgledhill"`
 
 Next, it needs an email address (any will do, nothing will ever check it), the command is
 
-&emsp;&emsp;&emsp;<!---🟡ENTER CODE🟡-->`git config --global email "[EmailAddress]"`
+&emsp;&emsp;&emsp;<!---🟡ENTER CODE🟡-->`git config --global user.email "[EmailAddress]"`
 
 In my case my email is `git@practicalseries.com` so I enter:
 
-&emsp;&emsp;&emsp;<!---🟡ENTER CODE🟡-->`git config --global email "git@practicalseries.com"`
+&emsp;&emsp;&emsp;<!---🟡ENTER CODE🟡-->`git config --global user.email "git@practicalseries.com"`
 
 In both cases, you will get no response from Git *(no news is good news with Git)*.
 
