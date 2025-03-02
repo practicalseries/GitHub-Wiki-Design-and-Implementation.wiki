@@ -1719,12 +1719,125 @@ The `<th>` and `<td>` tags support the ${\large \color{#00B050}\text{colspan}}$ 
 
 There are two ${\large \color{#00B050}\text{colspan}}$ (row 1 and row 3) and one ${\large \color{#00B050}\text{rowspan}}$ (row d).
 
-When using ${\large \color{#00B050}\text{colspan}}$ and ${\large \color{#00B050}\text{rowspan}}$ remove any other cells into which the expanded cells are encompassing (in the case of ${\large \color{#00B050}\text{colspan}}$ in row 1, this is cell Row 1b and in the case of the ${\large \color{#00B050}\text{colspan}}$ in row 3 it is cells Row 3c and Row 3d. The ${\large \color{#00B050}\text{rowspan}}$ in row d encompasses cell Row 2d). The result is this:
+When using ${\large \color{#00B050}\text{colspan}}$ and ${\large \color{#00B050}\text{rowspan}}$ remove any other cells into which the expanded cells are encompassing (in the case of ${\large \color{#00B050}\text{colspan}}$ in row 1, this is cell Row 1b and in the case of the ${\large \color{#00B050}\text{colspan}}$ in row 3 it is cells Row 3c and Row 3d. The ${\large \color{#00B050}\text{rowspan}}$ in row d encompasses cell Row 2d).
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 10.2.9<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Table border
 
+This is an oddball thing; I think it exists more by accident than anything else.
 
+Generally, all tables in a Wiki look the same when rendered by GitHub:
 
+<table name="t-10-25" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<table>
+  <tr>
+    <th>Head 1</th><th>Head 2</th><th>Head 3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+  <tr>
+    <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
+  </tr>
+</table>
+
+```
+<p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table>
+  <tr>
+    <th>Head 1</th><th>Head 2</th><th>Head 3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+  <tr>
+    <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
+  </tr>
+</table>
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.25 &mdash; HTML basic table in GitHub
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+Headings in bold, alternate rows shaded and all cells have a 1-pixel border in a slightly darker shade of grey than the shading `rgb (209,217,224) #D1D9E0`.
+
+There is a very old HTML tag called border (it is either set to 1 or 0, 1 for a border, 0 for no border). If it is added to the table tag and set to 1, like this:
+
+<table name="t-10-26" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<table border="1">
+  <tr>
+    <th>Head 1</th><th>Head 2</th><th>Head 3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+  <tr>
+    <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
+  </tr>
+</table>
+
+```
+<p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table border="1">
+  <tr>
+    <th>Head 1</th><th>Head 2</th><th>Head 3</th>
+  </tr>
+  <tr>
+    <td>Row 1a</td><td> Row 1b</td><td> Row 1c</td>
+  </tr>
+  <tr>
+    <td>Row 2a</td><td> Row 2b</td><td> Row 2c</td>
+  </tr>
+  <tr>
+    <td>Row 3a</td><td> Row 3b</td><td> Row 3c</td>
+  </tr>
+</table>
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 10.26 &mdash; HTML setting the border of a table
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -1762,3 +1875,4 @@ When using ${\large \color{#00B050}\text{colspan}}$ and ${\large \color{#00B050}
     - [10.2.6Horizontal alignment](#1026horizontal-alignment)
     - [10.2.7Vertical alignment](#1027vertical-alignment)
     - [10.2.8Spanning columns and rows](#1028spanning-columns-and-rows)
+    - [10.2.9Table border](#1029table-border)
