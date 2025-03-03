@@ -11,11 +11,11 @@ GitHub supports the following image file formats:
 
 <table name="t-11-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- HEADER ROW --> <tr>
-                        <th width="300" align="center">Image Type</th>
-                        <th width="400" align="center">Meaning</th>
+                        <th width="200" align="center">Image Type</th>
+                        <th width="600" align="center">Meaning</th>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left"><code>GIF</code></td>
+                        <td align="left">GIF</td>
                         <td align="left">A very old and very limited image format (limited to 256 colours). GIFs are compressed, but lossless images</td>
                     </tr>
 <!-- DATA ROW -->   <tr>
