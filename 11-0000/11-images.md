@@ -27,7 +27,7 @@ GitHub supports the following image file formats:
                         <td align="left">Another old image format. BMPs are uncompressed, lossless images that tend to be larger than other formats</td>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="center">PNG</td>
+                        <td align="center" height="61">PNG</td>
                         <td align="left">A compressed, but lossless image (intended as a replacement for BMPs and GIFs)</td>
                     </tr>
 <!-- DATA ROW -->   <tr>
