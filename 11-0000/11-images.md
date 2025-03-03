@@ -118,18 +118,15 @@ The following is the Markdown to display the image of Henry (first seen in <a hr
 ![Henry the dog](./11-0000/02-images/figm-99-01.png "Henry")
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-                    </tr>
-<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-![Henry the dog](./11-0000/02-images/figm-99-01.png "Henry")
-
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 11.02 &mdash; Markdown image
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+![Henry the dog](./11-0000/02-images/figm-99-01.png "Henry")
+
+
+
 
 If for whatever reason, the image file cannot be found (missing file, incorrect path &c.), GitHub will display the alternative text as follows:
 
@@ -143,7 +140,7 @@ If for whatever reason, the image file cannot be found (missing file, incorrect 
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-
+It shows a broken image icon followed by the alternative text.
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
