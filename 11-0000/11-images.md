@@ -136,7 +136,7 @@ If for whatever reason, the image file cannot be found (missing file, incorrect 
 <table name="f-cc-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./11-0000/02-images/figm-11-01.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./11-0000/02-images/figm-11-01.png" alt="Broken link">
+<!-- FIGURE -->         <img width="600" src="./11-0000/02-images/figm-11-01.png" alt="Broken link">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 11.2 &mdash; Markdown image broken link
