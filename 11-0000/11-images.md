@@ -66,8 +66,8 @@ GitHub Markdown can be used to directly display images, but as with tables, HTML
 GitHub Markdown also supports some built in mechanisms for creating diagrams and models:
 
 <table name="l-11-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
-<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;&emsp;Mermaid diagrams<!-- 1  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;&emsp;<strong>Mermaid diagrams</strong><!-- 1  --></td>
+    <td><!-- TEXT -->A Markdown mechanism for producing various kinds of flow charts and organisational diagrams</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
