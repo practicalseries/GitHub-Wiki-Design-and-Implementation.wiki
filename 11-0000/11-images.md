@@ -196,7 +196,7 @@ To make the Henry picture a link to the PracticalSeries home page it would becom
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-If two tooltips are used, one for the image (${\LARGE \color{#ED7D31}\text{ImageTitle}}$) and one for the link (${\LARGE \color{#ED7D31}\text{LinkToolTip}}$), the image takes priority.
+If two tooltips are used, one for the image (${\color{#ED7D31}\text{ImageTitle}}$) and one for the link (${\LARGE \color{#ED7D31}\text{LinkToolTip}}$), the image takes priority.
 
 
 
