@@ -115,7 +115,7 @@ The following is the Markdown to display the image of Henry (first seen in <a hr
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-![Henry the dog](./99-0000/02-images/fig%2099-01.png "Henry")
+![Henry the dog](./11-0000/02-images/figm-01-01.png "Henry")
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
@@ -123,7 +123,7 @@ The following is the Markdown to display the image of Henry (first seen in <a hr
                     </tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-![Henry the dog](./99-0000/02-images/fig%2099-01.png "Henry")
+![Henry the dog](./11-0000/02-images/figm-01-01.png "Henry")
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
