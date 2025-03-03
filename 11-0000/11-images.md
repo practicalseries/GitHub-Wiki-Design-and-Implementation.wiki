@@ -11,7 +11,7 @@ GitHub supports the following image file formats:
 
 <table name="t-11-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- HEADER ROW --> <tr>
-                        <th width="200" align="center">Image Type</th>
+                        <th width="100" align="center">Image Type</th>
                         <th width="600" align="center">Meaning</th>
                     </tr>
 <!-- DATA ROW -->   <tr>
