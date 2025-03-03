@@ -82,6 +82,24 @@ GitHub Markdown also supports some built in mechanisms for creating diagrams and
 
 All of these are covered in the following sections.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 11.1<!--     🟥H2🟥--><img width="084" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown images
+
+It is fairly easy to insert an image directly into a Markdown page, it’s a bit like a link.
+
+The Markdown to insert an image is:
+
+<table name="t-09-03a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
+
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{URL}\color{#0050C0}\text{\)}}$
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
+
+
 
 
 
