@@ -49,6 +49,18 @@ GitHub supports the following image file formats:
 
 The general rule for which image formats to use is:
 
+<table name="l-11-01" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Use SVG where possible</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Use JPEGs for large images such as photographs</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->Use PNGs or WEBPs for everything else</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="600"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 9.1 &mdash; Rules for image files
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 
 
