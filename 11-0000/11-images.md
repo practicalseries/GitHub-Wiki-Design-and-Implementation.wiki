@@ -188,7 +188,7 @@ To make the Henry picture a link to the PracticalSeries home page it would becom
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-[![Henry the dog](./11-0000/02-images/figm-99-01.png "Henry")](https://practicalseries.com "PracticalSeries Website")
+[![Henry the dog](./11-0000/02-images/figm-99-01.png "Henry")](https://practicalseries.com "PracticalSeries")
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
@@ -196,7 +196,7 @@ To make the Henry picture a link to the PracticalSeries home page it would becom
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-[![Henry the dog](./11-0000/02-images/figm-99-01.png "Henry")](https://practicalseries.com "PracticalSeries Website")
+[![Henry the dog](./11-0000/02-images/figm-99-01.png "Henry")](https://practicalseries.com "PracticalSeries")
 
 
 
