@@ -61,6 +61,7 @@ licence
 09-links
 09.05-links
 10-tables
+11-figures
 -->
 
 <details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
@@ -294,8 +295,7 @@ licence
 &emsp;&ensp;&hairsp;[9.8.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Relative links from any Wiki page](09.05-links#981relative-links-from-any-wiki-page)<br>
 </details><!--               🟩🟩🟩 -->
 
-
-<details><!-- [SECTION 10] 🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<details><!-- [SECTION 10]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
 <summary><a href="./10-tables">10<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Tables</a>
 </summary><!-- BLANK LINE BELOW -->
 

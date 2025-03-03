@@ -37,6 +37,7 @@ licence
 09-links
 09.05-links
 10-tables
+11-figures
 -->
 
 <details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
@@ -268,6 +269,34 @@ licence
 &emsp;&ensp;&hairsp;[9.7&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Reference style links](09.05-links#97reference-style-links)<br>
 &emsp;&ensp;&hairsp;[9.8&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Relative links](09.05-links#98relative-links)<br>
 &emsp;&ensp;&hairsp;[9.8.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Relative links from any Wiki page](09.05-links#981relative-links-from-any-wiki-page)<br>
+</details><!--               🟩🟩🟩 -->
+
+<details><!-- [SECTION 10] 🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<summary><a href="./10-tables">10<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Tables</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[10.1&emsp;&emsp;&thinsp;&hairsp;Markdown tables](10-tables#101markdown-tables)<br>
+&emsp;&ensp;&hairsp;[10.1.1&emsp;&ensp;&nbsp;Horizontal alignment](10-tables#1011horizontal-alignment)<br>
+&emsp;&ensp;&hairsp;[10.1.2&emsp;&ensp;&nbsp;Table construction](10-tables#1012table-construction)<br>
+&emsp;&ensp;&hairsp;[10.1.3&emsp;&ensp;&nbsp;Vertical line breaks and alignment](10-tables#1013vertical-line-breaks-and-alignment)<br>
+&emsp;&ensp;&hairsp;[10.1.4&emsp;&ensp;&nbsp;Making columns wider](10-tables#1014making-columns-wider)<br>
+&emsp;&ensp;&hairsp;[10.1.5&emsp;&ensp;&nbsp;Other elements in a table](10-tables#1015other-elements-in-a-table)<br>
+&emsp;&ensp;&hairsp;[10.1.6&emsp;&ensp;&nbsp;Markdown table restrictions](10-tables#1016markdown-table-restrictions)<br>
+&emsp;&ensp;&hairsp;[10.2&emsp;&emsp;&thinsp;&hairsp;HTML tables](10-tables#102html-tables)<br>
+&emsp;&ensp;&hairsp;[10.2.1&emsp;&ensp;&nbsp;A basic HTML table](10-tables#1021a-basic-html-table)<br>
+&emsp;&ensp;&hairsp;[10.2.2&emsp;&ensp;&nbsp;Aligning a table on a page](10-tables#1022aligning-a-table-on-a-page)<br>
+&emsp;&ensp;&hairsp;[10.2.3&emsp;&ensp;&nbsp;Text wrap and side-by-side tables](10-tables#1023text-wrap-and-side-by-side-tables)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What this means in practice](10-tables#what-this-means-in-practice)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The problem with the align attribute](10-tables#the-problem-with-the-align-attribute)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[How to stop text wrapping](10-tables#how-to-stop-text-wrapping)<br>
+&emsp;&ensp;&hairsp;[10.2.4&emsp;&ensp;&nbsp;Setting the width of a table column](10-tables#1024setting-the-width-of-a-table-column)<br>
+&emsp;&ensp;&hairsp;[10.2.5&emsp;&ensp;&nbsp;Setting the height of a table row](10-tables#1025setting-the-height-of-a-table-row)<br>
+&emsp;&ensp;&hairsp;[10.2.6&emsp;&ensp;&nbsp;Horizontal alignment](10-tables#1026horizontal-alignment)<br>
+&emsp;&ensp;&hairsp;[10.2.7&emsp;&ensp;&nbsp;Vertical alignment](10-tables#1027vertical-alignment)<br>
+&emsp;&ensp;&hairsp;[10.2.8&emsp;&ensp;&nbsp;Spanning columns and rows](10-tables#1028spanning-columns-and-rows)<br>
+&emsp;&ensp;&hairsp;[10.2.9&emsp;&ensp;&nbsp;Table border](10-tables#1029table-border)<br>
+&emsp;&ensp;&hairsp;[10.2.10&ensp;&nbsp;&nbsp;Giving a table a navigable name](10-tables#10210giving-a-table-a-navigable-name)<br>
+&emsp;&ensp;&hairsp;[10.2.11&ensp;&nbsp;&nbsp;Additional HTML tags](10-tables#10211additional-html-tags)<br>
 </details><!--               🟩🟩🟩 -->
 
 <table align="center"><tr><!-- 🟣END OF PAG🟣E -->
