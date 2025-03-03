@@ -86,7 +86,7 @@ GitHub Markdown also supports some built in mechanisms for creating diagrams and
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 10  --><tr><td valign="top">&#x277F;<!-- 10 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
-<!-- CAPTION -->          <tr><th width="200"></th><!-- SPACER -->
+<!-- CAPTION -->          <tr><th width="220"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="500"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 11.02 &mdash; Built in diagrams
                            </sup></th></tr>
