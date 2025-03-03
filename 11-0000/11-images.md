@@ -104,7 +104,7 @@ The ${\large \color{#ED7D31}\text{ImageTitle}}$ is optional, it is displayed if 
 
 The ${\large \color{#C00000}\text{Alternative\ Text}}$ is only displayed if the image file cannot be found (it is also used by specialist screen readers, *it’s bad form not to include it)*.
 
-The following is the Markdown to display the image of Henry (first seen in <a href="09.05-links#962spaces-in-filenames">section&nbsp;9.6.2</a>):
+The following is the Markdown to display the image of Henry (first seen in <a href="09.05-links#f-09-06">section&nbsp;9.6.2</a>):
 
 <table name="t-cc-nnx" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
