@@ -3,6 +3,45 @@
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-1100--eec-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
+# 11<!--        🟥H1🟥--><img width="092" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1
+
+GitHub Markdown pages support the use of images, but do not support the use of video files (of any description) or audio files (of any description).
+
+GitHub supports the following image file formats:
+
+<table name="t-11-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --> <tr>
+                        <th width="300" align="center">Image Type</th>
+                        <th width="400" align="center">Meaning</th>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">GIF</td>
+                        <td align="left">A very old and very limited image format (limited to 256 colours). GIFs are compressed, but lossless images</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">JPEG</td>
+                        <td align="left">A compressed and lossy image format that give small image sizes. JPEGs do not support transparent backgrounds</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">BMP</td>
+                        <td align="left">Another old image format. BMPs are uncompressed, lossless images that tend to be larger than other formats</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">PNG</td>
+                        <td align="left">A compressed, but lossless image (intended as a replacement for BMPs and GIFs)</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">WEBP</td>
+                        <td align="left">Similar to PNG but has better compression. It is a lossless format, but is not as well supported as the PNG format</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">SVG</td>
+                        <td align="left">Scalar Vector Graphics. A vector graphic format that allows images to be scaled to any size without loss of resolution</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
+<!-- CAPTION TEXT -->Table 11.01 &mdash; Supported image format types
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
