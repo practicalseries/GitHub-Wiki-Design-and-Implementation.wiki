@@ -15,7 +15,7 @@ GitHub supports the following image file formats:
                         <th width="400" align="center">Meaning</th>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left">${\large \color{#00B050}\text{GIF}}$</td>
+                        <td align="left">${\large \color{#446FBD}\text{GIF}}$</td>
                         <td align="left">A very old and very limited image format (limited to 256 colours). GIFs are compressed, but lossless images</td>
                     </tr>
 <!-- DATA ROW -->   <tr>
