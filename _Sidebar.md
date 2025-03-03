@@ -35,7 +35,7 @@ licence
 09-links
 09.05-links
 10-tables
-11-figures
+11-images
 -->
 
 <details open><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
