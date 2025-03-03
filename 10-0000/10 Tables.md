@@ -1,7 +1,7 @@
 <a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
 
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
-<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-1000--ebe-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-1000--ecc-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
 # 10<!--        🟥H1🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Tables
 
@@ -2131,28 +2131,9 @@ Using the additional tags, this would become:
 
 These additional tags were introduced to better define the different areas of the table to make the HTML more definitive.
 
-These additional tags make absolutely no difference to how the table looks.
+**These additional tags make absolutely no difference to how the table looks.**
 
 Use them if you wish *(it’s probably better HTML)*. The PracticalSeries Wikis does not use them, more for historical reasons rather than anything else.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
