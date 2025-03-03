@@ -43,6 +43,11 @@ GitHub supports the following image file formats:
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**Do not use** `bmp` or `gif` formatted images (`bmp` files are superseded by `png` and `webp` types, `gifs` are too limited).**
+
+`SVGs` tend to be for drawn or computer generated images (rather than photographs &c.).
+
+The general rule for which image formats to use is:
 
 
 
