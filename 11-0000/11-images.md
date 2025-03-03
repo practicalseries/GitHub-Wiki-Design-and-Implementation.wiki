@@ -80,7 +80,7 @@ GitHub Markdown also supports some built in mechanisms for creating diagrams and
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
-All of these are covered in this section.
+All of these are covered in the following sections.
 
 
 
