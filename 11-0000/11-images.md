@@ -173,13 +173,30 @@ To make the image a link, surround it with brackets and then in parenthesis add 
 <table name="t-11-02a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td width="850" height="60" valign="middle">
 
-&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[!\[}\color{#C00000}\text{Alternative\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{PathToImage}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{ImageTitle}\color{#0050C0}\text{"\)\]\(}\color{#1F883D}\text{LinkURL}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{LinToolTip}\color{#0050C0}\text{"\)}}$
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[!\[}\color{#C00000}\text{Alternative\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{PathToImage}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{ImageTitle}\color{#0050C0}\text{"\)\]\(}\color{#1F883D}\text{LinkURL}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{LinkToolTip}\color{#0050C0}\text{"\)}}$
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+To make the Henry picture a link to the PracticalSeries home page it would become:
 
+<table name="t-11-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
+```md
+[![Henry the dog](./11-0000/02-images/figm-99-01.png "Henry")](https://practicalseries.com "PracticalSeries Website")
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 11.02 &mdash; Markdown image
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+[![Henry the dog](./11-0000/02-images/figm-99-01.png "Henry")](https://practicalseries.com "PracticalSeries Website")
 
 
 
