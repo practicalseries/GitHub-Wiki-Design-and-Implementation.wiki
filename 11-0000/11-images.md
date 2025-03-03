@@ -126,17 +126,15 @@ The following is the Markdown to display the image of Henry (first seen in <a hr
 ![Henry the dog](./11-0000/02-images/figm-99-01.png "Henry")
 
 
-
-
 If for whatever reason, the image file cannot be found (missing file, incorrect path &c.), GitHub will display the alternative text as follows:
 
-<table name="f-cc-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-11-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./11-0000/02-images/figm-11-01.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img src="./11-0000/02-images/figm-11-01.png" alt="Broken link">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 11.2 &mdash; Markdown image broken link
+<!-- CAPTION TEXT -->   Figure 11.1 &mdash; Markdown image broken link
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
