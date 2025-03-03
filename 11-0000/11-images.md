@@ -68,31 +68,19 @@ GitHub Markdown also supports some built in mechanisms for creating diagrams and
 <table name="l-11-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;&emsp;<strong>Mermaid diagrams</strong><!-- 1  --></td>
     <td><!-- TEXT -->A Markdown mechanism for producing various kinds of flow charts and organisational diagrams</td></tr>
-<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 05  --><tr><td valign="top">&#x277A;<!-- 5  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 06  --><tr><td valign="top">&#x277B;<!-- 6  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 07  --><tr><td valign="top">&#x277C;<!-- 7  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 08  --><tr><td valign="top">&#x277D;<!-- 8  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 09  --><tr><td valign="top">&#x277E;<!-- 9  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 10  --><tr><td valign="top">&#x277F;<!-- 10 --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;&emsp;<strong>GeoJSON</strong><!-- 2  --></td>
+    <td><!-- TEXT -->An interactive map for showing geographic points and areas</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;&emsp;<strong>TopoJSON</strong><!-- 3  --></td>
+    <td><!-- TEXT -->An extended version of GeoJSON that is very difficult to understand</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x2779;&emsp;<strong>ASCII STL</strong><!-- 4  --></td>
+    <td><!-- TEXT -->Used to create interactive 3D models </td></tr>
 <!-- CAPTION -->          <tr><th width="220"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="500"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 11.02 &mdash; Built in diagrams
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
-
+All of these are covered in this section.
 
 
 
