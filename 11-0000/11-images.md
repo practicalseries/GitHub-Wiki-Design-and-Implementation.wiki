@@ -15,27 +15,27 @@ GitHub supports the following image file formats:
                         <th width="600" align="center">Meaning</th>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left">GIF</td>
+                        <td align="center">GIF</td>
                         <td align="left">A very old and very limited image format (limited to 256 colours). GIFs are compressed, but lossless images</td>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left">JPEG</td>
+                        <td align="center">JPEG</td>
                         <td align="left">A compressed and lossy image format that give small image sizes. JPEGs do not support transparent backgrounds</td>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left">BMP</td>
+                        <td align="center">BMP</td>
                         <td align="left">Another old image format. BMPs are uncompressed, lossless images that tend to be larger than other formats</td>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left">PNG</td>
+                        <td align="center">PNG</td>
                         <td align="left">A compressed, but lossless image (intended as a replacement for BMPs and GIFs)</td>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left">WEBP</td>
+                        <td align="center">WEBP</td>
                         <td align="left">Similar to PNG but has better compression. It is a lossless format, but is not as well supported as the PNG format</td>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left">SVG</td>
+                        <td align="center">SVG</td>
                         <td align="left">Scalar Vector Graphics. A vector graphic format that allows images to be scaled to any size without loss of resolution</td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
