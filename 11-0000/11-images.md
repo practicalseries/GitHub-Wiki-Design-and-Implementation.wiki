@@ -530,7 +530,7 @@ a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
 <!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-<img align="right" width="300" src="./11-0000/02-images/figm-99-01.png" alt="Henry the dog" title="Henry">
+<img align="center" width="300" src="./11-0000/02-images/figm-99-01.png" alt="Henry the dog" title="Henry">
 
 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
 a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
