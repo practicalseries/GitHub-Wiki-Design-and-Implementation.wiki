@@ -685,7 +685,7 @@ To make the Henry picture a link to the PracticalSeries home page it would becom
 
 <a href="https://practicalseries.com" title="PracticalSeries"><img src="./11-0000/02-images/figm-99-01.png" alt="Henry"></a>
 
-
+If both the image and the link have a ${\large \color{#00B050}\text{title}}$ attribute, the image title will take preference.
 
 
 
