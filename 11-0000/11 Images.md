@@ -1,7 +1,7 @@
 <a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
 
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
-<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-1100--eec-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-1100--ecd-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
 # 11<!--        🟥H1🟥--><img width="092" height="1" src="https://psop.uk/wi-s" alt="Spacer">Images
 
@@ -936,20 +936,3 @@ When setting the ${\large \color{#00B050}\text{width}}$ to the required value, i
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
-
-
-
-- [11Images](#11images)
-  - [11.1Markdown images](#111markdown-images)
-    - [11.1.1Image size in Markdown](#1111image-size-in-markdown)
-    - [11.1.2Making the image a link](#1112making-the-image-a-link)
-    - [11.1.3Drag and drop image link](#1113drag-and-drop-image-link)
-      - [A note by the Author     ](#a-note-by-the-author)
-  - [11.2HTML images](#112html-images)
-    - [11.2.1A basic HTML image](#1121a-basic-html-image)
-    - [11.2.2Image size in HTML](#1122image-size-in-html)
-    - [11.2.3Horizontal alignment](#1123horizontal-alignment)
-    - [11.2.4Making the image a link](#1124making-the-image-a-link)
-    - [11.2.5Using a table to contain an image](#1125using-a-table-to-contain-an-image)
-  - [11.3Forcing an image refresh](#113forcing-an-image-refresh)
-  - [11.4Using a spacer image](#114using-a-spacer-image)

@@ -38,6 +38,7 @@ licence
 09.05-links
 10-tables
 11-images
+11.05-images
 -->
 
 <details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
@@ -329,6 +330,31 @@ licence
 &emsp;&ensp;&hairsp;[10.2.9&emsp;&ensp;&nbsp;Table border](10-tables#1029table-border)<br>
 &emsp;&ensp;&hairsp;[10.2.10&ensp;&nbsp;&nbsp;Giving a table a navigable name](10-tables#10210giving-a-table-a-navigable-name)<br>
 &emsp;&ensp;&hairsp;[10.2.11&ensp;&nbsp;&nbsp;Additional HTML tags](10-tables#10211additional-html-tags)<br>
+</details><!--               🟩🟩🟩 -->
+
+<details><!-- [SECTION 11]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<summary><a href="./11-images">11<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Images</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[11.1&emsp;&emsp;&thinsp;&hairsp;Markdown images](11-images#111markdown-images)<br>
+&emsp;&ensp;&hairsp;[11.1.1&emsp;&ensp;&nbsp;Image size in Markdown](11-images#1111image-size-in-markdown)<br>
+&emsp;&ensp;&hairsp;[11.1.2&emsp;&ensp;&nbsp;Making the image a link](11-images#1112making-the-image-a-link)<br>
+&emsp;&ensp;&hairsp;[11.1.3&emsp;&ensp;&nbsp;Drag and drop image link](11-images#1113drag-and-drop-image-link)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author](11-images#a-note-by-the-author)<br>
+&emsp;&ensp;&hairsp;[11.2&emsp;&emsp;&thinsp;&hairsp;HTML images](11-images#112html-images)<br>
+&emsp;&ensp;&hairsp;[11.2.1&emsp;&ensp;&nbsp;A basic HTML image](11-images#1121a-basic-html-image)<br>
+&emsp;&ensp;&hairsp;[11.2.2&emsp;&ensp;&nbsp;Image size in HTML](11-images#1122image-size-in-html)<br>
+&emsp;&ensp;&hairsp;[11.2.3&emsp;&ensp;&nbsp;Horizontal alignment](11-images#1123horizontal-alignment)<br>
+&emsp;&ensp;&hairsp;[11.2.4&emsp;&ensp;&nbsp;Making the image a link](11-images#1124making-the-image-a-link)<br>
+&emsp;&ensp;&hairsp;[11.2.5&emsp;&ensp;&nbsp;Using a table to contain an image](11-images#1125using-a-table-to-contain-an-image)<br>
+&emsp;&ensp;&hairsp;[11.3&emsp;&emsp;&thinsp;&hairsp;Forcing an image refresh](11-images#113forcing-an-image-refresh)<br>
+&emsp;&ensp;&hairsp;[11.4&emsp;&emsp;&thinsp;&hairsp;Using a spacer image](11-images#114using-a-spacer-image)<br>
+&emsp;&ensp;&hairsp;[11.5&emsp;&emsp;&thinsp;&hairsp;Mermaid diagrams](11.05-images#115mermaid-diagrams)<br>
+&emsp;&ensp;&hairsp;[11.5.1&emsp;&ensp;&nbsp;Inserting a Mermaid diagram](11.05-images#1151inserting-a-mermaid-diagram)<br>
+&emsp;&ensp;&hairsp;[11.5.2&emsp;&ensp;&nbsp;The rendered Mermaid diagram](11.05-images#1152the-rendered-mermaid-diagram)<br>
+&emsp;&ensp;&hairsp;[11.5.3&emsp;&ensp;&nbsp;Supported version of Mermaid](11.05-images#1153supported-version-of-mermaid)<br>
+&emsp;&ensp;&hairsp;[11.6&emsp;&emsp;&thinsp;&hairsp;Interactive maps](11.05-images#116interactive-maps)<br>
+&emsp;&ensp;&hairsp;[11.7&emsp;&emsp;&thinsp;&hairsp;3D models](11.05-images#1173d-models)<br>
 </details><!--               🟩🟩🟩 -->
 
 <table align="center"><tr><!-- 🟣END OF PAG🟣E -->
