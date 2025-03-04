@@ -736,9 +736,9 @@ The HTML behind this is:
 <!-- HTML cell 2 -->  <td align="left" width="830"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<table name="f-01-01" align="center"><!-- Leave blank line above -->    <!-- IMAGE TABLE START -->
+<table name="f-01-01" align="center"><!-- Leave blank line above --- IMAGE TABLE START -->
 ```
-<p> </p></td><!-- 🟢HTML END OF CELL 2🟢 -->
+</td><!-- 🟢HTML END OF CELL 2🟢 -->
                     </tr><!-- 🟢HTML END OF ROW🟢 -->
                     </tr><!-- 🔵GITHUB OUTPUT END🔵 -->
 <!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
