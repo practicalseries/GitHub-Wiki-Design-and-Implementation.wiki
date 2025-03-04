@@ -812,6 +812,17 @@ There is one final point, with the image in a table, it is possible to put a dar
 <!-- CAPTION TEXT -->Table 11.15 &mdash; Image in a table with border
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 11.2<!--     🟥H2🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">Forcing an image refresh
+
+This is another oddball thing that crops up from time-to-time. It isn’t so much a GitHub thing as a browser thing.
+
+When a link to an image is created on a Markdown page (either using Markdown or HTML) and that page is then viewed in a browser, the browser buffers all the images on the page and stores them in a cache on the local machine. It does this so that if the page is viewed again, it doesn’t have to reload the images and the page displays more quickly. 
+
+After a while, the browser will discard these images and reload them<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a>. This isn’t generally a problem, images on websites don’t change that frequently. It can however be a problem for us with a Wiki, particularly when it is the image that is being edited. If we change an image, we don’t really want to wait several minutes for the browser to refresh the image before we can see the changes.
 
 
 
@@ -819,6 +830,24 @@ There is one final point, with the image in a table, it is possible to put a dar
 
 
 
+
+
+
+
+
+
+
+
+<hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
+<a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
+<br><br><br>
+
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->The actual time is set by the website (in this case GitHub) and is referred to as the time-to-live (live as in spiv not live as in thrive) (or TTL setting), this is how long an image will remain cached in a browser before being refreshed. For GitHub this is set to 937 seconds (15 minutes, 37 seconds). To find the TTL setting for any website (on a Windows computer) open a com-mand prompt and type:
+> 
+> &emsp;`nslookup -type=A -debug www.example.com`
+> 
+> Always use `www.` before the domain name (Windows requires it).<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
