@@ -355,12 +355,10 @@ Within HTML, images are defined with the `<img>` element (this tag has no closin
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
-The ${\LARGE \color{#0050C0}\text{title="}\color{#ED7D31}\text{ImageTitle}\color{#0050C0}\text{"\>}}$
+The ${\LARGE \color{#0050C0}\text{title="}\color{#ED7D31}\text{ImageTitle}\color{#0050C0}\text{"}}$ is optional, it is displayed if the mouse hovers over the image (like a tooltip in links). 
 
-
-title="ImageTitle" is optional, it is displayed if the mouse hovers over the image (like a tooltip in links). 
-As before, the Alternative Text is only displayed if the image file cannot be found.
-The following is the Markdown to display the image of Henry (lots more pictures of Henry):
+As before, the ${\LARGE \color{#C00000}\text{Alternative\ Text}}$ is only displayed if the image file cannot be found.
+The following is the HTML to display the image of Henry *(lots more pictures of Henry):*
 
 
 
