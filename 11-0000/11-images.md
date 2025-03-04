@@ -275,7 +275,21 @@ If you paste the link above into a browser, you will get the picture of Henry:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The unique identifier is, I think, some form of SHA key, just like a commit.
 
+This is all fine, *but it is also peculiar*; GitHub has uploaded the image that was dropped into the file, but instead of storing it in the Wiki repository (or even the main repository), it has stored it in a directory that has nothing to do with the Wiki, the repository or even the user. 
+
+GitHub has stored the image in a directory of its own that neither you, nor I, nor anyone else has control over *(except presumably GitHub).*
+
+It also means that anyone who uploads an image to GitHub has their image stored in the same directory, but with a different identifier. They’re all in the same place.
+
+I don’t particularly have a problem with this, except: ***how do you ever delete the image if you don’t want it anymore?***
+
+If I delete the image link from the Wiki page and resave the page, the link above still works, the image is still in that `https://github.com/user-attachments/assets/` directory.
+
+.
+
+${\large \color{#1F883D}\text{It’s\ odd}}$ <!-- ⚪inline colour⚪ --> 
 
 
 
