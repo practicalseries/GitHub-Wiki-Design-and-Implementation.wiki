@@ -683,7 +683,7 @@ To make the Henry picture a link to the PracticalSeries home page it would becom
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
-<a href="https://practicalseries.com" title="PracticalSeries"><img src="./11-0000/02-images/figm-99-01.png" alt=" Henry the dog " title="Henry"></a>
+<a href="https://practicalseries.com" title="PracticalSeries"><img src="./11-0000/02-images/figm-99-01.png" alt="Henry"></a>
 
 
 
