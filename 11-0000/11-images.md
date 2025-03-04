@@ -248,7 +248,7 @@ GitHub has done something funny with the image, look at the Markdown:
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-The ${\LARGE \color{#0050C0}\text{\[!\[}\color{#C00000}\text{Alternative\ Text}}$ is just the file name (without extension) of the file dragged into the edit window. 
+The ${\LARGE \color{#C00000}\text{Alternative\ Text}}$ is just the file name (without extension) of the file dragged into the edit window. 
 
 The link:
 
