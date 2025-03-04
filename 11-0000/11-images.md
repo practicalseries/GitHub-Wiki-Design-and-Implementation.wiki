@@ -541,7 +541,7 @@ a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 > [!NOTE]<!-- NOTE ALERT -->
-> *if the `align` attribute is not used, the text will not wrap, it will appear below the image.*
+> *If the `align` attribute is not used, the text will not wrap, it will appear below the image.*
 
 This leads to the text wrapping problem we came across with tables (see <a href="10-tables#1023text-wrap-and-side-by-side-tables">section&nbsp;10.2.3</a>). With images we have an additional option to solve the problem.
 
@@ -605,13 +605,82 @@ a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
 <!-- CAPTION TEXT -->Table 11.11 &mdash; Right aligned image using paragraphs
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The difference here is that using the paragraph arrangement, there is proper line spacing between the image and the following paragraph.
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *This paragraph arrangement does not work for tables (surrounding a table with a paragraph does nothing to the table).*
 
+The paragraph arrangement allows the image to be centred (which is not possible when using the `align` attribute directly with the `<img>` tag):
 
+<table name="t-11-12" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
+```html
+<p align="center"> <img width="300" src="./11-0000/02-images/figm-99-01.png" alt="Henry the dog" title="Henry">
+<br clear="all"></p>
 
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
+a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
+<p align="center"> <img width="300" src="./11-0000/02-images/figm-99-01.png" alt="Henry the dog" title="Henry">
+<br clear="all"></p>
 
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
+a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 11.12 &mdash; Centre aligned image using paragraphs
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+*There is a third option for controlling image alignment and that is to use a table, this is discussed in <a href="pagennn#idxxx">section&nbsp;11.2.5</a>  and <a href="pagennn#idxxx">section&nbsp;16.5.4</a>.*
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 11.2.4<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Making the image a link
+
+As with Markdown, it is possible to make an image a clickable link (i.e. if you click the link it takes you to another page or website) in HTML too.
+
+To make the image a link, use the anchor `<a>` tag around the image:
+
+<table name="t-11-13" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<a href="LinkURL" title="ImageTitle"><img src="PathToImage" alt="Alternative Text" title="ImageTitle"></a>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 11.13 &mdash; Image with a link
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+To make the Henry picture a link to the PracticalSeries home page it would become:
+
+<table name="t-11-14" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<a href="https://practicalseries.com" title="PracticalSeries"><img src="./11-0000/02-images/figm-99-01.png" alt=" Henry the dog " title="Henry"></a>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 11.14 &mdash; Henry with a link
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
