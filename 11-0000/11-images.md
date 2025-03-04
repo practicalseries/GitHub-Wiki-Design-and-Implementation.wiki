@@ -315,7 +315,34 @@ I said above that I don’t have a problem with this arrangement, but the more I
 
 I’ve done a bit of digging and I can sort of answer some of these questions:
 
-**Point &#x2776;**: The only way to delete the image is to delete the repository, GitHub will then remove the “assets” associated with the repository (including the Wiki files) as part of its cleanup process. It will however, take quite some time to do this *(it is not instantaneous, think weeks rather than hours).*
+**Point &#x2776;**: The only way to delete the image is to delete the repository, GitHub will then remove the *“assets”* associated with the repository (including the Wiki files) as part of its cleanup process. It will however, take quite some time to do this *(it is not instantaneous, think weeks rather than hours).*
+
+**Point &#x2777;**: Anyone who knows the link has access to the file.
+
+**Point &#x2778;**: Technically, the image is available under the licence terms of the repository *(I suppose)*, however, if all you have is the link, there is no way to identify the parent repository and see what the licence terms are. So the long and short of it is: *I don’t know.*
+
+**Point &#x2779;**: The link only expires if the associated repository is deleted *(or possibly if some sort of abuse is reported)*.
+
+*Talking of abuse*, it strikes me that this whole drag and drop thing can be abused. GitHub imposes size limits on a repository (5 GB and preferably less than 1 GB) and on individual files (50 MB). It does not, however, impose size limits on files that can be dragged and dropped in this fashion.
+
+Similarly, GitHub does not particularly care what type of files are dragged and dropped. If you drag and drop a Word file, it just uploads the file, creates a link to it and stores it in the `https://github.com/user-attachments/` area.
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *Some files (zip, docx, pdf &c.) are stored in a slightly different area: `https://github.com/user-attachments/files/` (files instead of assets). I’m not sure what differentiates the file types.*
+> 
+> ***So, if I were of a mischievous nature, what would be to stop me loading huge document files into this area by dragging and dropping them into a Markdown file, I would get around the size limits imposed on a repository and on individual files.**
+> 
+> *A question for GitHub perhaps?*
+
+
+
+
+
+
+
+
+
+
 
 
 
