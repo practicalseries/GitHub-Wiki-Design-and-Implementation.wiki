@@ -733,8 +733,13 @@ The HTML behind this is:
 <!-- HTML row -->   <tr>
 <!-- Line No -->  <td align="right" width="20" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
 
-```
-1<br>2<br>3<br>4<br>5<br>6<br>&emsp;
+```html
+1
+2
+3
+4
+5
+6
 ```
 </td><!-- 🟢HTML END OF CELL 1🟢 -->
 <!-- HTML cell 2 -->  <td align="left" width="830"><!-- 🟢HTML BELOW🟢 -->
@@ -746,7 +751,6 @@ The HTML behind this is:
   </td></tr>
   <tr><th align="center"><sup>Figure 1.1 &mdash; Henry the dog</sup></th></tr><!-- CAPTION -->
 </table>                             <!-- Leave blank line below -->   <!-- IMAGE TABLE END-->
-
 ```
 </td><!-- 🟢HTML END OF CELL 2🟢 -->
 <!-- HTML row -->   <tr>
