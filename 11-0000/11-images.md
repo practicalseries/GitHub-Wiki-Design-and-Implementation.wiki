@@ -334,10 +334,19 @@ Similarly, GitHub does not particularly care what type of files are dragged and 
 > 
 > *A question for GitHub perhaps?*
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 11.2<!--     🟥H2🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">HTML images
 
+Like tables, HTML offers a lot more formatting options when used for images.
 
+It is fair to say that HTML is the mechanism of choice when displaying images within Markdown pages.
 
+### 11.2.1<!--  🟥H3🟥--><img width="074" height="1" src="https://psop.uk/wi-s" alt="Spacer">A basic HTML image
+
+Within HTML, images are defined with the `<img>` element (this tag has no closing `</img>`). It is in this form:
 
 
 
