@@ -718,88 +718,24 @@ The use of a table to surround the image gives the image a grey border (1 px wid
 
 The HTML behind this is:
 
-
-
-
-
-
-<table name="t-cc-nn" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>HTML (numbered))
+<table name="t-11-14" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
                     </sup></th></tr>
-<!-- Header row --> <tr>
-                        <th align="left" colspan="2">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
-                    </tr>
-<!-- HTML row -->   <tr>
-<!-- HTML row -->   <tr>
-<!-- Line No -->  <td align="right" width="20" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
-1<br>2<br>3<br>4<br>5<br>6<br>&emsp;
-</td><!-- 🟢HTML END OF CELL 1🟢 -->
-<!-- HTML cell 2 -->  <td align="left" width="830"><!-- 🟢HTML BELOW🟢 -->
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
 <table name="f-01-01" align="center"><!-- Leave blank line above -->    <!-- IMAGE TABLE START -->
   <tr><td>
-<img width="400" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-0000/02-images/fig%2099-01.png" alt="Henry the dog">
+<img width="400" src="./11-0000/02-images/figm-99-01.png" alt="Henry">
   </td></tr>
   <tr><th align="center"><sup>Figure 1.1 &mdash; Henry the dog</sup></th></tr><!-- CAPTION -->
 </table>                             <!-- Leave blank line below -->   <!-- IMAGE TABLE END-->
 
 ```
-</td><!-- 🟢HTML END OF CELL 2🟢 -->
-<!-- HTML row -->   <tr>
-<!-- Line No -->  <td align="right" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
-2<br>&emsp;
-</td><!-- 🟢HTML END OF CELL 1🟢 -->
-<!-- HTML cell 2 -->  <td align="left"><!-- 🟢HTML BELOW🟢 -->
-
-```html
-<tr><td>
-```
-</td><!-- 🟢HTML END OF CELL 2🟢 -->
-<!-- HTML row -->   <tr>
-<!-- Line No -->  <td align="right" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
-3<br>&emsp;
-</td><!-- 🟢HTML END OF CELL 1🟢 -->
-<!-- HTML cell 2 -->  <td align="left"><!-- 🟢HTML BELOW🟢 -->
-
-```html
-<img width="400" src="./11-0000/02-images/figm-99-01.png" alt="Henry">
-```
-</td><!-- 🟢HTML END OF CELL 2🟢 -->
-<!-- HTML row -->   <tr>
-<!-- Line No -->  <td align="right" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
-4<br>&emsp;
-</td><!-- 🟢HTML END OF CELL 1🟢 -->
-<!-- HTML cell 2 -->  <td align="left"><!-- 🟢HTML BELOW🟢 -->
-
-```html
-</td></tr>
-```
-</td><!-- 🟢HTML END OF CELL 2🟢 -->
-<!-- HTML row -->   <tr>
-<!-- Line No -->  <td align="right" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
-5<br>&emsp;
-</td><!-- 🟢HTML END OF CELL 1🟢 -->
-<!-- HTML cell 2 -->  <td align="left"><!-- 🟢HTML BELOW🟢 -->
-
-```html
-<tr><th align="center"><sup>Figure 1.1 &mdash; Henry the dog</sup></th></tr><!-- CAPTION -->
-```
-</td><!-- 🟢HTML END OF CELL 2🟢 -->
-<!-- HTML row -->   <tr>
-<!-- Line No -->  <td align="right" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
-6<br>&emsp;
-</td><!-- 🟢HTML END OF CELL 1🟢 -->
-<!-- HTML cell 2 -->  <td align="left"><!-- 🟢HTML BELOW🟢 -->
-
-```html
-</table>                             <!-- Leave blank line below --- IMAGE TABLE END-->
-```
-</td><!-- 🟢HTML END OF CELL 2🟢 -->
-                    </tr><!-- 🟢HTML END OF ROW🟢 -->
-<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
-<!-- CAPTION TEXT -->Table c.n &mdash; Standard_Markdown_HTML_Output_table_2_COL
-                    </sup></th></tr>
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 11.14 &mdash; Image in a table
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
