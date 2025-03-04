@@ -739,8 +739,67 @@ The HTML behind this is:
 <table name="f-01-01" align="center"><!-- Leave blank line above --- IMAGE TABLE START -->
 ```
 </td><!-- 🟢HTML END OF CELL 2🟢 -->
+<!-- HTML row -->   <tr>
+<!-- Line No -->  <td align="right" width="20" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
+1<br>&emsp;
+</td><!-- 🟢HTML END OF CELL 1🟢 -->
+<!-- HTML cell 2 -->  <td align="left" width="830"><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<table name="f-01-01" align="center"><!-- Leave blank line above --- IMAGE TABLE START -->
+```
+</td><!-- 🟢HTML END OF CELL 2🟢 -->
+<!-- HTML row -->   <tr>
+<!-- Line No -->  <td align="right" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
+2<br>&emsp;
+</td><!-- 🟢HTML END OF CELL 1🟢 -->
+<!-- HTML cell 2 -->  <td align="left"><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<tr><td>
+```
+</td><!-- 🟢HTML END OF CELL 2🟢 -->
+<!-- HTML row -->   <tr>
+<!-- Line No -->  <td align="right" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
+3<br>&emsp;
+</td><!-- 🟢HTML END OF CELL 1🟢 -->
+<!-- HTML cell 2 -->  <td align="left"><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<img width="400" src="./11-0000/02-images/figm-99-01.png" alt="Henry">
+```
+</td><!-- 🟢HTML END OF CELL 2🟢 -->
+<!-- HTML row -->   <tr>
+<!-- Line No -->  <td align="right" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
+4<br>&emsp;
+</td><!-- 🟢HTML END OF CELL 1🟢 -->
+<!-- HTML cell 2 -->  <td align="left"><!-- 🟢HTML BELOW🟢 -->
+
+```html
+</td></tr>
+```
+</td><!-- 🟢HTML END OF CELL 2🟢 -->
+<!-- HTML row -->   <tr>
+<!-- Line No -->  <td align="right" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
+5<br>&emsp;
+</td><!-- 🟢HTML END OF CELL 1🟢 -->
+<!-- HTML cell 2 -->  <td align="left"><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<tr><th align="center"><sup>Figure 1.1 &mdash; Henry the dog</sup></th></tr><!-- CAPTION -->
+```
+</td><!-- 🟢HTML END OF CELL 2🟢 -->
+<!-- HTML row -->   <tr>
+<!-- Line No -->  <td align="right" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
+6<br>&emsp;
+</td><!-- 🟢HTML END OF CELL 1🟢 -->
+<!-- HTML cell 2 -->  <td align="left"><!-- 🟢HTML BELOW🟢 -->
+
+```html
+</table>                             <!-- Leave blank line below --- IMAGE TABLE END-->
+```
+</td><!-- 🟢HTML END OF CELL 2🟢 -->
                     </tr><!-- 🟢HTML END OF ROW🟢 -->
-                    </tr><!-- 🔵GITHUB OUTPUT END🔵 -->
 <!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
 <!-- CAPTION TEXT -->Table c.n &mdash; Standard_Markdown_HTML_Output_table_2_COL
                     </sup></th></tr>
