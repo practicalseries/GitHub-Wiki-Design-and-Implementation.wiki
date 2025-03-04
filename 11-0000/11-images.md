@@ -726,7 +726,7 @@ The HTML behind this is:
 <table name="t-cc-nn" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>HTML (numbered))
                     </sup></th></tr>
-<!-- Header row --> <tr><th>Line no.</th>
+<!-- Header row --> <tr><td><sub>Line no.</sub></td>
                         <th align="left" >${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
                     </tr>
 <!-- HTML row -->   <tr>
