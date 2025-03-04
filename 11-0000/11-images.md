@@ -328,7 +328,7 @@ I’ve done a bit of digging and I can sort of answer some of these questions:
 Similarly, GitHub does not particularly care what type of files are dragged and dropped. If you drag and drop a Word file, it just uploads the file, creates a link to it and stores it in the `https://github.com/user-attachments/` area.
 
 > [!NOTE]<!-- NOTE ALERT -->
-> *Some files (zip, docx, pdf &c.) are stored in a slightly different area: `https://github.com/user-attachments/files/` (files instead of assets). I’m not sure what differentiates the file types.*
+> *Some files (zip, docx, pdf &c.) are stored in a slightly different area:* `https://github.com/user-attachments/files/` *(files instead of assets). I’m not sure what differentiates the file types.*
 > 
 > ***So, if I were of a mischievous nature, what would be to stop me loading huge document files into this area by dragging and dropping them into a Markdown file, I would get around the size limits imposed on a repository and on individual files.***
 > 
