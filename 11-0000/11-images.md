@@ -3,7 +3,7 @@
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-1100--eec-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
-# 11<!--        🟥H1🟥--><img width="092" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1
+# 11<!--        🟥H1🟥--><img width="092" height="1" src="https://psop.uk/wi-s" alt="Spacer">Images
 
 GitHub Markdown pages support the use of images, but do not support the use of video files (of any description) or audio files (of any description).
 
@@ -349,7 +349,7 @@ It is fair to say that HTML is the mechanism of choice when displaying images wi
 Within HTML, images are defined with the `<img>` element (this tag has no closing `</img>`). It is in this form:
 
 <table name="t-11-03b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
@@ -360,6 +360,13 @@ Within HTML, images are defined with the `<img>` element (this tag has no closin
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+
+<table name="t-11-01a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
+
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\<img src="}\color{#C00000}\text{Alternative\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{PathToImage}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{ImageTitle}\color{#0050C0}\text{"\)}}$
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 
