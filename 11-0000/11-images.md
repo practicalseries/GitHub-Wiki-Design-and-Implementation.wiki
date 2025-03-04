@@ -745,12 +745,12 @@ The HTML behind this is:
 <!-- HTML cell 2 -->  <td align="left" width="830"><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<table name="f-01-01" align="center"><!-- Leave blank line above -->    <!-- IMAGE TABLE START -->
+<table name="f-01-01" align="center"><!-- Leave blank line above --- IMAGE TABLE START -->
   <tr><td>
 <img width="400" src="./11-0000/02-images/figm-99-01.png" alt="Henry">
   </td></tr>
   <tr><th align="center"><sup>Figure 1.1 &mdash; Henry the dog</sup></th></tr><!-- CAPTION -->
-</table>                             <!-- Leave blank line below -->   <!-- IMAGE TABLE END-->
+</table>                             <!-- Leave blank line below --- IMAGE TABLE END-->
 ```
 </td><!-- 🟢HTML END OF CELL 2🟢 -->
 <!-- HTML row -->   <tr>
