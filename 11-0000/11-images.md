@@ -348,26 +348,19 @@ It is fair to say that HTML is the mechanism of choice when displaying images wi
 
 Within HTML, images are defined with the `<img>` element (this tag has no closing `</img>`). It is in this form:
 
-<table name="t-11-03b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML
-                    </sup></th></tr>
-<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
-<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
-
-```html
-<img src="PathToImage" alt="Alternative Text" title="ImageTitle">
-```
-<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-
-<table name="t-11-01a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-11-03b" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td width="850" height="60" valign="middle">
 
 &emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\<img src="}\color{#1F883D}\text{PathToImage}\color{#0050C0}\text{"\ alt="}\color{#C00000}\text{Alternative\ Text}\color{#0050C0}\text{"\ title="}\color{#ED7D31}\text{ImageTitle}\color{#0050C0}\text{"\>}}$
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+The ${\LARGE \color{#0050C0}\text{title="}\color{#ED7D31}\text{ImageTitle}\color{#0050C0}\text{"\>}}$
+
+
+title="ImageTitle" is optional, it is displayed if the mouse hovers over the image (like a tooltip in links). 
+As before, the Alternative Text is only displayed if the image file cannot be found.
+The following is the Markdown to display the image of Henry (lots more pictures of Henry):
 
 
 
