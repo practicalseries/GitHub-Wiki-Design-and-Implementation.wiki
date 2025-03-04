@@ -701,7 +701,9 @@ The ${\large \color{#00B050}\text{width}}$ and ${\large \color{#00B050}\text{ali
 
 ### 11.2.2<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Using a table to contain an image
 
-This I think give a much more professional look to an image; this is also the PracticalSeries mechanism for displaying an image. It looks like this:
+This I think give a much more professional look to an image; this is also the PracticalSeries mechanism for displaying an image. 
+
+It looks like this:
 
 <table name="f-11-07" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
@@ -712,6 +714,53 @@ This I think give a much more professional look to an image; this is also the Pr
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The use of a table to surround the image gives the image a grey border (1 px wide) and allows for a figure number and caption to be given below the image (in the next row of the table), this caption is shaded (the shading of the caption is accidental, the second row of a table is always shaded).
+
+The HTML behind this is:
+
+
+
+
+
+
+<table name="t-cc-nn" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>HTML (numbered))
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left" colspan="2">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr>
+<!-- Line No -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+01
+
+<p> </p></td><!-- 🟢HTML END OF CELL 1🟢 -->
+<!-- HTML cell 2 -->  <td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+🟢🟢🟢HTML_CODE_RAW🟢🟢🟢
+```
+<p> </p></td><!-- 🟢HTML END OF CELL 2🟢 -->
+                    </tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr>
+                        <th align="left" colspan="2">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr>
+<!-- OP cell 1 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+🔵🔵🔵GITHUB_CODE🔵🔵🔵
+
+</td><!-- 🔵OP END CELL 1 (BLANK LINE ABOVE)🔵 -->
+<!-- OP cell 2 -->    <td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+🔵🔵🔵GITHUB_CODE🔵🔵🔵
+
+</td><!-- 🔵OP END CELL 2 (BLANK LINE ABOVE)🔵 -->
+                    </tr><!-- 🔵GITHUB OUTPUT END🔵 -->
+<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
+<!-- CAPTION TEXT -->Table c.n &mdash; Standard_Markdown_HTML_Output_table_2_COL
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
