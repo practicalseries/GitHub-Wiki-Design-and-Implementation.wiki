@@ -816,7 +816,7 @@ There is one final point, with the image in a table, it is possible to put a dar
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## 11.2<!--     🟥H2🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">Forcing an image refresh
+## 11.3<!--     🟥H2🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">Forcing an image refresh
 
 This is another oddball thing that crops up from time-to-time. It isn’t so much a GitHub thing as a browser thing.
 
@@ -843,7 +843,7 @@ After a while, the browser will discard these images and reload them<a name="rn-
 <br><br><br>
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
-> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->The actual time is set by the website (in this case GitHub) and is referred to as the time-to-live (live as in spiv not live as in thrive) (or TTL setting), this is how long an image will remain cached in a browser before being refreshed. For GitHub this is set to 937 seconds (15 minutes, 37 seconds). To find the TTL setting for any website (on a Windows computer) open a com-mand prompt and type:
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->The actual time is set by the website (in this case GitHub) and is referred to as the *"time-to-live"* (live as in spiv not live as in thrive), it is sometimes called the TTL setting, this is how long an image will remain cached in a browser before being refreshed. For GitHub this is set to 937 seconds (15 minutes, 37 seconds). To find the TTL setting for any website (on a Windows computer) open a com-mand prompt and type:
 > 
 > &emsp;`nslookup -type=A -debug www.example.com`
 > 
