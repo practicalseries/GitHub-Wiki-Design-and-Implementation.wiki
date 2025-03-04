@@ -324,9 +324,7 @@ licence
 &emsp;&ensp;&hairsp;[10.2.11&ensp;&nbsp;&nbsp;Additional HTML tags](10-tables#10211additional-html-tags)<br>
 </details><!--               🟩🟩🟩 -->
 
-
-
-<details><!-- [SECTION_NAME] 🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<details><!-- [SECTION 11]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
 <summary><a href="./11-images">11<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Images</a>
 </summary><!-- BLANK LINE BELOW -->
 
