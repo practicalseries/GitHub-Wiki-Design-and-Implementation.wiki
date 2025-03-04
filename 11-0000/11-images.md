@@ -747,7 +747,7 @@ The HTML behind this is:
 ```html
 <table name="f-01-01" align="center"><!-- Leave blank line above -->    <!-- IMAGE TABLE START -->
   <tr><td>
-<img width="400" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-0000/02-images/fig%2099-01.png" alt="Henry the dog">
+<img width="400" src="./11-0000/02-images/figm-99-01.png" alt="Henry">
   </td></tr>
   <tr><th align="center"><sup>Figure 1.1 &mdash; Henry the dog</sup></th></tr><!-- CAPTION -->
 </table>                             <!-- Leave blank line below -->   <!-- IMAGE TABLE END-->
