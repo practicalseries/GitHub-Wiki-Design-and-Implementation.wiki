@@ -731,7 +731,7 @@ The HTML behind this is:
                     </tr>
 <!-- HTML row -->   <tr>
 <!-- HTML row -->   <tr>
-<!-- Line No -->  <td align="left" width="100" valign="top"><!-- 🟢HTML BELOW🟢 -->
+<!-- Line No -->  <td align="left" width="150" valign="top"><!-- 🟢HTML BELOW🟢 -->
 
 ```html
 1
