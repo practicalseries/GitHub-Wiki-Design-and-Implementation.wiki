@@ -537,7 +537,7 @@ a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 11.8 &mdash; left aligned image
+<!-- CAPTION TEXT -->Table 11.8 &mdash; right aligned image
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 > [!NOTE]<!-- NOTE ALERT -->
@@ -546,6 +546,35 @@ a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
 This leads to the text wrapping problem we came across with tables (see <a href="10-tables#1023text-wrap-and-side-by-side-tables">section&nbsp;10.2.3</a>). With images we have an additional option to solve the problem.
 
 The first solution is to use the ${\LARGE \color{#C00000}\text{<br\ clear="all">}}$ tag after the image (this is just like the solution for tables <a href="10-tables#how-to-stop-text-wrapping">see here</a>):
+
+
+<table name="t-11-09" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<img align="right" width="300" src="./11-0000/02-images/figm-99-01.png" alt="Henry the dog" title="Henry">
+<br clear="all">
+
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
+a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<img align="right" width="300" src="./11-0000/02-images/figm-99-01.png" alt="Henry the dog" title="Henry">
+<br clear="all">
+
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
+a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 11.9 &mdash; Right aligned image without text wrap
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
  
