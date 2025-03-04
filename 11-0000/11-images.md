@@ -733,7 +733,7 @@ The HTML behind this is:
 <!-- Line No -->  <td align="right" width="20"><br><!-- 🟢HTML BELOW🟢 -->
 1
 </td><!-- 🟢HTML END OF CELL 1🟢 -->
-<!-- HTML cell 2 -->  <td align="left" width="830"><br><!-- 🟢HTML BELOW🟢 -->
+<!-- HTML cell 2 -->  <td align="left" width="830"><!-- 🟢HTML BELOW🟢 -->
 
 ```html
 <table name="f-01-01" align="center"><!-- Leave blank line above --- IMAGE TABLE START -->
