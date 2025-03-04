@@ -1,0 +1,274 @@
+<a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
+
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-1100--eec-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
+
+# 11<!--        🟥H1🟥--><img width="092" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1
+
+GitHub Markdown pages support the use of images, but do not support the use of video files (of any description) or audio files (of any description).
+
+GitHub supports the following image file formats:
+
+<table name="t-11-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --> <tr>
+                        <th width="150" align="center">Image Type</th>
+                        <th width="600" align="center">Meaning</th>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="center">GIF</td>
+                        <td align="left">A very old and very limited image format (limited to 256 colours). GIFs are compressed, but lossless images</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="center">JPEG</td>
+                        <td align="left">A compressed and lossy image format that give small image sizes. JPEGs do not support transparent backgrounds</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="center">BMP</td>
+                        <td align="left">Another old image format. BMPs are uncompressed, lossless images that tend to be larger than other formats</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="center" height="61">PNG</td>
+                        <td align="left">A compressed, but lossless image (intended as a replacement for BMPs and GIFs)</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="center">WEBP</td>
+                        <td align="left">Similar to PNG but has better compression. It is a lossless format, but is not as well supported as the PNG format</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="center">SVG</td>
+                        <td align="left">Scalar Vector Graphics. A vector graphic format that allows images to be scaled to any size without loss of resolution</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
+<!-- CAPTION TEXT -->Table 11.01 &mdash; Supported image format types
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+**Do not use `bmp` or `gif` formatted images (`bmp` files are superseded by `png` and `webp` types, `gifs` are too limited).**
+
+`SVGs` tend to be for drawn or computer generated images (rather than photographs &c.).
+
+The general rule for which image formats to use is:
+<table name="l-11-01" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
+    <td><!-- TEXT -->Use SVG where possible</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
+    <td><!-- TEXT -->Use JPEGs for large images such as photographs</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
+    <td><!-- TEXT -->Use PNGs or WEBPs for everything else</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="500"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 11.01 &mdash; Rules for image files
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+GitHub Markdown can be used to directly display images, but as with tables, HTML images have more flexibility (can be resized &c.) and you can do more with them.
+
+GitHub Markdown also supports some built in mechanisms for creating diagrams and models:
+
+<table name="l-11-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;&emsp;<strong>Mermaid diagrams</strong><!-- 1  --></td>
+    <td><!-- TEXT -->A Markdown mechanism for producing various kinds of flow charts and organisational diagrams</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top" height="61">&#x2777;&emsp;<strong>GeoJSON</strong><!-- 2  --></td>
+    <td><!-- TEXT -->An interactive map for showing geographic points and areas</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;&emsp;<strong>TopoJSON</strong><!-- 3  --></td>
+    <td><!-- TEXT -->An extended version of GeoJSON that is very difficult to understand</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top" height="61">&#x2779;&emsp;<strong>ASCII STL</strong><!-- 4  --></td>
+    <td><!-- TEXT -->Used to create interactive 3D models </td></tr>
+<!-- CAPTION -->          <tr><th width="220"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="500"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 11.02 &mdash; Built in diagrams
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+All of these are covered in the following sections.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 11.1<!--     🟥H2🟥--><img width="084" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown images
+
+It is fairly easy to insert an image directly into a Markdown page, it’s a bit like a link.
+
+The Markdown to insert an image is:
+
+
+<table name="t-11-01a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
+
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{!\[}\color{#C00000}\text{Alternative\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{PathToImage}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{ImageTitle}\color{#0050C0}\text{"\)}}$
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
+
+The ${\large \color{#ED7D31}\text{ImageTitle}}$ is optional, it is displayed if the mouse hovers over the image (like a tooltip in links). 
+
+The ${\large \color{#C00000}\text{Alternative\ Text}}$ is only displayed if the image file cannot be found (it is also used by specialist screen readers, *it’s bad form not to include it)*.
+
+The following is the Markdown to display the image of Henry (first seen in <a href="09.05-links#f-09-06">section&nbsp;9.6.2</a>):
+
+<table name="t-11-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+![Henry the dog](./11-0000/02-images/figm-99-01.png "Henry")
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 11.02 &mdash; Markdown image
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+![Henry the dog](./11-0000/02-images/figm-99-01.png "Henry")
+
+
+If for whatever reason, the image file cannot be found (missing file, incorrect path &c.), GitHub will display the alternative text as follows:
+
+<table name="f-11-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./11-0000/02-images/figm-11-01.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img src="./11-0000/02-images/figm-11-01.png" alt="Broken link">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 11.1 &mdash; Markdown image broken link
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+It shows a broken image icon followed by the alternative text.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 11.1.1<!--  🟥H3🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Image size in Markdown
+
+Image sizes when displayed using direct Markdown, are either always the full width of the screen area (i.e. full width of the main body text area, or if displayed in a footer or sidebar, the full width of those areas), or, the natural width of the image, whichever is smaller. The following shows an image as it would appear in the sidebar:
+
+<table name="f-11-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./11-0000/02-images/figm-11-02.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="311" src="./11-0000/02-images/figm-11-02.png" alt="Broken link">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 11.2 &mdash; Image in a sidebar
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+It is only possible to change the image width by using HTML.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 11.1.2<!--  🟥H3🟥--><img width="074" height="1" src="https://psop.uk/wi-s" alt="Spacer">Making the image a link
+
+It is possible in Markdown to make an image a clickable link (i.e. if you click the link it takes you to another page or website).
+
+To make the image a link, surround it with brackets and then in parenthesis add the URL for the link (and any tooltip title):
+
+<table name="t-11-02a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
+
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[!\[}\color{#C00000}\text{Alternative\ Text}\color{#0050C0}\text{\]\(}\color{#1F883D}\text{PathToImage}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{ImageTitle}\color{#0050C0}\text{"\)\]\(}\color{#1F883D}\text{LinkURL}\color{#0050C0}\text{\ "}\color{#ED7D31}\text{LinkToolTip}\color{#0050C0}\text{"\)}}$
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
+
+To make the Henry picture a link to the PracticalSeries home page it would become:
+
+<table name="t-11-03" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+[![Henry the dog](./11-0000/02-images/figm-99-01.png "Henry")](https://practicalseries.com "PracticalSeries")
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 11.03 &mdash; Markdown image
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+If two tooltips are used, one for the image (${\large \color{#ED7D31}\text{ImageTitle}}$) and one for the link (${\large \color{#ED7D31}\text{LinkToolTip}}$), the image takes priority.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 11.1.2<!--  🟥H3🟥--><img width="074" height="1" src="https://psop.uk/wi-s" alt="Spacer">Drag and drop image link
+
+When constructing a page using the GitHub editor (via a browser), it is possible to drag and drop an image from your computer directly into the edit window.
+
+In GitHub select the page you want to put the image in and select ${\large \color{#00B050}\langle\text{edit}\rangle}$, top-right.
+
+Now using Windows file explorer navigate to the image you wish to put on the Wiki page and drag it from explorer into the edit window where you want it to appear:
+
+<table name="f-11-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./11-0000/02-images/figm-11-03.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./11-0000/02-images/figm-11-03.png" alt="Drag and drop an image">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 11.3 &mdash; Drag and drop an image into a Wiki page
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+When you release the mouse, the link will be automatically created, *it’s a bit odd:*
+
+<table name="f-11-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./11-0000/02-images/figm-11-04.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./11-0000/02-images/figm-11-04.png" alt="Image created by GitHub">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 11.3 &mdash; Drag and drop image created by GitHub
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+GitHub has done something funny with the image, look at the Markdown:
+
+<table name="t-11-03a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+![fig 99-01](https://github.com/user-attachments/assets/32917acd-01c0-4e79-a81d-8a392a696407)
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The ${\LARGE \color{#0050C0}\text{\[!\[}\color{#C00000}\text{Alternative\ Text}}$ is just the file name (without extension) of the file dragged into the edit window. 
+
+The link:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->

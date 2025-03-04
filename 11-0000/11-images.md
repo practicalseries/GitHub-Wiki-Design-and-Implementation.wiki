@@ -107,7 +107,7 @@ The ${\large \color{#C00000}\text{Alternative\ Text}}$ is only displayed if the 
 The following is the Markdown to display the image of Henry (first seen in <a href="09.05-links#f-09-06">section&nbsp;9.6.2</a>):
 
 <table name="t-11-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -179,8 +179,8 @@ To make the image a link, surround it with brackets and then in parenthesis add 
 
 To make the Henry picture a link to the PracticalSeries home page it would become:
 
-<table name="t-11-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<table name="t-11-03" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -192,7 +192,7 @@ To make the Henry picture a link to the PracticalSeries home page it would becom
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 11.02 &mdash; Markdown image
+<!-- CAPTION TEXT -->Table 11.03 &mdash; Markdown image
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -234,7 +234,7 @@ When you release the mouse, the link will be automatically created, *it’s a bi
 
 GitHub has done something funny with the image, look at the Markdown:
 
-<table name="t-11-02a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-11-03a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
@@ -248,13 +248,32 @@ GitHub has done something funny with the image, look at the Markdown:
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The ${\LARGE \color{#0050C0}\text{\[!\[}\color{#C00000}\text{Alternative\ Text}}$ is just the file name (without extension) of the file dragged into the edit window. 
+
+The link:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->`https://github.com/user-attachments/assets/32917acd-01c0-4e79-a81d-8a392a696407`
+
+is something that GitHub has generated, it has taken the image that was dragged into the edit window and stored it on its own server at the address:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->`https://github.com/user-attachments/assets/`
+
+Next, it’s given the image its own unique identifier:
+
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->`32917acd-01c0-4e79-a81d-8a392a696407`
+
+If you paste the link above into a browser, you will get the picture of Henry:
 
 
-
-
-
-
-
+<table name="f-11-05" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./11-0000/02-images/figm-11-05.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./11-0000/02-images/figm-11-05.png" alt="Uploaded image">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 11.5 &mdash; The uploaded image
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
