@@ -726,12 +726,12 @@ The HTML behind this is:
 <table name="t-cc-nn" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>HTML (numbered))
                     </sup></th></tr>
-<!-- Header row --> <tr><td><sub>Line no.</sub></td>
-                        <th align="left" >${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+<!-- Header row --> <tr><td width="130"><sub>Line no.</sub></td>
+                        <th align="left" width="830">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
                     </tr>
 <!-- HTML row -->   <tr>
 <!-- HTML row -->   <tr>
-<!-- Line No -->  <td align="left" width="150" valign="top"><!-- 🟢HTML BELOW🟢 -->
+<!-- Line No -->  <td align="left" valign="top"><!-- 🟢HTML BELOW🟢 -->
 
 ```html
 1
@@ -742,7 +742,7 @@ The HTML behind this is:
 6
 ```
 </td><!-- 🟢HTML END OF CELL 1🟢 -->
-<!-- HTML cell 2 -->  <td align="left" width="830"><!-- 🟢HTML BELOW🟢 -->
+<!-- HTML cell 2 -->  <td align="left"><!-- 🟢HTML BELOW🟢 -->
 
 ```html
 <table name="f-01-01" align="center"><!-- Leave blank line above --- IMAGE TABLE START -->
