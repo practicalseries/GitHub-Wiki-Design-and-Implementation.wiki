@@ -828,8 +828,15 @@ If an image is changed in a GitHub Wiki, but its filename remains the same, the 
 
 It is possible to force a browser to do a hard refresh of a page (Edge uses ${\large \color{#00B050}\text{ctrl+F5}}$ to force a hard refresh), this reloads all the content of a page and ignores any cached images.
 
+It is possible to add a *“query”* to an image link, this is a question mark followed by some text in the form:
 
 
+<table name="t-11-15a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
+
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#C00000}\text{?}\color{#1F883D}\text{AnyText1}\color{#ED7D31}\text{AnyText1}}$
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 
