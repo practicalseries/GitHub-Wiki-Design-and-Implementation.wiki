@@ -39,7 +39,7 @@ GitHub supports the following image file formats:
                         <td align="left">Scalar Vector Graphics. A vector graphic format that allows images to be scaled to any size without loss of resolution</td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
-<!-- CAPTION TEXT -->Table 11.01 &mdash; Supported image format types
+<!-- CAPTION TEXT -->Table 11.1 &mdash; Supported image format types
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -57,7 +57,7 @@ The general rule for which image formats to use is:
     <td><!-- TEXT -->Use PNGs or WEBPs for everything else</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="500"><sup>
-<!-- CAPTION TEXT --><!-- TEXT -->List 11.01 &mdash; Rules for image files
+<!-- CAPTION TEXT --><!-- TEXT -->List 11.1 &mdash; Rules for image files
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
@@ -76,7 +76,7 @@ GitHub Markdown also supports some built in mechanisms for creating diagrams and
     <td><!-- TEXT -->Used to create interactive 3D models </td></tr>
 <!-- CAPTION -->          <tr><th width="220"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="500"><sup>
-<!-- CAPTION TEXT --><!-- TEXT -->List 11.02 &mdash; Built in diagrams
+<!-- CAPTION TEXT --><!-- TEXT -->List 11.2 &mdash; Built in diagrams
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
@@ -119,7 +119,7 @@ The following is the Markdown to display the image of Henry (first seen in <a hr
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 11.02 &mdash; Markdown image
+<!-- CAPTION TEXT -->Table 11.2 &mdash; Markdown image
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -192,7 +192,7 @@ To make the Henry picture a link to the PracticalSeries home page it would becom
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 11.03 &mdash; Markdown image
+<!-- CAPTION TEXT -->Table 11.3 &mdash; Markdown image
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -287,12 +287,31 @@ I don’t particularly have a problem with this, except: ***how do you ever dele
 
 If I delete the image link from the Wiki page and resave the page, the link above still works, the image is still in that `https://github.com/user-attachments/assets/` directory.
 
-.
+${\large \color{#B00000}\text{It’s\ odd}}$.
 
-${\large \color{#1F883D}\text{It’s\ odd}}$ <!-- ⚪inline colour⚪ --> 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+#### <!--       🟥H4🟥--><u>A note by the Author<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+I said above that I don’t have a problem with this arrangement, but the more I think about it, the more I do have a problem, *several in fact:*
 
 
-
+<table name="l-11-03" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
+    <td><!-- TEXT -->If I can’t delete any image, how do I control it?</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
+    <td><!-- TEXT -->Who has access to the image?</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
+    <td><!-- TEXT -->What is the copyright status of the image? <em>I mean that’s a pretty cute picture of Henry, I’m sure some marketing person would like it.</em></td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
+    <td><!-- TEXT -->Does the link ever expire?</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 11.3 &mdash; Problems with the drag and drop image
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 
 
