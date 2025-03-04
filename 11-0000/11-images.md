@@ -705,7 +705,7 @@ This I think give a much more professional look to an image; this is also the Pr
 
 <table name="f-11-07" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="850" src="/11-0000/02-images/figm-99-01.png" alt="Table with an image">
+<!-- FIGURE -->         <img width="600" src="./11-0000/02-images/figm-99-01.png" alt="Table with an image">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 11.7 &mdash; Table used to hold an image and caption
