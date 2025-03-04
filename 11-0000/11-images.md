@@ -287,7 +287,7 @@ I don’t particularly have a problem with this, except: ***how do you ever dele
 
 If I delete the image link from the Wiki page and resave the page, the link above still works, the image is still in that `https://github.com/user-attachments/assets/` directory.
 
-${\large \color{#B00000}\text{It’s\ odd}}$.
+${\large \color{#B00000}\text{It’s\ odd.}}$
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
@@ -313,7 +313,9 @@ I said above that I don’t have a problem with this arrangement, but the more I
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
+I’ve done a bit of digging and I can sort of answer some of these questions:
 
+**Point &#x2776;**: The only way to delete the image is to delete the repository, GitHub will then remove the “assets” associated with the repository (including the Wiki files) as part of its cleanup process. It will however, take quite some time to do this *(it is not instantaneous, think weeks rather than hours).*
 
 
 
