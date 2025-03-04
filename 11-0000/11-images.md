@@ -330,7 +330,7 @@ Similarly, GitHub does not particularly care what type of files are dragged and 
 > [!NOTE]<!-- NOTE ALERT -->
 > *Some files (zip, docx, pdf &c.) are stored in a slightly different area: `https://github.com/user-attachments/files/` (files instead of assets). I’m not sure what differentiates the file types.*
 > 
-> ***So, if I were of a mischievous nature, what would be to stop me loading huge document files into this area by dragging and dropping them into a Markdown file, I would get around the size limits imposed on a repository and on individual files.**
+> ***So, if I were of a mischievous nature, what would be to stop me loading huge document files into this area by dragging and dropping them into a Markdown file, I would get around the size limits imposed on a repository and on individual files.***
 > 
 > *A question for GitHub perhaps?*
 
