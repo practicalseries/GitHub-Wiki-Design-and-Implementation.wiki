@@ -732,12 +732,18 @@ The HTML behind this is:
 <!-- HTML row -->   <tr>
 <!-- HTML row -->   <tr>
 <!-- Line No -->  <td align="right" width="20" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
-1<br>&emsp;
+1<br>2<br>3<br>4<br>5<br>6<br>&emsp;
 </td><!-- 🟢HTML END OF CELL 1🟢 -->
 <!-- HTML cell 2 -->  <td align="left" width="830"><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<table name="f-01-01" align="center"><!-- Leave blank line above --- IMAGE TABLE START -->
+<table name="f-01-01" align="center"><!-- Leave blank line above -->    <!-- IMAGE TABLE START -->
+  <tr><td>
+<img width="400" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-0000/02-images/fig%2099-01.png" alt="Henry the dog">
+  </td></tr>
+  <tr><th align="center"><sup>Figure 1.1 &mdash; Henry the dog</sup></th></tr><!-- CAPTION -->
+</table>                             <!-- Leave blank line below -->   <!-- IMAGE TABLE END-->
+
 ```
 </td><!-- 🟢HTML END OF CELL 2🟢 -->
 <!-- HTML row -->   <tr>
