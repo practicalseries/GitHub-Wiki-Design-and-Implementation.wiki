@@ -220,9 +220,33 @@ Now using Windows file explorer navigate to the image you wish to put on the Wik
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+When you release the mouse, the link will be automatically created, *it’s a bit odd:*
 
+<table name="f-11-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./11-0000/02-images/figm-11-04.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./11-0000/02-images/figm-11-04.png" alt="Image created by GitHub">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 11.3 &mdash; Drag and drop image created by GitHub
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+GitHub has done something funny with the image, look at the Markdown:
 
+<table name="t-11-02a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+![fig 99-01](https://github.com/user-attachments/assets/32917acd-01c0-4e79-a81d-8a392a696407)
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
