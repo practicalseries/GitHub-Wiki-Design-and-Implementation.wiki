@@ -541,10 +541,14 @@ a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 > [!NOTE]<!-- NOTE ALERT -->
-> *if the ${\large \color{#00B050}\text{align}}$ attribute is not used, the text will not wrap, it will appear below the image.*
+> *if the `align` attribute is not used, the text will not wrap, it will appear below the image.*
+
+This leads to the text wrapping problem we came across with tables (see <a href="10-tables#1023text-wrap-and-side-by-side-tables">section&nbsp;10.2.3</a>). With images we have an additional option to solve the problem.
+
+The first solution is to use the ${\LARGE \color{#C00000}\text{<br\ clear="all">}}$ tag after the image (this is just like the solution for tables <a href="10-tables#how-to-stop-text-wrapping">see here</a>):
 
 
-
+ 
 
 
 
