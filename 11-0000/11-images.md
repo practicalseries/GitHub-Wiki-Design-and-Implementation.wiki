@@ -732,7 +732,10 @@ The HTML behind this is:
 <!-- HTML row -->   <tr>
 <!-- HTML row -->   <tr>
 <!-- Line No -->  <td align="right" width="20" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
-```1<br>2<br>3<br>4<br>5<br>6<br>&emsp;```
+
+```
+1<br>2<br>3<br>4<br>5<br>6<br>&emsp;
+```
 </td><!-- 🟢HTML END OF CELL 1🟢 -->
 <!-- HTML cell 2 -->  <td align="left" width="830"><!-- 🟢HTML BELOW🟢 -->
 
