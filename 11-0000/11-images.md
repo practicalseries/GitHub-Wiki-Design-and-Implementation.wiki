@@ -699,7 +699,7 @@ The ${\large \color{#00B050}\text{width}}$ and ${\large \color{#00B050}\text{ali
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 11.2.2<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Using a table to contain an image
+### 11.2.5<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Using a table to contain an image
 
 This I think give a much more professional look to an image; this is also the PracticalSeries mechanism for displaying an image. 
 
@@ -718,7 +718,7 @@ The use of a table to surround the image gives the image a grey border (1 px wid
 
 The HTML behind this is:
 
-<table name="t-11-14" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-11-15" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>HTML (numbered))
                     </sup></th></tr>
 <!-- Header row --> <tr><td width="110"><sub>Line no.</sub></td>
@@ -750,7 +750,7 @@ The HTML behind this is:
 </td><!-- 🟢HTML END OF CELL 2🟢 -->
 </tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
-<!-- CAPTION TEXT -->Table 11.14 &mdash; Image in a table
+<!-- CAPTION TEXT -->Table 11.15 &mdash; Image in a table
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -777,7 +777,7 @@ Line 6 is simply the closing table tag to finish the whole thing off.
 There is one final point, with the image in a table, it is possible to put a dark border around the whole table by using the border attribute discussed in <a href="10-tables#1029table-border">section&nbsp;10.2.9</a>. To do this, change the first line to:
 
 
-<table name="t-11-15" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-11-16" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
@@ -804,7 +804,7 @@ There is one final point, with the image in a table, it is possible to put a dar
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 11.15 &mdash; Image in a table with border
+<!-- CAPTION TEXT -->Table 11.16 &mdash; Image in a table with border
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
@@ -826,7 +826,7 @@ It is possible to force a browser to do a hard refresh of a page (Edge uses ${\l
 It is possible to add a *“query”* to an image link, this is a question mark followed by some text in the form:
 
 
-<table name="t-11-15a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-11-16a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td width="850" height="60" valign="middle">
 
 &emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#C00000}\text{?}\color{#1F883D}\text{AnyText1}\color{#0050C0}\text{=}\color{#ED7D31}\text{AnyText2}}$
@@ -837,7 +837,7 @@ ${\LARGE \color{#1F883D}\text{AnyText1}}$ and ${\LARGE \color{#ED7D31}\text{AnyT
 
 In the context of the previous example it might look like this: 
 
-<table name="t-11-15b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-11-16b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and HTML
                     </sup></th></tr>
 <!-- Header row --> <tr><!-- MARKDOWN HEADER 🔴🔴🔴 -->
@@ -883,7 +883,31 @@ The following is a 1 px by 1 px transparent png file (it contains nothing, but a
 
 &emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/02-images/wi-spacer.png
 
+It is called:
 
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->wi-spacer.png
+
+By inserting this image and setting its ${\large \color{#00B050}\text{width}}$ to a specific value, a space can be created between Markdown elements:
+
+<table name="t-11-17" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+Start<img width="300" height="1" src="00-0000/02-images/wi-spacer.png" alt="space">End
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+Start<img width="300" height="1" src="00-0000/02-images/wi-spacer.png" alt="space">End
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 11.17 &mdash; Using a spacer image
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
