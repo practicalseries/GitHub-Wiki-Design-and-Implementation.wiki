@@ -736,7 +736,7 @@ The HTML behind this is:
 <!-- HTML cell 2 -->  <td align="left" width="830"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-🟢🟢🟢HTML_CODE_RAW🟢🟢🟢
+<table name="f-01-01" align="center"><!-- Leave blank line above -->    <!-- IMAGE TABLE START -->
 ```
 <p> </p></td><!-- 🟢HTML END OF CELL 2🟢 -->
                     </tr><!-- 🟢HTML END OF ROW🟢 -->
