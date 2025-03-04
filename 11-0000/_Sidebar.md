@@ -305,19 +305,19 @@ licence
 <summary><a href="./11-images">11<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Images</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp;&hairsp;[11.1&emsp;&emsp;&thinsp;&hairsp;Markdown images](s#111markdown-images)<br>
-&emsp;&ensp;&hairsp;[11.1.1&emsp;&ensp;&nbsp;Image size in Markdown](s#1111image-size-in-markdown)<br>
-&emsp;&ensp;&hairsp;[11.1.2&emsp;&ensp;&nbsp;Making the image a link](s#1112making-the-image-a-link)<br>
-&emsp;&ensp;&hairsp;[11.1.3&emsp;&ensp;&nbsp;Drag and drop image link](s#1113drag-and-drop-image-link)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author](s#a-note-by-the-author)<br>
-&emsp;&ensp;&hairsp;[11.2&emsp;&emsp;&thinsp;&hairsp;HTML images](s#112html-images)<br>
-&emsp;&ensp;&hairsp;[11.2.1&emsp;&ensp;&nbsp;A basic HTML image](s#1121a-basic-html-image)<br>
-&emsp;&ensp;&hairsp;[11.2.2&emsp;&ensp;&nbsp;Image size in HTML](s#1122image-size-in-html)<br>
-&emsp;&ensp;&hairsp;[11.2.3&emsp;&ensp;&nbsp;Horizontal alignment](s#1123horizontal-alignment)<br>
-&emsp;&ensp;&hairsp;[11.2.4&emsp;&ensp;&nbsp;Making the image a link](s#1124making-the-image-a-link)<br>
-&emsp;&ensp;&hairsp;[11.2.5&emsp;&ensp;&nbsp;Using a table to contain an image](s#1125using-a-table-to-contain-an-image)<br>
-&emsp;&ensp;&hairsp;[11.3&emsp;&emsp;&thinsp;&hairsp;Forcing an image refresh](s#113forcing-an-image-refresh)<br>
-&emsp;&ensp;&hairsp;[11.4&emsp;&emsp;&thinsp;&hairsp;Using a spacer image](s#114using-a-spacer-image)<br>
+&emsp;&ensp;&hairsp;[11.1&emsp;&emsp;&thinsp;&hairsp;Markdown images](#111markdown-images)<br>
+&emsp;&ensp;&hairsp;[11.1.1&emsp;&ensp;&nbsp;Image size in Markdown](#1111image-size-in-markdown)<br>
+&emsp;&ensp;&hairsp;[11.1.2&emsp;&ensp;&nbsp;Making the image a link](#1112making-the-image-a-link)<br>
+&emsp;&ensp;&hairsp;[11.1.3&emsp;&ensp;&nbsp;Drag and drop image link](#1113drag-and-drop-image-link)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author](#a-note-by-the-author)<br>
+&emsp;&ensp;&hairsp;[11.2&emsp;&emsp;&thinsp;&hairsp;HTML images](#112html-images)<br>
+&emsp;&ensp;&hairsp;[11.2.1&emsp;&ensp;&nbsp;A basic HTML image](#1121a-basic-html-image)<br>
+&emsp;&ensp;&hairsp;[11.2.2&emsp;&ensp;&nbsp;Image size in HTML](#1122image-size-in-html)<br>
+&emsp;&ensp;&hairsp;[11.2.3&emsp;&ensp;&nbsp;Horizontal alignment](#1123horizontal-alignment)<br>
+&emsp;&ensp;&hairsp;[11.2.4&emsp;&ensp;&nbsp;Making the image a link](#1124making-the-image-a-link)<br>
+&emsp;&ensp;&hairsp;[11.2.5&emsp;&ensp;&nbsp;Using a table to contain an image](#1125using-a-table-to-contain-an-image)<br>
+&emsp;&ensp;&hairsp;[11.3&emsp;&emsp;&thinsp;&hairsp;Forcing an image refresh](#113forcing-an-image-refresh)<br>
+&emsp;&ensp;&hairsp;[11.4&emsp;&emsp;&thinsp;&hairsp;Using a spacer image](#114using-a-spacer-image)<br>
 &emsp;&ensp;&hairsp;[11.5&emsp;&emsp;&thinsp;&hairsp;Mermaid diagrams](11.05-images#115mermaid-diagrams)<br>
 &emsp;&ensp;&hairsp;[11.5.1&emsp;&ensp;&nbsp;Inserting a Mermaid diagram](11.05-images#1151inserting-a-mermaid-diagram)<br>
 &emsp;&ensp;&hairsp;[11.5.2&emsp;&ensp;&nbsp;The rendered Mermaid diagram](11.05-images#1152the-rendered-mermaid-diagram)<br>
