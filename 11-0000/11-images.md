@@ -718,11 +718,6 @@ The use of a table to surround the image gives the image a grey border (1 px wid
 
 The HTML behind this is:
 
-
-
-
-
-
 <table name="t-11-14" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>HTML (numbered))
                     </sup></th></tr>
@@ -834,7 +829,7 @@ It is possible to add a *“query”* to an image link, this is a question mark 
 <table name="t-11-15a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td width="850" height="60" valign="middle">
 
-&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#C00000}\text{?}\color{#1F883D}\text{AnyText1}\color{#ED7D31}\text{AnyText1}}$
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#C00000}\text{?}\color{#1F883D}\text{AnyText1}\color{#0050C0}\text{=}\color{#ED7D31}\text{AnyText1}}$
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
