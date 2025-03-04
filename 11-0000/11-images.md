@@ -481,7 +481,38 @@ In all cases the image is left-aligned on the screen.
 
 ### 11.2.3<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Horizontal alignment
 
-Like tables, HTML images can be left or right aligned on a page by using the ${\large \color{#00B050}\text{align}}$ attribute (note there is no centre alignment):
+Like tables, HTML images can be left or right aligned on a page by using the ${\large \color{#00B050}\text{align}}$ attribute (note there is no centre alignment).
+
+Left alignment first:
+
+<table name="t-11-08" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<img align="left" width="300" src="./11-0000/02-images/figm-99-01.png" alt="Henry the dog" title="Henry">
+
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
+a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<img align="left" width="300" src="./11-0000/02-images/figm-99-01.png" alt="Henry the dog" title="Henry">
+
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
+a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 11.8 &mdash; left aligned image
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+Now right alignment
 
 <table name="t-11-08" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
@@ -493,7 +524,7 @@ Like tables, HTML images can be left or right aligned on a page by using the ${\
 <img align="right" width="300" src="./11-0000/02-images/figm-99-01.png" alt="Henry the dog" title="Henry">
 
 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
-a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium.</p>
+a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
@@ -502,15 +533,12 @@ a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium.<
 <img align="right" width="300" src="./11-0000/02-images/figm-99-01.png" alt="Henry the dog" title="Henry">
 
 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor 
-a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium.</p>
+a tortor ornare, non pretium diam faucibus. Morbi ut mollis.</p>
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 11.8 &mdash; left aligned image
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-
-
 
 
 
