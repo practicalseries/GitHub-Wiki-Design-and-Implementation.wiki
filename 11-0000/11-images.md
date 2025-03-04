@@ -725,12 +725,12 @@ The HTML behind this is:
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<table name="f-01-01" align="center"><!-- Leave blank line above -->    <!-- IMAGE TABLE START -->
+<table name="f-01-01" align="center"><!-- Leave blank line above --- IMAGE TABLE START -->
   <tr><td>
-<img width="400" src="./11-0000/02-images/figm-99-01.png" alt="Henry">
+<img width="600" src="./11-0000/02-images/figm-99-01.png" alt="Henry">
   </td></tr>
   <tr><th align="center"><sup>Figure 1.1 &mdash; Henry the dog</sup></th></tr><!-- CAPTION -->
-</table>                             <!-- Leave blank line below -->   <!-- IMAGE TABLE END-->
+</table>                             <!-- Leave blank line below --- IMAGE TABLE END-->
 
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
