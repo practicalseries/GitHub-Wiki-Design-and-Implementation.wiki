@@ -723,7 +723,7 @@ The HTML behind this is:
 
 
 
-<table name="t-cc-nn" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-11-14" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th align="right" colspan="2"><sup>HTML (numbered))
                     </sup></th></tr>
 <!-- Header row --> <tr><td width="110"><sub>Line no.</sub></td>
@@ -755,33 +755,9 @@ The HTML behind this is:
 </td><!-- 🟢HTML END OF CELL 2🟢 -->
 </tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
-<!-- CAPTION TEXT -->Table c.n &mdash; Standard_Markdown_HTML_Output_table_2_COL
-                    </sup></th></tr>
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-
-
-
-<table name="t-11-14" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
-                    </sup></th></tr>
-<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
-<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
-
-```html
-<table name="f-01-01" align="center"><!-- Leave blank line above --- IMAGE TABLE START -->
-  <tr><td>
-<img width="600" src="./11-0000/02-images/figm-99-01.png" alt="Henry">
-  </td></tr>
-  <tr><th align="center"><sup>Figure 1.1 &mdash; Henry the dog</sup></th></tr><!-- CAPTION -->
-</table>                             <!-- Leave blank line below --- IMAGE TABLE END-->
-
-```
-<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
-<!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 11.14 &mdash; Image in a table
+                    </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
 
 
 
