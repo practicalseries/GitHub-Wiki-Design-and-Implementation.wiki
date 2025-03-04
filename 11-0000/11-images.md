@@ -695,6 +695,38 @@ The ${\large \color{#00B050}\text{width}}$ and ${\large \color{#00B050}\text{ali
 > [!NOTE]<!-- NOTE ALERT -->
 > *The align attribute does not work with the anchor tag* `<a>`.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 11.2.2<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Using a table to contain an image
+
+This I think give a much more professional look to an image; this is also the PracticalSeries mechanism for displaying an image. It looks like this:
+
+<table name="f-11-07" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="850" src="/11-0000/02-images/figm-99-01.png" alt="Table with an image">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 11.7 &mdash; Table used to hold an image and caption
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
