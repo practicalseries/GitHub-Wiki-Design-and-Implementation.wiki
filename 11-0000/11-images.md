@@ -745,11 +745,11 @@ The HTML behind this is:
 <!-- HTML cell 2 -->  <td align="left"><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<table name="f-01-01" align="center"><!-- Leave blank line above --- IMAGE TABLE START -->
+<table name="f-11-07" align="center"><!-- Leave blank line above --- IMAGE TABLE START -->
   <tr><td>
 <img width="400" src="./11-0000/02-images/figm-99-01.png" alt="Henry">
   </td></tr>
-  <tr><th align="center"><sup>Figure 1.1 &mdash; Henry the dog</sup></th></tr><!-- CAPTION -->
+  <tr><th align="center"><sup>Figure 11.7 &mdash; Henry the dog</sup></th></tr><!-- CAPTION -->
 </table>                             <!-- Leave blank line below --- IMAGE TABLE END-->
 ```
 </td><!-- 🟢HTML END OF CELL 2🟢 -->
@@ -759,11 +759,58 @@ The HTML behind this is:
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+This is a table with two rows, each with a single cell.
+
+The table is defined in line 1 to be ${\large \color{#00B050}\text{align="center"}}$, i.e. it appears in the centre of the main body text area. The table is also given a name (${\large \color{#00B050}\text{name="f-11-07"}}$), in this case the name is ${\large \color{#00B050}\text{f-11-07}}$ indicating figure 11.7 *(this is the convention used in the PracticalSeries Wikis, you can use any name you like as long as it is unique within the Wiki page).*
+
+Line 2 defines the first row and its data cell.
+
+Line 3 is the image, this is exactly as described previously, there is no alignment, it will fill the cell to which it is assigned (the alignment is handled at the table level in line 1).
+
+Line 4 is the end of the first cell and its row.
+
+Line 5 defines the second row and its data cell, in this case the text within the cell is centre aligned (${\large \color{#00B050}\text{align="center"}}$). The caption text (`Figure 11.7 &mdash; Henry`) is the text that will appear in the row below the image, the `&mdash;` is an em dash (&mdash;) that separates the figure number from the figure description.
+
+The `<sup>…</sup>` puts the caption text as a superscript (see <a href="06.07-basic-markdown-and-text-formatting#69superscript-and-subscript">section&nbsp;6.9</a>), it raises the text and makes it smaller, this is just to make the text look more like a caption than body text.
+
+Line 6 is simply the closing table tag to finish the whole thing off.
 
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *If both the image and the table cell have widths specified, whichever is larger has priority.*
+
+There is one final point, with the image in a table, it is possible to put a dark border around the whole table by using the border attribute discussed in <a href="10-tables#1029table-border">section&nbsp;10.2.9</a>. To do this, change the first line to:
 
 
+<table name="t-11-15" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
+```html
+<table name="f-11-07" align="center" border="1"><!-- Leave blank line above --- IMAGE TABLE START -->
+  <tr><td>
+<img width="400" src="./11-0000/02-images/figm-99-01.png" alt="Henry">
+  </td></tr>
+  <tr><th align="center"><sup>Figure 11.7 &mdash; Henry the dog</sup></th></tr><!-- CAPTION -->
+</table>                             <!-- Leave blank line below --- IMAGE TABLE END-->
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table name="f-11-07" align="center" border="1"><!-- Leave blank line above --- IMAGE TABLE START -->
+  <tr><td>
+<img width="400" src="./11-0000/02-images/figm-99-01.png" alt="Henry">
+  </td></tr>
+  <tr><th align="center"><sup>Figure 11.7 &mdash; Henry the dog</sup></th></tr><!-- CAPTION -->
+</table>                             <!-- Leave blank line below --- IMAGE TABLE END-->
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 11.15 &mdash; Image in a table with border
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
