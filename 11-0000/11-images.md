@@ -678,13 +678,15 @@ To make the Henry picture a link to the PracticalSeries home page it would becom
 <a href="https://practicalseries.com" title="PracticalSeries"><img src="./11-0000/02-images/figm-99-01.png" alt="Henry"></a>
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
-<!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 11.14 &mdash; Henry with a link
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
+<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 <a href="https://practicalseries.com" title="PracticalSeries"><img src="./11-0000/02-images/figm-99-01.png" alt="Henry"></a>
 
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 11.14 &mdash; Henry with a link
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 If both the image and the link have a ${\large \color{#00B050}\text{title}}$ attribute, the image title will take preference.
 
 
