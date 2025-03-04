@@ -151,7 +151,7 @@ Image sizes when displayed using direct Markdown, are either always the full wid
 <table name="f-11-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./11-0000/02-images/figm-11-02.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="311" src="./11-0000/02-images/figm-11-02.png" alt="Broken link">
+<!-- FIGURE -->         <img width="311" src="./11-0000/02-images/figm-11-02.png" alt="Image in a sidebar">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 11.2 &mdash; Image in a sidebar
@@ -380,8 +380,17 @@ The following is the HTML to display the image of Henry *(lots more pictures of 
 <!-- CAPTION TEXT -->Table 11.4 &mdash; HTML for a basic image
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+If for whatever reason, the image file cannot be found (missing file, incorrect path &c.), GitHub will display the alternative text as follows:
 
-
+<table name="f-11-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./11-0000/02-images/figm-11-01.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="311" src="./11-0000/02-images/figm-11-01.png" alt="HTML Broken link">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 11.6 &mdash; HTML Broken link
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
