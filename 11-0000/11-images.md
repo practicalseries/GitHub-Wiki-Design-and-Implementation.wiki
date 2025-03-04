@@ -730,7 +730,7 @@ The HTML behind this is:
                         <th align="left" colspan="2">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
                     </tr>
 <!-- HTML row -->   <tr>
-<!-- Line No -->  <td align="right" width="20"><br><!-- 🟢HTML BELOW🟢 -->
+<!-- Line No -->  <td align="right" width="20" valign="top"><br><!-- 🟢HTML BELOW🟢 -->
 1
 </td><!-- 🟢HTML END OF CELL 1🟢 -->
 <!-- HTML cell 2 -->  <td align="left" width="830"><!-- 🟢HTML BELOW🟢 -->
