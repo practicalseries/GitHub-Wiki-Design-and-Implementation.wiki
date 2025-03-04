@@ -514,6 +514,8 @@ Copy caption from table Standard Markdown, HTML, Output table if required
 🔵🔵🔵GITHUB_CODE🔵🔵🔵
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table c.n &mdash; Standard_Markdown_HTML_Output_table
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 <br>
@@ -548,6 +550,8 @@ Copy caption from table Standard Markdown, HTML, Output table if required
 🔵🔵🔵GITHUB_CODE🔵🔵🔵
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table c.n &mdash; Standard_Markdown_HTML_Output_table
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
