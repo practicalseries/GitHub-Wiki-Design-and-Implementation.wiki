@@ -687,6 +687,7 @@ To make the Henry picture a link to the PracticalSeries home page it would becom
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 11.14 &mdash; Henry with a link
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
 If both the image and the link have a ${\large \color{#00B050}\text{title}}$ attribute, the image title will take preference.
 
 The ${\large \color{#00B050}\text{width}}$ and ${\large \color{#00B050}\text{align}}$ attributes can still be used with the `<img>` tag in this format.
