@@ -327,7 +327,7 @@ licence
 &emsp;&ensp;&hairsp;[11.7&emsp;&emsp;&thinsp;&hairsp;3D models](11.05-images#1173d-models)<br>
 </details><!--               🟩🟩🟩 -->
 
-<details><!-- [SECTION 12]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<details open><!-- [SECTION 12]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
 <summary><a href="./12-Contents,-collapsible-content-and-footnotes">12<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Contents (collapsible) and footnotes</a>
 </summary><!-- BLANK LINE BELOW -->
 
