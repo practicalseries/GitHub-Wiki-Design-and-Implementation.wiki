@@ -199,7 +199,7 @@ Again, these are in the standard HTML format for a link to a point on a page:
 <table name="t-12-03a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td width="850" height="60" valign="middle">
 
-&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{<a\ href="}\color{#4B0082}\text{pageName}}$<img width="15" src="./09-0000/02-images/figm-09-03b.png?bx=0911" alt="Hash">${\LARGE \color{#1F883D}\text{headingName}\color{#0050C0}\text{">}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{</a>}}$ 
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{<a\ href="}\color{#4B0082}\text{pageName}}$<img width="15" src="./09-0000/02-images/figm-09-03b.png?bx=0911" alt="Hash">${\LARGE \color{#1F883D}\text{headingName}\color{#0050C0}\text{">}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{<\/a>}}$ 
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
