@@ -337,10 +337,10 @@ Hidden text
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-${\large \color{#00B050}\text{<details>}}$
-${\large \color{#00B050}\text{<summary>}\color{#C00000}\text{VisibleText}\color{#00B050}\text{<\/summary>}}$
-${\large \color{#1F883D}\text{HiddenContent}}$
-${\large \color{#00B050}\text{<\/details>}}$
+${\large \color{#00B050}\text{<details>}}$<br>
+${\large \color{#00B050}\text{<summary>}\color{#C00000}\text{VisibleText}\color{#00B050}\text{<\/summary>}}$<br>
+${\large \color{#1F883D}\text{HiddenContent}}$<br>
+${\large \color{#00B050}\text{<\/details>}}$<br>
 
 
 
