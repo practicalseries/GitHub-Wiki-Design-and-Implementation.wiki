@@ -690,8 +690,8 @@ This is the code behind it
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-The LOX pump had to deliver fuel at the rate of 24,811 gallons per minute<a name="rn-01" href="#fn-01"><sup>💠1</sup></a> and the kerosene from
- the tankage to the combustion chamber at the rate of 15,741 gallons per minute.
+The LOX pump had to deliver fuel at the rate of 24,811 gallons per minute<a name="rn-01" href="#fn-01"><sup>💠1</sup></a> 
+and the kerosene from the tankage to the combustion chamber at the rate of 15,741 gallons per minute.
 
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
