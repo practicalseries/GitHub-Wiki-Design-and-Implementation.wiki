@@ -241,6 +241,53 @@ These are used to indent the links so that they all line up, the alignment is as
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The general arrangement is that the chapter numbers all align on the left edge (with allowances for a collapsible area arrow, see <a href="pagennn#idxxx">section&nbsp;12.4</a>), this is shown by the solid pink line.
+
+Section and subsection numbers are indented one numerical character (to align with a second digit of a chapter number), dotted pink line.
+
+Chapter heading text is indented to align with the first full stop in a two-digit section number, dotted orange line. 
+
+If unnumbered chapter headings are used (CaseNotes and Home in the example of the previous section), these are indented to the same position, again, the dotted orange line.
+
+Section and subsection texts are indented sufficiently to allow a number in the form `nn.nn.nn` (i.e. three, two-digit numbers) to precede the text, dotted green line.
+
+These spacings are created by the strings of special space characters, e.g.:
+
+&emsp;&emsp;&emsp;`&emsp;&emsp;&ensp;&thinsp;&hairsp;`
+
+These force a correctly spaced gap before the heading number and heading text in the table of contents. By being inserted before the opening bracket, they do not form part of the heading itself, indenting the underline bar that indicates a clickable link.
+
+These special space characters just make everything line up correctly and give a pleasing appearance. They are used extensively within the PracticalSeries Wikis and are discussed further in <a href="pagennn#idxxx">section&nbsp;16.6.4</a>.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 12.3<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
+
+Content within Markdown pages can be made collapsible (effectively hidden from view until clicked). Such content is often used within tables of contents, but can also be used for any text and even images.
+
+The following shows two examples of collapsible content:
+
+<details><!-- START OF COLLAPSIBLE AREA -->
+<summary>An example of lorem ipsum</summary><!-- VISIBLE TEXT -->
+<!-- HIDDEN CONTENT -->Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
+</details><!-- END OF COLLAPSIBLE AREA -->
+
+<details><!-- START OF COLLAPSIBLE AREA -->
+<summary>A picture of Henry</summary><!-- VISIBLE TEXT -->
+<table align="center"><tr><td><!-- HIDDEN CONTENT -->
+  <img width="400" src="11-0000/02-images/figm-99-01.png" alt="Henry">
+  </td></tr>
+  <tr><th align="center"><sup>Figure 1.1 &mdash; Henry the dog</sup></th></tr>
+</table>
+</details><!-- END OF COLLAPSIBLE AREA -->
+
+
+
+
+
+
 
 
 
