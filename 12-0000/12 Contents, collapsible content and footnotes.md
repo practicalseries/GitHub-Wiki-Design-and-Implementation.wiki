@@ -451,7 +451,7 @@ To explain the collapsible TOC, consider the HTML (and Markdown) behind the chap
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<details><!-- SECTION 02 -->
+<details open><!-- SECTION 02 -->
 <summary><a href="02-Cloning-a-Wiki">2&ensp;&nbsp;&nbsp;&thinsp;Cloning a Wiki</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -467,7 +467,7 @@ To explain the collapsible TOC, consider the HTML (and Markdown) behind the chap
 <!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-<details><!-- SECTION 02 -->
+<details open><!-- SECTION 02 -->
 <summary><a href="02-Cloning-a-Wiki">2&ensp;&nbsp;&nbsp;&thinsp;Cloning a Wiki</a>
 </summary><!-- BLANK LINE BELOW -->
 
