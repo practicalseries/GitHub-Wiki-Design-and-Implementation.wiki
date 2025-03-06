@@ -128,6 +128,12 @@ Ignoring all the special space characters at the start *(these are just used to 
 
 These are just standard markdown links covered in <a href="09-links#94linking-to-headings-on-a-different-page">section&nbsp;9.4</a>, they are in the form:
 
+<table name="t-12-02a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
+
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#4B0082}\text{pageName\}}$<img width="15" src="./09-0000/02-images/figm-09-03b.png?bx=0911" alt="Hash">${\LARGE \color{#1F883D}\text{headingName}\color{#0050C0}\text{\)}}$
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 
