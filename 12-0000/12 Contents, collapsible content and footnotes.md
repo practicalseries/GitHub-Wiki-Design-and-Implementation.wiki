@@ -263,7 +263,7 @@ These special space characters just make everything line up correctly and give a
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## 12.3<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
+## 12.3<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Collapsible content
 
 Content within Markdown pages can be made collapsible (effectively hidden from view until clicked). Such content is often used within tables of contents, but can also be used for any text and even images.
 
@@ -299,7 +299,50 @@ Clicking either of the two right-pointing arrows above will display the hidden c
 </table>
 </details><!-- END OF COLLAPSIBLE AREA -->
 
-When the content is expanded, the arrows point downwards.
+When the content is expanded, the arrows point downwards *(clicking the arrow again collapses the content once more)*.
+
+Collapsible content is only possible with HTML, the code behind the first *“lorem ipsum”* example above is:
+
+<table name="t-12-05" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<details><!-- START OF COLLAPSIBLE AREA -->
+<summary>An example of lorem ipsum</summary><!-- VISIBLE TEXT -->
+<!-- HIDDEN CONTENT -->Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
+</details><!-- END OF COLLAPSIBLE AREA -->
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 12.5 &mdash; HTML for collapsible content
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The format for any collapsible content is:
+
+<table name="t-12-05a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<details>
+<summary>Visible text</summary>
+Hidden text
+</details>
+```
+
+${\large \color{#00B050}\text{<details>}}$
+${\large \color{#00B050}\text{<summary>}\color{#C00000}\text{VisibleText}\color{#00B050}\text{<\/summary>}}$
+${\large \color{#1F883D}\text{HiddenContent}}$
+${\large \color{#00B050}\text{<\/details>}}$
+
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
 
 
 
