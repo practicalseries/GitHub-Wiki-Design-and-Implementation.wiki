@@ -135,8 +135,14 @@ These are just standard markdown links covered in <a href="09-links#94linking-to
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+If the link is just to a Wiki page (it will load at the top of the page), this is simplified to:
 
+<table name="t-12-03a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
 
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{\[}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{\]\(}\color{#4B0082}\text{pageName\}\color{#0050C0}\text{\)}}$
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 
