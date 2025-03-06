@@ -573,7 +573,7 @@ TOCs can be inserted directly into HTML table (they can be inserted in to Markdo
 </table>
 
 <table align="center">
-<!-- CAPTION -->    <tr width="850"><th align="left"><sup>
+<!-- CAPTION -->    <tr><th align="left" width="850"><sup>
 <!-- CAPTION TEXT -->Table 12.9 &mdash; TOC in a table
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
