@@ -329,13 +329,14 @@ The format for any collapsible content is:
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ${\color{#0050C0}\text{\<details\>}}$<br>
-${\large \color{#0050C0}\text{\<summary\>}\color{#C00000}\text{VisibleText}\color{#0050C0}\text{\<\/summary\>}}$<br>
-${\large \color{#1F883D}\text{HiddenContent}}$<br>
-${\large \color{#0050C0}\text{\<\/details\>}}$<br>
+${\color{#0050C0}\text{\<summary\>}\color{#C00000}\text{VisibleText}\color{#0050C0}\text{\<\/summary\>}}$<br>
+${\color{#1F883D}\text{HiddenContent}}$<br>
+${\color{#0050C0}\text{\<\/details\>}}$<br>
 
 
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
 ${\color{#0050C0}\text{\<details\>}}$<br>
 ${\color{#0050C0}\text{\<summary\>}\color{#C00000}\text{VisibleText}\color{#0050C0}\text{\<\/summary\>}}$<br>
 ${\color{#1F883D}\text{HiddenContent}}$<br>
