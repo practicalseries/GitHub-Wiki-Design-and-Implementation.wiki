@@ -695,7 +695,8 @@ The LOX pump had to deliver fuel at the rate of 24,811 gallons per minute<a name
 
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
-> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->It would have filled a swimming pool twenty-five feet long, ten wide and six deep in twenty-seven seconds.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;It would have filled a swimming pool twenty-five feet long, ten wide and six deep 
+in twenty-seven seconds.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
