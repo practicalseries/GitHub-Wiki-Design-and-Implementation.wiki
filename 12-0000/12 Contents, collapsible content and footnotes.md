@@ -579,6 +579,66 @@ It looks like this:
 </table>
 
 
+The code for the collapsible TOC is the same as in the previous section (it starts and ends with the `<details>` tags). 
+
+Around this is the code for a one-row, two-column table. 
+
+The only thing of note here is that each cell is set to a width of 425 px to make the column widths equal and each is vertically aligned to the top, this stops the alternate column from centring vertically when one TOC is expanded and the other isn’t.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 12.6<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Footnotes
+
+Footnotes are a slightly peculiar topic for the following reason:
+
+GitHub Markdown has a structure for footnotes that works in Markdown files in a repository (a `README.md` file for example); the same structure does not, however, work in Wiki Markdown files.
+
+In a repository Markdown file a footnote is indicated by entering `[^nnn]`, where nnn is a unique identifier (usually a number indicating the number of the footnote).
+
+The footnote text is given at some other point in the file with the format `[^nnn]: FootnoteText`.
+Here is an example:
+
+<table name="t-12-10" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+The LOX pump delivered fuel at the rate of 24,811 gallons per minute [^1] and the kerosene from the tankage to the combustion chamber at the rate of 15,741 gallons per minute.
+
+[^1]: it would have filled a swimming pool twenty-five feet long, ten feet wide, and six feet deep in twenty-seven seconds.
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 12.10 &mdash; A typical footnote in a repository Markdown file
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+It looks like this in a repository `README.md` file:
+
+
+<table name="f-12-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./12-0000/02-images/figm-12-04.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./12-0000/02-images/figm-12-04.png" alt="Table of contents">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 12.4 &mdash; A footnote in a repository Markdown file
+                    </sup></th></tr>
+</table>   
+
+
+
+
+
+
+
+
 
 
 
@@ -600,3 +660,4 @@ It looks like this:
     - [12.3.2Markdown restrictions](#1232markdown-restrictions)
   - [12.4Collapsible TOC](#124collapsible-toc)
   - [12.5TOCs in tables](#125tocs-in-tables)
+  - [12.6Footnotes](#126footnotes)
