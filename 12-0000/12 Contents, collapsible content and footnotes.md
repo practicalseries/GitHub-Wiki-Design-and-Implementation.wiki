@@ -624,7 +624,7 @@ It looks like this in a repository `README.md` file:
 <table name="f-12-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./12-0000/02-images/figm-12-04.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="896" src="./12-0000/02-images/figm-12-04.png" alt="Table of contents">
+<!-- FIGURE -->         <img width="896" src="./12-0000/02-images/figm-12-04.png" alt="Read.me footnote">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 12.4 &mdash; A footnote in a repository Markdown file
@@ -635,11 +635,10 @@ The footnote reference appears as a superscript 1 in brackets, point &#x2460; ab
 
 Putting exactly the same code in a Wiki Markdown file does this:
 
-
 <table name="f-12-05" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./12-0000/02-images/figm-12-05.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="896" src="./12-0000/02-images/figm-12-05.png" alt="Table of contents">
+<!-- FIGURE -->         <img width="896" src="./12-0000/02-images/figm-12-05.png" alt="Wiki footnote not working">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 12.5 &mdash; The same footnote in a Wiki Markdown file
@@ -656,16 +655,61 @@ I want to use footnotes; they lend themselves to my style of writing. So I came 
 
 My version of the above footnote looks like this:
 
+<p align="center">🔽🔽🔽🔽🔽🔽</p>
+
 The LOX pump had to deliver fuel at the rate of 24,811 gallons per minute<a name="rn-01" href="#fn-01"> and the kerosene from the tankage to the combustion chamber at the rate of 15,741 gallons per minute.
 
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->It would have filled a swimming pool twenty-five feet long, ten wide and six deep in twenty-seven seconds.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
+<p align="center">🔼🔼🔼🔼🔼🔼</p>
+
+Breaking it down it looks like this:
+
+<table name="f-12-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./12-0000/02-images/figm-12-06.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="896" src="./12-0000/02-images/figm-12-06.png" alt="PS footnote">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 12.6 &mdash; PracticalSeries footnote in a Wiki Markdown file
+                    </sup></th></tr>
+</table>   
+
+This has a footnote reference (albeit with a diamond instead of the brackets), point &#x2460; above. The footnote itself, point &#x2461;, is a note type alert (see section 8.6); this contains the footnote reference, point &#x2462; and a return link, point &#x2463;, clicking either of these links back to the original footnote reference.
+
+*So how does it work?*
+
+This is the code behind it
+
+<table name="t-12-11" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+The LOX pump had to deliver fuel at the rate of 24,811 gallons per minute<a name="rn-01" href="#fn-01"> and the kerosene from the tankage to the combustion chamber at the rate of 15,741 gallons per minute.
 
 
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->It would have filled a swimming pool twenty-five feet long, ten wide and six deep in twenty-seven seconds.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+The LOX pump had to deliver fuel at the rate of 24,811 gallons per minute<a name="rn-01" href="#fn-01"> and the kerosene from the tankage to the combustion chamber at the rate of 15,741 gallons per minute.
 
 
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->It would have filled a swimming pool twenty-five feet long, ten wide and six deep in twenty-seven seconds.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 12.11 &mdash; Standard_Markdown_HTML_Output_table
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
