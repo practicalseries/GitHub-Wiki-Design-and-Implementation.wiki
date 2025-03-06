@@ -753,27 +753,6 @@ And has the general format:
 
 This is just a return link to the footnote reference in the body text, this time with a return emoji.
 
-
-
-
-
-
-
-
-
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
-
-
-
-
-- [12Contents, collapsible content and footnotes](#12contents-collapsible-content-and-footnotes)
-  - [12.1A basic table of contents](#121a-basic-table-of-contents)
-  - [12.2Understanding the space characters](#122understanding-the-space-characters)
-  - [12.3Collapsible content](#123collapsible-content)
-    - [12.3.1Defaulting to open](#1231defaulting-to-open)
-    - [12.3.2Markdown restrictions](#1232markdown-restrictions)
-  - [12.4Collapsible TOC](#124collapsible-toc)
-  - [12.5TOCs in tables](#125tocs-in-tables)
-  - [12.6Footnotes](#126footnotes)
