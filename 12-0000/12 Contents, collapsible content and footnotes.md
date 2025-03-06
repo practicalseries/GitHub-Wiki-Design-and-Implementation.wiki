@@ -1,0 +1,30 @@
+<a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
+
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-1200--ecf-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
+
+# 10<!--        🟥H1🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Contents, collapsible content and footnotes
+
+Tables of contents (TOCs) form an important part of a Wiki, PracticalSeries Wikis all have a table of contents in the sidebar, these are in a collapsible form that can be expanded or contracted by clicking a small black arrow at the side of the link.
+
+Each entry in the TOC is a link that navigates to the appropriate section when clicked. This section explains how to construct a table of contents, how to make it collapsible and how to automatically produce the TOC entries.
+
+Footnotes are also covered in this section. Footnotes are a peculiarity with GitHub Wikis; normally, footnotes can be created directly in the Markdown and using specific formatting characters that tell GitHub it’s a footnote and GitHub then creates a link to the footnote entry and from there, back to the original point in the body text. At least it does in normal Markdown files in a repository.
+
+For some reason, footnotes don’t work in Wiki Markdown files. I have no reason why this should be. But there we go.
+
+I’ve come up with a workaround to allow footnotes and their linkage to work on Wiki pages, and it is explained in this section.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 12.1<!--     🟥H2🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">A basic table of contents
+
+
+
+
+
+<br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->

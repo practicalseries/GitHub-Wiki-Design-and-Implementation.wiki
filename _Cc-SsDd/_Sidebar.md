@@ -63,6 +63,7 @@ licence
 10-tables
 11-images
 11.05-images
+12-Contents,-collapsible-content-and-footnotes
 -->
 
 <details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
