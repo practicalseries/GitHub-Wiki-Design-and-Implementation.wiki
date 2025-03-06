@@ -420,6 +420,27 @@ Any link or formatting that is required inside the ${\large \color{#0050C0}\text
 
 HTML can be used in the ${\large \color{#1F883D}\text{HiddenContent}}$ area, however, to do so there must be a blank line following the closing ${\large \color{#0050C0}\text{\<\/summary\>}}$ tag.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 12.4<!--     🟥H2🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Collapsible TOC
+
+The most widely used application of collapsible content is to manage tables of content.
+
+Within the PracticalSeries Wikis, the TOC in the sidebar uses collapsible content to display only the chapter numbers and headings (the sections and subsections for each chapter being hidden). The contents for the current page are, however, expanded showing the section and subsections for that page.
+
+The following is the sidebar TOC for chapter 2 of this Wiki:
+
+<table name="f-12-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./12-0000/02-images/figm-12-03.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="331" src="./12-0000/02-images/figm-12-03.png" alt="Table of contents">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 12.3 &mdash; Collapsible TOC
+                    </sup></th></tr>
+</table>   
 
 
 
