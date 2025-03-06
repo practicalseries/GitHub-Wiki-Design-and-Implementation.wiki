@@ -144,6 +144,66 @@ If the link is just to a Wiki page (it will load at the top of the page), this i
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+The HTML equivalent is:
+
+<table name="t-12-03" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="home">Home</a><br>
+
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="casenotes">Casenotes</a><br>
+
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="licence">The licences and other details</a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="licence#the-licence">The Licence</a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="licence#why-did-i-choose-the-mit-licence">Why did I choose the MIT Licence?</a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="licence#permissive-licences">Permissive licences</a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="licence#copyleft-licence">Copyleft licence</a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="licence#limiting-liabilities">Limiting liabilities</a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="licence#which-licence-to-use">Which licence to use?</a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="licence#a-note-on-spelling-licence-or-license">A note on spelling</a><br>
+
+&ensp;&nbsp;&nbsp;<a href="01-Introducing-the-GitHub-Wiki">1&ensp;&nbsp;&nbsp;&thinsp;Introducing the GitHub Wiki</a><br>
+&emsp;&ensp;&hairsp;<a href="01-Introducing-the-GitHub-Wiki#13creating-a-wiki-for-a-repository">1.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Creating a Wiki</a><br>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="home">Home</a><br>
+
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="casenotes">Casenotes</a><br>
+
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="licence">The licences and other details</a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="licence#the-licence">The Licence</a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="licence#why-did-i-choose-the-mit-licence">Why did I choose the MIT Licence?</a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="licence#permissive-licences">Permissive licences</a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="licence#copyleft-licence">Copyleft licence</a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="licence#limiting-liabilities">Limiting liabilities</a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="licence#which-licence-to-use">Which licence to use?</a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;<a href="licence#a-note-on-spelling-licence-or-license">A note on spelling</a><br>
+
+&ensp;&nbsp;&nbsp;<a href="01-Introducing-the-GitHub-Wiki">1&ensp;&nbsp;&nbsp;&thinsp;Introducing the GitHub Wiki</a><br>
+&emsp;&ensp;&hairsp;<a href="01-Introducing-the-GitHub-Wiki#13creating-a-wiki-for-a-repository">1.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Creating a Wiki</a><br>
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 12.3 &mdash; The basic table of contents in HTML
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+Again, these are in the standard HTML format for a link to a point on a page:
+
+<table name="t-12-03a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td width="850" height="60" valign="middle">
+
+&emsp;&emsp;&nbsp;&nbsp; ${\LARGE \color{#0050C0}\text{<a\ href="}\color{#4B0082}\text{pageName}}$<img width="15" src="./09-0000/02-images/figm-09-03b.png?bx=0911" alt="Hash">${\LARGE \color{#1F883D}\text{headingName}\color{#0050C0}\text{">}\color{#C00000}\text{Substitute\ Text}\color{#0050C0}\text{</a>}}$ 
+</td></tr>
+</table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
+
+
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
