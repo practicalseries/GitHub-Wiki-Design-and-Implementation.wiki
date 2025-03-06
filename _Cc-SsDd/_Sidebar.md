@@ -63,7 +63,8 @@ licence
 10-tables
 11-images
 11.05-images
-12-Contents,-collapsible-content-and-footnotes
+12-contents,-collapsible-content-and-footnotes
+13-code-fragments
 -->
 
 <details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
@@ -358,7 +359,7 @@ licence
 &emsp;&ensp;&hairsp;[12.2&emsp;&emsp;&thinsp;&hairsp;Understanding the space characters](12-Contents,-collapsible-content-and-footnotes#122understanding-the-space-characters)<br>
 &emsp;&ensp;&hairsp;[12.3&emsp;&emsp;&thinsp;&hairsp;Collapsible content](12-Contents,-collapsible-content-and-footnotes#123collapsible-content)<br>
 &emsp;&ensp;&hairsp;[12.3.1&emsp;&ensp;&nbsp;Defaulting to open](12-Contents,-collapsible-content-and-footnotes#1231defaulting-to-open)<br>
-&emsp;&ensp;&hairsp;[12.3.1&emsp;&ensp;&nbsp;Markdown restrictions](12-Contents,-collapsible-content-and-footnotes#1232markdown-restrictions)<br>
+&emsp;&ensp;&hairsp;[12.3.2&emsp;&ensp;&nbsp;Markdown restrictions](12-Contents,-collapsible-content-and-footnotes#1232markdown-restrictions)<br>
 &emsp;&ensp;&hairsp;[12.4&emsp;&emsp;&thinsp;&hairsp;Collapsible TOC](12-Contents,-collapsible-content-and-footnotes#124collapsible-toc)<br>
 &emsp;&ensp;&hairsp;[12.5&emsp;&emsp;&thinsp;&hairsp;TOCs in tables](12-Contents,-collapsible-content-and-footnotes#125tocs-in-tables)<br>
 &emsp;&ensp;&hairsp;[12.6&emsp;&emsp;&thinsp;&hairsp;Footnotes](12-Contents,-collapsible-content-and-footnotes#126footnotes)<br>
