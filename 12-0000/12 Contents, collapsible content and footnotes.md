@@ -511,7 +511,7 @@ TOCs can be inserted directly into HTML table (they can be inserted in to Markdo
 ```html
 <table align="center">
 <tr>
-<td width="400" valign="top">
+<td width="425" valign="top">
 <details><!-- SECTION 01 -->
 <summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-Introducing-the-GitHub-Wiki">1&ensp;&nbsp;&nbsp;&thinsp;Introducing the GitHub Wiki</a>
 </summary><!-- BLANK LINE BELOW -->
@@ -524,7 +524,7 @@ TOCs can be inserted directly into HTML table (they can be inserted in to Markdo
 </details>
 </td>
 
-<td width="400" valign="top">
+<td width="425" valign="top">
 <details><!-- SECTION 02 -->
 <summary><a href="02-Cloning-a-Wiki">2&ensp;&nbsp;&nbsp;&thinsp;Cloning a Wiki</a>
 </summary><!-- BLANK LINE BELOW -->
@@ -545,7 +545,7 @@ TOCs can be inserted directly into HTML table (they can be inserted in to Markdo
 
 <table align="center">
 <tr>
-<td width="400" valign="top">
+<td width="425" valign="top">
 <details><!-- SECTION 01 -->
 <summary><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-Introducing-the-GitHub-Wiki">1&ensp;&nbsp;&nbsp;&thinsp;Introducing the GitHub Wiki</a>
 </summary><!-- BLANK LINE BELOW -->
@@ -558,8 +558,8 @@ TOCs can be inserted directly into HTML table (they can be inserted in to Markdo
 </details>
 </td>
 
-<td width="400" valign="top">
-<details><!-- SECTION 02 -->
+<td width="425" valign="top">
+<details open><!-- SECTION 02 -->
 <summary><a href="02-Cloning-a-Wiki">2&ensp;&nbsp;&nbsp;&thinsp;Cloning a Wiki</a>
 </summary><!-- BLANK LINE BELOW -->
 
