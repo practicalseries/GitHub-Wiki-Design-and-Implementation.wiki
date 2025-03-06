@@ -625,7 +625,7 @@ It looks like this in a repository `README.md` file:
 <table name="f-12-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./12-0000/02-images/figm-12-04.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./12-0000/02-images/figm-12-04.png" alt="Table of contents">
+<!-- FIGURE -->         <img width="896" src="./12-0000/02-images/figm-12-04.png" alt="Table of contents">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 12.4 &mdash; A footnote in a repository Markdown file
