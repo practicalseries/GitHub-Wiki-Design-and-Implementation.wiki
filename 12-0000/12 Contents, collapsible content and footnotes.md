@@ -28,7 +28,7 @@ These links are identical to those discussed in <a href="09-links#93linking-to-h
 <table name="f-12-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./12-0000/02-images/figm-12-01.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./12-0000/02-images/figm-12-01.png" alt="Clone a Wiki">
+<!-- FIGURE -->         <img width="331" src="./12-0000/02-images/figm-12-01.png" alt="Clone a Wiki">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 12.1 &mdash; Table of contents in a sidebar
