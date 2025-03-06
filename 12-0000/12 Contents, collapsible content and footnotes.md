@@ -696,17 +696,19 @@ The LOX pump had to deliver fuel at the rate of 24,811 gallons per minute<a name
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;It would have filled a swimming pool twenty-five feet long, ten wide and six deep 
-in twenty-seven seconds.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
+in twenty-seven seconds.<a href="#rn-01">↩</a>
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-The LOX pump had to deliver fuel at the rate of 24,811 gallons per minute<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a> and the kerosene from the tankage to the combustion chamber at the rate of 15,741 gallons per minute.
+The LOX pump had to deliver fuel at the rate of 24,811 gallons per minute<a name="rn-01" href="#fn-01"><sup>💠1</sup></a> and the kerosene from
+ the tankage to the combustion chamber at the rate of 15,741 gallons per minute.
 
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
-> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->It would have filled a swimming pool twenty-five feet long, ten wide and six deep in twenty-seven seconds.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;It would have filled a swimming pool twenty-five feet long, ten wide and six deep 
+in twenty-seven seconds.<a href="#rn-01">↩</a>
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
