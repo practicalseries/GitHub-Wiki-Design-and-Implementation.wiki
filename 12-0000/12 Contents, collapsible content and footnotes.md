@@ -570,12 +570,9 @@ TOCs can be inserted directly into HTML table (they can be inserted in to Markdo
 &emsp;&ensp;&hairsp;[2.3.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Commit and synchronise to GitHub](02-Cloning-a-Wiki#232committing-the-changes-and-synchronising-with-github)<br>
 </details>
 </td></tr>
-</table>
-
-<table align="center">
-<!-- CAPTION -->    <tr><th align="left" width="850"><sup>
+<!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 12.9 &mdash; TOC in a table
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+</table>
 
 
 
