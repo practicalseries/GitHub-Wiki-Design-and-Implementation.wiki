@@ -700,7 +700,7 @@ The LOX pump had to deliver fuel at the rate of 24,811 gallons per minute<a name
 <!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-The LOX pump had to deliver fuel at the rate of 24,811 gallons per minute<a name="rn-01" href="#fn-01"> and the kerosene from the 
+The LOX pump had to deliver fuel at the rate of 24,811 gallons per minute<a name="rn-01" href="#fn-01">sup>💠1</sup></a> and the kerosene from the 
 tankage to the combustion chamber at the rate of 15,741 gallons per minute.
 
 
