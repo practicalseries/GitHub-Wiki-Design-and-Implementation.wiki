@@ -28,7 +28,7 @@ These links are identical to those discussed in <a href="09-links#93linking-to-h
 <table name="f-12-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./12-0000/02-images/figm-12-01.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="331" src="./12-0000/02-images/figm-12-01.png" alt="Clone a Wiki">
+<!-- FIGURE -->         <img width="331" src="./12-0000/02-images/figm-12-01.png" alt="Table of contents">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 12.1 &mdash; Table of contents in a sidebar
@@ -94,10 +94,39 @@ The Markdown behind this is:
 > [!NOTE]<!-- NOTE ALERT -->
 > *The `<br>` at the end of each line is required (the lines join up otherwise).*
 
+Ignoring all the special space characters at the start *(these are just used to pad the links to the correct indentation)*, it becomes:
 
+<table name="t-12-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
+```md
+[Home](home)<br>
 
+[Casenotes](casenotes)<br>
 
+[The licences and other details](licence)<br>
+[The Licence](licence#the-licence)<br>
+[Why did I choose the MIT Licence?](licence#why-did-i-choose-the-mit-licence)<br>
+[Permissive licences](licence#permissive-licences)<br>
+[Copyleft licence](licence#copyleft-licence)<br>
+[Limiting liabilities](licence#limiting-liabilities)<br>
+[Which licence to use?](licence#which-licence-to-use)<br>
+[A note on spelling](licence#a-note-on-spelling-licence-or-license)<br>
+
+[1. Introducing the GitHub Wiki](01-Introducing-the-GitHub-Wiki)<br>
+
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 12.2 &mdash; A simplified table of contents
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+These are just standard markdown links covered in <a href="09-links#94linking-to-headings-on-a-different-page">section&nbsp;9.4</a>, they are in the form:
 
 
 
