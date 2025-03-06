@@ -712,8 +712,47 @@ in twenty-seven seconds.<a href="#rn-01">↩</a>
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 12.11 &mdash; Standard_Markdown_HTML_Output_table
+<!-- CAPTION TEXT -->Table 12.11 &mdash; A PracticalSeries footnote in a Wiki Markdown file
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+Examining the first bit, the footnote reference, it looks like this:
+
+&emsp;&emsp;&emsp;`<a name="rn-01" href="#fn-01"><sup>💠1</sup></a>`
+
+And has the general format:
+
+&emsp;&emsp;&emsp;`<a name="returnID" href="#footnoteID"><sup>VisibleText</sup></a>`
+
+Firstly, `returnID` and `footnoteID` must be unique within the page (I use `rn-xx` for the `returnID` and `fn-xx` for the `footnoteID`, I keep the number `xx` the same for both and increment by 1 for each successive footnote on the page).
+
+The `name="returnID"` sets the return point from the footnote text, the `href="#footnoteID"` is the link to the footnote text (see <a href="09.05-links#95linking-to-a-named-element">section&nbsp;9.5</a> for full details of linking to anchor points). The `VisibleText` is simply what is displayed as the footnote link (in this case it is in superscript).
+
+The footnote itself has to be positioned within the Markdown file. I tend to position them at the end of the page within which they occur.
+
+The footnote itself is a Markdown *note alert* (see <a href="08-block-quotes,-lists-and-alerts#86alerts">section&nbsp;8.6</a> for full details), this displays the blue ℹ in a circle and the note caption and puts a blue line down the left-hand side of the footnote (again see <a href="08-block-quotes,-lists-and-alerts#86alerts">section&nbsp;8.6</a>).
+
+The first part of the footnote shows the same `VisibleText` as the footnote reference above (a blue diamond with a number), this time the code is:
+
+&emsp;&emsp;&emsp;`<a name="fn-01" href="#rn-01"><sup>💠1</sup></a>`
+
+And has the general format:
+
+&emsp;&emsp;&emsp;`<a name="footnoteID " href="#returnID "><sup>VisibleText</sup></a>`
+
+The, `returnID` and `footnoteID` must be match those used in the footnote reference.
+
+The `name="footnoteID"` sets the anchor point from the footnote text (this is linked to in the footnote reference), the `href="#returnID"` is the return link to the footnote reference in the body text. The `VisibleText` is simply what is displayed as the footnote link (it is identical to the footnote reference).
+
+This anchor link is followed by the text of the footnote which terminates with:
+
+&emsp;&emsp;&emsp;`<a href="#rn-01">↩</a>`
+
+And has the general format:
+
+&emsp;&emsp;&emsp;`<a href="#returnID "><sup>VisibleText</sup></a>`
+
+This is just a return link to the footnote reference in the body text, this time with a return emoji.
+
 
 
 
