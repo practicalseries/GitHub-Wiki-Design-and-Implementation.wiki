@@ -304,7 +304,7 @@ When the content is expanded, the arrows point downwards *(clicking the arrow ag
 Collapsible content is only possible with HTML, the code behind the first *“lorem ipsum”* example above is:
 
 <table name="t-12-05" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
@@ -323,7 +323,7 @@ Collapsible content is only possible with HTML, the code behind the first *“lo
 The format for any collapsible content is:
 
 <table name="t-12-05a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
@@ -348,7 +348,7 @@ Everything else between the ${\large \color{#0050C0}\text{\<details\>}}$ tags th
 For completeness, the HTML for the second “Henry” picture is:
 
 <table name="t-12-06" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
@@ -367,6 +367,58 @@ For completeness, the HTML for the second “Henry” picture is:
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 12.6 &mdash; HTML for collapsible image in a table
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 12.3.1<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Defaulting to open
+
+By default, collapsible areas are closed when a page loads, it is possible to force a collapsible area to default to the expanded state by using the ${\large \color{#00B050}\text{open}}$ attribute within the ${\large \color{#0050C0}\text{\<details\>}}$ tag:
+
+<table name="t-12-07" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<details open><!-- START OF COLLAPSIBLE AREA -->
+<summary>An example of lorem ipsum</summary><!-- VISIBLE TEXT -->
+<!-- HIDDEN CONTENT -->Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
+</details><!-- END OF COLLAPSIBLE AREA -->
+
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<details open><!-- START OF COLLAPSIBLE AREA -->
+<summary>An example of lorem ipsum</summary><!-- VISIBLE TEXT -->
+<!-- HIDDEN CONTENT -->Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
+</details><!-- END OF COLLAPSIBLE AREA -->
+
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 12.7 &mdash; An expanded by default collapsible area
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+This causes the hidden text to be expanded by default when the page loads *(clicking the arrow will close the expanded area as normal)*.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 12.3.2<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Markdown restrictions
+
+There are certain restrictions with the ${\large \color{#0050C0}\text{\<summary\>}}$ tag: 
+
+${\large \color{#C00000}\text{It\ is\ not\ possible\ to\ put\ Markdown\ links\ \(or\ indeed\ any\ Markdown\ formatting,\ not\ even\ **\)\ inside\ a\ \<summary\>\ tag.}}$
+
+
+
+
 
 
 
