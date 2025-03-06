@@ -233,7 +233,7 @@ These are used to indent the links so that they all line up, the alignment is as
 
 <table name="f-12-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- LINK -->         <a href="./12-0000/02-images/figm-12-01.png" title="Use ctrl+click to open image in new tab">
+<!-- LINK -->         <a href="./12-0000/02-images/figm-12-02.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="331" src="./12-0000/02-images/figm-12-01.png" alt="Table of contents">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
