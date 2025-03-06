@@ -326,6 +326,21 @@ licence
 &emsp;&ensp;&hairsp;[11.7&emsp;&emsp;&thinsp;&hairsp;3D models](11.05-images#1173d-models)<br>
 </details><!--               🟩🟩🟩 -->
 
+<details><!-- [SECTION 12]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<summary><a href="./12-Contents,-collapsible-content-and-footnotes">12<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Contents (collapsible) and footnotes</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[12.1&emsp;&emsp;&thinsp;&hairsp;A basic table of contents](12-Contents,-collapsible-content-and-footnotes#121a-basic-table-of-contents)<br>
+&emsp;&ensp;&hairsp;[12.2&emsp;&emsp;&thinsp;&hairsp;Understanding the space characters](12-Contents,-collapsible-content-and-footnotes#122understanding-the-space-characters)<br>
+&emsp;&ensp;&hairsp;[12.3&emsp;&emsp;&thinsp;&hairsp;Collapsible content](12-Contents,-collapsible-content-and-footnotes#123collapsible-content)<br>
+&emsp;&ensp;&hairsp;[12.3.1&emsp;&ensp;&nbsp;Defaulting to open](12-Contents,-collapsible-content-and-footnotes#1231defaulting-to-open)<br>
+&emsp;&ensp;&hairsp;[12.3.2&emsp;&ensp;&nbsp;Markdown restrictions](12-Contents,-collapsible-content-and-footnotes#1232markdown-restrictions)<br>
+&emsp;&ensp;&hairsp;[12.4&emsp;&emsp;&thinsp;&hairsp;Collapsible TOC](12-Contents,-collapsible-content-and-footnotes#124collapsible-toc)<br>
+&emsp;&ensp;&hairsp;[12.5&emsp;&emsp;&thinsp;&hairsp;TOCs in tables](12-Contents,-collapsible-content-and-footnotes#125tocs-in-tables)<br>
+&emsp;&ensp;&hairsp;[12.6&emsp;&emsp;&thinsp;&hairsp;Footnotes](12-Contents,-collapsible-content-and-footnotes#126footnotes)<br>
+</details><!--               🟩🟩🟩 -->
+
+
 
 <table align="center"><tr><!-- 🟣END OF PAG🟣E -->
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
