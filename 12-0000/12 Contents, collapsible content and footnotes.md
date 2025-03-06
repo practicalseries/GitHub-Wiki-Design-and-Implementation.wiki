@@ -336,16 +336,10 @@ ${\large \color{#0050C0}\text{\<\/details\>}}$<br>
 
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-${\large \color{#0050C0}\text{\<details\>}}$<br>
-${\large \color{#0050C0}\text{\<summary\>}\color{#C00000}\text{VisibleText}\color{#0050C0}\text{\<\/summary\>}}$<br>
-${\large \color{#1F883D}\text{HiddenContent}}$<br>
-${\large \color{#0050C0}\text{\<\/details\>}}$<br>
-
-
-
-
-
+${\color{#0050C0}\text{\<details\>}}$<br>
+${\color{#0050C0}\text{\<summary\>}\color{#C00000}\text{VisibleText}\color{#0050C0}\text{\<\/summary\>}}$<br>
+${\color{#1F883D}\text{HiddenContent}}$<br>
+${\color{#0050C0}\text{\<\/details\>}}$<br>
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
