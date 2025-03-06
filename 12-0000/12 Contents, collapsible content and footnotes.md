@@ -414,7 +414,7 @@ This causes the hidden text to be expanded by default when the page loads *(clic
 
 There are certain restrictions with the ${\large \color{#0050C0}\text{\<summary\>}}$ tag: 
 
-${\large \color{#C00000}\text{It\ is\ not\ possible\ to\ put\ Markdown\ links\ \(or\ indeed\ any\ Markdown\ formatting,\ not\ even\ **\)\ inside\ a\ summary\ tag.}}$
+**It is not possible to put Markdown links (or indeed any Markdown formatting, not even `**`) inside a `<summary>` tag.**
 
 
 
