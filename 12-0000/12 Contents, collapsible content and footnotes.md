@@ -234,7 +234,7 @@ These are used to indent the links so that they all line up, the alignment is as
 <table name="f-12-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./12-0000/02-images/figm-12-02.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="500" src="./12-0000/02-images/figm-12-02.png" alt="Table of contents">
+<!-- FIGURE -->         <img width="614" src="./12-0000/02-images/figm-12-02.png" alt="Table of contents">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 12.2 &mdash; Table of contents alignment in a sidebar
