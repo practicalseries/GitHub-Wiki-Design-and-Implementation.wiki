@@ -283,11 +283,23 @@ The following shows two examples of collapsible content:
 </table>
 </details><!-- END OF COLLAPSIBLE AREA -->
 
+Clicking either of the two right-pointing arrows above will display the hidden content *(shown open below)*:
 
+<details open><!-- START OF COLLAPSIBLE AREA -->
+<summary>An example of lorem ipsum</summary><!-- VISIBLE TEXT -->
+<!-- HIDDEN CONTENT -->Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus. Morbi ut mollis dolor, nec pretium tellus. Suspendisse ornare neque placerat orci aliquam, eu sodales dui blandit.
+</details><!-- END OF COLLAPSIBLE AREA -->
 
+<details open><!-- START OF COLLAPSIBLE AREA -->
+<summary>A picture of Henry</summary><!-- VISIBLE TEXT -->
+<table align="center"><tr><td><!-- HIDDEN CONTENT -->
+  <img width="400" src="11-0000/02-images/figm-99-01.png" alt="Henry">
+  </td></tr>
+  <tr><th align="center"><sup>Figure 1.1 &mdash; Henry the dog</sup></th></tr>
+</table>
+</details><!-- END OF COLLAPSIBLE AREA -->
 
-
-
+When the content is expanded, the arrows point downwards.
 
 
 
