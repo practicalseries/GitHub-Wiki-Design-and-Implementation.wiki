@@ -351,7 +351,7 @@ licence
 </details><!--               🟩🟩🟩 -->
 
 <details><!-- [SECTION 12]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
-<summary><a href="./12-Contents,-collapsible-content-and-footnotes">12<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Contents, collapsible content and footnotes</a>
+<summary><a href="./12-Contents,-collapsible-content-and-footnotes">12<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Contents (collapsible) and footnotes</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;&hairsp;[12.1&emsp;&emsp;&thinsp;&hairsp;A basic table of contents](12-Contents,-collapsible-content-and-footnotes#121a-basic-table-of-contents)<br>
