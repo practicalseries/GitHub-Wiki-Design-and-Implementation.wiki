@@ -484,6 +484,13 @@ To explain the collapsible TOC, consider the HTML (and Markdown) behind the chap
 <!-- CAPTION TEXT -->Table 12.8 &mdash; HTML for collapsible TOC
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+This collapsible TOC is simply a collapsible content area that contains links in a similar fashion to the basic TOC in <a href="#121a-basic-table-of-contents">section&nbsp;12.1</a>.
+
+The only differences being that the visible link contained within the ${\large \color{#0050C0}\text{\<summary\>}}$ tag is coded as HTML (Markdown formatting is not permitted within the ${\large \color{#0050C0}\text{\<summary\>}}$ tag, see <a href="#1232markdown-restrictions">section&nbsp;12.3.2</a>) and the </summary> tag is followed by a blank line.
+
+
+
+
 
 
 
@@ -502,3 +509,14 @@ To explain the collapsible TOC, consider the HTML (and Markdown) behind the chap
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
+
+
+
+
+- [12Contents, collapsible content and footnotes](#12contents-collapsible-content-and-footnotes)
+  - [12.1A basic table of contents](#121a-basic-table-of-contents)
+  - [12.2Understanding the space characters](#122understanding-the-space-characters)
+  - [12.3Collapsible content](#123collapsible-content)
+    - [12.3.1Defaulting to open](#1231defaulting-to-open)
+    - [12.3.2Markdown restrictions](#1232markdown-restrictions)
+  - [12.4Collapsible TOC](#124collapsible-toc)
