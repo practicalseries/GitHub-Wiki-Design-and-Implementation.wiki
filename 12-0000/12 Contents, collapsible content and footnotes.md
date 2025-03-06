@@ -540,10 +540,11 @@ TOCs can be inserted directly into HTML table (they can be inserted in to Markdo
 
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
-<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 <br><br><br>
+
+It looks like this:
 
 
 <table align="center">
