@@ -203,6 +203,45 @@ Again, these are in the standard HTML format for a link to a point on a page:
 </td></tr>
 </table>                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+The `#headingName` can be omitted if linking to the top of the page
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 12.2<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Understanding the space characters
+
+In the above example (either Markdown or HTML) there are strings of special space characters at the start of each line *(an example is shown below)*:
+
+<table name="t-12-04" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+&emsp;&ensp;&hairsp;[1.3.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;The first page]...
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 12.4 &mdash; Special space characters in a TOC
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+These are used to indent the links so that they all line up, the alignment is as follows:
+
+<table name="f-12-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./12-0000/02-images/figm-12-01.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="331" src="./12-0000/02-images/figm-12-01.png" alt="Table of contents">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 12.1 &mdash; Table of contents alignment in a sidebar
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
 
 
 
