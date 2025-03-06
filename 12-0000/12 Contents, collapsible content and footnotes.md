@@ -338,9 +338,35 @@ ${\color{#0050C0}\text{\<\/details\>}}$
 
 The ${\color{#0050C0}\text{\<details\>}}$ tag is used to identify an area that contains additional information *(details)* that the user can open on demand.
 
-The ${\color{#0050C0}\text{\<details\>}}$ tag is usually followed by a ${\color{#0050C0}\text{\<summary\>}}$ tag, anything within the ${\color{#0050C0}\text{\<summary\>}}$ tag becomes a ${\color{#C00000}\text{VisibleText}}$ heading for the ${\color{#0050C0}\text{\<details\>}}$ tag, it is always displayed and will have the little right-pointing arrow next to it.
+The ${\large \color{#0050C0}\text{\<details\>}}$ tag is usually followed by a ${\large \color{#0050C0}\text{\<summary\>}}$ tag, anything within the ${\large \color{#0050C0}\text{\<summary\>}}$ tag becomes a ${\large \color{#C00000}\text{VisibleText}}$ heading for the ${\large \color{#0050C0}\text{\<details\>}}$ tag, it is always displayed and will have the little right-pointing arrow next to it.
 
-Everything else between the ${\color{#0050C0}\text{\<details\>}}$ tags that is not enclosed in a ${\color{#0050C0}\text{\<summary\>}}$ tag will be hidden until the right-pointing arrow is clicked.
+Everything else between the ${\large \color{#0050C0}\text{\<details\>}}$ tags that is not enclosed in a ${\large \color{#0050C0}\text{\<summary\>}}$ tag will be hidden until the right-pointing arrow is clicked.
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *There should only be one* `<summary>` *tag per* `<details>` *tag, if more than one is included, only the first will be displayed, subsequent entries will be shown as unordered list points*
+
+For completeness, the HTML for the second “Henry” picture is:
+
+<table name="t-12-06" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<details><!-- START OF COLLAPSIBLE AREA -->
+<summary>A picture of Henry</summary><!-- VISIBLE TEXT -->
+<table align="center"><tr><td><!-- HIDDEN CONTENT -->
+  <img width="400" src="11-0000/02-images/figm-99-01.png" alt="Henry">
+  </td></tr>
+  <tr><th align="center"><sup>Figure 1.1 &mdash; Henry the dog</sup></th></tr>
+</table>
+</details><!-- END OF COLLAPSIBLE AREA -->
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 12.6 &mdash; HTML for collapsible image in a table
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
