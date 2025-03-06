@@ -418,7 +418,7 @@ There are certain restrictions with the ${\large \color{#0050C0}\text{\<summary\
 
 Any link or formatting that is required inside the ${\large \color{#0050C0}\text{\<summary\>}}$ tag must use HTML.
 
-HTML can be used in the ${\large \color{#1F883D}\text{HiddenContent}}$ area, however, to do so there must be a blank line following the ${\large \color{#0050C0}\text{\<\/summary\>}}$ tag.
+HTML can be used in the ${\large \color{#1F883D}\text{HiddenContent}}$ area, however, to do so there must be a blank line following the closing ${\large \color{#0050C0}\text{\<\/summary\>}}$ tag.
 
 
 
