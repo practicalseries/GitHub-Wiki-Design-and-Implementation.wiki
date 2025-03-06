@@ -486,9 +486,9 @@ To explain the collapsible TOC, consider the HTML (and Markdown) behind the chap
 
 This collapsible TOC is simply a collapsible content area that contains links in a similar fashion to the basic TOC in <a href="#121a-basic-table-of-contents">section&nbsp;12.1</a>.
 
-The only differences being that the visible link contained within the ${\large \color{#0050C0}\text{\<summary\>}}$ tag is coded as HTML (Markdown formatting is not permitted within the ${\large \color{#0050C0}\text{\<summary\>}}$ tag, see <a href="#1232markdown-restrictions">section&nbsp;12.3.2</a>) and the </summary> tag is followed by a blank line.
+The only differences being that the visible link contained within the ${\large \color{#0050C0}\text{\<summary\>}}$ tag is coded as HTML (Markdown formatting is not permitted within the ${\large \color{#0050C0}\text{\<summary\>}}$ tag, see <a href="#1232markdown-restrictions">section&nbsp;12.3.2</a>) and the ${\large \color{#0050C0}\text{\<\/summary\>}}$ tag is followed by a blank line.
 
-
+The blank line after the ${\large \color{#0050C0}\text{\<\/summary\>}}$ tag is necessary for GitHub, if it is not present, GitHub will not render the Markdown links correctly.
 
 
 
