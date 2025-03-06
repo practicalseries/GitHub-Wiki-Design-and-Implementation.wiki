@@ -336,6 +336,11 @@ ${\color{#0050C0}\text{\<\/details\>}}$
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The ${\color{#0050C0}\text{\<details\>}}$ tag is used to identify an area that contains additional information *(details)* that the user can open on demand.
+
+The ${\color{#0050C0}\text{\<details\>}}$ tag is usually followed by a ${\color{#0050C0}\text{\<summary\>}}$ tag, anything within the ${\color{#0050C0}\text{\<summary\>}}$ tag becomes a ${\color{#C00000}\text{VisibleText}}$ heading for the ${\color{#0050C0}\text{\<details\>}}$ tag, it is always displayed and will have the little right-pointing arrow next to it.
+
+Everything else between the ${\color{#0050C0}\text{\<details\>}}$ tags that is not enclosed in a ${\color{#0050C0}\text{\<summary\>}}$ tag will be hidden until the right-pointing arrow is clicked.
 
 
 
