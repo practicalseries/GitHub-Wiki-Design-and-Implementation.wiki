@@ -498,11 +498,11 @@ The only distinction between the sidebars, is that the TOC for the chapter assoc
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## 12.5<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
+## 12.5<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">TOCs in tables
 
 TOCs can be inserted directly into HTML table (they can be inserted in to Markdown tables too, but Markdown tables require a heading row which isn’t required with a TOC).
 
-<table name="t-cc-nnx" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-12-09" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
@@ -574,7 +574,7 @@ TOCs can be inserted directly into HTML table (they can be inserted in to Markdo
 
 <table align="center">
 <!-- CAPTION -->    <tr width="850"><th align="left"><sup>
-<!-- CAPTION TEXT -->Table c.n &mdash; Standard_Markdown_HTML_Output_table
+<!-- CAPTION TEXT -->Table 12.9 &mdash; TOC in a table
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
@@ -598,4 +598,4 @@ TOCs can be inserted directly into HTML table (they can be inserted in to Markdo
     - [12.3.1Defaulting to open](#1231defaulting-to-open)
     - [12.3.2Markdown restrictions](#1232markdown-restrictions)
   - [12.4Collapsible TOC](#124collapsible-toc)
-  - [12.5Heading\_level\_2](#125heading_level_2)
+  - [12.5TOCs in tables](#125tocs-in-tables)
