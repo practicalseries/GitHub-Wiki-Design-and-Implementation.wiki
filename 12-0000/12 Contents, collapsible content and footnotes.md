@@ -621,7 +621,6 @@ The LOX pump delivered fuel at the rate of 24,811 gallons per minute [^1] and th
 
 It looks like this in a repository `README.md` file:
 
-
 <table name="f-12-04" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./12-0000/02-images/figm-12-04.png" title="Use ctrl+click to open image in new tab">
@@ -632,6 +631,36 @@ It looks like this in a repository `README.md` file:
                     </sup></th></tr>
 </table>   
 
+The footnote reference appears as a superscript 1 in brackets, point &#x2460; above. The footnote itself appears at the end of the page, point &#x2461; (irrespective of where the footnote text is entered on the page). Clicking the footnote reference, point &#x2460;, navigates to the footnote text, clicking the return emoji, point &#x2462;, navigates back to the reference point.
+
+Putting exactly the same code in a Wiki Markdown file does this:
+
+
+<table name="f-12-05" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./12-0000/02-images/figm-12-05.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="896" src="./12-0000/02-images/figm-12-05.png" alt="Table of contents">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 12.5 &mdash; The same footnote in a Wiki Markdown file
+                    </sup></th></tr>
+</table>   
+
+Here, the footnote formatting is ignored and the entries appear as literal text.
+
+I don’t know why footnotes work in repository Markdown files, but not in Wiki Markdown files, there doesn’t seem to be any explanations online either.
+
+*So what to do?*
+
+I want to use footnotes; they lend themselves to my style of writing. So I came up with my own version. It uses HTML anchor points, links and the note alert.
+
+My version of the above footnote looks like this:
+
+The LOX pump had to deliver fuel at the rate of 24,811 gallons per minute<a name="rn-01" href="#fn-01"> and the kerosene from the tankage to the combustion chamber at the rate of 15,741 gallons per minute.
+
+
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->It would have filled a swimming pool twenty-five feet long, ten wide and six deep in twenty-seven seconds.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
 
 
