@@ -306,15 +306,19 @@ $$x = a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{a_3 + a_4}}}$$
 
 ````md
 ```math
-\tilde f(\omega)=\frac{1}{2\pi}
-\int_{-\infty}^\infty f(x)e^{-i\omega x}\,dx
+x = a_0 + \frac{1}{\displaystyle a_1
++ \frac{1}{\displaystyle a_2
++ \frac{1}{\displaystyle a_3 + a_4}}}
+
 ```
 ````
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
 <!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-$$\tilde f(\omega)=\frac{1}{2\pi}
-\int_{-\infty}^\infty f(x)e^{-i\omega x}\,dx$$
+$$x = a_0 + \frac{1}{\displaystyle a_1
++ \frac{1}{\displaystyle a_2
++ \frac{1}{\displaystyle a_3 + a_4}}}
+$$
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
