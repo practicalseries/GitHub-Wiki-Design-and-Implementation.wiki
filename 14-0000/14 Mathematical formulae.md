@@ -107,7 +107,7 @@ Generally, the use of inline equations should be restricted to single line type 
 
 ### 14.2.1<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Alternative delimiter
 
-The normal delimiter for an inline equation is `${...}$` . An alternative is to start the equation with a dollar, backtick (<code>$&#x0060;</code>) and end it with a backtick dollar (<code>&#x0060$;</code>).
+The normal delimiter for an inline equation is `${...}$` . An alternative is to start the equation with a dollar, backtick (<code>$&#x0060;</code>) and end it with a backtick dollar ().
 
 
 
