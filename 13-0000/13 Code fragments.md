@@ -322,15 +322,13 @@ GitHub supports syntax highlighting for many programming languages, the followin
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
-<p align="center">
 
-| Language | Language Code | Language | Language Code |
-| --- | --- | --- | --- |
-| 1C | `1c` |Coq | `coq` |
+| Language | Language Code | Language | Language Code | Language |Language Code |
+| --- | --- | --- | --- | --- |--- |
+| 1C | `1c` | Grammatical Framework | `gf` |PowerShell | `powershell, ps, ps1` |
 | 4D | `4d` |CSP | `csp` |
 
 
-</p>
 
 
 
