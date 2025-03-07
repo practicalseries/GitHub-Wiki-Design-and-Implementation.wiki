@@ -514,23 +514,48 @@ f(x)=(x+a)(x+b)
 <br clear="all">
 <!--- EQU TABLE END -->
 
-<!--- EQU TABLE START -->
-<table name="t-e03" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- MD row -->     <tr><td width="500"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
+<!--- 🔴EQU TABLE START🔴 -->
+<table name="t-e03" align="left">
+<!-- MD row -->     <tr><td width="500"  align="left">
 
 ````md
 ```math
 (a+b)\left[1-\frac{b}{a+b}\right]=a
 ```
 ````
-<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</table><br>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+<p> </p></td></tr>
+</table><br>
 
 ```math
 (a+b)\left[1-\frac{b}{a+b}\right]=a
 ```
 <br clear="all">
-<!--- EQU TABLE END -->
+<!--- 🟥EQU TABLE END🟥 -->
+
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table name="t-e04" align="left">
+<!-- MD row -->     <tr><td width="500"  align="left">
+
+````md
+```math
+\int_a^bu\frac{d^2v}{dx^2}\,dx
+=\left.u\frac{dv}{dx}\right|_a^b
+-\int_a^b\frac{du}{dx}\frac{dv}{dx}\,dx
+
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+\int_a^bu\frac{d^2v}{dx^2}\,dx
+=\left.u\frac{dv}{dx}\right|_a^b
+-\int_a^b\frac{du}{dx}\frac{dv}{dx}\,dx
+
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
 
 
 <!--- EQU TABLE START -->
