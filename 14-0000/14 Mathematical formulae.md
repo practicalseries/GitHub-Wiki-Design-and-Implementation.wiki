@@ -475,14 +475,33 @@ $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 
 <hr>
 
-
-
-
-
-
-
-
 <table name="t-e01" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th width="450"  align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+```math
+f(x)=(x+a)(x+b)
+````
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+
+```math
+f(x)=(x+a)(x+b)
+```
+<br clear="all">
+
+
+
+
+
+
+
+<table name="t-e07" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th width="450"  align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
