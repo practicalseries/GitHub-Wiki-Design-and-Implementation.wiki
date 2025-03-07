@@ -503,10 +503,7 @@ f(x)=(x+a)(x+b)
 
 
 <table name="t-e07" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Header row --> <tr>
-                        <th width="450"  align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                    </tr>
-<!-- MD row -->     <tr><td align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD row -->     <tr><td width="450"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ````md
 ```math
