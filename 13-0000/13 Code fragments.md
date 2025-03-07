@@ -425,7 +425,7 @@ Let’s say for example that you wanted to use HTML to display the following as 
 
 ```html
 <table align="center">
-<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/02-images/fig-01-01.png"></td></tr>
+<tr><td align="center"><img src="./01-0000/02-images/fig-01-01.png"></td></tr>
 </table>
 ```
 
