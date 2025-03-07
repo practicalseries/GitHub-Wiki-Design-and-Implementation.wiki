@@ -155,7 +155,6 @@ The preferred mechanism for Markdown code fragments is to surround the block wit
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ````md
-
 ```
 #include <stdio.h>
 
