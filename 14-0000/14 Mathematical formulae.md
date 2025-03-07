@@ -486,7 +486,8 @@ $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 <!-- Header row --> <tr>
                         <th width="450"  align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
-<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD row -->     <tr><td align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
+
 ````md
 ```math
 x = a_0 + \frac{1}{\displaystyle a_1
