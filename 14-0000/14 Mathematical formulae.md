@@ -736,6 +736,24 @@ x, & \text{if }x\geq 0 \\
 <!--- 🟥EQU TABLE END🟥 -->
 
 
+<!--- 🔴EQU TABLE START🔴 -->
+<table name="t-e12" align="left">
+<!-- MD row -->     <tr><td width="500"  align="left">
+
+````md
+```math
+(1+x)^n = \sum_{i=0}^n {n \choose i} x^i
+```
+````
+<p> </p></td></tr>
+</table><br><br>
+
+```math
+(1+x)^n = \sum_{i=0}^n {n \choose i} x^i
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
 
 
 
