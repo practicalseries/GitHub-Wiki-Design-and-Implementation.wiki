@@ -554,7 +554,6 @@ f(x)=(x+a)(x+b)
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
-
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e05" align="left">
 <!-- MD row -->     <tr><td width="500"  align="left">
@@ -575,6 +574,23 @@ f(x)=(x+a)(x+b)
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
+<!--- 🔴EQU TABLE START🔴 -->
+<table name="t-e06" align="left">
+<!-- MD row -->     <tr><td width="500"  align="left">
+
+````md
+```math
+x = a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{a_3 + a_4}}}
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+x = a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{a_3 + a_4}}}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
 
 <!--- EQU TABLE START -->
 <table name="t-e07" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
