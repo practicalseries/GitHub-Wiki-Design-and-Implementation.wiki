@@ -324,7 +324,7 @@ GitHub supports syntax highlighting for many programming languages, the followin
 
 | Language | Language Code | Language | Language Code | Language |Language Code |
 | --- | --- | --- | --- | --- |--- |
-| 1C | `1c` | Grammatical Framework | `gf` |PowerShell | <sup>`powershell, ps, ps1` </sup> |
+| 1C | `1c` | Grammatical Framework | `gf` |PowerShell | <sup>`powershell, ps, ps1`</sup> |
 | 4D | `4d` | Golo | `golo, gololang` |Processing | `processing` |
 | ABAP | `sap-abap, abap` | Gradle | `gradle` |Prolog | `prolog` |
 | ABNF | `abnf` | GraphQL | `graphql, gql` |Properties | `properties` |
