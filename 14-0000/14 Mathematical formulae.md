@@ -120,12 +120,12 @@ A formula block is an equation that appears outside any text and is usually cent
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ````md
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 ```math
 x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 ```
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 
 ````
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
@@ -134,12 +134,12 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a
                     </tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 
 ```math
 x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
-````
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. In consectetur tortor a tortor ornare, non pretium diam faucibus.
+```
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
