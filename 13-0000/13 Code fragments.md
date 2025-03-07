@@ -134,13 +134,17 @@ Technically, the `<code>` tag is for information only, the `<pre>` tag does ever
 The `<pre><code>` is on the same line as the first line of the code, this stops additional line-breaks being inserted before the code fragment.
 
 > [!IMPORTANT]<!-- IMPORTANT ALERT -->
-> **GitHub will add a scrollbar to a code fragment if a line is too long to be displayed, there is nothing you can do about this (no way to force it to wrap long lines), it is the way GitHub does it.**
+> **GitHub will add a scrollbar to a code fragment if a line is too long to be displayed, there is nothing you can do about this *(no way to force it to wrap long lines)*, it is the way GitHub does it.**
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 13.2.1<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Preferred mechanism for code blocks
 
+Although indenting code by four spaces forces GitHub to interpret the text as code, it is not the preferred mechanism for doing so. Using tabs and spaces can be a bit hit and miss.
 
-
-
+The preferred mechanism for Markdown code fragments is to surround the block with three backtick characters (````). This is unambiguous and clearly marks the text as a code fragment. This is the preferred format for the previous example:
 
 
 
