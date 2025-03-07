@@ -148,6 +148,10 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 <!-- CAPTION TEXT -->Table 14.2 &mdash; Block equation
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+```math
+
+x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
+```
 
 
 
