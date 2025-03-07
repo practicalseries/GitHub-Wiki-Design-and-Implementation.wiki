@@ -136,23 +136,14 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 
-
-
 ${x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}}$
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
-
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 14.2 &mdash; Block equation
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-```math
-
-x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
-```
-
 
 
 
