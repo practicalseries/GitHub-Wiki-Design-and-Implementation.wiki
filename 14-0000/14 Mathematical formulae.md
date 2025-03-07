@@ -667,7 +667,7 @@ y-1
 ```
 ````
 <p> </p></td></tr>
-</table><br>
+</table><br><br>
 
 ```math
 \begin{pmatrix}
@@ -696,7 +696,7 @@ y-1
 ```
 ````
 <p> </p></td></tr>
-</table><br>
+</table><br><br>
 
 ```math
 \begin{matrix}
