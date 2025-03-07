@@ -497,7 +497,7 @@ x = a_0 + \frac{1}{\displaystyle a_1
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-<br><br><br>
+<br><br>
 
 ```math
 x = a_0 + \frac{1}{\displaystyle a_1
