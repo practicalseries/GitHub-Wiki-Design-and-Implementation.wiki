@@ -208,60 +208,20 @@ The following section gives some insights into the LaTeX equation syntax, this s
 <!-- Data row -->   <tr>
 <!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
-```md
-x = a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{a_3 + a_4}}}
-```
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$x = a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{a_3 + a_4}}}$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Header end --> </tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-```md
+````md
+```math
 🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
 ```
+````
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
 <!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-🔵🔵🔵GITHUB_CODE🔵🔵🔵
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Header end --> </tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-```md
-🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
-```
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-🔵🔵🔵GITHUB_CODE🔵🔵🔵
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Header end --> </tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-```md
-🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
-```
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-🔵🔵🔵GITHUB_CODE🔵🔵🔵
+$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
 <!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
-<!-- CAPTION TEXT -->Table 14.4 &mdash; Standard_Markdown_HTML_Output_table_3_Col
+<!-- CAPTION TEXT -->Table 14.4 &mdash; Example equations
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
