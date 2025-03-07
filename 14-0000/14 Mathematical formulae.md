@@ -735,7 +735,6 @@ x, & \text{if }x\geq 0 \\
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
-
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e12" align="left">
 <!-- MD row -->     <tr><td width="500"  align="left">
@@ -750,6 +749,24 @@ x, & \text{if }x\geq 0 \\
 
 ```math
 (1+x)^n = \sum_{i=0}^n {n \choose i} x^i
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table name="t-e13" align="left">
+<!-- MD row -->     <tr><td width="500"  align="left">
+
+````md
+```math
+e^x = 1 + x + \frac{x^2}{2} + \frac{x^3}{6} + \cdots = \sum_{n\geq 0} \frac{x^n}{n!}
+```
+````
+<p> </p></td></tr>
+</table>
+
+```math
+e^x = 1 + x + \frac{x^2}{2} + \frac{x^3}{6} + \cdots = \sum_{n\geq 0} \frac{x^n}{n!}
 ```
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
