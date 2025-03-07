@@ -615,6 +615,46 @@ x = a_0 + \frac{1}{\displaystyle a_1
 <!--- EQU TABLE END -->
 
 
+<!--- 🔴EQU TABLE START🔴 -->
+<table name="t-e08" align="left">
+<!-- MD row -->     <tr><td width="500"  align="left">
+
+````md
+```math
+\begin{bmatrix}
+1 & x & 0 \\
+0 & 1 & -1
+\end{bmatrix}\begin{bmatrix}
+1 \\
+y \\
+1
+\end{bmatrix}
+=\begin{bmatrix}
+1+xy \\
+y-1
+\end{bmatrix}
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+\begin{bmatrix}
+1 & x & 0 \\
+0 & 1 & -1
+\end{bmatrix}\begin{bmatrix}
+1 \\
+y \\
+1
+\end{bmatrix}
+=\begin{bmatrix}
+1+xy \\
+y-1
+\end{bmatrix}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
 
 
 
