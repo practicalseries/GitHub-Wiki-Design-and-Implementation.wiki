@@ -129,7 +129,7 @@ The clipboard icon (highlighted) allows the code to be copied verbatim for pasti
 
 With the HTML, the `<pre><code>` at the start informs the browser that what follows is to be rendered in a monospaced font and that spaces must be displayed (the `<pre>` tag does this) and that the content is a fragment of computer code (the `<code>` tag).
 
-Technically, the <code> tag is for information only, the <code> tag does everything we need; but syntactically <pre><code> is the correct format.
+Technically, the `<code>` tag is for information only, the `<code>` tag does everything we need; but syntactically `<pre><code>` is the correct format.
 
 <pre><code>#include <stdio.h>
 
