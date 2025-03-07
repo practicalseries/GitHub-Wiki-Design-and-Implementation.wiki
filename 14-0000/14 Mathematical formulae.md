@@ -99,7 +99,7 @@ font that forms part of MathJax.
 <!-- CAPTION TEXT -->Table 14.1 &mdash; Inline equation
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-Generally, the use of inline equations should be restricted to single line type equations (${x=b+1 for example}$), these look better. Where more complex equations are used, the difference in line spacing gives an untidy appearance.
+Generally, the use of inline equations should be restricted to single line type equations (${x=b+1}$ for example), these look better. Where more complex equations are used, the difference in line spacing gives an untidy appearance.
 
 
 
