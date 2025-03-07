@@ -155,14 +155,16 @@ The preferred mechanism for Markdown code fragments is to surround the block wit
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-` ```
+````
+```
 #include <stdio.h>
 
 int main() {
     printf("Hello World");
     return 0;
 }
-` ```
+```
+````
 
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
