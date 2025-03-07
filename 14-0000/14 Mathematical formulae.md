@@ -464,10 +464,11 @@ $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 
 
 
-$$x = a_0 + \frac{1}{\displaystyle a_1
+```math
+x = a_0 + \frac{1}{\displaystyle a_1
 + \frac{1}{\displaystyle a_2
 + \frac{1}{\displaystyle a_3 + a_4}}}
-$$
+```
 
 
 
@@ -504,7 +505,7 @@ $$
 > 
 > TeX is a very low-level typesetting programming language (developed by Donald Knuth in 1978), it was intended as a mechanism for producing professional documents, in particular it is used for the publication of mathematical, engineering and physics documentation. It is a comprehensive set of extensions (sometimes *engines)* and macros that provide extensive type-setting functions, including the representation of mathematical formulae.
 > 
-> LaTeX (pronounced *Lay-tech)* is a version of TeX created by Leslie Lamport in 1984 (the La be-ing the first two letters of his surname). It works at a (slightly) higher programming language level than TeX and provides various macros that move away from the elementary programming commands of Tex to a markup language format.
+> LaTeX (pronounced *Lay-tech)* is a version of TeX created by Leslie Lamport in 1984 (the La being the first two letters of his surname). It works at a (slightly) higher programming language level than TeX and provides various macros that move away from the elementary programming commands of Tex to a markup language format.
 > 
 > Generally, LaTeX is more widely used and it is this format that GitHub uses to display mathe-matical formulae<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
