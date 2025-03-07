@@ -258,7 +258,6 @@ $$(a+b)\left[1-\frac{b}{a+b}\right]=a$$
 \int_a^bu\frac{d^2v}{dx^2}\,dx
 =\left.u\frac{dv}{dx}\right|_a^b
 -\int_a^b\frac{du}{dx}\frac{dv}{dx}\,dx
-
 ```
 ````
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
@@ -266,8 +265,7 @@ $$(a+b)\left[1-\frac{b}{a+b}\right]=a$$
 
 $$\int_a^bu\frac{d^2v}{dx^2}\,dx
 =\left.u\frac{dv}{dx}\right|_a^b
--\int_a^b\frac{du}{dx}\frac{dv}{dx}\,dx
-$$
+-\int_a^b\frac{du}{dx}\frac{dv}{dx}\,dx$$
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
