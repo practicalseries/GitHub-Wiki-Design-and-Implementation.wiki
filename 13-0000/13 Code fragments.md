@@ -295,8 +295,38 @@ If the code were JavaScript, the three backticks would be followed by `java` for
 
 There is no space between the backticks and the language code.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 13.3.1<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Supported languages
+
+GitHub supports syntax highlighting for many programming languages, the following lists them all and the language code that must follow the three backticks:
+
+<table name="t-cc-nn" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th width="200" align="left">Language</th>
+                        <th width="200" align="left">LanguageCode</th>
+                        <th width="200" align="left">Language</th>
+                        <th width="200" align="left">LanguageCode</th>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">1C</td>
+                        <td align="left"><code>1c</code></td>
+                        <td align="left">Coq</td>
+                        <td align="left"><code>coq</code></td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="3" align="left"><sup>
+<!-- CAPTION TEXT -->   Table 13.6 &mdash; Supported languages for syntax highlighting
+                    </sup></th></tr>
+</table>
+<br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
+| Language | Language Code | Language | Language Code |
+| --- | --- | --- | --- |
+| 1C | `1c` |Coq | `coq` |
+| 4D | `4d` |CSP | `csp` |
 
 
 
