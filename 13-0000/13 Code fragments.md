@@ -284,12 +284,25 @@ int main() {
     return 0;
 }
 ```
-
-
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 13.5 &mdash; Syntax highlighting in Markdown
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+To activate syntax highlighting, simply follow the first three backticks with the lowercase code for the language being used, the  `c` in this case:
+
+If the code were JavaScript, the three backticks would be followed by `java` for example (` ```java `).
+
+There is no space between the backticks and the language code.
+
+
+
+
+
+
+
+
+
 
 
 
