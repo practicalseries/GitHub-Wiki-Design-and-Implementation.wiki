@@ -452,6 +452,42 @@ It has got the grey background of a code fragment, but the HTML starting with `<
 The solution to this problem is that we must replace all the greater than and less than symbols with their HTML escape codes (these were first discussed in <a href="07-special-characters-and-escaping-characters#712html-escape-sequences">section&nbsp;7.1.2</a>), the table of which is reproduced below:
 
 
+<table name="t-13-07" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Data row -->       <tr>
+                            <td align="left"><p>Less than 	</p></td>
+                            <td align="left"><p>&lt;</p></td>
+                            <td align="left"><p>Replacement code:</p></td>
+                            <td align="left"><p><code>&amp;lt;</code></p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>Greater than </p></td>
+                            <td align="left"><p>&gt;</p></td>
+                            <td align="left"><p>Replacement code:</p></td>
+                            <td align="left"><p><code>&amp;gt;</code></p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>Ampersand </p></td>
+                            <td align="left"><p>&amp;</p></td>
+                            <td align="left"><p>Replacement code:</p></td>
+                            <td align="left"><p><code>&amp;amp;</code></p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>Double quotation mark</p></td>
+                            <td align="left"><p>&quot;</p></td>
+                            <td align="left"><p>Replacement code:</p></td>
+                            <td align="left"><p><code>&amp;quot;</code></p></td>
+                        </tr>
+<!-- Data row -->       <tr>
+                            <td align="left"><p>Single quotation mark</p></td>
+                            <td align="left"><p>&apos;</p></td>
+                            <td align="left"><p>Replacement code:</p></td>
+                            <td align="left"><p><code>&amp;apos;</code></p></td>
+                        </tr>
+<!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
+<!-- CAPTION TEXT -->Table 13.7 &mdash; HTML reserved characters and escape sequences 
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
 
 
 
