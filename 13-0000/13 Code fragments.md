@@ -322,6 +322,7 @@ GitHub supports syntax highlighting for many programming languages, the followin
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+<p align="center">
 
 | Language | Language Code | Language | Language Code |
 | --- | --- | --- | --- |
@@ -329,7 +330,7 @@ GitHub supports syntax highlighting for many programming languages, the followin
 | 4D | `4d` |CSP | `csp` |
 
 
-
+</p>
 
 
 
