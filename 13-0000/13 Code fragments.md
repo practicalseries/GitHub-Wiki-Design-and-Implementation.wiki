@@ -566,8 +566,9 @@ Copy the HTML you want to convert onto a blank page in the document (the one sta
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-02" href="#rn-02"><sup>💠2</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->To enable macros in Word, select the <u>File tab</u>, <u>options</u>, <u>trust centre</u>, <u>trust centre settings</u> (button on the right), this opens a new window. Select <u>macro settings</u> and click the <u>enable all macros</u> button and click <u>ok</u> to exit.
 > 
+>That’s the first part, now set the <u>trusted locations</u>, this is still in the <u>trust centre settings</u>, select <u>Trusted locations</u> and select <u>add new location</u>, navigate to wher-ever you have saved the document and select the folder containing it, select <u>include subfolders</u> if required.  
 > 
-> <!--  CONTENT TEXT END --><a href="#rn-02">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
+> Now save, close and re-open the document.<!--  CONTENT TEXT END --><a href="#rn-02">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
 
 
