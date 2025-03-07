@@ -497,9 +497,6 @@ x = a_0 + \frac{1}{\displaystyle a_1
 + \fr
 ````
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-                    </tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
@@ -508,7 +505,7 @@ x = a_0 + \frac{1}{\displaystyle a_1
 + \frac{1}{\displaystyle a_2
 + \frac{1}{\displaystyle a_3 + a_4}}}
 ```
-
+<br clear="all">
 
 
 
