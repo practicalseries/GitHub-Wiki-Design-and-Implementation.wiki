@@ -496,12 +496,7 @@ f(x)=(x+a)(x+b)
 ```
 <br clear="all">
 
-
-
-
-
-
-
+<!--- EQU TABLE START -->
 <table name="t-e07" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- MD row -->     <tr><td width="450"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
 
@@ -521,7 +516,7 @@ x = a_0 + \frac{1}{\displaystyle a_1
 + \frac{1}{\displaystyle a_3 + a_4}}}
 ```
 <br clear="all">
-
+<!--- EQU TABLE END -->
 
 
 
