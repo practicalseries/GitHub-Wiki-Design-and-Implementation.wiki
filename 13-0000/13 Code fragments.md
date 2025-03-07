@@ -325,91 +325,91 @@ GitHub supports syntax highlighting for many programming languages, the followin
 | Language | Language Code | Language | Language Code | Language |Language Code |
 | --- | --- | --- | --- | --- |--- |
 | 1C | `1c` | Grammatical Framework | `gf` |PowerShell | `powershell, ps, ps1` |
-| 4D | `4d` |CSP | `csp` |
-| ABAP | `sap-abap, abap` |CSS | `css` |
-| ABNF | `abnf` |Cap’n Proto | `capnproto, capnp` |
-| Access logs | `accesslog` |Chaos | `chaos, kaos` |
-| Ada | `ada` |Chapel | `chapel, chpl` |
-| Apex | `apex` |Cisco CLI | `cisco` |
-| Arduino | `arduino, ino` |Clojure | `clojure, clj` |
-| ARM assembler | `armasm, arm` |CoffeeScript | `coffeescript, coffee, cs` |
-| AVR assembler | `avrasm` |CpcdosC+ | `cpc` |
-| ActionScript | `actionscript, as` |Crmsh | `crmsh, crm, pcmk` |
-| Alan IF | `alan, i` |Crystal | `crystal, cr` |
-| Alan | `ln` |cURL | `curl` |
-| AngelScript | `angelscript, asc` |Cypher (Neo4j) | `cypher` |
-| Apache | `apache, apacheconf` |D | `d` |
-| AppleScript | `applescript, osascript` |Dafny | `dafny` |
-| Arcade | `arcade` |Dart | `dart` |
-| AsciiDoc | `asciidoc, adoc` |Delphi | `dpr, dfm, pas, pascal` |
-| AspectJ | `aspectj` |Diff | `diff, patch` |
-| AutoHotkey | `autohotkey` |Django | `django, jinja` |
-| AutoIt | `autoit` |DNS Zone file | `dns, zone, bind` |
-| Awk | `awk, mawk, nawk, gawk` |Dockerfile | `dockerfile, docker` |
-| Ballerina | `ballerina, bal` |DOS | `dos, bat, cmd` |
-| Bash | `bash, sh, zsh` |dsconfig | `dsconfig` |
-| Basic | `basic` |DTS (Device Tree) | `dts` |
-| BBCode | `bbcode` |Dust | `dust, dst` |
-| Blade (Laravel) | `blade` |Dylan | `dylan` |
-| BNF | `bnf` |EBNF | `ebnf` |
-| BQN | `bqn` |Elixir | `elixir` |
-| Brainfuck | `brainfuck, bf` |Elm | `elm` |
-| C# | `csharp, cs` |Erlang | `erlang, erl` |
-| C | `c, h` |Excel | `excel, xls, xlsx` |
-| C++ | `cpp, hpp, cc, hh, c++, h` |Extempore | `extempore, xtlang, xtm` |
-| C/AL | `cal` |F# | `fsharp, fs, fsx, fsi, fs` |
-| C3 | `c3` |FIX | `fix` |
-| Cache Object Script | `cos, cls` |Flix | `flix` |
-| Candid | `candid, did` |Fortran | `fortran, f90, f95` |
-| CMake | `cmake, cmake.in` |FunC | `func` |
-| COBOL | `cobol, standard-cobol` |G-Code | `gcode, nc` |
-| CODEOWNERS | `codeowners` |Gams | `gams, gms` |
-| Coq | `coq` |GAUSS | `gauss, gss` |
-| CSP | `csp` |GDScript | `godot, gdscript` |
-| CSS | `css` |Gherkin | `gherkin` |
-| Cap’n Proto | `capnproto, capnp` |Glimmer and EmberJS | `hbs, glimmer, html.hbs,` |
-| Chaos | `chaos, kaos` |GN for Ninja | `gn, gni` |
-| Chapel | `chapel, chpl` |Go | `go, golang` |
-| Cisco CLI | `cisco` | | `` |
-| Clojure | `clojure, clj` | | `` |
-| CoffeeScript | `coffeescript, coffee, cs` | | `` |
-| CpcdosC+ | `cpc` | | `` |
-| Crmsh | `crmsh, crm, pcmk` | | `` |
-| Crystal | `crystal, cr` | | `` |
-| cURL | `curl` | | `` |
-| Cypher (Neo4j) | `cypher` | | `` |
-| D | `d` | | `` |
-| Dafny | `dafny` | | `` |
-| Dart | `dart` | | `` |
-| Delphi | `dpr, dfm, pas, pascal` | | `` |
-| Diff | `diff, patch` | | `` |
-| Django | `django, jinja` | | `` |
-| DNS Zone file | `dns, zone, bind` | | `` |
-| Dockerfile | `dockerfile, docker` | | `` |
-| DOS | `dos, bat, cmd` | | `` |
-| dsconfig | `dsconfig` | | `` |
-| DTS (Device Tree) | `dts` | | `` |
-| Dust | `dust, dst` | | `` |
-| Dylan | `dylan` | | `` |
-| EBNF | `ebnf` | | `` |
-| Elixir | `elixir` | | `` |
-| Elm | `elm` | | `` |
-| Erlang | `erlang, erl` | | `` |
-| Excel | `excel, xls, xlsx` | | `` |
-| Extempore | `extempore, xtlang, xtm` | | `` |
-| F# | `fsharp, fs, fsx, fsi, fs` | | `` |
-| FIX | `fix` | | `` |
-| Flix | `flix` | | `` |
-| Fortran | `fortran, f90, f95` | | `` |
-| FunC | `func` | | `` |
-| G-Code | `gcode, nc` | | `` |
-| Gams | `gams, gms` | | `` |
-| GAUSS | `gauss, gss` | | `` |
-| GDScript | `godot, gdscript` | | `` |
-| Gherkin | `gherkin` | | `` |
-| Glimmer and EmberJS | `hbs, glimmer, html.hbs,` | | `` |
-| GN for Ninja | `gn, gni` | | `` |
-| Go | `go, golang` | | `` |
+| 4D | `4d` | Golo | `golo, gololang` |Processing | `processing` |
+| ABAP | `sap-abap, abap` | Gradle | `gradle` |Prolog | `prolog` |
+| ABNF | `abnf` | GraphQL | `graphql, gql` |Properties | `properties` |
+| Access logs | `accesslog` | Groovy | `groovy` |Protocol Buffers | `proto, protobuf` |
+| Ada | `ada` | GSQL | `gsql` |Puppet | `puppet, pp` |
+| Apex | `apex` | HTML, XML | `xml, html, xhtml, rss, a` |Python | `python, py, gyp` |
+| Arduino | `arduino, ino` | HTTP | `http, https` |Python profiler results | `profile` |
+| ARM assembler | `armasm, arm` | Haml | `haml` |Python REPL | `python-repl, pycon` |
+| AVR assembler | `avrasm` | Handlebars | `handlebars, hbs, html.hb` |Q# | `qsharp` |
+| ActionScript | `actionscript, as` | Haskell | `haskell, hs` |Q | `k, kdb` |
+| Alan IF | `alan, i` | Haxe | `haxe, hx` |QML | `qml` |
+| Alan | `ln` | High-level shader language | `hlsl` |R | `r` |
+| AngelScript | `angelscript, asc` | Hy | `hy, hylang` |Raku | `raku, perl6, p6, pm6, ra` |
+| Apache | `apache, apacheconf` | Ini, TOML | `ini, toml` |RakuDoc | `pod6, rakudoc` |
+| AppleScript | `applescript, osascript` | Inform7 | `inform7, i7` |RakuQuoting | `rakuquoting` |
+| Arcade | `arcade` | IRPF90 | `irpf90` |RakuRegexe | `rakuregexe` |
+| AsciiDoc | `asciidoc, adoc` | Iptables | `iptables` |Razor CSHTML | `cshtml, razor, razor-csh` |
+| AspectJ | `aspectj` | JSON | `json, jsonc` |ReasonML | `reasonml, re` |
+| AutoHotkey | `autohotkey` | JSONata | `jsonata` |Rebol & Red | `redbol, rebol, red, red-` |
+| AutoIt | `autoit` | Java | `java, jsp` |RenderMan RIB | `rib` |
+| Awk | `awk, mawk, nawk, gawk` | JavaScript | `javascript, js, jsx` |RenderMan RSL | `rsl` |
+| Ballerina | `ballerina, bal` | Jolie | `jolie, iol, ol` |ReScript | `rescript, res` |
+| Bash | `bash, sh, zsh` | Julia | `julia, jl` |RiScript | `risc, riscript` |
+| Basic | `basic` | Julia REPL | `julia-repl` |RISC-V Assembly | `riscv, riscvasm` |
+| BBCode | `bbcode` | Kotlin | `kotlin, kt` |Roboconf | `graph, instances` |
+| Blade (Laravel) | `blade` | Lang | `lang` |Robot Framework | `robot, rf` |
+| BNF | `bnf` | LaTeX | `tex` |RPM spec files | `rpm-specfile, rpm, spec,` |
+| BQN | `bqn` | Leaf | `leaf` |Ruby | `ruby, rb, gemspec, podsp` |
+| Brainfuck | `brainfuck, bf` | Lean | `lean` |Rust | `rust, rs` |
+| C# | `csharp, cs` | Lasso | `lasso, ls, lassoscript` |RVT Script | `rvt, rvt-script` |
+| C | `c, h` | Less | `less` |SAS | `SAS, sas` |
+| C++ | `cpp, hpp, cc, hh, c++, h` | LDIF | `ldif` |SCSS | `scss` |
+| C/AL | `cal` | Liquid | `liquid` |SQL | `sql` |
+| C3 | `c3` | Lisp | `lisp` |STEP Part 21 | `p21, step, stp` |
+| Cache Object Script | `cos, cls` | LiveCode Server | `livecodeserver` |Scala | `scala` |
+| Candid | `candid, did` | LiveScript | `livescript, ls` |Scheme | `scheme` |
+| CMake | `cmake, cmake.in` | LookML | `lookml` |Scilab | `scilab, sci` |
+| COBOL | `cobol, standard-cobol` | Lua | `lua, pluto` |SFZ | `sfz` |
+| CODEOWNERS | `codeowners` | Luau | `luau` |Shape Expressions | `shexc` |
+| Coq | `coq` | Macaulay2 | `macaulay2` |Shell | `shell, console` |
+| CSP | `csp` | Makefile | `makefile, mk, mak, make` |Smali | `smali` |
+| CSS | `css` | Markdown | `markdown, md, mkdown, mk` |Smalltalk | `smalltalk, st` |
+| Cap’n Proto | `capnproto, capnp` | Mathematica | `mathematica, mma, wl` |SML | `sml, ml` |
+| Chaos | `chaos, kaos` | Matl+C86:D134ab | `matlab` |Solidity | `solidity, sol` |
+| Chapel | `chapel, chpl` | Maxima | `maxima` |Splunk SPL | `spl` |
+| Cisco CLI | `cisco` | Maya Embedded Language | `mel` |Stan | `stan, stanfuncs` |
+| Clojure | `clojure, clj` | Mercury | `mercury` |Stata | `stata` |
+| CoffeeScript | `coffeescript, coffee, cs` | MetaPost | `metapost` |Structured Text | `iecst, scl, stl, structu` |
+| CpcdosC+ | `cpc` | MIPS Assembler | `mips, mipsasm` |Stylus | `stylus, styl` |
+| Crmsh | `crmsh, crm, pcmk` | Mint | `mint` |SubUnit | `subunit` |
+| Crystal | `crystal, cr` | Mirth | `mirth` |Supercollider | `supercollider, sc` |
+| cURL | `curl` | mIRC Scripting Language | `mirc, mrc` |Svelte | `svelte` |
+| Cypher (Neo4j) | `cypher` | Mizar | `mizar` |Swift | `swift` |
+| D | `d` | MKB | `mkb` |Tcl | `tcl, tk` |
+| Dafny | `dafny` | MLIR | `mlir` |Terraform (HCL) | `terraform, tf, hcl` |
+| Dart | `dart` | Mojolicious | `mojolicious` |Test Anything Protocol | `tap` |
+| Delphi | `dpr, dfm, pas, pascal` | Monkey | `monkey` |Thrift | `thrift` |
+| Diff | `diff, patch` | Moonscript | `moonscript, moon` |Toit | `toit` |
+| Django | `django, jinja` | Motoko | `motoko, mo` |TP | `tp` |
+| DNS Zone file | `dns, zone, bind` | N1QL | `n1ql` |Transact-SQL | `tsql` |
+| Dockerfile | `dockerfile, docker` | NSIS | `nsis` |TTCN-3 | `ttcn, ttcnpp, ttcn3` |
+| DOS | `dos, bat, cmd` | Never | `never` |Twig | `twig, craftcms` |
+| dsconfig | `dsconfig` | Nginx | `nginx, nginxconf` |TypeScript | `typescript, ts, tsx, mts` |
+| DTS (Device Tree) | `dts` | Nim | `nim, nimrod` |Unicorn Rails log | `unicorn-rails-log` |
+| Dust | `dust, dst` | Nix | `nix` |Unison | `unison, u` |
+| Dylan | `dylan` | Oak | `oak` |VB.Net | `vbnet, vb` |
+| EBNF | `ebnf` | Object Constraint Language | `ocl` |VBA | `vba` |
+| Elixir | `elixir` | OCaml | `ocaml, ml` |VBScript | `vbscript, vbs` |
+| Elm | `elm` | Objective C | `objectivec, objc, ob` |VHDL | `vhdl` |
+| Erlang | `erlang, erl` | Odin | `odin` |Vala | `vala` |
+| Excel | `excel, xls, xlsx` | OpenGL Shading Language | `glsl` |Verilog | `verilog, v` |
+| Extempore | `extempore, xtlang, xtm` | OpenSCAD | `openscad, scad` |Vim Script | `vim` |
+| F# | `fsharp, fs, fsx, fsi, fs` | Oracle Rules Language | `ruleslanguage` |WGSL | `wgsl` |
+| FIX | `fix` | Oxygene | `oxygene` |X# | `xsharp, xs, prg` |
+| Flix | `flix` | PF | `pf, pf.conf` |X++ | `axapta, x++` |
+| Fortran | `fortran, f90, f95` | PHP | `php` |x86 Assembly | `x86asm` |
+| FunC | `func` | Papyrus | `papyrus, psc` |x86 Assembly (AT&T) | `x86asmatt` |
+| G-Code | `gcode, nc` | Parser3 | `parser3` |XL | `xl, tao` |
+| Gams | `gams, gms` | Perl | `perl, pl, pm` |XQuery | `xquery, xpath, xq, xqm` |
+| GAUSS | `gauss, gss` | Phix | `phix` |YAML | `yml, yaml` |
+| GDScript | `godot, gdscript` | Pine Script | `pine, pinescript` |ZenScript | `zenscript, zs` |
+| Gherkin | `gherkin` | Plaintext | `plaintext, txt, text` |Zephir | `zephir, zep` |
+| Glimmer and EmberJS | `hbs, glimmer, html.hbs,` | Pony | `pony` |Zig | `zig` |
+| GN for Ninja | `gn, gni` | PostgreSQL & PL/pgSQL | `pgsql, postgre` | | `` |
+| Go | `go, golang` | PowerOn | `poweron, po` | | `` |
 
 
 
