@@ -533,8 +533,8 @@ Copy the HTML you want to convert onto a blank page in the document (the one sta
 
 <table name="f-13-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- LINK -->         <a href="./02-0000/02-images/figm-02-01.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-01.png" alt="Clone a Wiki">
+<!-- LINK -->         <a href="./13-0000/02-images/figm-13-01.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./13-0000/02-images/figm-13-01.png" alt="HTML conversion">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 13.1 &mdash; HTML code copied into the conversion document
