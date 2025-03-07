@@ -291,6 +291,23 @@ $$\tilde f(\omega)=\frac{1}{2\pi}
 
 ````md
 ```math
+\tilde f(\omega)=\frac{1}{2\pi}
+\int_{-\infty}^\infty f(x)e^{-i\omega x}\,dx
+```
+````
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+$$\tilde f(\omega)=\frac{1}{2\pi}
+\int_{-\infty}^\infty f(x)e^{-i\omega x}\,dx$$
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+```math
 🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
 ```
 ````
