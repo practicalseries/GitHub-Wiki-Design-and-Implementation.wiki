@@ -763,7 +763,7 @@ e^x = 1 + x + \frac{x^2}{2} + \cdots = \sum_{n\geq 0} \frac{x^n}{n!}
 ```
 ````
 <p> </p></td></tr>
-</table>
+</table><br>
 
 ```math
 e^x = 1 + x + \frac{x^2}{2} + \cdots = \sum_{n\geq 0} \frac{x^n}{n!}
@@ -781,7 +781,7 @@ e^x = 1 + x + \frac{x^2}{2} + \cdots = \sum_{n\geq 0} \frac{x^n}{n!}
 ```
 ````
 <p> </p></td></tr>
-</table>
+</table><br>
 
 ```math
 \frac{n!}{k!(n-k)!} = \binom{n}{k}
