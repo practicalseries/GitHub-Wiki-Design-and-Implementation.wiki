@@ -189,7 +189,7 @@ With this mechanism leading spaces are not required.
 **Each set of backticks must be on its own blank line.**
 
 > [!NOTE]<!-- NOTE ALERT -->
-> *Using three backtick characters (` ``` `) works just like the single backtick (` ` `) when used with inline code fragments.*
+> *Using three backtick characters (` ``` `) works just like the single backtick <code>`</code>> when used with inline code fragments.*
 
 
 
