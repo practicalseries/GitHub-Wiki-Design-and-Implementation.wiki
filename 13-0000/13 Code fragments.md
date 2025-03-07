@@ -99,10 +99,10 @@ The simplest mechanism to display a block of code is to indent each line be at l
 <pre><code>#include <stdio.h>
 
 int main() {
-∘∘∘∘printf("Hello World");
-∘∘∘∘return 0;
+    printf("Hello World");
+    return 0;
 }
-</pre></code>
+</code></pre>
 ```
 <p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
 <!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
@@ -119,11 +119,41 @@ int main() {
 
 </td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 13.1 &mdash; A simple code fragment
+<!-- CAPTION TEXT -->Table 13.2 &mdash; A simple code fragment
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The code is again displayed in a monospaced font (in this case Consolas) in a grey rounded rectangle (see the previous section for colour details). 
 
+The clipboard icon (highlighted) allows the code to be copied verbatim for pasting into some other editor.
+
+With the HTML, the `<pre><code>` at the start informs the browser that what follows is to be rendered in a monospaced font and that spaces must be displayed (the `<pre>` tag does this) and that the content is a fragment of computer code (the `<code>` tag).
+
+Technically, the <code> tag is for information only, the <code> tag does everything we need; but syntactically <pre><code> is the correct format.
+
+<pre><code>#include <stdio.h>
+
+int main() {
+    printf("Hello World");
+    return 0;
+}
+</code></pre>
+
+<pre>#include <stdio.h>
+
+int main() {
+    printf("Hello World");
+    return 0;
+}
+</pre>
+
+<code>#include <stdio.h>
+
+int main() {
+    printf("Hello World");
+    return 0;
+}
+</code>
 
 
 
