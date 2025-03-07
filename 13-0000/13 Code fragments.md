@@ -129,31 +129,13 @@ The clipboard icon (highlighted) allows the code to be copied verbatim for pasti
 
 With the HTML, the `<pre><code>` at the start informs the browser that what follows is to be rendered in a monospaced font and that spaces must be displayed (the `<pre>` tag does this) and that the content is a fragment of computer code (the `<code>` tag).
 
-Technically, the `<code>` tag is for information only, the `<code>` tag does everything we need; but syntactically `<pre><code>` is the correct format.
+Technically, the `<code>` tag is for information only, the `<pre>` tag does everything we need; but syntactically `<pre><code>` is the correct format.
 
-<pre><code>#include <stdio.h>
+The `<pre><code>` is on the same line as the first line of the code, this stops additional line-breaks being inserted before the code fragment.
 
-int main() {
-    printf("Hello World");
-    return 0;
-}
-</code></pre>
+> [!IMPORTANT]<!-- IMPORTANT ALERT -->
+> **GitHub will add a scrollbar to a code fragment if a line is too long to be displayed, there is nothing you can do about this (no way to force it to wrap long lines), it is the way GitHub does it.**
 
-<pre>#include <stdio.h>
-
-int main() {
-    printf("Hello World");
-    return 0;
-}
-</pre>
-
-<code>#include <stdio.h>
-
-int main() {
-    printf("Hello World");
-    return 0;
-}
-</code>
 
 
 

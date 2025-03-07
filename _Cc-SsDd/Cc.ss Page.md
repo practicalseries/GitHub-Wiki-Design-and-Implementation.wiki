@@ -1179,7 +1179,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 > *Advice or guidance for doing something*
 
 > [!IMPORTANT]<!-- IMPORTANT ALERT -->
-> Essential information
+> **Essential information**
 
 > [!WARNING]<!-- WARNING ALERT -->
 > Information for avoiding problems
