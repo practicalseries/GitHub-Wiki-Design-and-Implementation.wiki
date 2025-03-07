@@ -314,9 +314,11 @@ x = a_0 + \frac{1}{\displaystyle a_1
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
 <!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-$$x = a_0 + \frac{1}{\displaystyle a_1
+$$
+x = a_0 + \frac{1}{\displaystyle a_1
 + \frac{1}{\displaystyle a_2
-+ \frac{1}{\displaystyle a_3 + a_4}}}$$
++ \frac{1}{\displaystyle a_3 + a_4}}}
++ $$
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
@@ -342,7 +344,8 @@ y-1
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
 <!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-$$\begin{bmatrix}
+$$
+\begin{bmatrix}
 1 & x & 0 \\
 0 & 1 & -1
 \end{bmatrix}\begin{bmatrix}
@@ -353,7 +356,8 @@ y \\
 =\begin{bmatrix}
 1+xy \\
 y-1
-\end{bmatrix}$$
+\end{bmatrix}
+$$
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
@@ -371,10 +375,12 @@ y-1
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
 <!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-$$\begin{pmatrix}
+$$
+\begin{pmatrix}
 2 & 3 & 4\\
 5 & 6 & 7\\
-8 & 9 & 10 \end{pmatrix} v = 0$$
+8 & 9 & 10 \end{pmatrix} v = 0
+$$
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
