@@ -511,6 +511,32 @@ e^x = 1 + x + \frac{x^2}{2} + \cdots = \sum_{n\geq 0} \frac{x^n}{n!}
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
+<!--- 🔴EQU TABLE START🔴 -->
+<table name="t-e13" align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
+
+````md
+```math
+e^x = 1 + x + \frac{x^2}{2} + \cdots = \sum_{n\geq 0} \frac{x^n}{n!}
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+e^x = 1 + x + \frac{x^2}{2} + \cdots = \sum_{n\geq 0} \frac{x^n}{n!}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
+Table 14.4 &mdash; Example equations
+<p> </p></td></tr>
+</table>
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
 
 
 
