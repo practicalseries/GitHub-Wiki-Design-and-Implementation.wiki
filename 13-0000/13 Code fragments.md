@@ -258,8 +258,7 @@ The above code fragment looks like this with GitHub syntax highlighting (it is w
                     </tr>
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
-`````md
-````
+````md
 ```c
 #include <stdio.h>
 
@@ -269,7 +268,7 @@ int main() {
 }
 ```
 ````
-`````
+
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
