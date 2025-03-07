@@ -498,7 +498,7 @@ To make the HTML code fragment work, it must be re-written as:
 
 ```html
 <pre><code>&lt;table align="center"&gt;
-&lt;tr&gt;&lt;td align="center"&gt;&lt;img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/02-images/fig-01-01.png"&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td align="center"&gt;&lt;img src="./01-0000/02-images/figm-01-01.png"&gt;&lt;/td&gt;&lt;/tr&gt;
 &lt;/table&gt;</code></pre>
 
 ```
@@ -507,7 +507,7 @@ To make the HTML code fragment work, it must be re-written as:
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 <pre><code>&lt;table align="center"&gt;
-&lt;tr&gt;&lt;td align="center"&gt;&lt;img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/02-images/fig-01-01.png"&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td align="center"&gt;&lt;img src="./01-0000/02-images/figm-01-01.png"&gt;&lt;/td&gt;&lt;/tr&gt;
 &lt;/table&gt;</code></pre>
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
