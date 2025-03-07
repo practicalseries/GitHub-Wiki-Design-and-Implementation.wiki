@@ -593,17 +593,7 @@ Cut and paste the converted code into the HTML code fragment:
 <!-- CAPTION TEXT -->Table 13.9 &mdash; Converted code fragment
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
-
-
-
-
-
-
-
-
-
-
+*Hope this helps.*
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
