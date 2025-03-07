@@ -101,6 +101,13 @@ font that forms part of MathJax.
 
 Generally, the use of inline equations should be restricted to single line type equations (${x=b+1}$ for example), these look better. Where more complex equations are used, the difference in line spacing gives an untidy appearance.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 14.2.1<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Alternative delimiter
+
+The normal delimiter for an inline equation is `${...}$` . An alternative is to start the equation with a dollar, backtick (`$\``) and end it with a backtick dollar (`\`$`).
 
 
 
