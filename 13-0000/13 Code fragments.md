@@ -303,25 +303,6 @@ There is no space between the backticks and the language code.
 
 GitHub supports syntax highlighting for many programming languages, the following lists them all and the language code that must follow the three backticks:
 
-<table name="t-cc-nn" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Header row --> <tr>
-                        <th width="200" align="left">Language</th>
-                        <th width="200" align="left">LanguageCode</th>
-                        <th width="200" align="left">Language</th>
-                        <th width="200" align="left">LanguageCode</th>
-                    </tr>
-<!-- Data row -->   <tr>
-                        <td align="left">1C</td>
-                        <td align="left"><code>1c</code></td>
-                        <td align="left">Coq</td>
-                        <td align="left"><code>coq</code></td>
-                    </tr>
-<!-- CAPTION -->    <tr><th colspan="3" align="left"><sup>
-<!-- CAPTION TEXT -->   Table 13.6 &mdash; Supported languages for syntax highlighting
-                    </sup></th></tr>
-</table>
-<br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
-
 | Language | Code | Language | Code | Language |Code |
 | --- | --- | --- | --- | --- |--- |
 | <sup>1C</sup> | <sup>`1c`</sup> | <sup>Grammatical Framework</sup> | <sup>`gf`</sup> | <sup>PowerShell</sup> | <sup>`powershell, ps, ps1`</sup> |
@@ -624,3 +605,12 @@ Cut and paste the converted code into the HTML code fragment:
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
+
+- [13Code fragments](#13code-fragments)
+  - [13.1Inline code](#131inline-code)
+  - [13.2Code blocks](#132code-blocks)
+    - [13.2.1Preferred mechanism for code blocks](#1321preferred-mechanism-for-code-blocks)
+  - [13.3Syntax highlighting](#133syntax-highlighting)
+    - [13.3.1Supported languages](#1331supported-languages)
+  - [13.4HTML code fragments](#134html-code-fragments)
+    - [13.4.1Converting HTML to code fragments](#1341converting-html-to-code-fragments)
