@@ -465,6 +465,44 @@ $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 
 
 
+
+
+
+
+
+
+
+
+<hr>
+
+
+
+
+
+
+
+
+<table name="t-e01" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="450" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+```math
+x = a_0 + \frac{1}{\displaystyle a_1
++ \frac{1}{\displaystyle a_2
++ \fr
+````
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
 ```math
 x = a_0 + \frac{1}{\displaystyle a_1
 + \frac{1}{\displaystyle a_2
