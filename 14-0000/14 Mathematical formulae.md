@@ -56,8 +56,40 @@ AsciiMath is a bit hard to explain, but at an intuitive level you can see exactl
 
 ***When I found out the GitHub was using MathJax I had high hopes that it could use AsciiMath, but it can’t. It only uses the LaTeX syntax and this is harder to understand, see the next section.***
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 14.2<!--     🟥H2🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Inserting an inline formula
+
+GitHub supports inline equations. Inline equations appear in the middle of a line or paragraph of text.
+
+Inline equations are surrounded by an open dollar sign and left brace (`${`) and closed with a right brace and a dollar sign (`}$`):
 
 
+<table name="t-14-01" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+GitHub supports the use of inline formulae; they can be inserted directly into a paragraph of text and the equation will be given the correct amount of spacing above and below. This is an inline formula ${x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}}$, it sits in the middle of a line. The text surrounding the equation is normal body text, the equation itself uses a mathematical font that forms part of MathJax.
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+GitHub supports the use of inline formulae; they can be inserted directly into a paragraph of text and the equation will be given the correct amount of spacing above and below. This is an inline formula ${x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}}$, it sits in the middle of a line. The text surrounding the equation is normal body text, the equation itself uses a mathematical font that forms part of MathJax.
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 14.1 &mdash; Inline equation
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
