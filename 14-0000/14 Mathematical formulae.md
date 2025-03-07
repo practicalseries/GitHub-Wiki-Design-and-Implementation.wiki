@@ -240,13 +240,13 @@ $$\cos(2\theta\phi) = \cos^2 \theta\phi - \sin^2 \theta\phi$$
 
 ````md
 ```math
-🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+(a+b)\left[1-\frac{b}{a+b}\right]=a
 ```
 ````
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
 <!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
+$$(a+b)\left[1-\frac{b}{a+b}\right]=a$$
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
