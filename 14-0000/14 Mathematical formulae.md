@@ -477,7 +477,7 @@ $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 
 <table name="t-e01" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th width="450"  align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th width="500"  align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 <!-- MD row -->     <tr><td align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
 
@@ -517,7 +517,7 @@ f(x)=(x+a)(x+b)
 
 <!--- EQU TABLE START -->
 <table name="t-e07" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- MD row -->     <tr><td width="450"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD row -->     <tr><td width="500"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ````md
 ```math
