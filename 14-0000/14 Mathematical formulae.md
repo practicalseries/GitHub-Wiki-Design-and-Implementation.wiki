@@ -532,7 +532,7 @@ e^x = 1 + x + \frac{x^2}{2} + \cdots = \sum_{n\geq 0} \frac{x^n}{n!}
 <!--- 🔴EQU TABLE START🔴 -->
 <table align="left">
 <!-- MD row -->     <tr><td width="567"  align="left">
-Table 14.4 &mdash; Example equations
+<sup>Table 14.4 &mdash; Example equations</sup>
 <p> </p></td></tr>
 </table>
 <br clear="all">
