@@ -344,8 +344,7 @@ y-1
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
 <!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-```math
-\begin{bmatrix}
+${\begin{bmatrix}
 1 & x & 0 \\
 0 & 1 & -1
 \end{bmatrix}\begin{bmatrix}
@@ -356,8 +355,7 @@ y \\
 =\begin{bmatrix}
 1+xy \\
 y-1
-\end{bmatrix}
-```
+\end{bmatrix}}$
 
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
