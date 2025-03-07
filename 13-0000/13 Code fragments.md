@@ -444,6 +444,13 @@ What this give however is this:
 <tr><td align="center"><img src="./01-0000/02-images/figm-01-01.png"></td></tr>
 </table></code></pre>
 
+It has got the grey background of a code fragment, but the HTML starting with `<table>` has simply rendered as HTML, we don’t see the code, but the code has been executed and displays the image.
+
+> [!IMPORTANT]<!-- IMPORTANT ALERT -->
+> **This doesn’t happen if we use Markdown with three backticks.**
+
+The solution to this problem is that we must replace all the greater than and less than symbols with their HTML escape codes (these were first discussed in <a href="07-special-characters-and-escaping-characters#712html-escape-sequences">section&nbsp;7.1.2</a>), the table of which is reproduced below:
+
 
 
 
