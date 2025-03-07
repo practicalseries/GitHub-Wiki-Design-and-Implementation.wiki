@@ -498,7 +498,7 @@ f(x)=(x+a)(x+b)
 
 <!--- EQU TABLE START -->
 <table name="t-e02" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- MD row -->     <tr><td width="450"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD row -->     <tr><td width="500"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ````md
 ```math
