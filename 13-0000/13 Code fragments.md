@@ -525,7 +525,7 @@ Converting all the reserved characters in a HTML code fragment into escape codes
 
 It’s something I’ve had to do a lot when producing the PracticalSeries website. In the end I used a Word document with embedded macros to do the conversion, it is available here for you to use:
 
-emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><a href="./13-0000/04-data/ps-html-converter.docm">ps-html-converter.docm</a>
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><a href="./13-0000/04-data/ps-html-converter.docm">ps-html-converter.docm</a>
 
 To use this document: download the document, open it and enable the macros<a name="rn-02" href="#fn-02"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠2</sup></a> (Word will try to stop you, especially since you downloaded it from the internet).
 
