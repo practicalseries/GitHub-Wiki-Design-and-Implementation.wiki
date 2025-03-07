@@ -484,6 +484,7 @@ $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 ````md
 ```math
 f(x)=(x+a)(x+b)
+```
 ````
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
@@ -512,6 +513,7 @@ f(x)=(x+a)(x+b)
 x = a_0 + \frac{1}{\displaystyle a_1
 + \frac{1}{\displaystyle a_2
 + \fr
+```
 ````
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
