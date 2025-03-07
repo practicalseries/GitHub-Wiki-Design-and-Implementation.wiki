@@ -343,7 +343,6 @@ y-1
 ````
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
 <!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
 ${\begin{bmatrix}
 1 & x & 0 \\
 0 & 1 & -1
@@ -356,8 +355,6 @@ y \\
 1+xy \\
 y-1
 \end{bmatrix}}$
-
-
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- Data row end--></tr>
 <!-- Data row -->   <tr>
