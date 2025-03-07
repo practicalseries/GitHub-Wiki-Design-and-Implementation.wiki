@@ -711,6 +711,30 @@ y-1
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
+<!--- 🔴EQU TABLE START🔴 -->
+<table name="t-e11" align="left">
+<!-- MD row -->     <tr><td width="500"  align="left">
+
+````md
+```math
+|x|=\begin{cases}
+x, & \text{if }x\geq 0 \\
+-x, & \text{if }x< 0
+\end{cases}
+```
+````
+<p> </p></td></tr>
+</table><br><br>
+
+```math
+|x|=\begin{cases}
+x, & \text{if }x\geq 0 \\
+-x, & \text{if }x< 0
+\end{cases}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
 
 
 
