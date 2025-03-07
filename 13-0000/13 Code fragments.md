@@ -411,6 +411,34 @@ GitHub supports syntax highlighting for many programming languages, the followin
 | <sup>GN for Ninja</sup> | <sup>`gn, gni`</sup> | <sup>PostgreSQL & PL/pgSQL</sup> | <sup>`pgsql, postgre`</sup> | <sup></sup> | <sup></sup> |
 | <sup>Go</sup> | <sup>`go, golang`</sup> | <sup>PowerOn</sup> | <sup>`poweron, po`</sup> | <sup></sup> | <sup></sup> |
 
+*Yeah, I’ve no idea what most of them are either. Especially Brainfuck.*
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 13.4<!--     🟥H2🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">HTML code fragments
+
+Things can get a bit confusing when using HTML to display an HTML code fragment.
+
+Let’s say for example that you wanted to use HTML to display the following as a code fragment:
+
+```html
+<table align="center">
+<tr><td align="center"><img src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/01-0000/02-images/fig-01-01.png"></td></tr>
+</table>
+```
+
+
+
+
+
+
+
+
+
+
+
 
 
 
