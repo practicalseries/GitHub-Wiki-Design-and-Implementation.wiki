@@ -214,7 +214,7 @@ f(x)=(x+a)(x+b)
 ```
 ````
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 $$f(x)=(x+a)(x+b)$$
 
@@ -229,7 +229,7 @@ $$f(x)=(x+a)(x+b)$$
 ```
 ````
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 $$\cos(2\theta\phi) = \cos^2 \theta\phi - \sin^2 \theta\phi$$
 
@@ -244,7 +244,7 @@ $$\cos(2\theta\phi) = \cos^2 \theta\phi - \sin^2 \theta\phi$$
 ```
 ````
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 
@@ -259,7 +259,7 @@ $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 ```
 ````
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 
@@ -274,7 +274,7 @@ $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 ```
 ````
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 
@@ -289,7 +289,7 @@ $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 ```
 ````
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 
@@ -304,7 +304,7 @@ $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 ```
 ````
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 
@@ -319,7 +319,7 @@ $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 ```
 ````
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 
@@ -334,7 +334,7 @@ $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 ```
 ````
 <p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 $$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
 
