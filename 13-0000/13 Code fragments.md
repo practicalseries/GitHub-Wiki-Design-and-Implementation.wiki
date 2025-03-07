@@ -408,8 +408,8 @@ GitHub supports syntax highlighting for many programming languages, the followin
 | <sup>GDScript</sup> | <sup>`godot, gdscript`</sup> | <sup>Pine Script</sup> | <sup>`pine, pinescript`</sup> | <sup>ZenScript</sup> | <sup>`zenscript, zs`</sup> |
 | <sup>Gherkin</sup> | <sup>`gherkin`</sup> | <sup>Plaintext</sup> | <sup>`plaintext, txt, text`</sup> | <sup>Zephir</sup> | <sup>`zephir, zep`</sup> |
 | <sup>Glimmer and EmberJS</sup> | <sup>`hbs, glimmer, html.hbs,`</sup> | <sup>Pony</sup> | <sup>`pony`</sup> | <sup>Zig</sup> | <sup>`zig`</sup> |
-| <sup>GN for Ninja</sup> | <sup>`gn, gni`</sup> | <sup>PostgreSQL & PL/pgSQL</sup> | <sup>`pgsql, postgre`</sup> | <sup></sup> | <sup>``</sup> |
-| <sup>Go</sup> | <sup>`go, golang`</sup> | <sup>PowerOn</sup> | <sup>`poweron, po`</sup> | <sup></sup> | <sup>``</sup> |
+| <sup>GN for Ninja</sup> | <sup>`gn, gni`</sup> | <sup>PostgreSQL & PL/pgSQL</sup> | <sup>`pgsql, postgre`</sup> | <sup></sup> | <sup></sup> |
+| <sup>Go</sup> | <sup>`go, golang`</sup> | <sup>PowerOn</sup> | <sup>`poweron, po`</sup> | <sup></sup> | <sup></sup> |
 
 
 
