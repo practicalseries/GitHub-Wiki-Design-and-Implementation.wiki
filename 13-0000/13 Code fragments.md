@@ -605,12 +605,3 @@ Cut and paste the converted code into the HTML code fragment:
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
-
-- [13Code fragments](#13code-fragments)
-  - [13.1Inline code](#131inline-code)
-  - [13.2Code blocks](#132code-blocks)
-    - [13.2.1Preferred mechanism for code blocks](#1321preferred-mechanism-for-code-blocks)
-  - [13.3Syntax highlighting](#133syntax-highlighting)
-    - [13.3.1Supported languages](#1331supported-languages)
-  - [13.4HTML code fragments](#134html-code-fragments)
-    - [13.4.1Converting HTML to code fragments](#1341converting-html-to-code-fragments)
