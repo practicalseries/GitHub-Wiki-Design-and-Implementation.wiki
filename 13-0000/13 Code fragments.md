@@ -144,7 +144,7 @@ The `<pre><code>` is on the same line as the first line of the code, this stops 
 
 Although indenting code by four spaces forces GitHub to interpret the text as code, it is not the preferred mechanism for doing so. Using tabs and spaces can be a bit hit and miss.
 
-The preferred mechanism for Markdown code fragments is to surround the block with three backtick characters (````). This is unambiguous and clearly marks the text as a code fragment. This is the preferred format for the previous example:
+The preferred mechanism for Markdown code fragments is to surround the block with three backtick characters (` ``` `). This is unambiguous and clearly marks the text as a code fragment. This is the preferred format for the previous example:
 
 
 
