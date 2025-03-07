@@ -497,6 +497,25 @@ f(x)=(x+a)(x+b)
 <br clear="all">
 
 <!--- EQU TABLE START -->
+<table name="t-e02" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- MD row -->     <tr><td width="450"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+```math
+\cos(2\theta\phi) = \cos^2 \theta\phi - \sin^2 \theta\phi
+```
+````
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</table><br>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+```math
+\cos(2\theta\phi) = \cos^2 \theta\phi - \sin^2 \theta\phi
+```
+<br clear="all">
+<!--- EQU TABLE END -->
+
+
+<!--- EQU TABLE START -->
 <table name="t-e07" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- MD row -->     <tr><td width="450"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
 
