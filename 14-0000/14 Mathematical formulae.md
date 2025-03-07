@@ -137,6 +137,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
 
 ```math
+
 x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 ```
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
