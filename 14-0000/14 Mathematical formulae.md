@@ -746,7 +746,7 @@ x, & \text{if }x\geq 0 \\
 ```
 ````
 <p> </p></td></tr>
-</table><br><br>
+</table>
 
 ```math
 (1+x)^n = \sum_{i=0}^n {n \choose i} x^i
