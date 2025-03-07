@@ -515,6 +515,38 @@ To make the HTML code fragment work, it must be re-written as:
 <!-- CAPTION TEXT -->Table 13.8 &mdash; Corrected HTML code fragment using HTML
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 13.4.1<!--  🟥H3🟥--><img width="070" height="1" src="https://psop.uk/wi-s" alt="Spacer">Converting HTML to code fragments
+
+Converting all the reserved characters in a HTML code fragment into escape codes, is, to put it bluntly, *a pain in the arse*.
+
+It’s something I’ve had to do a lot when producing the PracticalSeries website. In the end I used a Word document with embedded macros to do the conversion, it is available here for you to use:
+
+emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><a href="./13-0000/04-data/ps-html-converter.docm">ps-html-converter.docm</a>
+
+To use this document: download the document, open it and enable the macros<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠2</sup></a> (Word will try to stop you, especially since you downloaded it from the internet).
+
+Copy the HTML you want to convert onto a blank page in the document (the one starting paste your stuff here will do), in this example I’m copying the HTML table example from the previous section, it looks like this in the document
+
+<table name="f-13-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./02-0000/02-images/figm-02-01.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./02-0000/02-images/figm-02-01.png" alt="Clone a Wiki">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 13.1 &mdash; HTML code copied into the conversion document
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
 
 
 
@@ -531,6 +563,11 @@ To make the HTML code fragment work, it must be re-written as:
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->Syntax highlighting is the colouring of various commands, attributes, variables &c. within a code fragment to highlight different components of the code. It is done to make the code more readable.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
 
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
+> <a name="fn-02" href="#rn-02"><sup>💠2</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->To enable macros in Word, select the <u>File tab</u>, <u>options</u>, <u>trust centre</u>, <u>trust centre settings</u> (button on the right), this opens a new window. Select <u>macro settings</u> and click the <u>enable all macros</u> button and click <u>ok</u> to exit.
+> 
+> 
+> <!--  CONTENT TEXT END --><a href="#rn-02">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
 
 
