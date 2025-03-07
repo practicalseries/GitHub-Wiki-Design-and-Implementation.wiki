@@ -315,9 +315,8 @@ x = a_0 + \frac{1}{\displaystyle a_1
 <!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 $$
-x = a_0 + \frac{1}{\displaystyle a_1
-+ \frac{1}{\displaystyle a_2
-+ \frac{1}{\displaystyle a_3 + a_4}}}
+\tilde f(\omega)=\frac{1}{2\pi}
+\int_{-\infty}^\infty f(x)e^{-i\omega x}\,dx
 + $$
 
 </td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
