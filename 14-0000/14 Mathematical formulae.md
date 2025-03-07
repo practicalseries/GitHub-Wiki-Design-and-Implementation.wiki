@@ -145,8 +145,44 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 <!-- CAPTION TEXT -->Table 14.2 &mdash; Block equation
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+Alternatively, the equation can be surrounded by a double dollar sign (`$$`) or the dollar, braces arrangement (`${...}$`):
 
 
+<table name="t-14-03" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+$$x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}$$
+
+${x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}}$
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+````
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+$$x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}$$
+
+${x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}}$
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 14.3 &mdash; Block equation alternative
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
