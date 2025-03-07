@@ -343,7 +343,7 @@ licence
 </details><!--               🟩🟩🟩 -->
 
 
-<details><!-- [SECTION 13]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<details open><!-- [SECTION 13]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
 <summary><a href="./13-code-fragments">13<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Code fragments</a>
 </summary><!-- BLANK LINE BELOW -->
 
