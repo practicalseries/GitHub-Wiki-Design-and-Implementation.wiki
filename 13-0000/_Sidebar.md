@@ -347,13 +347,13 @@ licence
 <summary><a href="./13-code-fragments">13<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Code fragments</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp;&hairsp;[13.1&emsp;&emsp;&thinsp;&hairsp;Inline code](13-code-fragments#131inline-code)<br>
-&emsp;&ensp;&hairsp;[13.2&emsp;&emsp;&thinsp;&hairsp;Code blocks](13-code-fragments#132code-blocks)<br>
-&emsp;&ensp;&hairsp;[13.2.1&emsp;&ensp;&nbsp;Preferred mechanism](13-code-fragments#1321preferred-mechanism-for-code-blocks)<br>
-&emsp;&ensp;&hairsp;[13.3&emsp;&emsp;&thinsp;&hairsp;Syntax highlighting](13-code-fragments#133syntax-highlighting)<br>
-&emsp;&ensp;&hairsp;[13.3.1&emsp;&ensp;&nbsp;Supported languages](13-code-fragments#1331supported-languages)<br>
-&emsp;&ensp;&hairsp;[13.4&emsp;&emsp;&thinsp;&hairsp;HTML code fragments](13-code-fragments#134html-code-fragments)<br>
-&emsp;&ensp;&hairsp;[13.4.1&emsp;&ensp;&nbsp;Converting HTML to code](13-code-fragments#1341converting-html-to-code-fragments)<br>
+&emsp;&ensp;&hairsp;[13.1&emsp;&emsp;&thinsp;&hairsp;Inline code](#131inline-code)<br>
+&emsp;&ensp;&hairsp;[13.2&emsp;&emsp;&thinsp;&hairsp;Code blocks](#132code-blocks)<br>
+&emsp;&ensp;&hairsp;[13.2.1&emsp;&ensp;&nbsp;Preferred mechanism](#1321preferred-mechanism-for-code-blocks)<br>
+&emsp;&ensp;&hairsp;[13.3&emsp;&emsp;&thinsp;&hairsp;Syntax highlighting](#133syntax-highlighting)<br>
+&emsp;&ensp;&hairsp;[13.3.1&emsp;&ensp;&nbsp;Supported languages](#1331supported-languages)<br>
+&emsp;&ensp;&hairsp;[13.4&emsp;&emsp;&thinsp;&hairsp;HTML code fragments](#134html-code-fragments)<br>
+&emsp;&ensp;&hairsp;[13.4.1&emsp;&ensp;&nbsp;Converting HTML to code](#1341converting-html-to-code-fragments)<br>
 </details><!--               🟩🟩🟩 -->
 
 <table align="center"><tr><!-- 🟣END OF PAG🟣E -->
