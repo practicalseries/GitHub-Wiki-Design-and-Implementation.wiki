@@ -197,287 +197,9 @@ Both do exactly the same thing.
 
 The following section gives some insights into the LaTeX equation syntax, this section has several examples of the types of equations that are possible:
 
-
-<table name="t-14-04" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right" colspan="2"><sup>Markdown and GitHub output
-                    </sup></th></tr>
-<!-- Header row --> <tr>
-                        <th align="left" width="240">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                        <th align="left" width="240">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-<!-- Header end --> </tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-f(x)=(x+a)(x+b)
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$f(x)=(x+a)(x+b)$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-\cos(2\theta\phi) = \cos^2 \theta\phi - \sin^2 \theta\phi
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$\cos(2\theta\phi) = \cos^2 \theta\phi - \sin^2 \theta\phi$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-(a+b)\left[1-\frac{b}{a+b}\right]=a
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$(a+b)\left[1-\frac{b}{a+b}\right]=a$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-\int_a^bu\frac{d^2v}{dx^2}\,dx
-=\left.u\frac{dv}{dx}\right|_a^b
--\int_a^b\frac{du}{dx}\frac{dv}{dx}\,dx
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$\int_a^bu\frac{d^2v}{dx^2}\,dx
-=\left.u\frac{dv}{dx}\right|_a^b
--\int_a^b\frac{du}{dx}\frac{dv}{dx}\,dx$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-\tilde f(\omega)=\frac{1}{2\pi}
-\int_{-\infty}^\infty f(x)e^{-i\omega x}\,dx
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$\tilde f(\omega)=\frac{1}{2\pi}
-\int_{-\infty}^\infty f(x)e^{-i\omega x}\,dx$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-x = a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{a_3 + a_4}}}
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$x = a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{a_3 + a_4}}}$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-x = a_0 + \frac{1}{\displaystyle a_1
-+ \frac{1}{\displaystyle a_2
-+ \frac{1}{\displaystyle a_3 + a_4}}}
-
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-```math
-x = a_0 + \frac{1}{\displaystyle a_1
-+ \frac{1}{\displaystyle a_2
-+ \frac{1}{\displaystyle a_3 + a_4}}}
-```
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- Data row -->   <tr>
-<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-````md
-```math
-🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
-```
-````
-<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
-<!-- GIT cell -->   <td align="center"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
-
-</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
-<!-- Data row end--></tr>
-<!-- CAPTION -->    <tr><th align="left" colspan="2"><sup>
-<!-- CAPTION TEXT -->Table 14.4 &mdash; Example equations
-                    </sup></th></tr>
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-
-
-
-
-
-
-
-
-
-
-<hr>
-
 <table name="t-e01" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th width="500"  align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th width="567"  align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 <!-- MD row -->     <tr><td align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
 
@@ -498,7 +220,7 @@ f(x)=(x+a)(x+b)
 
 <!--- EQU TABLE START -->
 <table name="t-e02" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- MD row -->     <tr><td width="500"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD row -->     <tr><td width="567"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ````md
 ```math
@@ -516,7 +238,7 @@ f(x)=(x+a)(x+b)
 
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e03" align="left">
-<!-- MD row -->     <tr><td width="500"  align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
 
 ````md
 ```math
@@ -534,7 +256,7 @@ f(x)=(x+a)(x+b)
 
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e04" align="left">
-<!-- MD row -->     <tr><td width="500"  align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
 
 ````md
 ```math
@@ -556,7 +278,7 @@ f(x)=(x+a)(x+b)
 
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e05" align="left">
-<!-- MD row -->     <tr><td width="500"  align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
 
 ````md
 ```math
@@ -576,7 +298,7 @@ f(x)=(x+a)(x+b)
 
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e06" align="left">
-<!-- MD row -->     <tr><td width="500"  align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
 
 ````md
 ```math
@@ -594,7 +316,7 @@ x = a_0 + \frac{1}{a_1 + \frac{1}{a_2 + \frac{1}{a_3 + a_4}}}
 
 <!--- EQU TABLE START -->
 <table name="t-e07" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- MD row -->     <tr><td width="500"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
+<!-- MD row -->     <tr><td width="567"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ````md
 ```math
@@ -616,7 +338,7 @@ x = a_0 + \frac{1}{\displaystyle a_1
 
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e08" align="left">
-<!-- MD row -->     <tr><td width="500"  align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
 
 ````md
 ```math
@@ -656,7 +378,7 @@ y-1
 
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e09" align="left">
-<!-- MD row -->     <tr><td width="500"  align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
 
 ````md
 ```math
@@ -681,7 +403,7 @@ y-1
 
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e10" align="left">
-<!-- MD row -->     <tr><td width="500"  align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
 
 ````md
 ```math
@@ -713,7 +435,7 @@ y-1
 
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e11" align="left">
-<!-- MD row -->     <tr><td width="500"  align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
 
 ````md
 ```math
@@ -737,7 +459,7 @@ x, & \text{if }x\geq 0 \\
 
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e12" align="left">
-<!-- MD row -->     <tr><td width="500"  align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
 
 ````md
 ```math
