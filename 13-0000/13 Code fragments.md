@@ -324,92 +324,92 @@ GitHub supports syntax highlighting for many programming languages, the followin
 
 | Language | Language Code | Language | Language Code | Language |Language Code |
 | --- | --- | --- | --- | --- |--- |
-| <sup>1C</sup> | <sup>`1c`</sup> | <sup>Grammatical Framework</sup> | <sup>`gf</sup>` | <sup>PowerShell</sup> | <sup>`powershell, ps, ps1</sup>` |
-| <sup>4D</sup> | <sup>`4d`</sup> | <sup>Golo</sup> | <sup>`golo, gololang</sup>` | <sup>Processing</sup> | <sup>`processing</sup>` |
-| <sup>ABAP</sup> | <sup>`sap-abap, abap`</sup> | <sup>Gradle</sup> | <sup>`gradle</sup>` | <sup>Prolog</sup> | <sup>`prolog</sup>` |
-| <sup>ABNF</sup> | <sup>`abnf`</sup> | <sup>GraphQL</sup> | <sup>`graphql, gql</sup>` | <sup>Properties</sup> | <sup>`properties</sup>` |
-| <sup>Access logs</sup> | <sup>`accesslog`</sup> | <sup>Groovy</sup> | <sup>`groovy</sup>` | <sup>Protocol Buffers</sup> | <sup>`proto, protobuf</sup>` |
-| <sup>Ada</sup> | <sup>`ada`</sup> | <sup>GSQL</sup> | <sup>`gsql</sup>` | <sup>Puppet</sup> | <sup>`puppet, pp</sup>` |
-| <sup>Apex</sup> | <sup>`apex`</sup> | <sup>HTML, XML</sup> | <sup>`xml, html, xhtml, rss, a</sup>` | <sup>Python</sup> | <sup>`python, py, gyp</sup>` |
-| <sup>Arduino</sup> | <sup>`arduino, ino`</sup> | <sup>HTTP</sup> | <sup>`http, https</sup>` | <sup>Python profiler results</sup> | <sup>`profile</sup>` |
-| <sup>ARM assembler</sup> | <sup>`armasm, arm`</sup> | <sup>Haml</sup> | <sup>`haml</sup>` | <sup>Python REPL</sup> | <sup>`python-repl, pycon</sup>` |
-| <sup>AVR assembler</sup> | <sup>`avrasm`</sup> | <sup>Handlebars</sup> | <sup>`handlebars, hbs, html.hb</sup>` | <sup>Q#</sup> | <sup>`qsharp</sup>` |
-| <sup>ActionScript</sup> | <sup>`actionscript, as`</sup> | <sup>Haskell</sup> | <sup>`haskell, hs</sup>` | <sup>Q</sup> | <sup>`k, kdb</sup>` |
-| <sup>Alan IF</sup> | <sup>`alan, i`</sup> | <sup>Haxe</sup> | <sup>`haxe, hx</sup>` | <sup>QML</sup> | <sup>`qml</sup>` |
-| <sup>Alan</sup> | <sup>`ln`</sup> | <sup>High-level shader language</sup> | <sup>`hlsl</sup>` | <sup>R</sup> | <sup>`r</sup>` |
-| <sup>AngelScript</sup> | <sup>`angelscript, asc`</sup> | <sup>Hy</sup> | <sup>`hy, hylang</sup>` | <sup>Raku</sup> | <sup>`raku, perl6, p6, pm6, ra</sup>` |
-| <sup>Apache</sup> | <sup>`apache, apacheconf`</sup> | <sup>Ini, TOML</sup> | <sup>`ini, toml</sup>` | <sup>RakuDoc</sup> | <sup>`pod6, rakudoc</sup>` |
-| <sup>AppleScript</sup> | <sup>`applescript, osascript`</sup> | <sup>Inform7</sup> | <sup>`inform7, i7</sup>` | <sup>RakuQuoting</sup> | <sup>`rakuquoting</sup>` |
-| <sup>Arcade</sup> | <sup>`arcade`</sup> | <sup>IRPF90</sup> | <sup>`irpf90</sup>` | <sup>RakuRegexe</sup> | <sup>`rakuregexe</sup>` |
-| <sup>AsciiDoc</sup> | <sup>`asciidoc, adoc`</sup> | <sup>Iptables</sup> | <sup>`iptables</sup>` | <sup>Razor CSHTML</sup> | <sup>`cshtml, razor, razor-csh</sup>` |
-| <sup>AspectJ</sup> | <sup>`aspectj`</sup> | <sup>JSON</sup> | <sup>`json, jsonc</sup>` | <sup>ReasonML</sup> | <sup>`reasonml, re</sup>` |
-| <sup>AutoHotkey</sup> | <sup>`autohotkey`</sup> | <sup>JSONata</sup> | <sup>`jsonata</sup>` | <sup>Rebol & Red</sup> | <sup>`redbol, rebol, red, red-</sup>` |
-| <sup>AutoIt</sup> | <sup>`autoit`</sup> | <sup>Java</sup> | <sup>`java, jsp</sup>` | <sup>RenderMan RIB</sup> | <sup>`rib</sup>` |
-| <sup>Awk</sup> | <sup>`awk, mawk, nawk, gawk`</sup> | <sup>JavaScript</sup> | <sup>`javascript, js, jsx</sup>` | <sup>RenderMan RSL</sup> | <sup>`rsl</sup>` |
-| <sup>Ballerina</sup> | <sup>`ballerina, bal`</sup> | <sup>Jolie</sup> | <sup>`jolie, iol, ol</sup>` | <sup>ReScript</sup> | <sup>`rescript, res</sup>` |
-| <sup>Bash</sup> | <sup>`bash, sh, zsh`</sup> | <sup>Julia</sup> | <sup>`julia, jl</sup>` | <sup>RiScript</sup> | <sup>`risc, riscript</sup>` |
-| <sup>Basic</sup> | <sup>`basic`</sup> | <sup>Julia REPL</sup> | <sup>`julia-repl</sup>` | <sup>RISC-V Assembly</sup> | <sup>`riscv, riscvasm</sup>` |
-| <sup>BBCode</sup> | <sup>`bbcode`</sup> | <sup>Kotlin</sup> | <sup>`kotlin, kt</sup>` | <sup>Roboconf</sup> | <sup>`graph, instances</sup>` |
-| <sup>Blade (Laravel)</sup> | <sup>`blade`</sup> | <sup>Lang</sup> | <sup>`lang</sup>` | <sup>Robot Framework</sup> | <sup>`robot, rf</sup>` |
-| <sup>BNF</sup> | <sup>`bnf`</sup> | <sup>LaTeX</sup> | <sup>`tex</sup>` | <sup>RPM spec files</sup> | <sup>`rpm-specfile, rpm, spec,</sup>` |
-| <sup>BQN</sup> | <sup>`bqn`</sup> | <sup>Leaf</sup> | <sup>`leaf</sup>` | <sup>Ruby</sup> | <sup>`ruby, rb, gemspec, podsp</sup>` |
-| <sup>Brainfuck</sup> | <sup>`brainfuck, bf`</sup> | <sup>Lean</sup> | <sup>`lean</sup>` | <sup>Rust</sup> | <sup>`rust, rs</sup>` |
-| <sup>C#</sup> | <sup>`csharp, cs`</sup> | <sup>Lasso</sup> | <sup>`lasso, ls, lassoscript</sup>` | <sup>RVT Script</sup> | <sup>`rvt, rvt-script</sup>` |
-| <sup>C</sup> | <sup>`c, h`</sup> | <sup>Less</sup> | <sup>`less</sup>` | <sup>SAS</sup> | <sup>`SAS, sas</sup>` |
-| <sup>C++</sup> | <sup>`cpp, hpp, cc, hh, c++, h`</sup> | <sup>LDIF</sup> | <sup>`ldif</sup>` | <sup>SCSS</sup> | <sup>`scss</sup>` |
-| <sup>C/AL</sup> | <sup>`cal`</sup> | <sup>Liquid</sup> | <sup>`liquid</sup>` | <sup>SQL</sup> | <sup>`sql</sup>` |
-| <sup>C3</sup> | <sup>`c3`</sup> | <sup>Lisp</sup> | <sup>`lisp</sup>` | <sup>STEP Part 21</sup> | <sup>`p21, step, stp</sup>` |
-| <sup>Cache Object Script</sup> | <sup>`cos, cls`</sup> | <sup>LiveCode Server</sup> | <sup>`livecodeserver</sup>` | <sup>Scala</sup> | <sup>`scala</sup>` |
-| <sup>Candid</sup> | <sup>`candid, did`</sup> | <sup>LiveScript</sup> | <sup>`livescript, ls</sup>` | <sup>Scheme</sup> | <sup>`scheme</sup>` |
-| <sup>CMake</sup> | <sup>`cmake, cmake.in`</sup> | <sup>LookML</sup> | <sup>`lookml</sup>` | <sup>Scilab</sup> | <sup>`scilab, sci</sup>` |
-| <sup>COBOL</sup> | <sup>`cobol, standard-cobol`</sup> | <sup>Lua</sup> | <sup>`lua, pluto</sup>` | <sup>SFZ</sup> | <sup>`sfz</sup>` |
-| <sup>CODEOWNERS</sup> | <sup>`codeowners`</sup> | <sup>Luau</sup> | <sup>`luau</sup>` | <sup>Shape Expressions</sup> | <sup>`shexc</sup>` |
-| <sup>Coq</sup> | <sup>`coq`</sup> | <sup>Macaulay2</sup> | <sup>`macaulay2</sup>` | <sup>Shell</sup> | <sup>`shell, console</sup>` |
-| <sup>CSP</sup> | <sup>`csp`</sup> | <sup>Makefile</sup> | <sup>`makefile, mk, mak, make</sup>` | <sup>Smali</sup> | <sup>`smali</sup>` |
-| <sup>CSS</sup> | <sup>`css`</sup> | <sup>Markdown</sup> | <sup>`markdown, md, mkdown, mk</sup>` | <sup>Smalltalk</sup> | <sup>`smalltalk, st</sup>` |
-| <sup>Cap’n Proto</sup> | <sup>`capnproto, capnp`</sup> | <sup>Mathematica</sup> | <sup>`mathematica, mma, wl</sup>` | <sup>SML</sup> | <sup>`sml, ml</sup>` |
-| <sup>Chaos</sup> | <sup>`chaos, kaos`</sup> | <sup>Matl+C86:D134ab</sup> | <sup>`matlab</sup>` | <sup>Solidity</sup> | <sup>`solidity, sol</sup>` |
-| <sup>Chapel</sup> | <sup>`chapel, chpl`</sup> | <sup>Maxima</sup> | <sup>`maxima</sup>` | <sup>Splunk SPL</sup> | <sup>`spl</sup>` |
-| <sup>Cisco CLI</sup> | <sup>`cisco`</sup> | <sup>Maya Embedded Language</sup> | <sup>`mel</sup>` | <sup>Stan</sup> | <sup>`stan, stanfuncs</sup>` |
-| <sup>Clojure</sup> | <sup>`clojure, clj`</sup> | <sup>Mercury</sup> | <sup>`mercury</sup>` | <sup>Stata</sup> | <sup>`stata</sup>` |
-| <sup>CoffeeScript</sup> | <sup>`coffeescript, coffee, cs`</sup> | <sup>MetaPost</sup> | <sup>`metapost</sup>` | <sup>Structured Text</sup> | <sup>`iecst, scl, stl, structu</sup>` |
-| <sup>CpcdosC+</sup> | <sup>`cpc`</sup> | <sup>MIPS Assembler</sup> | <sup>`mips, mipsasm</sup>` | <sup>Stylus</sup> | <sup>`stylus, styl</sup>` |
-| <sup>Crmsh</sup> | <sup>`crmsh, crm, pcmk`</sup> | <sup>Mint</sup> | <sup>`mint</sup>` | <sup>SubUnit</sup> | <sup>`subunit</sup>` |
-| <sup>Crystal</sup> | <sup>`crystal, cr`</sup> | <sup>Mirth</sup> | <sup>`mirth</sup>` | <sup>Supercollider</sup> | <sup>`supercollider, sc</sup>` |
-| <sup>cURL</sup> | <sup>`curl`</sup> | <sup>mIRC Scripting Language</sup> | <sup>`mirc, mrc</sup>` | <sup>Svelte</sup> | <sup>`svelte</sup>` |
-| <sup>Cypher (Neo4j)</sup> | <sup>`cypher`</sup> | <sup>Mizar</sup> | <sup>`mizar</sup>` | <sup>Swift</sup> | <sup>`swift</sup>` |
-| <sup>D</sup> | <sup>`d`</sup> | <sup>MKB</sup> | <sup>`mkb</sup>` | <sup>Tcl</sup> | <sup>`tcl, tk</sup>` |
-| <sup>Dafny</sup> | <sup>`dafny`</sup> | <sup>MLIR</sup> | <sup>`mlir</sup>` | <sup>Terraform (HCL)</sup> | <sup>`terraform, tf, hcl</sup>` |
-| <sup>Dart</sup> | <sup>`dart`</sup> | <sup>Mojolicious</sup> | <sup>`mojolicious</sup>` | <sup>Test Anything Protocol</sup> | <sup>`tap</sup>` |
-| <sup>Delphi</sup> | <sup>`dpr, dfm, pas, pascal`</sup> | <sup>Monkey</sup> | <sup>`monkey</sup>` | <sup>Thrift</sup> | <sup>`thrift</sup>` |
-| <sup>Diff</sup> | <sup>`diff, patch`</sup> | <sup>Moonscript</sup> | <sup>`moonscript, moon</sup>` | <sup>Toit</sup> | <sup>`toit</sup>` |
-| <sup>Django</sup> | <sup>`django, jinja`</sup> | <sup>Motoko</sup> | <sup>`motoko, mo</sup>` | <sup>TP</sup> | <sup>`tp</sup>` |
-| <sup>DNS Zone file</sup> | <sup>`dns, zone, bind`</sup> | <sup>N1QL</sup> | <sup>`n1ql</sup>` | <sup>Transact-SQL</sup> | <sup>`tsql</sup>` |
-| <sup>Dockerfile</sup> | <sup>`dockerfile, docker`</sup> | <sup>NSIS</sup> | <sup>`nsis</sup>` | <sup>TTCN-3</sup> | <sup>`ttcn, ttcnpp, ttcn3</sup>` |
-| <sup>DOS</sup> | <sup>`dos, bat, cmd`</sup> | <sup>Never</sup> | <sup>`never</sup>` | <sup>Twig</sup> | <sup>`twig, craftcms</sup>` |
-| <sup>dsconfig</sup> | <sup>`dsconfig`</sup> | <sup>Nginx</sup> | <sup>`nginx, nginxconf</sup>` | <sup>TypeScript</sup> | <sup>`typescript, ts, tsx, mts</sup>` |
-| <sup>DTS (Device Tree)</sup> | <sup>`dts`</sup> | <sup>Nim</sup> | <sup>`nim, nimrod</sup>` | <sup>Unicorn Rails log</sup> | <sup>`unicorn-rails-log</sup>` |
-| <sup>Dust</sup> | <sup>`dust, dst`</sup> | <sup>Nix</sup> | <sup>`nix</sup>` | <sup>Unison</sup> | <sup>`unison, u</sup>` |
-| <sup>Dylan</sup> | <sup>`dylan`</sup> | <sup>Oak</sup> | <sup>`oak</sup>` | <sup>VB.Net</sup> | <sup>`vbnet, vb</sup>` |
-| <sup>EBNF</sup> | <sup>`ebnf`</sup> | <sup>Object Constraint Language</sup> | <sup>`ocl</sup>` | <sup>VBA</sup> | <sup>`vba</sup>` |
-| <sup>Elixir</sup> | <sup>`elixir`</sup> | <sup>OCaml</sup> | <sup>`ocaml, ml</sup>` | <sup>VBScript</sup> | <sup>`vbscript, vbs</sup>` |
-| <sup>Elm</sup> | <sup>`elm`</sup> | <sup>Objective C</sup> | <sup>`objectivec, objc, ob</sup>` | <sup>VHDL</sup> | <sup>`vhdl</sup>` |
-| <sup>Erlang</sup> | <sup>`erlang, erl`</sup> | <sup>Odin</sup> | <sup>`odin</sup>` | <sup>Vala</sup> | <sup>`vala</sup>` |
-| <sup>Excel</sup> | <sup>`excel, xls, xlsx`</sup> | <sup>OpenGL Shading Language</sup> | <sup>`glsl</sup>` | <sup>Verilog</sup> | <sup>`verilog, v</sup>` |
-| <sup>Extempore</sup> | <sup>`extempore, xtlang, xtm`</sup> | <sup>OpenSCAD</sup> | <sup>`openscad, scad</sup>` | <sup>Vim Script</sup> | <sup>`vim</sup>` |
-| <sup>F#</sup> | <sup>`fsharp, fs, fsx, fsi, fs`</sup> | <sup>Oracle Rules Language</sup> | <sup>`ruleslanguage</sup>` | <sup>WGSL</sup> | <sup>`wgsl</sup>` |
-| <sup>FIX</sup> | <sup>`fix`</sup> | <sup>Oxygene</sup> | <sup>`oxygene</sup>` | <sup>X#</sup> | <sup>`xsharp, xs, prg</sup>` |
-| <sup>Flix</sup> | <sup>`flix`</sup> | <sup>PF</sup> | <sup>`pf, pf.conf</sup>` | <sup>X++</sup> | <sup>`axapta, x++</sup>` |
-| <sup>Fortran</sup> | <sup>`fortran, f90, f95`</sup> | <sup>PHP</sup> | <sup>`php</sup>` | <sup>x86 Assembly</sup> | <sup>`x86asm</sup>` |
-| <sup>FunC</sup> | <sup>`func`</sup> | <sup>Papyrus</sup> | <sup>`papyrus, psc</sup>` | <sup>x86 Assembly (AT&T)</sup> | <sup>`x86asmatt</sup>` |
-| <sup>G-Code</sup> | <sup>`gcode, nc`</sup> | <sup>Parser3</sup> | <sup>`parser3</sup>` | <sup>XL</sup> | <sup>`xl, tao</sup>` |
-| <sup>Gams</sup> | <sup>`gams, gms`</sup> | <sup>Perl</sup> | <sup>`perl, pl, pm</sup>` | <sup>XQuery</sup> | <sup>`xquery, xpath, xq, xqm</sup>` |
-| <sup>GAUSS</sup> | <sup>`gauss, gss`</sup> | <sup>Phix</sup> | <sup>`phix</sup>` | <sup>YAML</sup> | <sup>`yml, yaml</sup>` |
-| <sup>GDScript</sup> | <sup>`godot, gdscript`</sup> | <sup>Pine Script</sup> | <sup>`pine, pinescript</sup>` | <sup>ZenScript</sup> | <sup>`zenscript, zs</sup>` |
-| <sup>Gherkin</sup> | <sup>`gherkin`</sup> | <sup>Plaintext</sup> | <sup>`plaintext, txt, text</sup>` | <sup>Zephir</sup> | <sup>`zephir, zep</sup>` |
-| <sup>Glimmer and EmberJS</sup> | <sup>`hbs, glimmer, html.hbs,`</sup> | <sup>Pony</sup> | <sup>`pony</sup>` | <sup>Zig</sup> | <sup>`zig</sup>` |
-| <sup>GN for Ninja</sup> | <sup>`gn, gni`</sup> | <sup>PostgreSQL & PL/pgSQL</sup> | <sup>`pgsql, postgre</sup>` | <sup></sup> | <sup>`</sup>` |
-| <sup>Go</sup> | <sup>`go, golang`</sup> | <sup>PowerOn</sup> | <sup>`poweron, po</sup>` | <sup></sup> | <sup>`</sup>` |
+| <sup>1C</sup> | <sup>`1c`</sup> | <sup>Grammatical Framework</sup> | <sup>`gf`</sup> | <sup>PowerShell</sup> | <sup>`powershell, ps, ps1`</sup> |
+| <sup>4D</sup> | <sup>`4d`</sup> | <sup>Golo</sup> | <sup>`golo, gololang`</sup> | <sup>Processing</sup> | <sup>`processing`</sup> |
+| <sup>ABAP</sup> | <sup>`sap-abap, abap`</sup> | <sup>Gradle</sup> | <sup>`gradle`</sup> | <sup>Prolog</sup> | <sup>`prolog`</sup> |
+| <sup>ABNF</sup> | <sup>`abnf`</sup> | <sup>GraphQL</sup> | <sup>`graphql, gql`</sup> | <sup>Properties</sup> | <sup>`properties`</sup> |
+| <sup>Access logs</sup> | <sup>`accesslog`</sup> | <sup>Groovy</sup> | <sup>`groovy`</sup> | <sup>Protocol Buffers</sup> | <sup>`proto, protobuf`</sup> |
+| <sup>Ada</sup> | <sup>`ada`</sup> | <sup>GSQL</sup> | <sup>`gsql`</sup> | <sup>Puppet</sup> | <sup>`puppet, pp`</sup> |
+| <sup>Apex</sup> | <sup>`apex`</sup> | <sup>HTML, XML</sup> | <sup>`xml, html, xhtml, rss, a`</sup> | <sup>Python</sup> | <sup>`python, py, gyp`</sup> |
+| <sup>Arduino</sup> | <sup>`arduino, ino`</sup> | <sup>HTTP</sup> | <sup>`http, https`</sup> | <sup>Python profiler results</sup> | <sup>`profile`</sup> |
+| <sup>ARM assembler</sup> | <sup>`armasm, arm`</sup> | <sup>Haml</sup> | <sup>`haml`</sup> | <sup>Python REPL</sup> | <sup>`python-repl, pycon`</sup> |
+| <sup>AVR assembler</sup> | <sup>`avrasm`</sup> | <sup>Handlebars</sup> | <sup>`handlebars, hbs, html.hb`</sup> | <sup>Q#</sup> | <sup>`qsharp`</sup> |
+| <sup>ActionScript</sup> | <sup>`actionscript, as`</sup> | <sup>Haskell</sup> | <sup>`haskell, hs`</sup> | <sup>Q</sup> | <sup>`k, kdb`</sup> |
+| <sup>Alan IF</sup> | <sup>`alan, i`</sup> | <sup>Haxe</sup> | <sup>`haxe, hx`</sup> | <sup>QML</sup> | <sup>`qml`</sup> |
+| <sup>Alan</sup> | <sup>`ln`</sup> | <sup>High-level shader language</sup> | <sup>`hlsl`</sup> | <sup>R</sup> | <sup>`r`</sup> |
+| <sup>AngelScript</sup> | <sup>`angelscript, asc`</sup> | <sup>Hy</sup> | <sup>`hy, hylang`</sup> | <sup>Raku</sup> | <sup>`raku, perl6, p6, pm6, ra`</sup> |
+| <sup>Apache</sup> | <sup>`apache, apacheconf`</sup> | <sup>Ini, TOML</sup> | <sup>`ini, toml`</sup> | <sup>RakuDoc</sup> | <sup>`pod6, rakudoc`</sup> |
+| <sup>AppleScript</sup> | <sup>`applescript, osascript`</sup> | <sup>Inform7</sup> | <sup>`inform7, i7`</sup> | <sup>RakuQuoting</sup> | <sup>`rakuquoting`</sup> |
+| <sup>Arcade</sup> | <sup>`arcade`</sup> | <sup>IRPF90</sup> | <sup>`irpf90`</sup> | <sup>RakuRegexe</sup> | <sup>`rakuregexe`</sup> |
+| <sup>AsciiDoc</sup> | <sup>`asciidoc, adoc`</sup> | <sup>Iptables</sup> | <sup>`iptables`</sup> | <sup>Razor CSHTML</sup> | <sup>`cshtml, razor, razor-csh`</sup> |
+| <sup>AspectJ</sup> | <sup>`aspectj`</sup> | <sup>JSON</sup> | <sup>`json, jsonc`</sup> | <sup>ReasonML</sup> | <sup>`reasonml, re`</sup> |
+| <sup>AutoHotkey</sup> | <sup>`autohotkey`</sup> | <sup>JSONata</sup> | <sup>`jsonata`</sup> | <sup>Rebol & Red</sup> | <sup>`redbol, rebol, red, red-`</sup> |
+| <sup>AutoIt</sup> | <sup>`autoit`</sup> | <sup>Java</sup> | <sup>`java, jsp`</sup> | <sup>RenderMan RIB</sup> | <sup>`rib`</sup> |
+| <sup>Awk</sup> | <sup>`awk, mawk, nawk, gawk`</sup> | <sup>JavaScript</sup> | <sup>`javascript, js, jsx`</sup> | <sup>RenderMan RSL</sup> | <sup>`rsl`</sup> |
+| <sup>Ballerina</sup> | <sup>`ballerina, bal`</sup> | <sup>Jolie</sup> | <sup>`jolie, iol, ol`</sup> | <sup>ReScript</sup> | <sup>`rescript, res`</sup> |
+| <sup>Bash</sup> | <sup>`bash, sh, zsh`</sup> | <sup>Julia</sup> | <sup>`julia, jl`</sup> | <sup>RiScript</sup> | <sup>`risc, riscript`</sup> |
+| <sup>Basic</sup> | <sup>`basic`</sup> | <sup>Julia REPL</sup> | <sup>`julia-repl`</sup> | <sup>RISC-V Assembly</sup> | <sup>`riscv, riscvasm`</sup> |
+| <sup>BBCode</sup> | <sup>`bbcode`</sup> | <sup>Kotlin</sup> | <sup>`kotlin, kt`</sup> | <sup>Roboconf</sup> | <sup>`graph, instances`</sup> |
+| <sup>Blade (Laravel)</sup> | <sup>`blade`</sup> | <sup>Lang</sup> | <sup>`lang`</sup> | <sup>Robot Framework</sup> | <sup>`robot, rf`</sup> |
+| <sup>BNF</sup> | <sup>`bnf`</sup> | <sup>LaTeX</sup> | <sup>`tex`</sup> | <sup>RPM spec files</sup> | <sup>`rpm-specfile, rpm, spec,`</sup> |
+| <sup>BQN</sup> | <sup>`bqn`</sup> | <sup>Leaf</sup> | <sup>`leaf`</sup> | <sup>Ruby</sup> | <sup>`ruby, rb, gemspec, podsp`</sup> |
+| <sup>Brainfuck</sup> | <sup>`brainfuck, bf`</sup> | <sup>Lean</sup> | <sup>`lean`</sup> | <sup>Rust</sup> | <sup>`rust, rs`</sup> |
+| <sup>C#</sup> | <sup>`csharp, cs`</sup> | <sup>Lasso</sup> | <sup>`lasso, ls, lassoscript`</sup> | <sup>RVT Script</sup> | <sup>`rvt, rvt-script`</sup> |
+| <sup>C</sup> | <sup>`c, h`</sup> | <sup>Less</sup> | <sup>`less`</sup> | <sup>SAS</sup> | <sup>`SAS, sas`</sup> |
+| <sup>C++</sup> | <sup>`cpp, hpp, cc, hh, c++, h`</sup> | <sup>LDIF</sup> | <sup>`ldif`</sup> | <sup>SCSS</sup> | <sup>`scss`</sup> |
+| <sup>C/AL</sup> | <sup>`cal`</sup> | <sup>Liquid</sup> | <sup>`liquid`</sup> | <sup>SQL</sup> | <sup>`sql`</sup> |
+| <sup>C3</sup> | <sup>`c3`</sup> | <sup>Lisp</sup> | <sup>`lisp`</sup> | <sup>STEP Part 21</sup> | <sup>`p21, step, stp`</sup> |
+| <sup>Cache Object Script</sup> | <sup>`cos, cls`</sup> | <sup>LiveCode Server</sup> | <sup>`livecodeserver`</sup> | <sup>Scala</sup> | <sup>`scala`</sup> |
+| <sup>Candid</sup> | <sup>`candid, did`</sup> | <sup>LiveScript</sup> | <sup>`livescript, ls`</sup> | <sup>Scheme</sup> | <sup>`scheme`</sup> |
+| <sup>CMake</sup> | <sup>`cmake, cmake.in`</sup> | <sup>LookML</sup> | <sup>`lookml`</sup> | <sup>Scilab</sup> | <sup>`scilab, sci`</sup> |
+| <sup>COBOL</sup> | <sup>`cobol, standard-cobol`</sup> | <sup>Lua</sup> | <sup>`lua, pluto`</sup> | <sup>SFZ</sup> | <sup>`sfz`</sup> |
+| <sup>CODEOWNERS</sup> | <sup>`codeowners`</sup> | <sup>Luau</sup> | <sup>`luau`</sup> | <sup>Shape Expressions</sup> | <sup>`shexc`</sup> |
+| <sup>Coq</sup> | <sup>`coq`</sup> | <sup>Macaulay2</sup> | <sup>`macaulay2`</sup> | <sup>Shell</sup> | <sup>`shell, console`</sup> |
+| <sup>CSP</sup> | <sup>`csp`</sup> | <sup>Makefile</sup> | <sup>`makefile, mk, mak, make`</sup> | <sup>Smali</sup> | <sup>`smali`</sup> |
+| <sup>CSS</sup> | <sup>`css`</sup> | <sup>Markdown</sup> | <sup>`markdown, md, mkdown, mk`</sup> | <sup>Smalltalk</sup> | <sup>`smalltalk, st`</sup> |
+| <sup>Cap’n Proto</sup> | <sup>`capnproto, capnp`</sup> | <sup>Mathematica</sup> | <sup>`mathematica, mma, wl`</sup> | <sup>SML</sup> | <sup>`sml, ml`</sup> |
+| <sup>Chaos</sup> | <sup>`chaos, kaos`</sup> | <sup>Matl+C86:D134ab</sup> | <sup>`matlab`</sup> | <sup>Solidity</sup> | <sup>`solidity, sol`</sup> |
+| <sup>Chapel</sup> | <sup>`chapel, chpl`</sup> | <sup>Maxima</sup> | <sup>`maxima`</sup> | <sup>Splunk SPL</sup> | <sup>`spl`</sup> |
+| <sup>Cisco CLI</sup> | <sup>`cisco`</sup> | <sup>Maya Embedded Language</sup> | <sup>`mel`</sup> | <sup>Stan</sup> | <sup>`stan, stanfuncs`</sup> |
+| <sup>Clojure</sup> | <sup>`clojure, clj`</sup> | <sup>Mercury</sup> | <sup>`mercury`</sup> | <sup>Stata</sup> | <sup>`stata`</sup> |
+| <sup>CoffeeScript</sup> | <sup>`coffeescript, coffee, cs`</sup> | <sup>MetaPost</sup> | <sup>`metapost`</sup> | <sup>Structured Text</sup> | <sup>`iecst, scl, stl, structu`</sup> |
+| <sup>CpcdosC+</sup> | <sup>`cpc`</sup> | <sup>MIPS Assembler</sup> | <sup>`mips, mipsasm`</sup> | <sup>Stylus</sup> | <sup>`stylus, styl`</sup> |
+| <sup>Crmsh</sup> | <sup>`crmsh, crm, pcmk`</sup> | <sup>Mint</sup> | <sup>`mint`</sup> | <sup>SubUnit</sup> | <sup>`subunit`</sup> |
+| <sup>Crystal</sup> | <sup>`crystal, cr`</sup> | <sup>Mirth</sup> | <sup>`mirth`</sup> | <sup>Supercollider</sup> | <sup>`supercollider, sc`</sup> |
+| <sup>cURL</sup> | <sup>`curl`</sup> | <sup>mIRC Scripting Language</sup> | <sup>`mirc, mrc`</sup> | <sup>Svelte</sup> | <sup>`svelte`</sup> |
+| <sup>Cypher (Neo4j)</sup> | <sup>`cypher`</sup> | <sup>Mizar</sup> | <sup>`mizar`</sup> | <sup>Swift</sup> | <sup>`swift`</sup> |
+| <sup>D</sup> | <sup>`d`</sup> | <sup>MKB</sup> | <sup>`mkb`</sup> | <sup>Tcl</sup> | <sup>`tcl, tk`</sup> |
+| <sup>Dafny</sup> | <sup>`dafny`</sup> | <sup>MLIR</sup> | <sup>`mlir`</sup> | <sup>Terraform (HCL)</sup> | <sup>`terraform, tf, hcl`</sup> |
+| <sup>Dart</sup> | <sup>`dart`</sup> | <sup>Mojolicious</sup> | <sup>`mojolicious`</sup> | <sup>Test Anything Protocol</sup> | <sup>`tap`</sup> |
+| <sup>Delphi</sup> | <sup>`dpr, dfm, pas, pascal`</sup> | <sup>Monkey</sup> | <sup>`monkey`</sup> | <sup>Thrift</sup> | <sup>`thrift`</sup> |
+| <sup>Diff</sup> | <sup>`diff, patch`</sup> | <sup>Moonscript</sup> | <sup>`moonscript, moon`</sup> | <sup>Toit</sup> | <sup>`toit`</sup> |
+| <sup>Django</sup> | <sup>`django, jinja`</sup> | <sup>Motoko</sup> | <sup>`motoko, mo`</sup> | <sup>TP</sup> | <sup>`tp`</sup> |
+| <sup>DNS Zone file</sup> | <sup>`dns, zone, bind`</sup> | <sup>N1QL</sup> | <sup>`n1ql`</sup> | <sup>Transact-SQL</sup> | <sup>`tsql`</sup> |
+| <sup>Dockerfile</sup> | <sup>`dockerfile, docker`</sup> | <sup>NSIS</sup> | <sup>`nsis`</sup> | <sup>TTCN-3</sup> | <sup>`ttcn, ttcnpp, ttcn3`</sup> |
+| <sup>DOS</sup> | <sup>`dos, bat, cmd`</sup> | <sup>Never</sup> | <sup>`never`</sup> | <sup>Twig</sup> | <sup>`twig, craftcms`</sup> |
+| <sup>dsconfig</sup> | <sup>`dsconfig`</sup> | <sup>Nginx</sup> | <sup>`nginx, nginxconf`</sup> | <sup>TypeScript</sup> | <sup>`typescript, ts, tsx, mts`</sup> |
+| <sup>DTS (Device Tree)</sup> | <sup>`dts`</sup> | <sup>Nim</sup> | <sup>`nim, nimrod`</sup> | <sup>Unicorn Rails log</sup> | <sup>`unicorn-rails-log`</sup> |
+| <sup>Dust</sup> | <sup>`dust, dst`</sup> | <sup>Nix</sup> | <sup>`nix`</sup> | <sup>Unison</sup> | <sup>`unison, u`</sup> |
+| <sup>Dylan</sup> | <sup>`dylan`</sup> | <sup>Oak</sup> | <sup>`oak`</sup> | <sup>VB.Net</sup> | <sup>`vbnet, vb`</sup> |
+| <sup>EBNF</sup> | <sup>`ebnf`</sup> | <sup>Object Constraint Language</sup> | <sup>`ocl`</sup> | <sup>VBA</sup> | <sup>`vba`</sup> |
+| <sup>Elixir</sup> | <sup>`elixir`</sup> | <sup>OCaml</sup> | <sup>`ocaml, ml`</sup> | <sup>VBScript</sup> | <sup>`vbscript, vbs`</sup> |
+| <sup>Elm</sup> | <sup>`elm`</sup> | <sup>Objective C</sup> | <sup>`objectivec, objc, ob`</sup> | <sup>VHDL</sup> | <sup>`vhdl`</sup> |
+| <sup>Erlang</sup> | <sup>`erlang, erl`</sup> | <sup>Odin</sup> | <sup>`odin`</sup> | <sup>Vala</sup> | <sup>`vala`</sup> |
+| <sup>Excel</sup> | <sup>`excel, xls, xlsx`</sup> | <sup>OpenGL Shading Language</sup> | <sup>`glsl`</sup> | <sup>Verilog</sup> | <sup>`verilog, v`</sup> |
+| <sup>Extempore</sup> | <sup>`extempore, xtlang, xtm`</sup> | <sup>OpenSCAD</sup> | <sup>`openscad, scad`</sup> | <sup>Vim Script</sup> | <sup>`vim`</sup> |
+| <sup>F#</sup> | <sup>`fsharp, fs, fsx, fsi, fs`</sup> | <sup>Oracle Rules Language</sup> | <sup>`ruleslanguage`</sup> | <sup>WGSL</sup> | <sup>`wgsl`</sup> |
+| <sup>FIX</sup> | <sup>`fix`</sup> | <sup>Oxygene</sup> | <sup>`oxygene`</sup> | <sup>X#</sup> | <sup>`xsharp, xs, prg`</sup> |
+| <sup>Flix</sup> | <sup>`flix`</sup> | <sup>PF</sup> | <sup>`pf, pf.conf`</sup> | <sup>X++</sup> | <sup>`axapta, x++`</sup> |
+| <sup>Fortran</sup> | <sup>`fortran, f90, f95`</sup> | <sup>PHP</sup> | <sup>`php`</sup> | <sup>x86 Assembly</sup> | <sup>`x86asm`</sup> |
+| <sup>FunC</sup> | <sup>`func`</sup> | <sup>Papyrus</sup> | <sup>`papyrus, psc`</sup> | <sup>x86 Assembly (AT&T)</sup> | <sup>`x86asmatt`</sup> |
+| <sup>G-Code</sup> | <sup>`gcode, nc`</sup> | <sup>Parser3</sup> | <sup>`parser3`</sup> | <sup>XL</sup> | <sup>`xl, tao`</sup> |
+| <sup>Gams</sup> | <sup>`gams, gms`</sup> | <sup>Perl</sup> | <sup>`perl, pl, pm`</sup> | <sup>XQuery</sup> | <sup>`xquery, xpath, xq, xqm`</sup> |
+| <sup>GAUSS</sup> | <sup>`gauss, gss`</sup> | <sup>Phix</sup> | <sup>`phix`</sup> | <sup>YAML</sup> | <sup>`yml, yaml`</sup> |
+| <sup>GDScript</sup> | <sup>`godot, gdscript`</sup> | <sup>Pine Script</sup> | <sup>`pine, pinescript`</sup> | <sup>ZenScript</sup> | <sup>`zenscript, zs`</sup> |
+| <sup>Gherkin</sup> | <sup>`gherkin`</sup> | <sup>Plaintext</sup> | <sup>`plaintext, txt, text`</sup> | <sup>Zephir</sup> | <sup>`zephir, zep`</sup> |
+| <sup>Glimmer and EmberJS</sup> | <sup>`hbs, glimmer, html.hbs,`</sup> | <sup>Pony</sup> | <sup>`pony`</sup> | <sup>Zig</sup> | <sup>`zig`</sup> |
+| <sup>GN for Ninja</sup> | <sup>`gn, gni`</sup> | <sup>PostgreSQL & PL/pgSQL</sup> | <sup>`pgsql, postgre`</sup> | <sup></sup> | <sup>``</sup> |
+| <sup>Go</sup> | <sup>`go, golang`</sup> | <sup>PowerOn</sup> | <sup>`poweron, po`</sup> | <sup></sup> | <sup>``</sup> |
 
 
 
