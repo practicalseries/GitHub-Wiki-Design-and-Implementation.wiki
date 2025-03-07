@@ -532,7 +532,6 @@ f(x)=(x+a)(x+b)
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
-
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e04" align="left">
 <!-- MD row -->     <tr><td width="500"  align="left">
@@ -542,7 +541,6 @@ f(x)=(x+a)(x+b)
 \int_a^bu\frac{d^2v}{dx^2}\,dx
 =\left.u\frac{dv}{dx}\right|_a^b
 -\int_a^b\frac{du}{dx}\frac{dv}{dx}\,dx
-
 ```
 ````
 <p> </p></td></tr>
@@ -552,7 +550,27 @@ f(x)=(x+a)(x+b)
 \int_a^bu\frac{d^2v}{dx^2}\,dx
 =\left.u\frac{dv}{dx}\right|_a^b
 -\int_a^b\frac{du}{dx}\frac{dv}{dx}\,dx
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
 
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table name="t-e05" align="left">
+<!-- MD row -->     <tr><td width="500"  align="left">
+
+````md
+```math
+\tilde f(\omega)=\frac{1}{2\pi}
+\int_{-\infty}^\infty f(x)e^{-i\omega x}\,dx
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+\tilde f(\omega)=\frac{1}{2\pi}
+\int_{-\infty}^\infty f(x)e^{-i\omega x}\,dx
 ```
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
