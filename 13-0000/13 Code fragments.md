@@ -527,7 +527,7 @@ It’s something I’ve had to do a lot when producing the PracticalSeries websi
 
 emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><a href="./13-0000/04-data/ps-html-converter.docm">ps-html-converter.docm</a>
 
-To use this document: download the document, open it and enable the macros<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠2</sup></a> (Word will try to stop you, especially since you downloaded it from the internet).
+To use this document: download the document, open it and enable the macros<a name="rn-02" href="#fn-02"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠2</sup></a> (Word will try to stop you, especially since you downloaded it from the internet).
 
 Copy the HTML you want to convert onto a blank page in the document (the one starting paste your stuff here will do), in this example I’m copying the HTML table example from the previous section, it looks like this in the document
 
