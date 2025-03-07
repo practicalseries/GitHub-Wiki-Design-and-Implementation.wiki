@@ -322,7 +322,7 @@ GitHub supports syntax highlighting for many programming languages, the followin
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
-| Language | Language Code | Language | Language Code | Language |Language Code |
+| Language | Code | Language | Code | Language |Code |
 | --- | --- | --- | --- | --- |--- |
 | <sup>1C</sup> | <sup>`1c`</sup> | <sup>Grammatical Framework</sup> | <sup>`gf`</sup> | <sup>PowerShell</sup> | <sup>`powershell, ps, ps1`</sup> |
 | <sup>4D</sup> | <sup>`4d`</sup> | <sup>Golo</sup> | <sup>`golo, gololang`</sup> | <sup>Processing</sup> | <sup>`processing`</sup> |
