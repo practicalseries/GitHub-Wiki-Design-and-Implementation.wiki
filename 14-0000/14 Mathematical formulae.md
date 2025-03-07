@@ -614,7 +614,6 @@ x = a_0 + \frac{1}{\displaystyle a_1
 <br clear="all">
 <!--- EQU TABLE END -->
 
-
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e08" align="left">
 <!-- MD row -->     <tr><td width="500"  align="left">
@@ -636,7 +635,7 @@ y-1
 ```
 ````
 <p> </p></td></tr>
-</table><br>
+</table><br><br><br><br>
 
 ```math
 \begin{bmatrix}
@@ -651,6 +650,33 @@ y \\
 1+xy \\
 y-1
 \end{bmatrix}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table name="t-e09" align="left">
+<!-- MD row -->     <tr><td width="500"  align="left">
+
+````md
+```math
+\begin{pmatrix}
+2 & 3 & 4\\
+5 & 6 & 7\\
+8 & 9 & 10 \end{pmatrix} v = 0
+
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+\begin{pmatrix}
+2 & 3 & 4\\
+5 & 6 & 7\\
+8 & 9 & 10 \end{pmatrix} v = 0
+
 ```
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
