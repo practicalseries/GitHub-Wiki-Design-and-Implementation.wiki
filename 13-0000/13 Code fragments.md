@@ -184,7 +184,12 @@ int main() {
 <!-- CAPTION TEXT -->Table 13.3 &mdash; Preferred Markdown for a code fragment
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+With this mechanism leading spaces are not required.
 
+**Each set of backticks must be on its own blank line.**
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *Using three backtick characters (\`\`\`) works just like the single backtick (`\`) when used with inline code fragments.*
 
 
 
