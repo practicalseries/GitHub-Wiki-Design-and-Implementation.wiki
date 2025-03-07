@@ -210,6 +210,126 @@ The following section gives some insights into the LaTeX equation syntax, this s
 
 ````md
 ```math
+f(x)=(x+a)(x+b)
+```
+````
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+$$f(x)=(x+a)(x+b)$$
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+```math
+\cos(2\theta\phi) = \cos^2 \theta\phi - \sin^2 \theta\phi
+```
+````
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+$$\cos(2\theta\phi) = \cos^2 \theta\phi - \sin^2 \theta\phi$$
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+```math
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+````
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+```math
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+````
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+```math
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+````
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+```math
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+````
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+```math
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+````
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+```math
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+````
+<p> </p></td><!-- 🔴MARKDOWN END OF CELL🔴 -->
+<!-- GIT cell -->   <td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+$$🔵🔵🔵GITHUB_CODE🔵🔵🔵$$
+
+</td><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- Data row end--></tr>
+<!-- Data row -->   <tr>
+<!-- HTML cell --> <td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+```math
 🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
 ```
 ````
