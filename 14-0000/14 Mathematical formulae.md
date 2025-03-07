@@ -514,6 +514,24 @@ f(x)=(x+a)(x+b)
 <br clear="all">
 <!--- EQU TABLE END -->
 
+<!--- EQU TABLE START -->
+<table name="t-e03" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- MD row -->     <tr><td width="500"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+```math
+(a+b)\left[1-\frac{b}{a+b}\right]=a
+```
+````
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</table><br>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+```math
+(a+b)\left[1-\frac{b}{a+b}\right]=a
+```
+<br clear="all">
+<!--- EQU TABLE END -->
+
 
 <!--- EQU TABLE START -->
 <table name="t-e07" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
