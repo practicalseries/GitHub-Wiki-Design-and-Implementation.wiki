@@ -76,7 +76,11 @@ Inline equations are surrounded by an open dollar sign and left brace (`${`) and
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-GitHub supports the use of inline formulae; they can be inserted directly into a paragraph of text and the equation will be given the correct amount of spacing above and below. This is an inline formula ${x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}}$, it sits in the middle of a line. The text surrounding the equation is normal body text, the equation itself uses a mathematical font that forms part of MathJax.
+GitHub supports the use of inline formulae; they can be inserted directly into a paragraph of text
+and the equation will be given the correct amount of spacing above and below. This is an inline 
+formula ${x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}}$, it sits in the middle of a line. The text 
+surrounding the equation is normal body text, the equation itself uses a mathematical 
+font that forms part of MathJax.
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
@@ -84,7 +88,11 @@ GitHub supports the use of inline formulae; they can be inserted directly into a
                     </tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-GitHub supports the use of inline formulae; they can be inserted directly into a paragraph of text and the equation will be given the correct amount of spacing above and below. This is an inline formula ${x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}}$, it sits in the middle of a line. The text surrounding the equation is normal body text, the equation itself uses a mathematical font that forms part of MathJax.
+GitHub supports the use of inline formulae; they can be inserted directly into a paragraph of text
+and the equation will be given the correct amount of spacing above and below. This is an inline 
+formula ${x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}}$, it sits in the middle of a line. The text 
+surrounding the equation is normal body text, the equation itself uses a mathematical 
+font that forms part of MathJax.
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
