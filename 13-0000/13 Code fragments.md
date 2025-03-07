@@ -41,7 +41,7 @@ The print command is `printf` in C.
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-The print command is <code> printf</code> in C
+The print command is <code>printf</code> in C
 ```
 <p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
 <!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
@@ -56,6 +56,87 @@ The print command is `printf` in C.
 <!-- CAPTION TEXT -->Table 13.1 &mdash; An inline code fragment
                     </sup></th></tr>
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The code is displayed in a monospaced font (in this case Consolas) in a grey rounded rectangle `rgb: (240,241,242) #F0F1F2`. The font colour is the same as body text: `rgb: (31,35,40) #1F2328`.
+
+With the HTML, the `<code>` tag carries out the same function as the backtick character in Markdown.
+
+The `<code>` tag is always used for HTML inline code fragments (it does not need the `<pre>` tag discussed in the following section).
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 13.2<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Code blocks
+
+There are several ways to display code blocks in Markdown, some are more precise than others.
+
+The simplest mechanism to display a block of code is to indent each line be at least four spaces *(depending on the text editor, this is sometimes done with the tab key)*:
+
+<table name="t-13-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown, HTML equivalence and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><!-- MARKDOWN HEADER 🔴🔴🔴 -->
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->    <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+    #include <stdio.h>
+
+    int main() {
+        printf("Hello World");
+        return 0;
+    }
+```
+<p> </p></td></tr><!-- MARKDOWN END OF ROW   🔴🔴🔴 -->
+<!-- Header row --> <tr><!-- HTML HEADER     🟢🟢🟢 -->
+                        <th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th>
+                    </tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<pre><code>#include <stdio.h>
+
+int main() {
+∘∘∘∘printf("Hello World");
+∘∘∘∘return 0;
+}
+</pre></code>
+```
+<p> </p></td></tr><!-- HTML END OF ROW       🟢🟢🟢 -->
+<!-- Header row --> <tr><!-- GITHUB HEADER   🔵🔵🔵 -->
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+    #include <stdio.h>
+
+    int main() {
+        printf("Hello World");
+        return 0;
+    }
+
+</td></tr><!-- 🔵GITHUB END (BLANK LINE ABOVE)🔵🔵🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 13.1 &mdash; A simple code fragment
+                    </sup></th></tr>
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
