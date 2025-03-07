@@ -654,7 +654,6 @@ y-1
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
-
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e09" align="left">
 <!-- MD row -->     <tr><td width="500"  align="left">
@@ -665,7 +664,6 @@ y-1
 2 & 3 & 4\\
 5 & 6 & 7\\
 8 & 9 & 10 \end{pmatrix} v = 0
-
 ```
 ````
 <p> </p></td></tr>
@@ -681,6 +679,37 @@ y-1
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
+<!--- 🔴EQU TABLE START🔴 -->
+<table name="t-e10" align="left">
+<!-- MD row -->     <tr><td width="500"  align="left">
+
+````md
+```math
+\begin{matrix}
+-2 & 1 & 0 & 0 & \cdots & 0 \\
+1 & -2 & 1 & 0 & \cdots & 0 \\
+0 & 1 & -2 & 1 & \cdots & 0 \\
+0 & 0 & 1 & -2 & \ddots & \vdots \\
+\vdots & \vdots & \vdots & \ddots & \ddots & 1 \\
+0 & 0 & 0 & \cdots & 1 & -2
+\end{matrix}
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+\begin{matrix}
+-2 & 1 & 0 & 0 & \cdots & 0 \\
+1 & -2 & 1 & 0 & \cdots & 0 \\
+0 & 1 & -2 & 1 & \cdots & 0 \\
+0 & 0 & 1 & -2 & \ddots & \vdots \\
+\vdots & \vdots & \vdots & \ddots & \ddots & 1 \\
+0 & 0 & 0 & \cdots & 1 & -2
+\end{matrix}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
 
 
 
