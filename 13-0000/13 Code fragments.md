@@ -392,7 +392,7 @@ GitHub supports syntax highlighting for many programming languages, the followin
 | <sup>GN for Ninja</sup> | <sup>`gn, gni`</sup> | <sup>PostgreSQL & PL/pgSQL</sup> | <sup>`pgsql, postgre`</sup> | <sup></sup> | <sup></sup> |
 | <sup>Go</sup> | <sup>`go, golang`</sup> | <sup>PowerOn</sup> | <sup>`poweron, po`</sup> | <sup></sup> | <sup></sup> |
 
-*Yeah, I’ve no idea what most of them are either. Especially** `Brainfuck`.
+*Yeah, I’ve no idea what most of them are either. Especially* `Brainfuck`.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
