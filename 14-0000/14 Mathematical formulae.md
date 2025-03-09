@@ -739,6 +739,24 @@ With limits, it is like this:
 <!--- 🟥EQU TABLE END🟥 -->
 
 
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
+
+````md
+```math
+\int_{0}^{\infty}
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+\int_{0}^{\infty}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
 
 
 
