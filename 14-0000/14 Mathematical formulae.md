@@ -762,7 +762,7 @@ The braces are not always required, but where multiple limit (or super/subscript
 The following tables summarise all the LaTeX commands:
 
 <table align="center">
-<tr><td width="100">Sym</td><th width="184" align="left">Command</th><td width="100">Sym</td><th width="184" align="left">Command</th><td width="100">Sym</td><th width="184" align="left">Command</th></tr>
+<tr><td width="100" align="center">Sym</td><th width="184" align="left">Command</th><td width="100" align="center">Sym</td><th width="184" align="left">Command</th><td width="100" align="center">Sym</td><th width="184" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
 <td>
 
@@ -808,6 +808,52 @@ f’
 ```
 </td>
 <td><code>\overleftarrow{abc}</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\sqrt{abc}
+```
+</td>
+<td><code>\sqrt{abc}</code></td>
+<td>
+
+```math
+\widehat{abc}
+```
+</td>
+<td><code>\widehat{abc}</code></td>
+<td>
+
+```math
+\overbrace{abc}
+```
+</td>
+<td><code>\overbrace{abc}</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\sqrt[n]{abc}
+```
+</td>
+<td><code>\sqrt[n]{abc}</code></td>
+<td>
+
+```math
+\widetilde{abc}
+```
+</td>
+<td><code>\widetilde{abc}</code></td>
+<td>
+
+```math
+\underbrace{abc}
+```
+</td>
+<td><code>\underbrace{abc}</code></td>
 <!-- ROW END --></tr>
 </table>
 
