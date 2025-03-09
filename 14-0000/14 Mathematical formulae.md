@@ -1608,113 +1608,113 @@ Precede the first delimiter with \left and last delimiter with \right to match t
 <td>
 
 ```math
-\prod
+\prod_{def}^{abc} x_y^z
 ```
 </td>
-<td><code>\prod</code></td>
+<td><code>\prod_{def}^{abc} x_y^z</code></td>
 <td>
 
 ```math
-\bigcap
+\bigcap_{n=1}^{10}A_n
 ```
 </td>
-<td><code>\bigcap</code></td>
+<td><code>\bigcap_{n=1}^{10}A_n</code></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
 
 ```math
-\coprod
+\coprod_{n=1}^{\infty} x_y^z
 ```
 </td>
-<td><code>\coprod</code></td>
+<td><code>\coprod_{n=1}^{\infty} x_y^z</code></td>
 <td>
 
 ```math
-\bigcup
+\bigcup_{n=1}^{10}A_n
 ```
 </td>
-<td><code>\bigcup</code></td>
+<td><code>\bigcup_{n=1}^{10}A_n</code></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
 
 ```math
-\int
+\int_{0}^{\infty} x^2 dx
 ```
 </td>
-<td><code>\int</code></td>
+<td><code>\int_{0}^{\infty} x^2 dx</code></td>
 <td>
 
 ```math
-\bigoplus
+\bigoplus_{b\epsilon B}R_b
 ```
 </td>
-<td><code>\bigoplus</code></td>
+<td><code>\bigoplus_{b\epsilon B}R_b</code></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
 
 ```math
-\oint
+\oint_{c_1} \frac{-y}{x^2 +y^2}dr
 ```
 </td>
-<td><code>\oint</code></td>
+<td><code>\oint_{c_1} \frac{-y}{x^2 +y^2}dr</code></td>
 <td>
 
 ```math
-\bigotimes
+\bigotimes_{b\epsilon B}R_b
 ```
 </td>
-<td><code>\bigotimes</code></td>
+<td><code>\bigotimes_{b\epsilon B}R_b</code></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
 
 ```math
-\iint
+\iint_{w}^{k} dV
 ```
 </td>
-<td><code>\iint</code></td>
+<td><code>\iint_{w}^{k} dV</code></td>
 <td>
 
 ```math
-\bigodot
+\bigodot_{b\epsilon B}R_b
 ```
 </td>
-<td><code>\bigodot</code></td>
+<td><code>\bigodot_{b\epsilon B}R_b</code></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
 
 ```math
-\iiint
+\iiint_{w}^{k} dV
 ```
 </td>
-<td><code>\iiint</code></td>
+<td><code>\iiint_{w}^{k} dV</code></td>
 <td>
 
 ```math
-\bigvee
+\bigvee_{n=1}^{10}A_n
 ```
 </td>
-<td><code>\bigvee</code></td>
+<td><code>\bigvee_{n=1}^{10}A_n</code></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
 
 ```math
-\lim
+\lim_{x\to \infty} x^2
 ```
 </td>
-<td><code>\lim</code></td>
+<td><code>\lim_{x\to \infty} x^2</code></td>
 <td>
 
 ```math
-\bigwedge
+\bigwedge_{n=1}^{10}A_n
 ```
 </td>
-<td><code>\bigwedge</code></td>
+<td><code>\bigwedge_{n=1}^{10}A_n</code></td>
 <!-- ROW END --></tr>
 </table><br><br><br>
 
