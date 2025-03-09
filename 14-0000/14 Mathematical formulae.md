@@ -762,30 +762,52 @@ The braces are not always required, but where multiple limit (or super/subscript
 The following tables summarise all the LaTeX commands:
 
 <table align="center">
-<tr><th width="184" align="right">Command</th><th width="100">Sym</th><th width="184" align="right">Command</th><th width="100">Sym</th><th width="184" align="right">Command</th><th width="100">Sym</th></tr>
+<tr><th width="100">Sym</th><th width="184" align="left">Command</th><th width="100">Sym</th><th width="184" align="left">Command</th><th width="100">Sym</th><th width="184" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
-<td><code>\frac{abc}{xyz}</code></td>
 <td>
 
 ```math
 \frac{abc}{xyz}
 ```
 </td>
-<td><code>\overline{abc}</code></td>
+<td><code>\frac{abc}{xyz}</code></td>
 <td>
 
 ```math
 \overline{abc}
 ```
 </td>
-<td><code>\overrightarrow{abc}</code></td>
+<td><code>\overline{abc}</code></td>
 <td>
 
 ```math
 \overrightarrow{abc}
 ```
 </td>
+<td><code>\overrightarrow{abc}</code></td>
 <!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+f’
+```
+</td>
+<td><code>f’</code></td>
+<td>
+
+```math
+\overline{abc}
+```
+</td>
+<td><code>\overline{abc}</code></td>
+<td>
+
+```math
+\overrightarrow{abc}
+```
+</td>
+<td><code>\overrightarrow{abc}</code></td>
 <!-- ROW END --></tr>
 </table>
 
