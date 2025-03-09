@@ -672,7 +672,7 @@ Various characters (Greek characters, symbols &c.) have their own commands:
 ```
 ````
 <p> </p></td></tr>
-</table><br>
+</table><br><br>
 
 ```math
 \tau\epsilon\chi
