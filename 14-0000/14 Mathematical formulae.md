@@ -1425,9 +1425,28 @@ f’
 <!-- ROW END --></tr>
 </table><br><br><br>
 
+Precede the first delimiter with \left and last delimiter with \right to match the height of their content (note \left and \right must be paired). E.g.:
 
 
+<table align="center">
+<tr><td width="100" align="center">Sym</td><th width="328" align="left">Command</th><td width="100" align="center">Sym</td><th width="328" align="left">Command</th></tr>
+<!--DATA ROW --><tr>
+<td>
 
+```math
+\left(1-\frac{a}{b}\right)
+```
+</td>
+<td><code>\left(1-\frac{a}{b}\right)</code></td>
+<td>
+
+```math
+\overline{abc}
+```
+</td>
+<td><code>\overline{abc}</code></td>
+<!-- ROW END --></tr>
+</table><br><br><br>
 
 
 
