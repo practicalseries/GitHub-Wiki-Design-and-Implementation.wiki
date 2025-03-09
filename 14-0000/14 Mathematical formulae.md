@@ -680,7 +680,7 @@ Various characters (Greek characters, symbols &c.) have their own commands:
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
-
+Superscript characters are preceded with `^` and subscript with `_`. Thes can also be used for limits on operators:
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
