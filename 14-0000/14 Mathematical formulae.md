@@ -832,7 +832,7 @@ f’
 </td>
 <td><code>\overbrace{abc}</code></td>
 <!-- ROW END --></tr>
-<!--DATA ROW --><tr>
+<!--DATA ROW --><tr height="200">
 <td>
 
 ```math
