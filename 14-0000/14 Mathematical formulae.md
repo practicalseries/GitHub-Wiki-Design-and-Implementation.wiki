@@ -1569,10 +1569,10 @@ Precede the first delimiter with \left and last delimiter with \right to match t
 <td>
 
 ```math
-\sum
+\lim
 ```
 </td>
-<td><code>\sum</code></td>
+<td><code>\lim</code></td>
 <td>
 
 ```math
