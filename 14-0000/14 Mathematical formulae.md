@@ -199,42 +199,51 @@ The following section gives some insights into the LaTeX equation syntax, this s
 
 <table name="t-e01" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th width="567"  align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th width="850"  align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
+</table>
 <!-- MD row -->     <tr><td align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
 
+<!--- 🔴EQU TABLE START🔴 -->
+<table name="t-e01" align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
+
 ````md
 ```math
 f(x)=(x+a)(x+b)
 ```
 ````
-<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-<br><br>
+<p> </p></td></tr>
+</table><br>
 
 ```math
 f(x)=(x+a)(x+b)
 ```
 <br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
 
-<!--- EQU TABLE START -->
-<table name="t-e02" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- MD row -->     <tr><td width="567"  align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
+<!--- 🔴EQU TABLE START🔴 -->
+<table name="t-e02" align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
 
 ````md
 ```math
 \cos(2\theta\phi) = \cos^2 \theta\phi - \sin^2 \theta\phi
 ```
 ````
-<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</table><br>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+<p> </p></td></tr>
+</table><br>
 
 ```math
 \cos(2\theta\phi) = \cos^2 \theta\phi - \sin^2 \theta\phi
 ```
 <br clear="all">
-<!--- EQU TABLE END -->
+<!--- 🟥EQU TABLE END🟥 -->
+
+
+
+
+
 
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e03" align="left">
