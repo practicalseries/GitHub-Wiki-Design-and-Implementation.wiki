@@ -682,6 +682,72 @@ Various characters (Greek characters, symbols &c.) have their own commands:
 
 Superscript characters are preceded with `^` and subscript with `_`. Thes can also be used for limits on operators:
 
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
+
+````md
+```math
+a^b
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+a^b
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
+
+````md
+```math
+a_b
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+a_b
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
