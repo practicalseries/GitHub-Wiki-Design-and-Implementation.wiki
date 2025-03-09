@@ -1469,6 +1469,134 @@ Precede the first delimiter with \left and last delimiter with \right to match t
 </td>
 <td><code>\biguplus</code></td>
 <!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\prod
+```
+</td>
+<td><code>\prod</code></td>
+<td>
+
+```math
+\bigcap
+```
+</td>
+<td><code>\bigcap</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\coprod
+```
+</td>
+<td><code>\coprod</code></td>
+<td>
+
+```math
+\bigcup
+```
+</td>
+<td><code>\bigcup</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\int
+```
+</td>
+<td><code>\int</code></td>
+<td>
+
+```math
+\bigoplus
+```
+</td>
+<td><code>\bigoplus</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\oint
+```
+</td>
+<td><code>\oint</code></td>
+<td>
+
+```math
+\bigotimes
+```
+</td>
+<td><code>\bigotimes</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\iint
+```
+</td>
+<td><code>\iint</code></td>
+<td>
+
+```math
+\bigodot
+```
+</td>
+<td><code>\bigodot</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\iiint
+```
+</td>
+<td><code>\iiint</code></td>
+<td>
+
+```math
+\bigvee
+```
+</td>
+<td><code>\bigvee</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\sum
+```
+</td>
+<td><code>\sum</code></td>
+<td>
+
+```math
+\lim
+```
+</td>
+<td><code>\lim</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\sum
+```
+</td>
+<td><code>\sum</code></td>
+<td>
+
+```math
+\bigwedge
+```
+</td>
+<td><code>\bigwedge</code></td>
+<!-- ROW END --></tr>
 </table><br><br><br>
 
 
