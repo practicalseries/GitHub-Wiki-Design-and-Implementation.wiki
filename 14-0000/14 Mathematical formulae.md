@@ -800,73 +800,153 @@ The following tables summarise all the LaTeX commands:
 <td>
 
 ```math
-f’
+\beta
 ```
 </td>
-<td><code>f’</code></td>
+<td><code>\beta</code></td>
 <td>
 
 ```math
-\underline{abc}
+\iota
 ```
 </td>
-<td><code>\underline{abc}</code></td>
+<td><code>\iota</code></td>
 <td>
 
 ```math
-\overleftarrow{abc}
+\phi
 ```
 </td>
-<td><code>\overleftarrow{abc}</code></td>
+<td><code>\phi</code></td>
+<td>
+
+```math
+\tau
+```
+</td>
+<td><code>\tau</code></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
 
 ```math
-\sqrt{abc}
+\chi
 ```
 </td>
-<td><code>\sqrt{abc}</code></td>
+<td><code>\chi</code></td>
 <td>
 
 ```math
-\widehat{abc}
+\kappa
 ```
 </td>
-<td><code>\widehat{abc}</code></td>
+<td><code>\kappa</code></td>
 <td>
 
 ```math
-\overbrace{abc}
+\varphi
 ```
 </td>
-<td><code>\overbrace{abc}</code></td>
-<!-- ROW END --></tr>
+<td><code>\varphi</code></td>
+<td>
+
+```math
+\theta
+```
+</td>
+<td><code>\theta</code></td>
+<!-- ROW END --></tr></table>
 <!--DATA ROW --><tr>
 <td>
 
 ```math
-\sqrt[n]{abc}
+\delta
 ```
 </td>
-<td><code>\sqrt[n]{abc}</code></td>
+<td><code>\delta</code></td>
 <td>
 
 ```math
-\widetilde{abc}
+\lambda
 ```
 </td>
-<td><code>\widetilde{abc}</code></td>
+<td><code>\lambda</code></td>
 <td>
 
 ```math
-\underbrace{abc}
+\pi
 ```
 </td>
-<td><code>\underbrace{abc}</code></td>
-<!-- ROW END --></tr>
+<td><code>\pi</code></td>
+<td>
+
+```math
+\upsilon
+```
+</td>
+<td><code>\upsilon</code></td>
+<!-- ROW END --></tr></table>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\epsilon
+```
+</td>
+<td><code>\epsilon</code></td>
+<td>
+
+```math
+\mu
+```
+</td>
+<td><code>\mu</code></td>
+<td>
+
+```math
+\psi
+```
+</td>
+<td><code>\psi</code></td>
+<td>
+
+```math
+\xi
+```
+</td>
+<td><code>\xi</code></td>
+<!-- ROW END --></tr></table>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\eta
+```
+</td>
+<td><code>\eta</code></td>
+<td>
+
+```math
+\nu
+```
+</td>
+<td><code>\nu</code></td>
+<td>
+
+```math
+\rho
+```
+</td>
+<td><code>\rho</code></td>
+<td>
+
+```math
+\zeta
+```
+</td>
+<td><code>\zeta</code></td>
+<!-- ROW END --></tr></table>
 </table>
-
 
 #### <!--       🟥H4🟥--><u>Mathematical constructions<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
