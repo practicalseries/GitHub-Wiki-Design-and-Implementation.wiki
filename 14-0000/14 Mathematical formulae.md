@@ -948,6 +948,164 @@ The following tables summarise all the LaTeX commands:
 <!-- ROW END --></tr>
 </table>
 
+
+
+
+#### <!--       🟥H4🟥--><u>Greek uppercase, variations and Hebrew<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table align="center">
+<tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\Delta
+```
+</td>
+<td><code>\Delta</code></td>
+<td>
+
+```math
+\Psi
+```
+</td>
+<td><code>\Psi</code></td>
+<td>
+
+```math
+\varepsilon
+```
+</td>
+<td><code>\varepsilon</code></td>
+<td>
+
+```math
+\aleph
+```
+</td>
+<td><code>\aleph</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\Gamma
+```
+</td>
+<td><code>\Gamma</code></td>
+<td>
+
+```math
+\Sigma
+```
+</td>
+<td><code>\Sigma</code></td>
+<td>
+
+```math
+\varkappa
+```
+</td>
+<td><code>\varkappa</code></td>
+<td>
+
+```math
+\beth
+```
+</td>
+<td><code>\beth</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\Lambda
+```
+</td>
+<td><code>\Lambda</code></td>
+<td>
+
+```math
+\Theta
+```
+</td>
+<td><code>\Theta</code></td>
+<td>
+
+```math
+\Phi
+```
+</td>
+<td><code>\Phi</code></td>
+<td>
+
+```math
+\daleth
+```
+</td>
+<td><code>\daleth</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\Omega
+```
+</td>
+<td><code>\Omega</code></td>
+<td>
+
+```math
+\Upsilon
+```
+</td>
+<td><code>\Upsilon</code></td>
+<td>
+
+```math
+\Pi
+```
+</td>
+<td><code>\Pi</code></td>
+<td>
+
+```math
+\gimel
+```
+</td>
+<td><code>\gimel</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\Xi
+```
+</td>
+<td><code>\Xi</code></td>
+<td>
+
+```math
+\vartheta
+```
+</td>
+<td><code>\vartheta</code></td>
+<td>
+
+```math
+\varepsilon
+```
+</td>
+<td><code>\varepsilon</code></td>
+<td>
+
+</td>
+<td></td>
+<!-- ROW END --></tr>
+</table>
+
+
+
 #### <!--       🟥H4🟥--><u>Mathematical constructions<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 <table align="center">
