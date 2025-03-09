@@ -1238,151 +1238,190 @@ f’
 <td>
 
 ```math
-\beta
+\vert
 ```
 </td>
-<td><code>\beta</code></td>
+<td><code>\vert</code></td>
 <td>
 
 ```math
-\iota
+\}
 ```
 </td>
-<td><code>\iota</code></td>
+<td><code>\}</code></td>
 <td>
 
 ```math
-\phi
+\uparrow
 ```
 </td>
-<td><code>\phi</code></td>
+<td><code>\uparrow</code></td>
 <td>
 
 ```math
-\tau
+\backslash
 ```
 </td>
-<td><code>\tau</code></td>
+<td><code>\backslash</code></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
 
 ```math
-\chi
+\Vert
 ```
 </td>
-<td><code>\chi</code></td>
+<td><code>\Vert</code></td>
 <td>
 
 ```math
-\kappa
+\langle
 ```
 </td>
-<td><code>\kappa</code></td>
+<td><code>\langle</code></td>
 <td>
 
 ```math
-\varphi
+\Downarrow
 ```
 </td>
-<td><code>\varphi</code></td>
+<td><code>\Downarrow</code></td>
 <td>
 
-```math
-\theta
-```
 </td>
-<td><code>\theta</code></td>
+<td></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
 
 ```math
-\delta
+(
 ```
 </td>
-<td><code>\delta</code></td>
+<td><code>(</code></td>
 <td>
 
 ```math
-\lambda
+\rangle
 ```
 </td>
-<td><code>\lambda</code></td>
+<td><code>\rangle</code></td>
 <td>
 
 ```math
-\pi
+\downarrow
 ```
 </td>
-<td><code>\pi</code></td>
+<td><code>\downarrow</code></td>
 <td>
 
-```math
-\upsilon
-```
 </td>
-<td><code>\upsilon</code></td>
+<td></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
 
 ```math
-\epsilon
+)
 ```
 </td>
-<td><code>\epsilon</code></td>
+<td><code>)</code></td>
 <td>
 
 ```math
-\mu
+\lfloor
 ```
 </td>
-<td><code>\mu</code></td>
+<td><code>\lfloor</code></td>
 <td>
 
 ```math
-\psi
+\llcorner
 ```
 </td>
-<td><code>\psi</code></td>
+<td><code>\llcorner</code></td>
 <td>
 
-```math
-\xi
-```
 </td>
-<td><code>\xi</code></td>
+<td></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
 
 ```math
-\eta
+[
 ```
 </td>
-<td><code>\eta</code></td>
+<td><code>[</code></td>
 <td>
 
 ```math
-\nu
+\rfloor
 ```
 </td>
-<td><code>\nu</code></td>
+<td><code>\rfloor</code></td>
 <td>
 
 ```math
-\rho
+\lrcorner
 ```
 </td>
-<td><code>\rho</code></td>
+<td><code>\lrcorner</code></td>
+<td>
+
+</td>
+<td></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
 <td>
 
 ```math
-\zeta
+]
 ```
 </td>
-<td><code>\zeta</code></td>
+<td><code>]</code></td>
+<td>
+
+```math
+\lceil
+```
+</td>
+<td><code>\lceil</code></td>
+<td>
+
+```math
+\llcorner
+```
+</td>
+<td><code>\ulcorner</code></td>
+<td>
+
+</td>
+<td></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+</td>
+<td></td>
+<td>
+
+```math
+\rceil
+```
+</td>
+<td><code>\rceil</code></td>
+<td>
+
+```math
+\urcorner
+```
+</td>
+<td><code>\urcorner</code></td>
+<td>
+
+</td>
+<td></td>
 <!-- ROW END --></tr>
 </table><br><br><br>
 
