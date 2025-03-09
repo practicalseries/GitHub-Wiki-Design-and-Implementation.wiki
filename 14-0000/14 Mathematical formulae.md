@@ -762,7 +762,7 @@ The braces are not always required, but where multiple limit (or super/subscript
 The following tables summarise all the LaTeX commands:
 
 <table align="center">
-<tr><th width="100">Sym</th><th width="184" align="left">Command</th><th width="100">Sym</th><th width="184" align="left">Command</th><th width="100">Sym</th><th width="184" align="left">Command</th></tr>
+<tr><td width="100">Sym</td><th width="184" align="left">Command</th><td width="100">Sym</td><th width="184" align="left">Command</th><td width="100">Sym</td><th width="184" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
 <td>
 
@@ -797,17 +797,17 @@ f’
 <td>
 
 ```math
-\overline{abc}
+\underline{abc}
 ```
 </td>
-<td><code>\overline{abc}</code></td>
+<td><code>\underline{abc}</code></td>
 <td>
 
 ```math
-\overrightarrow{abc}
+\overleftarrow{abc}
 ```
 </td>
-<td><code>\overrightarrow{abc}</code></td>
+<td><code>\overleftarrow{abc}</code></td>
 <!-- ROW END --></tr>
 </table>
 
