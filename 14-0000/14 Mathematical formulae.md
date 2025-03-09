@@ -757,14 +757,18 @@ With limits, it is like this:
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
+The braces are not always required, but where multiple limit (or super/subscript) terms are used, it is best to put the braces around everything that should be a limit or super/subscript.
 
+The following tables summarise all the LaTeX commands:
 
-
-
-
-
-
-
+<table>
+<td>
+```math
+\frac{abc}{xyz}
+```
+</td>
+<td><code>\frac{abc}{xyz}</code></td>
+</table>
 
 
 
