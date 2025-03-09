@@ -1718,6 +1718,251 @@ Precede the first delimiter with \left and last delimiter with \right to match t
 <!-- ROW END --></tr>
 </table><br><br><br>
 
+#### <!--       🟥H4🟥--><u>Standard functions<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table align="center">
+<tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\arccos
+```
+</td>
+<td><code>\arccos</code></td>
+<td>
+
+```math
+\arcsin
+```
+</td>
+<td><code>\arcsin</code></td>
+<td>
+
+```math
+\arctan
+```
+</td>
+<td><code>\arctan</code></td>
+<td>
+
+```math
+\arg
+```
+</td>
+<td><code>\arg</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\cos
+```
+</td>
+<td><code>\cos</code></td>
+<td>
+
+```math
+\cosh
+```
+</td>
+<td><code>\cosh</code></td>
+<td>
+
+```math
+\cot
+```
+</td>
+<td><code>\cot</code></td>
+<td>
+
+```math
+\coth
+```
+</td>
+<td><code>\coth</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\csc
+```
+</td>
+<td><code>\csc</code></td>
+<td>
+
+```math
+\deg
+```
+</td>
+<td><code>\deg</code></td>
+<td>
+
+```math
+\det
+```
+</td>
+<td><code>\det</code></td>
+<td>
+
+```math
+\dim
+```
+</td>
+<td><code>\dim</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\exp
+```
+</td>
+<td><code>\exp</code></td>
+<td>
+
+```math
+\gcd
+```
+</td>
+<td><code>\gcd</code></td>
+<td>
+
+```math
+\hom
+```
+</td>
+<td><code>\hom</code></td>
+<td>
+
+```math
+\inf
+```
+</td>
+<td><code>\inf</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\ker
+```
+</td>
+<td><code>\ker</code></td>
+<td>
+
+```math
+\lg
+```
+</td>
+<td><code>\lg</code></td>
+<td>
+
+```math
+\lim
+```
+</td>
+<td><code>\lim</code></td>
+<td>
+
+```math
+\liminf
+```
+</td>
+<td><code>liminf</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\limsup
+```
+</td>
+<td><code>\limsup</code></td>
+<td>
+
+```math
+\ln
+```
+</td>
+<td><code>\ln</code></td>
+<td>
+
+```math
+\log
+```
+</td>
+<td><code>\log</code></td>
+<td>
+
+```math
+\max
+```
+</td>
+<td><code>\max</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\min
+```
+</td>
+<td><code>\min</code></td>
+<td>
+
+```math
+\Pr
+```
+</td>
+<td><code>\Pr</code></td>
+<td>
+
+```math
+\sec
+```
+</td>
+<td><code>\sec</code></td>
+<td>
+
+```math
+\sin
+```
+</td>
+<td><code>\sin</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\sinh
+```
+</td>
+<td><code>\sinh</code></td>
+<td>
+
+```math
+\sup
+```
+</td>
+<td><code>\sup</code></td>
+<td>
+
+```math
+\tan
+```
+</td>
+<td><code>\tan</code></td>
+<td>
+
+```math
+\tanh
+```
+</td>
+<td><code>\tanh</code></td>
+<!-- ROW END --></tr>
+</table><br><br><br>
 
 
 
