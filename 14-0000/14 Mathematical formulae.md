@@ -202,7 +202,7 @@ The following section gives some insights into the LaTeX equation syntax, this s
                         <th width="850">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 </table>
-<!-- MD row -->     <tr><td align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
+<br clear="all">
 
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e01" align="left">
