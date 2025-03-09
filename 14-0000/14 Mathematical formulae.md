@@ -241,11 +241,6 @@ f(x)=(x+a)(x+b)
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
-
-
-
-
-
 <!--- 🔴EQU TABLE START🔴 -->
 <table name="t-e03" align="left">
 <!-- MD row -->     <tr><td width="567"  align="left">
@@ -548,18 +543,58 @@ e^x = 1 + x + \frac{x^2}{2} + \cdots = \sum_{n\geq 0} \frac{x^n}{n!}
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 14.5<!--     🟥H2🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">LaTeX syntax
+
+LaTeX isn’t quite as intuitive as AsciiMath, but the more you use it, the more you begin to understand it.
+
+LaTeX uses some mathematical operators: `+`, `-`, `=`, and brackets and parenthesis `[]`, `()` directly, just by typing them on a keyboard. Other things are entered as commands: `\sqrt` these always start with a backslash character.
 
 
+Some commands have arguments, these are encompassed in braces `{}`. For example the fraction is in the form:
 
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
 
+````md
+```math
+\frac{a}{a+b}
+```
+````
+<p> </p></td></tr>
+</table><br>
 
+```math
+\frac{a}{a+b}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
 
+Everything in the first pair of braces is numerator (top of the fraction) and everything in the second pair of braces is the denominator (bottom of the fraction).
 
+Brackets and parenthesis do not by default expand vertically to encompass whatever is inside them:
 
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
 
+````md
+```math
+x=(1-\frac{a}{b})
+```
+````
+<p> </p></td></tr>
+</table><br>
 
-
-
+```math
+x=(1-\frac{a}{b})
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
 
 
 
