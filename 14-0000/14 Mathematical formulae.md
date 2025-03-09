@@ -1423,7 +1423,7 @@ f’
 </td>
 <td></td>
 <!-- ROW END --></tr>
-</table><br><br><br>
+</table>
 
 Precede the first delimiter with \left and last delimiter with \right to match the height of their content (note \left and \right must be paired). E.g.:
 
@@ -1447,6 +1447,30 @@ Precede the first delimiter with \left and last delimiter with \right to match t
 <td><code>\left[1-\frac{a}{b}\right]</code></td>
 <!-- ROW END --></tr>
 </table><br><br><br>
+
+#### <!--       🟥H4🟥--><u>Variable sized symbols<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+
+<table align="center">
+<tr><td width="100" align="center">Sym</td><th width="328" align="left">Command</th><td width="100" align="center">Sym</td><th width="328" align="left">Command</th></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\sum
+```
+</td>
+<td><code>\sum</code></td>
+<td>
+
+```math
+\biguplus
+```
+</td>
+<td><code>\biguplus</code></td>
+<!-- ROW END --></tr>
+</table><br><br><br>
+
 
 
 
