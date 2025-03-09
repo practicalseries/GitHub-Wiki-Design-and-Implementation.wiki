@@ -761,30 +761,31 @@ The braces are not always required, but where multiple limit (or super/subscript
 
 The following tables summarise all the LaTeX commands:
 
-<table>
-<tr><th width="100">Sym</th><th width="184">Command</th><th width="100">Sym</th><th width="184">Command</th><th width="100">Sym</th><th width="184">Command</th></tr>
+<table align="center">
+<tr><th width="184" align="left">Command</th><th width="100">Sym</th><th width="184" align="left">Command</th><th width="100">Sym</th><th width="184" align="left">Command</th><th width="100">Sym</th></tr>
 <!--DATA ROW --><tr>
+<td><code>\frac{abc}{xyz}</code></td>
 <td>
 
 ```math
 \frac{abc}{xyz}
 ```
 </td>
-<td><code>\frac{abc}{xyz}</code></td>
+<td><code>\overline{abc}</code></td>
 <td>
 
 ```math
 \overline{abc}
 ```
 </td>
-<td><code>\overline{abc}</code></td>
+<td><code>\overrightarrow{abc}</code></td>
 <td>
 
 ```math
 \overrightarrow{abc}
 ```
 </td>
-<td><code>\overrightarrow{abc}</code></td>
+<!-- ROW END --></tr>
 <!-- ROW END --></tr>
 </table>
 
