@@ -659,7 +659,26 @@ x=\left\{1-\frac{a}{b}\right\}
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
+Various characters (Greek characters, symbols &c.) have their own commands:
 
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
+
+````md
+```math
+\tau\epsilon\chi
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+\tau\epsilon\chi
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
 
 
 
