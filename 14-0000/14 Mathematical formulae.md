@@ -946,10 +946,7 @@ The following tables summarise all the LaTeX commands:
 </td>
 <td><code>\zeta</code></td>
 <!-- ROW END --></tr>
-</table>
-
-
-
+</table><br><br><br>
 
 #### <!--       🟥H4🟥--><u>Greek uppercase, variations and Hebrew<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
@@ -1102,9 +1099,7 @@ The following tables summarise all the LaTeX commands:
 </td>
 <td></td>
 <!-- ROW END --></tr>
-</table>
-
-
+</table><br><br><br>
 
 #### <!--       🟥H4🟥--><u>Mathematical constructions<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
@@ -1202,7 +1197,194 @@ f’
 </td>
 <td><code>\underbrace{abc}</code></td>
 <!-- ROW END --></tr>
-</table>
+</table><br><br><br>
+
+
+#### <!--       🟥H4🟥--><u>Variable sized delimiters<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table align="center">
+<tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+|
+```
+</td>
+<td><code>|</code></td>
+<td>
+
+```math
+\{
+```
+</td>
+<td><code>\{</code></td>
+<td>
+
+```math
+\Uparrow
+```
+</td>
+<td><code>\Uparrow</code></td>
+<td>
+
+```math
+/
+```
+</td>
+<td><code>/</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\beta
+```
+</td>
+<td><code>\beta</code></td>
+<td>
+
+```math
+\iota
+```
+</td>
+<td><code>\iota</code></td>
+<td>
+
+```math
+\phi
+```
+</td>
+<td><code>\phi</code></td>
+<td>
+
+```math
+\tau
+```
+</td>
+<td><code>\tau</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\chi
+```
+</td>
+<td><code>\chi</code></td>
+<td>
+
+```math
+\kappa
+```
+</td>
+<td><code>\kappa</code></td>
+<td>
+
+```math
+\varphi
+```
+</td>
+<td><code>\varphi</code></td>
+<td>
+
+```math
+\theta
+```
+</td>
+<td><code>\theta</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\delta
+```
+</td>
+<td><code>\delta</code></td>
+<td>
+
+```math
+\lambda
+```
+</td>
+<td><code>\lambda</code></td>
+<td>
+
+```math
+\pi
+```
+</td>
+<td><code>\pi</code></td>
+<td>
+
+```math
+\upsilon
+```
+</td>
+<td><code>\upsilon</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\epsilon
+```
+</td>
+<td><code>\epsilon</code></td>
+<td>
+
+```math
+\mu
+```
+</td>
+<td><code>\mu</code></td>
+<td>
+
+```math
+\psi
+```
+</td>
+<td><code>\psi</code></td>
+<td>
+
+```math
+\xi
+```
+</td>
+<td><code>\xi</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\eta
+```
+</td>
+<td><code>\eta</code></td>
+<td>
+
+```math
+\nu
+```
+</td>
+<td><code>\nu</code></td>
+<td>
+
+```math
+\rho
+```
+</td>
+<td><code>\rho</code></td>
+<td>
+
+```math
+\zeta
+```
+</td>
+<td><code>\zeta</code></td>
+<!-- ROW END --></tr>
+</table><br><br><br>
 
 
 
