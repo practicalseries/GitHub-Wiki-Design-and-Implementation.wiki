@@ -199,7 +199,7 @@ The following section gives some insights into the LaTeX equation syntax, this s
 
 <table name="t-e01" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th width="850"  align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th width="850">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
 </table>
 <!-- MD row -->     <tr><td align="left"><!-- 🔴MARKDOWN BELOW🔴 -->
