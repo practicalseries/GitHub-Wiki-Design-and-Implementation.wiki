@@ -855,7 +855,7 @@ The following tables summarise all the LaTeX commands:
 ```
 </td>
 <td><code>\theta</code></td>
-<!-- ROW END --></tr></table>
+<!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
 
@@ -885,7 +885,7 @@ The following tables summarise all the LaTeX commands:
 ```
 </td>
 <td><code>\upsilon</code></td>
-<!-- ROW END --></tr></table>
+<!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
 
@@ -915,7 +915,7 @@ The following tables summarise all the LaTeX commands:
 ```
 </td>
 <td><code>\xi</code></td>
-<!-- ROW END --></tr></table>
+<!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
 
@@ -945,7 +945,7 @@ The following tables summarise all the LaTeX commands:
 ```
 </td>
 <td><code>\zeta</code></td>
-<!-- ROW END --></tr></table>
+<!-- ROW END --></tr>
 </table>
 
 #### <!--       🟥H4🟥--><u>Mathematical constructions<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
