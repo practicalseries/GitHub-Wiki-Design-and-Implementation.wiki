@@ -763,6 +763,7 @@ The following tables summarise all the LaTeX commands:
 
 <table>
 <td>
+
 ```math
 \frac{abc}{xyz}
 ```
