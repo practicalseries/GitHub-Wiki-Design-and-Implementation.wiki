@@ -596,8 +596,68 @@ x=(1-\frac{a}{b})
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
+Here, the parentheses remain small and the fraction extends above and below it.
+
+To make brackets and parenthesis resize, precede the left bracket/parenthesis with `\left` and the right bracket/parenthesis with `\right`:
 
 
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
+
+````md
+```math
+x=\left(1-\frac{a}{b}\right)
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+x=\left(1-\frac{a}{b}\right)
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+To use braces (instead of brackets or parentheses), precede the brace with a backslash:
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
+
+````md
+```math
+x=\{1-\frac{a}{b}\}
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+x=\{1-\frac{a}{b}\}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+\left and \right: work in the same way as before:
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><td width="567"  align="left">
+
+````md
+```math
+x=\left\{1-\frac{a}{b}\right\}
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+x=\left\{1-\frac{a}{b}\right\}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
 
 
 
