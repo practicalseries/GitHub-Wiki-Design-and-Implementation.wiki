@@ -1441,7 +1441,7 @@ Precede the first delimiter with \left and last delimiter with \right to match t
 <td>
 
 ```math
-\overline{abc}
+\left[1-\frac{a}{b}\right]
 ```
 </td>
 <td><code>\overline{abc}</code></td>
