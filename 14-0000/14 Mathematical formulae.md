@@ -761,6 +761,115 @@ The braces are not always required, but where multiple limit (or super/subscript
 
 The following tables summarise all the LaTeX commands:
 
+
+#### <!--       🟥H4🟥--><u>Greek lowercase<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table align="center">
+<tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\alpha
+```
+</td>
+<td><code>\alpha</code></td>
+<td>
+
+```math
+\gamma
+```
+</td>
+<td><code>\gamma</code></td>
+<td>
+
+```math
+\omega
+```
+</td>
+<td><code>\omega</code></td>
+<td>
+
+```math
+\sigma
+```
+</td>
+<td><code>\sigma</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+f’
+```
+</td>
+<td><code>f’</code></td>
+<td>
+
+```math
+\underline{abc}
+```
+</td>
+<td><code>\underline{abc}</code></td>
+<td>
+
+```math
+\overleftarrow{abc}
+```
+</td>
+<td><code>\overleftarrow{abc}</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\sqrt{abc}
+```
+</td>
+<td><code>\sqrt{abc}</code></td>
+<td>
+
+```math
+\widehat{abc}
+```
+</td>
+<td><code>\widehat{abc}</code></td>
+<td>
+
+```math
+\overbrace{abc}
+```
+</td>
+<td><code>\overbrace{abc}</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\sqrt[n]{abc}
+```
+</td>
+<td><code>\sqrt[n]{abc}</code></td>
+<td>
+
+```math
+\widetilde{abc}
+```
+</td>
+<td><code>\widetilde{abc}</code></td>
+<td>
+
+```math
+\underbrace{abc}
+```
+</td>
+<td><code>\underbrace{abc}</code></td>
+<!-- ROW END --></tr>
+</table>
+
+
+#### <!--       🟥H4🟥--><u>Mathematical constructions<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
 <table align="center">
 <tr><td width="100" align="center">Sym</td><th width="184" align="left">Command</th><td width="100" align="center">Sym</td><th width="184" align="left">Command</th><td width="100" align="center">Sym</td><th width="184" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
@@ -832,7 +941,7 @@ f’
 </td>
 <td><code>\overbrace{abc}</code></td>
 <!-- ROW END --></tr>
-<!--DATA ROW --><tr height="200">
+<!--DATA ROW --><tr>
 <td>
 
 ```math
