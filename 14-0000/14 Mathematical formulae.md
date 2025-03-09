@@ -692,7 +692,7 @@ a^b
 ```
 ````
 <p> </p></td></tr>
-</table><br>
+</table><br><br>
 
 ```math
 a^b
@@ -710,7 +710,7 @@ a_b
 ```
 ````
 <p> </p></td></tr>
-</table><br>
+</table><br><br>
 
 ```math
 a_b
