@@ -5317,7 +5317,7 @@ ${\text{EXAMPLE}}$
 The `\text{}` command can be a bit hit and miss with spaces, to make sure that a space is definitely shown, precede it with a backslash (`\ `). I.e. backslash space. 
 
 <table align="center">
-<tr><td width="200" align="center">Sym</td><th width="650" align="left">Command</th></tr>
+<tr><td width="200" align="center">Sym</td><th width="690" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
 <td>
 
