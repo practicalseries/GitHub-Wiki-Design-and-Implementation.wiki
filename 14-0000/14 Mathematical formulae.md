@@ -5320,7 +5320,7 @@ The `\text{}` command can be a bit hit and miss with spaces, to make sure that a
 <tr><td width="130" align="center">Sym</td><th width="760" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
 <td>
-${\text{EXAMPLE\ TEXT\SPACE EXAMPLE}}$
+${\text{EXAMPLE\ TEXT \SPACE EXAMPLE}}$
 </td>
 <td><code>\text{EXAMPLE\ TEXT\SPACE EXAMPLE}</code></td>
 <!-- ROW END --></tr>
