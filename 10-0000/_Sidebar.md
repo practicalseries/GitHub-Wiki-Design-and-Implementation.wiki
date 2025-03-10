@@ -39,6 +39,10 @@ licence
 10-tables
 11-images
 11.05-images
+12-contents,-collapsible-content-and-footnotes
+13-code-fragments
+14-mathematical-formulae
+15-navigation-bars,-badges-and-buttons
 -->
 
 <details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->

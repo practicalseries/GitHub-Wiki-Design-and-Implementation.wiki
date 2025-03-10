@@ -42,7 +42,9 @@ licence
 12-contents,-collapsible-content-and-footnotes
 13-code-fragments
 14-mathematical-formulae
+15-navigation-bars,-badges-and-buttons
 -->
+
 
 <details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
 <summary>&emsp;&ensp;&nbsp;<a href="home"><!-- HEAD -->Home</a>
