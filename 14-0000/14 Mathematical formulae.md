@@ -5033,7 +5033,7 @@ To change the font size, use the command below, everything following the command
 <td>
 
 ```math
-\scriptscriptstyle test{Lorem\ ipsum}
+\scriptscriptstyle \text{Lorem\ ipsum}
 ```
 </td>
 </tr>
