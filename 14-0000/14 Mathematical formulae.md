@@ -37,7 +37,7 @@ $x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
 
 $\Large x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
 
-<br>
+
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 14.1 &mdash; GitHub Wiki rendering of a mathematical formulae
