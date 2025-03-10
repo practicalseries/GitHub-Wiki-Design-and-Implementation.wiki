@@ -116,7 +116,7 @@ The normal delimiter for an inline equation is `${...}$` . An alternative is to 
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
 
-## 14.2<!--     🟥H2🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">A formula block
+## 14.3<!--     🟥H2🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">A formula block
 
 A formula block is an equation that appears outside any text and may span multiple lines:
 
@@ -771,7 +771,7 @@ The braces are not always required, but where multiple limit (or super/subscript
 The following tables summarise all the LaTeX commands:
 
 
-#### <!--       🟥H4🟥--><u>Greek lowercase<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+### 14.5.1<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Greek lowercase
 
 <table align="center">
 <tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
@@ -957,7 +957,7 @@ The following tables summarise all the LaTeX commands:
 <!-- ROW END --></tr>
 </table><br><br><br>
 
-#### <!--       🟥H4🟥--><u>Greek uppercase, variations and Hebrew<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+### 14.5.2<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Greek uppercase, variations and Hebrew
 
 <table align="center">
 <tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
@@ -1110,7 +1110,7 @@ The following tables summarise all the LaTeX commands:
 <!-- ROW END --></tr>
 </table><br><br><br>
 
-#### <!--       🟥H4🟥--><u>Mathematical constructions<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+### 14.5.3<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Mathematical constructions
 
 <table align="center">
 <tr><td width="100" align="center">Sym</td><th width="184" align="left">Command</th><td width="100" align="center">Sym</td><th width="184" align="left">Command</th><td width="100" align="center">Sym</td><th width="184" align="left">Command</th></tr>
@@ -1209,7 +1209,7 @@ f’
 </table><br><br><br>
 
 
-#### <!--       🟥H4🟥--><u>Variable sized delimiters<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+### 14.5.4<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Variable sized delimiters
 
 <table align="center">
 <tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
@@ -1457,7 +1457,8 @@ Precede the first delimiter with \left and last delimiter with \right to match t
 <!-- ROW END --></tr>
 </table><br><br><br>
 
-#### <!--       🟥H4🟥--><u>Variable sized symbols<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+### 14.5.5<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Variable sized symbols
 
 <table align="center">
 <tr><td width="100" align="center">Sym</td><th width="328" align="left">Command</th><td width="100" align="center">Sym</td><th width="328" align="left">Command</th></tr>
@@ -1593,7 +1594,7 @@ Precede the first delimiter with \left and last delimiter with \right to match t
 
 
 
-#### <!--       🟥H4🟥--><u>Variable sized symbols with limits<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+### 14.5.6<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Variable sized symbols with limits
 
 <table align="center">
 <tr><td width="100" align="center">Sym</td><th width="328" align="left">Command</th><td width="100" align="center">Sym</td><th width="328" align="left">Command</th></tr>
@@ -1727,7 +1728,7 @@ Precede the first delimiter with \left and last delimiter with \right to match t
 <!-- ROW END --></tr>
 </table><br><br><br>
 
-#### <!--       🟥H4🟥--><u>Standard functions<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+### 14.5.7<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Standard functions
 
 <table align="center">
 <tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
@@ -1976,7 +1977,8 @@ Precede the first delimiter with \left and last delimiter with \right to match t
 Standard functions should appear as Roman regular characters, not italics.
 <br><br><br>
 
-#### <!--       🟥H4🟥--><u>Operators and relational symbols<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+### 14.5.8<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Operators and relational symbols
+
 
 <table align="center">
 <tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
@@ -3649,7 +3651,7 @@ Standard functions should appear as Roman regular characters, not italics.
 <!-- ROW END --></tr>
 </table><br><br><br>
 
-#### <!--       🟥H4🟥--><u>Arrows<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+### 14.5.9<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Arrows
 
 <table align="center">
 <tr><td width="100" align="center">Sym</td><th width="184" align="left">Command</th><td width="100" align="center">Sym</td><th width="184" align="left">Command</th><td width="100" align="center">Sym</td><th width="184" align="left">Command</th></tr>
@@ -4188,7 +4190,8 @@ Standard functions should appear as Roman regular characters, not italics.
 <!-- ROW END --></tr>
 </table><br><br><br>
 
-#### <!--       🟥H4🟥--><u>Other symbols<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+### 14.5.10<!--  🟥H3🟥--><img width="060" height="1" src="https://psop.uk/wi-s" alt="Spacer">Other symbols
 
 <table align="center">
 <tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
@@ -4546,7 +4549,7 @@ Standard functions should appear as Roman regular characters, not italics.
 <!-- ROW END --></tr>
 </table><br><br><br>
 
-#### <!--       🟥H4🟥--><u>Accents<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+### 14.5.11<!--  🟥H3🟥--><img width="060" height="1" src="https://psop.uk/wi-s" alt="Spacer">Accents
 
 <table align="center">
 <tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
@@ -4634,7 +4637,7 @@ Standard functions should appear as Roman regular characters, not italics.
 <!-- ROW END --></tr>
 </table><br><br><br>
 
-#### <!--       🟥H4🟥--><u>Matrices<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+### 14.5.12<!--  🟥H3🟥--><img width="060" height="1" src="https://psop.uk/wi-s" alt="Spacer">Matrices
 
 Matrices can be generated using the `\begin{xmatrix}` command where `x` defines the type of delimiter used. 
 
@@ -4909,7 +4912,7 @@ a & b & ccc
 
 <br><br><br>
 
-#### <!--       🟥H4🟥--><u>Cases<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+### 14.5.13<!--  🟥H3🟥--><img width="060" height="1" src="https://psop.uk/wi-s" alt="Spacer">Cases
 
 Cases are a variation of matrices; they are often referred to as a piecewise function and consist of a left brace containing the results that occur under specific conditions. Cases are generated using the `\begin{cases}` command. 
 
@@ -5020,9 +5023,11 @@ x - 5y &= 8 \\
 
 
 <br><br><br>
+### 14.5.14<!--  🟥H3🟥--><img width="060" height="1" src="https://psop.uk/wi-s" alt="Spacer">Text formatting
 
+LaTeX is a typsetting language and supports various text formatting operations, these are discussed below:
 
-#### <!--       🟥H4🟥--><u>Text formatting &mdash; font size<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>Font size<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 LaTeX supports different font sizes, some are general sizes (`large`, `tiny` &c.) and some are mathematical formula sizes (these all end with the word `style`). GitHub is a bit inconsistent in how these render (some are just duplicates of others).
 
@@ -5104,7 +5109,7 @@ To change the font size, use the command below, everything following the command
 
 <br><br><br>
 
-#### <!--       🟥H4🟥--><u>Text formatting &mdash; font colour<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>Font colour<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 The `\color{}` command can be used to change the colour of any text that follows.
 
@@ -5294,7 +5299,7 @@ The predefined colours are:
 
 <br><br><br>
 
-#### <!--       🟥H4🟥--><u>Text formatting &mdash; the text command<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>The text command<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 Text can be entered directly into an equation by just typing it in:
 
@@ -5342,7 +5347,7 @@ ${\text{EXAMPLE\ TEXT}}$
 
 <br><br><br>
 
-#### <!--       🟥H4🟥--><u>Text formatting &mdash; font restrictions<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>Font restrictions<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 LaTeX supports different fonts *(of course it does, it’s a typesetting language)*. It has all the following options available to it (and this is just for maths formulae).
 
@@ -5398,7 +5403,7 @@ GitHub ignores all commands that apply specific fonts. All LaTeX entries are alw
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## 14.2<!--     🟥H2🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Abusing LaTeX
+## 14.6<!--     🟥H2🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Abusing LaTeX
 
 *Er… I might need to rethink that title.*
 
@@ -5419,7 +5424,7 @@ The following is an extract from an earlier section of this document:
 The Markdown behind this is:
 
 <table name="t-14-11" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -5434,11 +5439,11 @@ $$\large \color{#7030A0}\text{https:/}\text{/github.com}\color{#446FBD}\text{/}\
 <!-- CAPTION TEXT -->Table 14.11 &mdash; Coloured text example
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-It starts and ends with a double dollar sign ($$), this makes it a block equation (centres it on the page). It then uses a series of `\color{}` and `\text{}` commands to construct the visible text string and assign the different colours.
+It starts and ends with a double dollar sign (`$$`), this makes it a block equation (centres it on the page). It then uses a series of `\color{}` and `\text{}` commands to construct the visible text string and assign the different colours.
 
 The only oddball thing here is the splitting of the `https://github.com` web address, it has become `\text{https:}\text{//github.com}`. I.e. it has been split into two parts, `https:` and `//github.com`. 
 
-The reason for this is that GitHub doesn’t like links in LaTeX formula *(it won’t render the formula if there is a link in it)*, hence splitting it into two components that are not interpreted by GitHub as links, but look like one when joined together.
+The reason for this is that GitHub doesn’t like links in LaTeX formula *(it won’t render the formula if there is a link in it)*, hence splitting it into two components that are not interpreted by GitHub as a link, but look like one when joined together.
 
 Inline colour is perfectly possible too:
 
@@ -5448,7 +5453,7 @@ The Markdown being
 
 
 <table name="t-14-12" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -5491,26 +5496,27 @@ The principle is exactly the same, just encapsulate it between `${…}$` to sign
   - [14.1An overview of LaTex](#141an-overview-of-latex)
   - [14.2Inserting an inline formula](#142inserting-an-inline-formula)
     - [14.2.1Alternative delimiter](#1421alternative-delimiter)
-  - [14.2A formula block](#142a-formula-block)
+  - [14.3A formula block](#143a-formula-block)
   - [14.4Some example formulae](#144some-example-formulae)
   - [14.5LaTeX syntax](#145latex-syntax)
-      - [Greek lowercase     ](#greek-lowercase)
-      - [Greek uppercase, variations and Hebrew     ](#greek-uppercase-variations-and-hebrew)
-      - [Mathematical constructions     ](#mathematical-constructions)
-      - [Variable sized delimiters     ](#variable-sized-delimiters)
-      - [Variable sized symbols     ](#variable-sized-symbols)
-      - [Variable sized symbols with limits     ](#variable-sized-symbols-with-limits)
-      - [Standard functions     ](#standard-functions)
-      - [Operators and relational symbols     ](#operators-and-relational-symbols)
-      - [Arrows     ](#arrows)
-      - [Other symbols     ](#other-symbols)
-      - [Accents     ](#accents)
-      - [Matrices     ](#matrices)
-      - [Cases     ](#cases)
+    - [14.5.1Greek lowercase](#1451greek-lowercase)
+    - [14.5.2Greek uppercase, variations and Hebrew](#1452greek-uppercase-variations-and-hebrew)
+    - [14.5.3Mathematical constructions](#1453mathematical-constructions)
+    - [14.5.4Variable sized delimiters](#1454variable-sized-delimiters)
+    - [14.5.5Variable sized symbols](#1455variable-sized-symbols)
+    - [14.5.6Variable sized symbols with limits](#1456variable-sized-symbols-with-limits)
+    - [14.5.7Standard functions](#1457standard-functions)
+    - [14.5.8Operators and relational symbols](#1458operators-and-relational-symbols)
+    - [14.5.9Arrows](#1459arrows)
+    - [14.5.10Other symbols](#14510other-symbols)
+    - [14.5.11Accents](#14511accents)
+    - [14.5.12Matrices](#14512matrices)
+    - [14.5.13Cases](#14513cases)
       - [Aligning multiple equations     ](#aligning-multiple-equations)
-      - [Text formatting — font size     ](#text-formatting--font-size)
-      - [Text formatting — font colour     ](#text-formatting--font-colour)
-      - [Text formatting — the text command     ](#text-formatting--the-text-command)
-      - [Text formatting — font restrictions     ](#text-formatting--font-restrictions)
-  - [14.2Abusing LaTeX](#142abusing-latex)
+    - [14.5.14Text formatting](#14514text-formatting)
+      - [Font size     ](#font-size)
+      - [Font colour     ](#font-colour)
+      - [The text command     ](#the-text-command)
+      - [Font restrictions     ](#font-restrictions)
+  - [14.6Abusing LaTeX](#146abusing-latex)
     - [14.6.1Using LaTeX to change the font colour](#1461using-latex-to-change-the-font-colour)
