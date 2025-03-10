@@ -5340,6 +5340,25 @@ LaTeX supports different fonts *(of course it does, it’s a typesetting languag
 
 
 
+<table name="t-14-08" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th width="283" align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th width="283" align="left">${\large \color{#00C050}\text{D\ E\ S\ C\ R\ I\ P\ T\ I\ O\ N}}$ 🔽</th>
+                        <th width="283" align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<tr>
+<td><code>\mathsf{ABCDEF}</code></td>
+<th align="center">San-serif font</th>
+<td>${mathsf{ABCDEF}}$</td>
+</tr>
+
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
+<!-- CAPTION TEXT -->Table 14.8 &mdash; LaTeX text formatting, point size
+                    </sup></th></tr>
+</table>
+<br clear="all">
+
+
 
 <hr>
 
