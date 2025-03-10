@@ -4930,6 +4930,14 @@ aaa
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><td width="850"  align="left">
+<sup>Table 14.5 &mdash; Matrices</sup>
+<p> </p></td></tr>
+</table>
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
 
 
 
