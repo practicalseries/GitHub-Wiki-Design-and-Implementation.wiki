@@ -1975,43 +1975,6 @@ Standard functions should appear as Roman regular characters, not italics.
 <td>
 
 ```math
-\aaa
-```
-</td>
-<td><code>\aaa</code></td>
-<td>
-
-```math
-\bbb
-```
-</td>
-<td><code>\bbb</code></td>
-<td>
-
-```math
-\ccc
-```
-</td>
-<td><code>\ccc</code></td>
-<td>
-
-```math
-\ddd
-```
-</td>
-<td><code>\ddd</code></td>
-<!-- ROW END --></tr>
-</table><br><br><br>
-
-
-
-
-<table align="center">
-<tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
-<!--DATA ROW --><tr>
-<td>
-
-```math
 \ast
 ```
 </td>
@@ -2496,6 +2459,44 @@ Standard functions should appear as Roman regular characters, not italics.
 <td><code>\ddd</code></td>
 <!-- ROW END --></tr>
 </table><br><br><br>
+
+
+
+<table align="center">
+<tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\aaa
+```
+</td>
+<td><code>\aaa</code></td>
+<td>
+
+```math
+\bbb
+```
+</td>
+<td><code>\bbb</code></td>
+<td>
+
+```math
+\ccc
+```
+</td>
+<td><code>\ccc</code></td>
+<td>
+
+```math
+\ddd
+```
+</td>
+<td><code>\ddd</code></td>
+<!-- ROW END --></tr>
+</table><br><br><br>
+
+
 
 
 
