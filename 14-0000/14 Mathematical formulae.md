@@ -5376,6 +5376,9 @@ It should work like this:
 </table>
 <br clear="all">
 
+***This is good I thought, now I can play tunes with GitHub, but it wasn’t to be.**
+
+${\Large \color{#C00000}\text{GitHub\ ignores\ all\ these\ commands.}}$
 
 
 <hr>
