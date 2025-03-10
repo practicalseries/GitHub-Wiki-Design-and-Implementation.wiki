@@ -4892,20 +4892,20 @@ Matrices automatically align the columns where the content is wider:
 
 ````md
 ```math
-\begin{matrix}
+\begin{pmatrix}
 111 & 2 & 3\\
 a & b & ccc
-\end{matrix}
+\end{pmatrix}
 ```
 ````
 <p> </p></td></tr>
 </table><br><br><br>
 
 ```math
-\begin{matrix}
+\begin{pmatrix}
 111 & 2 & 3\\
 a & b & ccc
-\end{matrix}
+\end{pmatrix}
 ```
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
