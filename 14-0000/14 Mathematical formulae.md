@@ -34,7 +34,7 @@ $x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
                     </tr>
 <!-- GIT row -->    <tr><td align="left" valign="middle" height="90"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-$x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
+$\Large x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
@@ -52,7 +52,7 @@ AsciiMath is quite intuitive to use, this for example, is the quadratic formulae
 
 MathJax would render it as:
 
-$$\Large x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$$
+$\large x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
 
 AsciiMath is a bit hard to explain, but at an intuitive level you can see exactly how it works. If you wanted to type that equation as a single line on a computer terminal, I bet you would come up with something similar to the above.
 
