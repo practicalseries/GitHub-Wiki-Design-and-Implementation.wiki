@@ -4801,7 +4801,7 @@ a & b & c
 
 ````md
 ```math
-begin{Vmatrix}
+\begin{Vmatrix}
 1 & 2 & 3\\
 a & b & c
 \end{Vmatrix}
@@ -4811,7 +4811,7 @@ a & b & c
 </table><br><br><br>
 
 ```math
-begin{Vmatrix}
+\begin{Vmatrix}
 1 & 2 & 3\\
 a & b & c
 \end{Vmatrix}
