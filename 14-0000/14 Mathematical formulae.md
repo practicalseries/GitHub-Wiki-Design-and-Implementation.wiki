@@ -5109,7 +5109,7 @@ Once invoked, everything that follows the closing brace will be in the specified
 <td>
 ${\color{red}lorem\ ipsum}$
 </td>
-<td><code>\color{red}lorem\ ipsum</code></td>
+<td><code>\color{red}lorem ipsum</code></td>
 <td>
 ${bbb}$
 </td>
