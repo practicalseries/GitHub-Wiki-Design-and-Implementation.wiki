@@ -4633,26 +4633,6 @@ Following the command, columns are separated by the `&` character and a new row 
 
 The following are some examples (in each case the `x` character preceding matrix changes):
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <table name="t-e01" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th width="283" align="left">${\large \color{#00C050}\text{D\ E\ S\ C\ R\ I\ P\ T\ I\ O\ N}}$ 🔽</th>
@@ -4918,8 +4898,51 @@ a & b & ccc
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
+#### <!--       🟥H4🟥--><u>Cases<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+Cases are a variation of matrices; they are often referred to as a piecewise function and consist of a left brace containing the results that occur under specific conditions. Cases are generated using the `\begin{cases}` command. 
+
+Following the command, columns are separated by the `&` character and a new row follows a double backslash character `\\`.
 
 
+
+
+<table name="t-e01" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th width="283" align="left">${\large \color{#00C050}\text{D\ E\ S\ C\ R\ I\ P\ T\ I\ O\ N}}$ 🔽</th>
+                        <th width="283" align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th width="283" align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+</table>
+<br clear="all">
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><th width="283" align="center" >Typical case</th>
+
+<td width="284"  align="left">
+
+````md
+```math
+x=\begin{cases}
+x, & \text{if }x\geq 0 \\
+0, & \text{if }x< 0
+\end{cases}
+```
+````
+<p> </p></td></tr>
+</table><br><br><br>
+
+```math
+x=\begin{cases}
+x, & \text{if }x\geq 0 \\
+0, & \text{if }x< 0
+\end{cases}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+The `\text{}` command is used to render the text between the braces literally (see <a href="pagennn#idxxx">Text formatting — the text command section</a> for details).
 
 
 
@@ -4996,3 +5019,4 @@ aaa
       - [Other symbols     ](#other-symbols)
       - [Accents     ](#accents)
       - [Matrices     ](#matrices)
+      - [Cases     ](#cases)
