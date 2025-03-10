@@ -5291,9 +5291,9 @@ Text can be entered directly into an equation by just typing it in:
 
 
 <table align="center">
-<tr><td width="130" align="center">Sym</td><th width="760" align="left">Command</th></tr>
+<tr><td width="200" align="center">Sym</td><th width="690" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
-<td>
+<td align="center">
 ${EXAMPLE}$
 </td>
 <td><code>EXAMPLE</code></td>
@@ -5305,9 +5305,9 @@ The problem with this is that text entered this way is always in italics and, de
 To ensure that text is displayed correctly, use the `\text{}` command:
 
 <table align="center">
-<tr><td width="130" align="center">Sym</td><th width="760" align="left">Command</th></tr>
+<tr><td width="200" align="center">Sym</td><th width="690" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
-<td>
+<td align="center">
 ${\text{EXAMPLE}}$
 </td>
 <td><code>\text{EXAMPLE}</code></td>
@@ -5319,7 +5319,7 @@ The `\text{}` command can be a bit hit and miss with spaces, to make sure that a
 <table align="center">
 <tr><td width="200" align="center">Sym</td><th width="690" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
-<td>
+<td align="center">
 
 ${\text{EXAMPLE\ TEXT}}$
 </td>
