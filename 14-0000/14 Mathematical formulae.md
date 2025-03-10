@@ -4633,7 +4633,7 @@ Following the command, columns are separated by the `&` character and a new row 
 
 The following are some examples (in each case the `x` character preceding matrix changes):
 
-<table name="t-e01" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th width="283" align="left">${\large \color{#00C050}\text{D\ E\ S\ C\ R\ I\ P\ T\ I\ O\ N}}$ 🔽</th>
                         <th width="283" align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -4907,7 +4907,7 @@ Following the command, columns are separated by the `&` character and a new row 
 
 
 
-<table name="t-e01" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th width="283" align="left">${\large \color{#00C050}\text{D\ E\ S\ C\ R\ I\ P\ T\ I\ O\ N}}$ 🔽</th>
                         <th width="283" align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -4941,8 +4941,69 @@ x, & \text{if }x\geq 0 \\
 ```
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><td width="850"  align="left">
+<sup>Table 14.6 &mdash; Cases</sup>
+<p> </p></td></tr>
+</table>
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
 
 The `\text{}` command is used to render the text between the braces literally (see <a href="pagennn#idxxx">Text formatting — the text command section</a> for details).
+
+
+#### <!--       🟥H4🟥--><u>Aligning multiple equations<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+The `\begin{align}` command will align multiple equations at the `&` sign, the `&` can be inserted anywhere in the equation (usually before the equals sign). 
+
+The equations for each line are separated by the double backslash character `\\`.
+
+
+
+
+<table align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th width="283" align="left">${\large \color{#00C050}\text{D\ E\ S\ C\ R\ I\ P\ T\ I\ O\ N}}$ 🔽</th>
+                        <th width="283" align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th width="283" align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+</table>
+<br clear="all">
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><th width="283" align="center" >Equation alignment</th>
+
+<td width="284"  align="left">
+
+````md
+```math
+\begin{align} 
+x - 5y &= 8 \\ 
+3x + 9y &= -12
+\end{align}
+```
+````
+<p> </p></td></tr>
+</table><br><br>
+
+```math
+\begin{align} 
+x - 5y &= 8 \\ 
+3x + 9y &= -12
+\end{align}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><td width="850"  align="left">
+<sup>Table 14.7 &mdash; Aligning multiple equations</sup>
+<p> </p></td></tr>
+</table>
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
 
 
 
@@ -5020,3 +5081,4 @@ aaa
       - [Accents     ](#accents)
       - [Matrices     ](#matrices)
       - [Cases     ](#cases)
+      - [Aligning multiple equations     ](#aligning-multiple-equations)
