@@ -5433,7 +5433,7 @@ The reason for this is that GitHub doesn’t like links in LaTeX formula *(it wo
 
 Inline colour is perfectly possible too:
 
-This is a ${\color{#C00000}\text{standard}}$ ${\color{#00B050}\text{format}}$ for every repository, it is made up as follows:
+This line has inline ${\color{#C00000}\text{coloured}}$ ${\color{#00B050}\text{text}}$ information.
 
 The Markdown being
 
@@ -5447,7 +5447,7 @@ The Markdown being
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-This is a ${\color{#C00000}\text{standard}}$ ${\color{#00B050}\text{format}}$ for every repository, it is made up as follows:
+This line has inline ${\color{#C00000}\text{coloured}}$ ${\color{#00B050}\text{text}}$ information.
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
