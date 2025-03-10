@@ -5104,7 +5104,28 @@ It is fairly flexible in its approach, it can use pre-named colours, RGB hex col
 Once invoked, everything that follows the closing brace will be in the specified colour:
 
 <table align="center">
-<tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
+<tr><td width="100" align="center">Sym</td><th width="184" align="left">Command</th><td width="100" align="center">Sym</td><th width="184" align="left">Command</th><td width="100" align="center">Sym</td><th width="184" align="left">Command</th></tr>
+<!--DATA ROW --><tr>
+<td>
+${\color{red}lorem\ ipsum}$
+</td>
+<td><code>${\color{red}lorem\ ipsum}$</code></td>
+<td>
+\color{blue} lorem ipsum
+</td>
+<td><code>\color{blue} lorem ipsum</code></td>
+<td>
+${\color{#446FBD}lorem ipsum}$
+</td>
+<td><code>\color{#446FBD}lorem ipsum</code></td>
+<!-- ROW END --></tr>
+
+
+
+
+
+<table align="center">
+<tr><td width="200" align="center">Sym</td><th width="600" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
 <td>
 ${\color{red}lorem\ ipsum}$
@@ -5114,72 +5135,6 @@ ${\color{red}lorem\ ipsum}$
 ${bbb}$
 </td>
 <td><code>\bbb</code></td>
-<td>
-${ccc}$
-</td>
-</td>
-<td><code>\ccc</code></td>
-<td>
-${ddd}$
-</td>
-<td><code>\ddd</code></td>
-<!-- ROW END --></tr>
-<!--DATA ROW --><tr>
-<td>
-${aaa}$
-</td>
-<td><code>\aaa</code></td>
-<td>
-${bbb}$
-</td>
-<td><code>\bbb</code></td>
-<td>
-${ccc}$
-</td>
-</td>
-<td><code>\ccc</code></td>
-<td>
-${ddd}$
-</td>
-<td><code>\ddd</code></td>
-<!-- ROW END --></tr>
-<!--DATA ROW --><tr>
-<td>
-${aaa}$
-</td>
-<td><code>\aaa</code></td>
-<td>
-${bbb}$
-</td>
-<td><code>\bbb</code></td>
-<td>
-${ccc}$
-</td>
-</td>
-<td><code>\ccc</code></td>
-<td>
-${ddd}$
-</td>
-<td><code>\ddd</code></td>
-<!-- ROW END --></tr>
-<!--DATA ROW --><tr>
-<td>
-${aaa}$
-</td>
-<td><code>\aaa</code></td>
-<td>
-${bbb}$
-</td>
-<td><code>\bbb</code></td>
-<td>
-${ccc}$
-</td>
-</td>
-<td><code>\ccc</code></td>
-<td>
-${ddd}$
-</td>
-<td><code>\ddd</code></td>
 <!-- ROW END --></tr>
 </table>
 
