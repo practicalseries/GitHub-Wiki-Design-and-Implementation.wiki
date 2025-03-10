@@ -4663,7 +4663,7 @@ The following are some examples (in each case the `x` character preceding matrix
 <br clear="all">
 
 <!--- 🔴EQU TABLE START🔴 -->
-<table name="t-e01" align="left">
+<table align="left">
 <!-- MD row -->     <tr><td width="283" align="right" valign="top">No delimiter</td>
 
 <td width="284"  align="left">
@@ -4688,6 +4688,31 @@ a & b & c
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><td width="283" align="right" valign="top">Parentheses</td>
+
+<td width="284"  align="left">
+
+````md
+```math
+\begin{pmatrix}
+1 & 2 & 3\\
+a & b & c
+\end{matrix}
+```
+````
+<p> </p></td></tr>
+</table><br><br><br>
+
+```math
+\begin{pmatrix}
+1 & 2 & 3\\
+a & b & c
+\end{matrix}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
 
 
 
