@@ -5024,9 +5024,21 @@ To change the font size, use the command below, everything following the command
 <table align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th width="283" align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                        <th width="283" align="left">${\large \color{#00C050}\text{P\ O\ I \N\ T}\space\ \space\text{S\ I\ Z\ E}}$ 🔽</th>
+                        <th width="283" align="left">${\large \color{#00C050}\text{P\ O\ I\ N\ T}\space\ \space\text{S\ I\ Z\ E}}$ 🔽</th>
                         <th width="283" align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
+<tr>
+</td>
+<td><code>\scriptscriptstyle</code></td>
+<td>
+<th align="center">20.3</th>
+<td>
+
+```math
+\alpha
+```
+</td>
+</tr>
 </table>
 <br clear="all">
 
