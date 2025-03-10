@@ -5029,8 +5029,63 @@ To change the font size, use the command below, everything following the command
                     </tr>
 <tr>
 <td><code>\scriptscriptstyle</code></td>
-<th align="center">20.3</th>
+<th align="center">9.60</th>
 <td>${\scriptscriptstyle \text{Lorem\ ipsum}}$</td>
+</tr>
+<tr>
+<td><code>\tiny </code></td>
+<th align="center">11.31</th>
+<td>${\tiny  \text{Lorem\ ipsum}}$</td>
+</tr>
+<tr>
+<td><code>\scriptsize</code></td>
+<th align="center">11.31</th>
+<td>${\scriptsize \text{Lorem\ ipsum}}$</td>
+</tr>
+<tr>
+<td><code>\scriptstyle</code></td>
+<th align="center">11.68</th>
+<td>${\scriptstyle \text{Lorem\ ipsum}}$</td>
+</tr>
+<tr>
+<td><code>\small</code></td>
+<th align="center">13.60</th>
+<td>${\small \text{Lorem\ ipsum}}$</td>
+</tr>
+<tr>
+<td><code>\normalsize </code></td>
+<th align="center">16.00</th>
+<td>${\normalsize  \text{Lorem\ ipsum}}$</td>
+</tr>
+<tr>
+<td><code>\textstyle </code></td>
+<th align="center">16.00</th>
+<td>${\textstyle  \text{Lorem\ ipsum}}$</td>
+</tr>
+<tr>
+<td><code>\displaystyle</code></td>
+<th align="center">16.00</th>
+<td>${\displaystyle \text{Lorem\ ipsum}}$</td>
+</tr>
+<tr>
+<td><code>\large</code></td>
+<th align="center">19.20</th>
+<td>${\large \text{Lorem\ ipsum}}$</td>
+</tr>
+<tr>
+<td><code>\Large</code></td>
+<th align="center">23.04</th>
+<td>${\Large \text{Lorem\ ipsum}}$</td>
+</tr>
+<tr>
+<td><code>\huge </code></td>
+<th align="center">23.04</th>
+<td>${\huge \text{Lorem\ ipsum}}$</td>
+</tr>
+<tr>
+<td><code>\Huge </code></td>
+<th align="center">23.04</th>
+<td>${\Huge \text{Lorem\ ipsum}}$</td>
 </tr>
 </table>
 <br clear="all">
