@@ -4931,7 +4931,7 @@ x, & \text{if }x\geq 0 \\
 ```
 ````
 <p> </p></td></tr>
-</table><br><br><br>
+</table><br><br>
 
 ```math
 x=\begin{cases}
