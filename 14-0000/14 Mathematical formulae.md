@@ -5087,6 +5087,9 @@ To change the font size, use the command below, everything following the command
 <th align="center">23.04</th>
 <td>${\Huge \text{Lorem\ ipsum}}$</td>
 </tr>
+<!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
+<!-- CAPTION TEXT -->Table c.n &mdash; LaTeX text formatting, point size
+                    </sup></th></tr>
 </table>
 <br clear="all">
 
