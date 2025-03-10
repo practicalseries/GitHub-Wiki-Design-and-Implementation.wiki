@@ -43,14 +43,16 @@ $\Large x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
 
 This rendering is carried out by the <a href="https://www.practicalseries.com/1001-webdevelopment/22-00-equations.html#js--000000">MathJax</a> application. It’s pretty good and does an excellent job of rendering equations.
 
-I’ve used MathJax before, in fact I have a website about it <a href="https://www.mathjax.org/">here</a>here.
+I’ve used MathJax before, in fact I have a website about it <a href="https://www.mathjax.org/">here</a>.
 The thing I liked about MathJax was that it could use AsciiMath<a name="rn-02" href="#fn-02"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠2</sup></a>. 
 
-AsciiMath is quite intuitive to use, this for example is the quadratic formulae in AsciiMath form (the one we all know from O levels): 
+AsciiMath is quite intuitive to use, this for example, is the quadratic formulae in AsciiMath form *(the one we all know from O levels)*: 
 
 &emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->`x=(-b +- sqrt(b^2 — 4ac))/(2a)`
 
-MathJax would render it as shown above.
+MathJax would render it as:
+
+$\Large x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
 
 AsciiMath is a bit hard to explain, but at an intuitive level you can see exactly how it works. If you wanted to type that equation as a single line on a computer terminal, I bet you would come up with something similar to the above.
 
