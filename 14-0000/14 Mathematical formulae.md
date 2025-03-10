@@ -5454,40 +5454,7 @@ This line has inline ${\color{#C00000}\text{coloured}}$ ${\color{#00B050}\text{t
 <!-- CAPTION TEXT -->Table 14.12 &mdash; Inline colours
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
-
-
-<hr>
-
-
-
-
-
-
-
-<!--- 🔴EQU TABLE START🔴 -->
-<table align="left">
-<!-- MD row -->     <tr><th width="283" align="center">ddd</th>
-
-<td width="284"  align="left">
-
-````md
-```math
-aaa
-```
-````
-<p> </p></td></tr>
-</table><br><br><br>
-
-```math
-aaa
-```
-<br clear="all">
-<!--- 🟥EQU TABLE END🟥 -->
-
-
-
-
+The principle is exactly the same, just encapsulate it between `${…}$` to signify an inline formula (see <a href="#142inserting-an-inline-formula">section&nbsp;14.2</a>)
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
