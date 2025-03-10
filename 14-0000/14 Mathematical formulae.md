@@ -5418,12 +5418,10 @@ The Markdown behind this is:
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-$$\large \color{#7030A0}\text{https:/}\text{/github.com}\color{#446FBD}\text{/}\color{#ED7D31}\text{[UserName]}\color{#446FBD}\text{/}\color{#00B050}\text{[RepositoryName]}\color{#446FBD}\text{/}\color{#c00000}\text{wiki}$$
+$$\large \color{#7030A0}\text{https:/}\text{/github.com}\color{#446FBD}\text{/}
+\color{#ED7D31}\text{[UserName]}\color{#446FBD}\text{/}\color{#00B050}\text{[RepositoryName]}\color{#446FBD}\text{/}\color{#c00000}\text{wiki}$$
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-                    </tr>
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 14.11 &mdash; Coloured text example
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
