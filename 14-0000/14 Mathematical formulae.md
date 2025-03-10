@@ -118,7 +118,7 @@ The normal delimiter for an inline equation is `${...}$` . An alternative is to 
 
 ## 14.2<!--     🟥H2🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">A formula block
 
-A formula block is an equation that appears outside any text and is usually centred on the page:
+A formula block is an equation that appears outside any text and may span multiple lines:
 
 <table name="t-14-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
@@ -5166,10 +5166,10 @@ The predefined colours are:
 
 <table name="t-14-10" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th width="200" align="left">Colour</th>
-                        <th width="200" align="left">Name</th>
-                        <th width="200" align="left">RGB</th>
-                        <th width="200" align="left">Hex</th>
+                        <th width="222" align="left">Colour</th>
+                        <th width="222" align="left">Name</th>
+                        <th width="224" align="left">RGB</th>
+                        <th width="224" align="left">Hex</th>
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="left">${\color{black}\text{EXAMPLE}}$</td>
