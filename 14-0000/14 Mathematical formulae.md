@@ -4690,7 +4690,7 @@ a & b & c
 
 <!--- 🔴EQU TABLE START🔴 -->
 <table align="left">
-<!-- MD row -->     <tr><td width="283" align="right" valign="top">Parentheses</td>
+<!-- MD row -->     <tr><th width="283" align="center">Parentheses</th>
 
 <td width="284"  align="left">
 
@@ -4710,6 +4710,202 @@ a & b & c
 1 & 2 & 3\\
 a & b & c
 \end{pmatrix}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><th width="283" align="center">Brackets</th>
+
+<td width="284"  align="left">
+
+````md
+```math
+\begin{bmatrix}
+1 & 2 & 3\\
+a & b & c
+\end{bmatrix}
+```
+````
+<p> </p></td></tr>
+</table><br><br><br>
+
+```math
+\begin{bmatrix}
+1 & 2 & 3\\
+a & b & c
+\end{bmatrix}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><th width="283" align="center">Braces</th>
+
+<td width="284"  align="left">
+
+````md
+```math
+\begin{Bmatrix}
+1 & 2 & 3\\
+a & b & c
+\end{Bmatrix}
+```
+````
+<p> </p></td></tr>
+</table><br><br><br>
+
+```math
+\begin{Bmatrix}
+1 & 2 & 3\\
+a & b & c
+\end{Bmatrix}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><th width="283" align="center">Pipes</th>
+
+<td width="284"  align="left">
+
+````md
+```math
+\begin{vmatrix}
+1 & 2 & 3\\
+a & b & c
+\end{vmatrix}
+```
+````
+<p> </p></td></tr>
+</table><br><br><br>
+
+```math
+\begin{vmatrix}
+1 & 2 & 3\\
+a & b & c
+\end{vmatrix}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><th width="283" align="center">Double pipes</th>
+
+<td width="284"  align="left">
+
+````md
+```math
+begin{Vmatrix}
+1 & 2 & 3\\
+a & b & c
+\end{Vmatrix}
+```
+````
+<p> </p></td></tr>
+</table><br><br><br>
+
+```math
+begin{Vmatrix}
+1 & 2 & 3\\
+a & b & c
+\end{Vmatrix}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><th width="283" align="center">Left and right ceiling delimiters <br>(these use a plain matrix<br>inside the specified delimiter)
+</th>
+
+<td width="284"  align="left">
+
+````md
+```math
+\left\lceil
+\begin{matrix}
+1 & 2 & 3\\
+a & b & c
+\end{matrix}
+\right\rceil
+```
+````
+<p> </p></td></tr>
+</table><br><br><br>
+
+```math
+\left\lceil
+\begin{matrix}
+1 & 2 & 3\\
+a & b & c
+\end{matrix}
+\right\rceil
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><th width="283" align="center">ddd</th>
+
+<td width="284"  align="left">
+
+````md
+```math
+aaa
+```
+````
+<p> </p></td></tr>
+</table><br><br><br>
+
+```math
+aaa
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><th width="283" align="center">ddd</th>
+
+<td width="284"  align="left">
+
+````md
+```math
+aaa
+```
+````
+<p> </p></td></tr>
+</table><br><br><br>
+
+```math
+aaa
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table align="left">
+<!-- MD row -->     <tr><th width="283" align="center">ddd</th>
+
+<td width="284"  align="left">
+
+````md
+```math
+aaa
+```
+````
+<p> </p></td></tr>
+</table><br><br><br>
+
+```math
+aaa
 ```
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
