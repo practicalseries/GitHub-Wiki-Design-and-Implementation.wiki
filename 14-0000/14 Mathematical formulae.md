@@ -5152,6 +5152,135 @@ ${\color{hsla(120, 100%, 50%, 0.5)}EXAMPLE}$
                     </sup></th></tr>
 <table>
 
+The predefined colours are:
+
+
+<table name="t-14-10" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th width="200" align="left">Colour</th>
+                        <th width="200" align="left">Name</th>
+                        <th width="200" align="left">RGB</th>
+                        <th width="200" align="left">Hex</th>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{black}EXAMPLE}$</td>
+                        <td align="left"><code>black</code></td>
+                        <td align="left"><code>0,0,0</code></td>
+                        <td align="left"><code>#000000</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{aaa}EXAMPLE}$</td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                        <td align="left"><code>aaa</code></td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
+<!-- CAPTION TEXT -->   Table cc.n &mdash; Markdown escape characters
+                    </sup></th></tr>
+</table>
+<br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 <hr>
