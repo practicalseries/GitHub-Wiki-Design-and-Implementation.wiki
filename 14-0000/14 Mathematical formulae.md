@@ -4412,12 +4412,8 @@ Standard functions should appear as Roman regular characters, not italics.
 </td>
 <td><code>\prime</code></td>
 <td>
-
-```math
-\blacktrinagledown
-```
 </td>
-<td><code>\blacktrinagledown</code></td>
+<td></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
