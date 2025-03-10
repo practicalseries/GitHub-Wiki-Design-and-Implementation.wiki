@@ -4852,40 +4852,60 @@ a & b & c
 
 <!--- 🔴EQU TABLE START🔴 -->
 <table align="left">
-<!-- MD row -->     <tr><th width="283" align="center">ddd</th>
+<!-- MD row -->     <tr><th width="283" align="center">Different delimiters either side</th>
 
 <td width="284"  align="left">
 
 ````md
 ```math
-aaa
+\left\langle
+\begin{matrix}
+1 & 2 & 3\\
+a & b & c
+\end{matrix}
+\right\rangle
 ```
 ````
 <p> </p></td></tr>
 </table><br><br><br>
 
 ```math
-aaa
+\left\langle
+\begin{matrix}
+1 & 2 & 3\\
+a & b & c
+\end{matrix}
+\right\rangle
 ```
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
+Matrices automatically align the columns where the content is wider: 
+
+
+
 <!--- 🔴EQU TABLE START🔴 -->
 <table align="left">
-<!-- MD row -->     <tr><th width="283" align="center">ddd</th>
+<!-- MD row -->     <tr><th width="283" align="center">Different column widths</th>
 
 <td width="284"  align="left">
 
 ````md
 ```math
-aaa
+\begin{matrix}
+111 & 2 & 3\\
+a & b & ccc
+\end{matrix}
 ```
 ````
 <p> </p></td></tr>
 </table><br><br><br>
 
 ```math
-aaa
+\begin{matrix}
+111 & 2 & 3\\
+a & b & ccc
+\end{matrix}
 ```
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
