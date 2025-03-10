@@ -4117,17 +4117,14 @@ Standard functions should appear as Roman regular characters, not italics.
 <td>
 
 ```math
-\leftlsquigarrow
-```
-</td>
-<td><code>\leftlsquigarrow</code></td>
-<td>
-
-```math
 \rightsquigarrow
 ```
 </td>
 <td><code>\rightsquigarrow</code></td>
+<td>
+
+</td>
+<td></td>
 <!-- ROW END --></tr>
 </table><br><br><br>
 
