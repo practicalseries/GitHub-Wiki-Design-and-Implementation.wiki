@@ -412,11 +412,11 @@ licence
 &emsp;&ensp;&hairsp;[14.5.6&emsp;&ensp;&nbsp;Variable sized symbols with limits](14-mathematical-formulae#1456variable-sized-symbols-with-limits)<br>
 &emsp;&ensp;&hairsp;[14.5.7&emsp;&ensp;&nbsp;Standard functions](14-mathematical-formulae#1457standard-functions)<br>
 &emsp;&ensp;&hairsp;[14.5.8&emsp;&ensp;&nbsp;Operators and relational symbols](14-mathematical-formulae#1458operators-and-relational-symbols)<br>
-&emsp;&ensp;&hairsp;[14.5.9&emsp;&ensp;&nbsp;9Arrows](14-mathematical-formulae#1459arrows)<br>
+&emsp;&ensp;&hairsp;[14.5.9&emsp;&ensp;&nbsp;Arrows](14-mathematical-formulae#1459arrows)<br>
 &emsp;&ensp;&hairsp;[14.5.10&ensp;&nbsp;&nbsp;Other symbols](14-mathematical-formulae#14510other-symbols)<br>
 &emsp;&ensp;&hairsp;[14.5.11&ensp;&nbsp;&nbsp;Accents](14-mathematical-formulae#14511accents)<br>
 &emsp;&ensp;&hairsp;[14.5.12&ensp;&nbsp;&nbsp;Matrices](14-mathematical-formulae#14512matrices)<br>
-&emsp;&ensp;&hairsp;[14.5.13&ensp;&nbsp;&nbsp;Cases](14-mathematical-formulae#4513cases)<br>
+&emsp;&ensp;&hairsp;[14.5.13&ensp;&nbsp;&nbsp;Cases](14-mathematical-formulae#14513cases)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Aligning multiple equations](14-mathematical-formulae#aligning-multiple-equations)<br>
 &emsp;&ensp;&hairsp;[14.5.14&ensp;&nbsp;&nbsp;Text formatting](14-mathematical-formulae#14514text-formatting)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Font size](14-mathematical-formulae#font-size)<br>
