@@ -5342,7 +5342,7 @@ ${\text{EXAMPLE\ TEXT}}$
 
 <br><br><br>
 
-#### <!--       🟥H4🟥--><u>Text formatting &mdash; ont restrictions<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>Text formatting &mdash; font restrictions<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 LaTeX supports different fonts *(of course it does, it’s a typesetting language)*. It has all the following options available to it (and this is just for maths formulae).
 
@@ -5400,7 +5400,7 @@ GitHub ignores all commands that apply specific fonts. All LaTeX entries are alw
 
 ## 14.2<!--     🟥H2🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Abusing LaTeX
 
-**Er… I might need to rethink that title.**
+*Er… I might need to rethink that title.*
 
 GitHub doesn’t allow the font colour to be changed. It will change it itself for things like links, but as users, we can’t just change the font to green for example.
 
@@ -5511,6 +5511,6 @@ The principle is exactly the same, just encapsulate it between `${…}$` to sign
       - [Text formatting — font size     ](#text-formatting--font-size)
       - [Text formatting — font colour     ](#text-formatting--font-colour)
       - [Text formatting — the text command     ](#text-formatting--the-text-command)
-      - [Text formatting — ont restrictions     ](#text-formatting--ont-restrictions)
+      - [Text formatting — font restrictions     ](#text-formatting--font-restrictions)
   - [14.2Abusing LaTeX](#142abusing-latex)
     - [14.6.1Using LaTeX to change the font colour](#1461using-latex-to-change-the-font-colour)
