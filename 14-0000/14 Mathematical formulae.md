@@ -111,6 +111,13 @@ Generally, the use of inline equations should be restricted to single line type 
 
 The normal delimiter for an inline equation is `${...}$` . An alternative is to start the equation with a dollar, backtick (<code>$&#x0060;</code>) and end it with a backtick dollar (<code>&#x0060;$</code>).
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+
+## 14.2<!--     🟥H2🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">A formula block
+
 A formula block is an equation that appears outside any text and is usually centred on the page:
 
 <table name="t-14-02" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
@@ -5484,6 +5491,7 @@ The principle is exactly the same, just encapsulate it between `${…}$` to sign
   - [14.1An overview of LaTex](#141an-overview-of-latex)
   - [14.2Inserting an inline formula](#142inserting-an-inline-formula)
     - [14.2.1Alternative delimiter](#1421alternative-delimiter)
+  - [14.2A formula block](#142a-formula-block)
   - [14.4Some example formulae](#144some-example-formulae)
   - [14.5LaTeX syntax](#145latex-syntax)
       - [Greek lowercase     ](#greek-lowercase)
