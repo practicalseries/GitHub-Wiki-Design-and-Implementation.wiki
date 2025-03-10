@@ -5314,15 +5314,15 @@ ${\text{EXAMPLE}}$
 <!-- ROW END --></tr>
 <table>
 
-The `\text{}` command can be a bit hit and miss with spaces, to make sure that a space is definitely shown, precede it with a backslash (`\ `). I.e. backslash space. The entry `\space` also does the same thing.
+The `\text{}` command can be a bit hit and miss with spaces, to make sure that a space is definitely shown, precede it with a backslash (`\ `). I.e. backslash space. 
 
 <table align="center">
 <tr><td width="130" align="center">Sym</td><th width="760" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
 <td>
-${\text{EXAMPLE\ TEXT \SPACE EXAMPLE}}$
+${\text{EXAMPLE\ TEXT}}$
 </td>
-<td><code>\text{EXAMPLE\ TEXT\SPACE EXAMPLE}</code></td>
+<td><code>\text{EXAMPLE\ TEXT}</code></td>
 <!-- ROW END --></tr>
 <table>
 
