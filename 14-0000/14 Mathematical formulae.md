@@ -34,7 +34,7 @@ $x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
                     </tr>
 <!-- GIT row -->    <tr><td align="left" valign="middle" height="90"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-$\large x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
+$x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
