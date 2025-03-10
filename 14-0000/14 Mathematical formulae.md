@@ -5351,6 +5351,26 @@ LaTeX supports different fonts *(of course it does, it’s a typesetting languag
 <th align="center">San-serif font</th>
 <td>${mathsf{ABCDEF}}$</td>
 </tr>
+<tr>
+<td><code>\mathbf{ABCDEF}</code></td>
+<th align="center">Bold  font</th>
+<td>${mathbf{ABCDEF}}$</td>
+</tr>
+<tr>
+<td><code>\mathcal{ABCDEF}</code></td>
+<th align="center">Script  font</th>
+<td>${mathcal{ABCDEF}}$</td>
+</tr>
+<tr>
+<td><code>\mathbb{ABCDEF}</code></td>
+<th align="center">Double struck font</th>
+<td>${mathbb{ABCDEF}}$</td>
+</tr>
+<tr>
+<td><code>\mathefrak{ABCDEF}</code></td>
+<th align="center">Frakturs  font</th>
+<td>${mathefrak{ABCDEF}}$</td>
+</tr>
 
 <!-- CAPTION -->    <tr><th align="left" colspan="3"><sup>
 <!-- CAPTION TEXT -->Table 14.8 &mdash; LaTeX text formatting, point size
