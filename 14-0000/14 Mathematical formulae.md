@@ -5115,6 +5115,36 @@ ${\color{blue} lorem ipsum}$
 </td>
 <td><code>\color{blue} lorem ipsum</code></td>
 <!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+${\color{#446FBD}lorem ipsum}$
+</td>
+<td><code>${\color{#446FBD}lorem ipsum}$</code></td>
+<td>
+${\color{rgb(255,0,0)}lorem ipsum}$
+</td>
+<td><code>\color{rgb(255,0,0)}lorem ipsum</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+${\color{rgba(0,255,0, 0.5)}lorem ipsum}$
+</td>
+<td><code>${\color{rgba(0,255,0, 0.5)}lorem ipsum}$</code></td>
+<td>
+${\color{hsl(100%,0,0)}lorem ipsum}$
+</td>
+<td><code>\color{hsl(100%,0,0)}lorem ipsum</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+${\color{hsla(120, 100%, 50%, 0.5)}lorem ipsum}$
+</td>
+<td><code>${\color{hsla(120, 100%, 50%, 0.5)}lorem ipsum}$</code></td>
+<td>
+
+</td>
+<td></td>
+<!-- ROW END --></tr>
 <table>
 
 
