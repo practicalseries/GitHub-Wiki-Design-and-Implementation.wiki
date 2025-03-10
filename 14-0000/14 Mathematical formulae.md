@@ -26,7 +26,7 @@ The following is the LaTeX syntax for the common quadratic equation:
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-\Large $x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
+$x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
@@ -34,7 +34,7 @@ The following is the LaTeX syntax for the common quadratic equation:
                     </tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-$x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
+$\Largex=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
