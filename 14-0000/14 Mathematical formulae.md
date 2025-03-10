@@ -5265,19 +5265,19 @@ The predefined colours are:
                         <td align="left"><code>#800080</code></td>
                     </tr>
 <!-- Data row -->   <tr>
-                        <td align="left">${\color{white}\text{EXAMPLE}}$</td>
-                        <td align="left"><code>white</code></td>
-                        <td align="left"><code>255,255,255</code></td>
-                        <td align="left"><code>#FFFFFF</code></td>
-                    </tr>
-<!-- Data row -->   <tr>
                         <td align="left">${\color{yellow}\text{EXAMPLE}}$</td>
                         <td align="left"><code>yellow</code></td>
                         <td align="left"><code>255,235,61</code></td>
                         <td align="left"><code>#FFEB3D</code></td>
                     </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">${\color{white}\text{EXAMPLE}}$</td>
+                        <td align="left"><code>white</code></td>
+                        <td align="left"><code>255,255,255</code></td>
+                        <td align="left"><code>#FFFFFF</code></td>
+                    </tr>
 <!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
-<!-- CAPTION TEXT -->   Table cc.n &mdash; Markdown escape characters
+<!-- CAPTION TEXT -->   Table 14.10 &mdash; LaTeX predefined colours
                     </sup></th></tr>
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
