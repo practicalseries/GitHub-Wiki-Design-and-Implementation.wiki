@@ -5304,15 +5304,13 @@ The problem with this is that text entered this way is always in italics and, de
 
 To ensure that text is displayed correctly, use the `\text{}` command:
 
-
-
 <table align="center">
 <tr><td width="130" align="center">Sym</td><th width="760" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
 <td>
-${If x > 0, then x=y}$
+${\text{EXAMPLE}}$
 </td>
-<td><code>EXAMPLE</code></td>
+<td><code>\text{EXAMPLE}</code></td>
 <!-- ROW END --></tr>
 <table>
 
