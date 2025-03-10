@@ -405,7 +405,7 @@ licence
 &emsp;&ensp;&hairsp;[14.4&emsp;&emsp;&thinsp;&hairsp;Some example formulae](14-mathematical-formulae#144some-example-formulae)<br>
 &emsp;&ensp;&hairsp;[14.5&emsp;&emsp;&thinsp;&hairsp;LaTeX syntax](14-mathematical-formulae#145latex-syntax)<br>
 &emsp;&ensp;&hairsp;[14.5.1&emsp;&ensp;&nbsp;Greek lowercase](14-mathematical-formulae#1451greek-lowercase)<br>
-&emsp;&ensp;&hairsp;[14.5.2&emsp;&ensp;&nbsp;Greek uppercase, variations and Hebrew](14-mathematical-formulae#1452greek-uppercase-variations-and-hebrew)<br>
+&emsp;&ensp;&hairsp;[14.5.2&emsp;&ensp;&nbsp;Greek uppercase and Hebrew](14-mathematical-formulae#1452greek-uppercase-variations-and-hebrew)<br>
 &emsp;&ensp;&hairsp;[14.5.3&emsp;&ensp;&nbsp;Mathematical constructions](14-mathematical-formulae#1453mathematical-constructions)<br>
 &emsp;&ensp;&hairsp;[14.5.4&emsp;&ensp;&nbsp;Variable sized delimiters](14-mathematical-formulae#1454variable-sized-delimiters)<br>
 &emsp;&ensp;&hairsp;[14.5.5&emsp;&ensp;&nbsp;Variable sized symbols](14-mathematical-formulae#1455variable-sized-symbols)<br>
@@ -424,7 +424,7 @@ licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The text command](14-mathematical-formulae#the-text-command)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Font restrictions](14-mathematical-formulae#font-restrictions)<br>
 &emsp;&ensp;&hairsp;[14.6&emsp;&emsp;&thinsp;&hairsp;Abusing LaTeX](14-mathematical-formulae#146abusing-latex)<br>
-&emsp;&ensp;&hairsp;[14.6.1&emsp;&ensp;&nbsp;Using LaTeX to change the font colour](14-mathematical-formulae#1461using-latex-to-change-the-font-colour)<br>
+&emsp;&ensp;&hairsp;[14.6.1&emsp;&ensp;&nbsp;Changing font colour with LaTeX](14-mathematical-formulae#1461using-latex-to-change-the-font-colour)<br>
 </details><!--               🟩🟩🟩 x1x1x1-->
 
 
