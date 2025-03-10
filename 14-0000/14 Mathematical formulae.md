@@ -5283,6 +5283,24 @@ The predefined colours are:
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
+<br><br><br>
+
+#### <!--       🟥H4🟥--><u>Text formatting &mdash; the text command<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+Text can be entered directly into an equation by just typing it in:
+
+
+<table align="center">
+<tr><td width="130" align="center">Sym</td><th width="760" align="left">Command</th></tr>
+<!--DATA ROW --><tr>
+<td>
+${EXAMPLE}$
+</td>
+<td><code>EXAMPLE</code></td>
+<!-- ROW END --></tr>
+<table>
+
+
 <hr>
 
 
@@ -5359,3 +5377,4 @@ aaa
       - [Aligning multiple equations     ](#aligning-multiple-equations)
       - [Text formatting — font size     ](#text-formatting--font-size)
       - [Text formatting — font colour     ](#text-formatting--font-colour)
+      - [Text formatting — the text command     ](#text-formatting--the-text-command)
