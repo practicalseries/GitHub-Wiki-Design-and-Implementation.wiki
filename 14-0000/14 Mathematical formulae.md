@@ -5115,24 +5115,11 @@ ${\color{blue} lorem ipsum}$
 </td>
 <td><code>\color{blue} lorem ipsum</code></td>
 <!-- ROW END --></tr>
+<table>
 
 
 
-
-
-<table align="center">
-<tr><td width="200" align="center">Sym</td><th width="600" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
-<!--DATA ROW --><tr>
-<td>
-${\color{red}lorem\ ipsum}$
-</td>
-<td><code>\color{red}lorem ipsum</code></td>
-<td>
-${bbb}$
-</td>
-<td><code>\bbb</code></td>
-<!-- ROW END --></tr>
-</table>
+<hr>
 
 
 
