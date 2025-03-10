@@ -4625,7 +4625,13 @@ Standard functions should appear as Roman regular characters, not italics.
 <!-- ROW END --></tr>
 </table><br><br><br>
 
+#### <!--       🟥H4🟥--><u>Matrices<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
+Matrices can be generated using the `\begin{xmatrix}` command where `x` defines the type of delimiter used. 
+
+Following the command, columns are separated by the `&` character and a new row follows a double backslash character `\\`. 
+
+The following are some examples (in each case the `x` character preceding matrix changes):
 
 
 
@@ -4675,3 +4681,4 @@ Standard functions should appear as Roman regular characters, not italics.
       - [Arrows     ](#arrows)
       - [Other symbols     ](#other-symbols)
       - [Accents     ](#accents)
+      - [Matrices     ](#matrices)
