@@ -385,6 +385,41 @@ licence
 &emsp;&ensp;&hairsp;[13.4.1&emsp;&ensp;&nbsp;Converting HTML to code](13-code-fragments#1341converting-html-to-code-fragments)<br>
 </details><!--               🟩🟩🟩 -->
 
+<details><!-- [SECTION 14]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<summary><a href="./14-mathematical-formulae">14<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Mathematical formulae</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[14.1&emsp;&emsp;&thinsp;&hairsp;An overview of LaTex](14-mathematical-formulae#141an-overview-of-latex)<br>
+&emsp;&ensp;&hairsp;[14.2&emsp;&emsp;&thinsp;&hairsp;Inserting an inline formula](14-mathematical-formulae#142inserting-an-inline-formula)<br>
+&emsp;&ensp;&hairsp;[14.2.1&emsp;&ensp;&nbsp;Alternative delimiter](14-mathematical-formulae#1421alternative-delimiter)<br>
+&emsp;&ensp;&hairsp;[14.3&emsp;&emsp;&thinsp;&hairsp;A formula block](14-mathematical-formulae#143a-formula-block)<br>
+&emsp;&ensp;&hairsp;[14.4&emsp;&emsp;&thinsp;&hairsp;Some example formulae](14-mathematical-formulae#144some-example-formulae)<br>
+&emsp;&ensp;&hairsp;[14.5&emsp;&emsp;&thinsp;&hairsp;LaTeX syntax](14-mathematical-formulae#145latex-syntax)<br>
+&emsp;&ensp;&hairsp;[14.5.1&emsp;&ensp;&nbsp;Greek lowercase](14-mathematical-formulae#1451greek-lowercase)<br>
+&emsp;&ensp;&hairsp;[14.5.2&emsp;&ensp;&nbsp;Greek uppercase and Hebrew](14-mathematical-formulae#1452greek-uppercase-variations-and-hebrew)<br>
+&emsp;&ensp;&hairsp;[14.5.3&emsp;&ensp;&nbsp;Mathematical constructions](14-mathematical-formulae#1453mathematical-constructions)<br>
+&emsp;&ensp;&hairsp;[14.5.4&emsp;&ensp;&nbsp;Variable sized delimiters](14-mathematical-formulae#1454variable-sized-delimiters)<br>
+&emsp;&ensp;&hairsp;[14.5.5&emsp;&ensp;&nbsp;Variable sized symbols](14-mathematical-formulae#1455variable-sized-symbols)<br>
+&emsp;&ensp;&hairsp;[14.5.6&emsp;&ensp;&nbsp;Variable sized symbols with limits](14-mathematical-formulae#1456variable-sized-symbols-with-limits)<br>
+&emsp;&ensp;&hairsp;[14.5.7&emsp;&ensp;&nbsp;Standard functions](14-mathematical-formulae#1457standard-functions)<br>
+&emsp;&ensp;&hairsp;[14.5.8&emsp;&ensp;&nbsp;Operators and relational symbols](14-mathematical-formulae#1458operators-and-relational-symbols)<br>
+&emsp;&ensp;&hairsp;[14.5.9&emsp;&ensp;&nbsp;Arrows](14-mathematical-formulae#1459arrows)<br>
+&emsp;&ensp;&hairsp;[14.5.10&ensp;&nbsp;&nbsp;Other symbols](14-mathematical-formulae#14510other-symbols)<br>
+&emsp;&ensp;&hairsp;[14.5.11&ensp;&nbsp;&nbsp;Accents](14-mathematical-formulae#14511accents)<br>
+&emsp;&ensp;&hairsp;[14.5.12&ensp;&nbsp;&nbsp;Matrices](14-mathematical-formulae#14512matrices)<br>
+&emsp;&ensp;&hairsp;[14.5.13&ensp;&nbsp;&nbsp;Cases](14-mathematical-formulae#14513cases)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Aligning multiple equations](14-mathematical-formulae#aligning-multiple-equations)<br>
+&emsp;&ensp;&hairsp;[14.5.14&ensp;&nbsp;&nbsp;Text formatting](14-mathematical-formulae#14514text-formatting)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Font size](14-mathematical-formulae#font-size)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Font colour](14-mathematical-formulae#font-colour)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The text command](14-mathematical-formulae#the-text-command)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Font restrictions](14-mathematical-formulae#font-restrictions)<br>
+&emsp;&ensp;&hairsp;[14.6&emsp;&emsp;&thinsp;&hairsp;Abusing LaTeX](14-mathematical-formulae#146abusing-latex)<br>
+&emsp;&ensp;&hairsp;[14.6.1&emsp;&ensp;&nbsp;Changing font colour with LaTeX](14-mathematical-formulae#1461using-latex-to-change-the-font-colour)<br>
+</details><!--               🟩🟩🟩 x1x1x1-->
+
+
+
 <table align="center"><tr><!-- 🟣END OF PAG🟣E -->
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
 </tr></table>
