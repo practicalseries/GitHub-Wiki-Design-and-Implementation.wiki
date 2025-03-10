@@ -4699,7 +4699,7 @@ a & b & c
 \begin{pmatrix}
 1 & 2 & 3\\
 a & b & c
-\end{matrix}
+\end{pmatrix}
 ```
 ````
 <p> </p></td></tr>
@@ -4709,7 +4709,7 @@ a & b & c
 \begin{pmatrix}
 1 & 2 & 3\\
 a & b & c
-\end{matrix}
+\end{pmatrix}
 ```
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
