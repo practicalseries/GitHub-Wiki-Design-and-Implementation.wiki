@@ -4952,7 +4952,9 @@ x, & \text{if }x\geq 0 \\
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
-The `\text{}` command is used to render the text between the braces literally (see <a href="pagennn#idxxx">Text formatting — the text command section</a> for details).<br><br><br>
+The `\text{}` command is used to render the text between the braces literally (see <a href="pagennn#idxxx">Text formatting — the text command section</a> for details).
+
+<br><br><br>
 
 
 #### <!--       🟥H4🟥--><u>Aligning multiple equations<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
