@@ -5345,33 +5345,33 @@ It should work like this:
 <table name="t-14-08" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th width="283" align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                        <th width="283" align="left">${\large \color{#00C050}\text{D\ E\ S\ C\ R\ I\ P\ T\ I\ O\ N}}$ 🔽</th>
+                        <th width="283" align="center">${\large \color{#00C050}\text{D\ E\ S\ C\ R\ I\ P\ T\ I\ O\ N}}$ 🔽</th>
                         <th width="283" align="left">${\large \color{#B00000}\text{E\ X\ P\ E\ C\ T\ E\ D}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <tr>
 <td><code>\mathsf{ABCDEF}</code></td>
 <th align="center">San-serif font</th>
-<td><img height="15" src="./14-0000/02-images/figm-00-00a.png" alt="San-serif"></td>
+<td><img height="20" src="./14-0000/02-images/figm-00-00a.png" alt="San-serif"></td>
 </tr>
 <tr>
 <td><code>\mathbf{ABCDEF}</code></td>
 <th align="center">Bold  font</th>
-<td><img height="15" src="./14-0000/02-images/figm-00-00b.png" alt="Bold"></td>
+<td><img height="20" src="./14-0000/02-images/figm-00-00b.png" alt="Bold"></td>
 </tr>
 <tr>
 <td><code>\mathcal{ABCDEF}</code></td>
 <th align="center">Script  font</th>
-<td><img height="15" src="./14-0000/02-images/figm-00-00c.png" alt="Script"></td>
+<td><img height="1205" src="./14-0000/02-images/figm-00-00c.png" alt="Script"></td>
 </tr>
 <tr>
 <td><code>\mathbb{ABCDEF}</code></td>
 <th align="center">Double struck font</th>
-<td><img height="15" src="./14-0000/02-images/figm-00-00d.png" alt="Double struck"></td>
+<td><img height="20" src="./14-0000/02-images/figm-00-00d.png" alt="Double struck"></td>
 </tr>
 <tr>
 <td><code>\mathefrak{ABCDEF}</code></td>
 <th align="center">Frakturs  font</th>
-<td><img height="15" src="./14-0000/02-images/figm-00-00e.png" alt="Frakturs"></td>
+<td><img height="20" src="./14-0000/02-images/figm-00-00e.png" alt="Frakturs"></td>
 </tr>
 </table>
 <br clear="all">
