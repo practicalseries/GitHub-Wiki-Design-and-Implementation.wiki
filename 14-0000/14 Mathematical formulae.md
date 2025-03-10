@@ -5418,25 +5418,41 @@ The Markdown behind this is:
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-$$\large \color{#7030A0}\text{https:/}\text{/github.com}\color{#446FBD}\text{/}
-\color{#ED7D31}\text{[UserName]}\color{#446FBD}\text{/}\color{#00B050}\text{[RepositoryName]}\color{#446FBD}\text{/}\color{#c00000}\text{wiki}$$
+$$\large \color{#7030A0}\text{https:/}\text{/github.com}\color{#446FBD}\text{/}\color{#ED7D31}\text{[UserName]}\color{#446FBD}\text{/}\color{#00B050}\text{[RepositoryName]}\color{#446FBD}\text{/}\color{#c00000}\text{wiki}$$
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 14.11 &mdash; Coloured text example
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+It starts and ends with a double dollar sign ($$), this makes it a block equation (centres it on the page). It then uses a series of `\color{}` and `\text{}` commands to construct the visible text string and assign the different colours.
+
+The only oddball thing here is the splitting of the `https://github.com` web address, it has become `\text{https:}\text{//github.com}`. I.e. it has been split into two parts, `https:` and `//github.com`. 
+
+The reason for this is that GitHub doesn’t like links in LaTeX formula *(it won’t render the formula if there is a link in it)*, hence splitting it into two components that are not interpreted by GitHub as links, but look like one when joined together.
+
+Inline colour is perfectly possible too:
+
+This is a ${\color{#C00000}\text{standard}}$ ${\color{#00B050}\text{format}}$ for every repository, it is made up as follows:
+
+The Markdown being
 
 
+<table name="t-14-12" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
-
-
-
-
-
-
-
-
+```md
+This is a ${\color{#C00000}\text{standard}}$ ${\color{#00B050}\text{format}}$ for every repository, it is made up as follows:
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 14.12 &mdash; Inline colours
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
