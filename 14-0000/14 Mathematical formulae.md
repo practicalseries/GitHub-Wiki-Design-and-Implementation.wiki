@@ -66,7 +66,7 @@ AsciiMath is a bit hard to explain, but at an intuitive level you can see exactl
 
 GitHub supports inline equations. Inline equations appear in the middle of a line or paragraph of text.
 
-Inline equations are surrounded by an open dollar sign and left brace (`${`) and closed with a right brace and a dollar sign (`}$`):
+Inline equations are surrounded by an open dollar sign and left brace `${` and closed with a right brace and a dollar sign `}$`:
 
 
 <table name="t-14-01" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
