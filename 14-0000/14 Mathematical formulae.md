@@ -5327,6 +5327,19 @@ ${\text{EXAMPLE\ TEXT}}$
 <!-- ROW END --></tr>
 <table>
 
+> [!IMPORTANT]<!-- IMPORTANT ALERT -->
+> **The `\ ` backslash space also works in an equation outside of the `\text{}` command, as does the `\space` option (which does not work inside the`\text{}` command).**
+
+
+<br><br><br>
+
+#### <!--       🟥H4🟥--><u>Text formatting &mdash; ont restrictions<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+LaTeX supports different fonts *(of course it does, it’s a typesetting language)*. It has all the following options available to it (and this is just for maths formulae):
+
+
+
+
 
 <hr>
 
@@ -5405,3 +5418,4 @@ aaa
       - [Text formatting — font size     ](#text-formatting--font-size)
       - [Text formatting — font colour     ](#text-formatting--font-colour)
       - [Text formatting — the text command     ](#text-formatting--the-text-command)
+      - [Text formatting — ont restrictions     ](#text-formatting--ont-restrictions)
