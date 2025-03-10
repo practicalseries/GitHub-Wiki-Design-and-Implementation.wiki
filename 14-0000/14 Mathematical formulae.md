@@ -5104,7 +5104,7 @@ It is fairly flexible in its approach, it can use pre-named colours, RGB hex col
 Once invoked, everything that follows the closing brace will be in the specified colour:
 
 <table align="center">
-<tr><td width="130" align="center">Sym</td><th width="295" align="left">Command</th><td width="130" align="center">Sym</td><th width="295" align="left">Command</th></tr>
+<tr><td width="130" align="center">Sym</td><th width="315" align="left">Command</th><td width="130" align="center">Sym</td><th width="315" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
 <td>
 ${\color{red}lorem\ ipsum}$
