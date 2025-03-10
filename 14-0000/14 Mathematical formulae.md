@@ -5361,7 +5361,7 @@ It should work like this:
 <tr>
 <td><code>\mathcal{ABCDEF}</code></td>
 <th align="center">Script  font</th>
-<td><img height="1205" src="./14-0000/02-images/figm-00-00c.png" alt="Script"></td>
+<td><img height="20" src="./14-0000/02-images/figm-00-00c.png" alt="Script"></td>
 </tr>
 <tr>
 <td><code>\mathbb{ABCDEF}</code></td>
