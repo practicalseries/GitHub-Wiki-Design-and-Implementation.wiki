@@ -5028,9 +5028,7 @@ To change the font size, use the command below, everything following the command
                         <th width="283" align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <tr>
-</td>
 <td><code>\scriptscriptstyle</code></td>
-<td>
 <th align="center">20.3</th>
 <td>
 
