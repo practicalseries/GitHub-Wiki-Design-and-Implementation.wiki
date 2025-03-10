@@ -33,9 +33,11 @@ $x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<br>
 
 $\Large x=\frac{-b\pm\sqrt{b^2—4ac}}{2a}$
 
+<br>
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 14.1 &mdash; GitHub Wiki rendering of a mathematical formulae
