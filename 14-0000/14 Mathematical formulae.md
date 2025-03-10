@@ -5030,12 +5030,7 @@ To change the font size, use the command below, everything following the command
 <tr>
 <td><code>\scriptscriptstyle</code></td>
 <th align="center">20.3</th>
-<td>
-
-```math
-\scriptscriptstyle \text{Lorem\ ipsum}
-```
-</td>
+<td>${\scriptscriptstyle \text{Lorem\ ipsum}}$</td>
 </tr>
 </table>
 <br clear="all">
