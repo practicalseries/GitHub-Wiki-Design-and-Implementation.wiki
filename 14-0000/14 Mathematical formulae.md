@@ -5104,46 +5104,48 @@ It is fairly flexible in its approach, it can use pre-named colours, RGB hex col
 Once invoked, everything that follows the closing brace will be in the specified colour:
 
 <table align="center">
-<tr><td width="130" align="center">Sym</td><th width="315" align="left">Command</th><td width="130" align="center">Sym</td><th width="315" align="left">Command</th></tr>
+<tr><td width="130" align="center">Sym</td><th width="760" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
 <td>
-${\color{red}lorem\ ipsum}$
+${\color{red}EXAMPLE}$
 </td>
-<td><code>${\color{red}lorem\ ipsum}$</code></td>
-<td>
-${\color{blue} lorem ipsum}$
-</td>
-<td><code>\color{blue} lorem ipsum</code></td>
+<td><code>${\color{red}EXAMPLE}$</code></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
-${\color{#446FBD}lorem ipsum}$
+${\color{blue}EXAMPLE}$
 </td>
-<td><code>${\color{#446FBD}lorem ipsum}$</code></td>
-<td>
-${\color{rgb(255,0,0)}lorem ipsum}$
-</td>
-<td><code>\color{rgb(255,0,0)}lorem ipsum</code></td>
+<td><code>${\color{blue}EXAMPLE}$</code></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
-${\color{rgba(0,255,0, 0.5)}lorem ipsum}$
+${\color{#446FBD}EXAMPLE}$
 </td>
-<td><code>${\color{rgba(0,255,0, 0.5)}lorem ipsum}$</code></td>
-<td>
-${\color{hsl(100%,0,0)}lorem ipsum}$
-</td>
-<td><code>\color{hsl(100%,0,0)}lorem ipsum</code></td>
+<td><code>${\color{#446FBD}EXAMPLE}$</code></td>
 <!-- ROW END --></tr>
 <!--DATA ROW --><tr>
 <td>
-${\color{hsla(120, 100%, 50%, 0.5)}lorem ipsum}$
+${\color{rgb(255,0,0)}EXAMPLE}$
 </td>
-<td><code>${\color{hsla(120, 100%, 50%, 0.5)}lorem ipsum}$</code></td>
+<td><code>${\color{rgb(255,0,0)}EXAMPLE}$</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
 <td>
-
+${\color{rgba(0,255,0, 0.5)}EXAMPLE}$
 </td>
-<td></td>
+<td><code>${\color{rgba(0,255,0, 0.5)}EXAMPLE}$</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+${\color{hsl(100%,0,0)}EXAMPLE}$
+</td>
+<td><code>${\color{hsl(100%,0,0)}EXAMPLE}$</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+${\color{hsla(120, 100%, 50%, 0.5)}EXAMPLE}$
+</td>
+<td><code>${\color{hsla(120, 100%, 50%, 0.5)}EXAMPLE}$</code></td>
 <!-- ROW END --></tr>
 <table>
 
