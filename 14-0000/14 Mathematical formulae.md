@@ -4664,7 +4664,7 @@ The following are some examples (in each case the `x` character preceding matrix
 
 <!--- 🔴EQU TABLE START🔴 -->
 <table align="left">
-<!-- MD row -->     <tr><td width="283" align="right" valign="top">No delimiter</td>
+<!-- MD row -->     <tr><th width="283" align="center" >No delimiter</th>
 
 <td width="284"  align="left">
 
