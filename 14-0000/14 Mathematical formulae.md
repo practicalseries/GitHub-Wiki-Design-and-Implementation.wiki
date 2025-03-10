@@ -4179,12 +4179,7 @@ Standard functions should appear as Roman regular characters, not italics.
 <!-- ROW END --></tr>
 </table><br><br><br>
 
-
-
-
-
-
-#### <!--       🟥H4🟥--><u>Heading4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>Other symbols<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 <table align="center">
 <tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
@@ -4192,64 +4187,448 @@ Standard functions should appear as Roman regular characters, not italics.
 <td>
 
 ```math
-\aaa
+\infty
 ```
 </td>
-<td><code>\aaa</code></td>
+<td><code>\infty</code></td>
 <td>
 
 ```math
-\bbb
+\forall
 ```
 </td>
-<td><code>\bbb</code></td>
+<td><code>\forall</code></td>
 <td>
 
 ```math
-\ccc
+\Diamond
 ```
 </td>
-<td><code>\ccc</code></td>
+<td><code>\Diamond</code></td>
 <td>
 
 ```math
-\ddd
+\complement
 ```
 </td>
-<td><code>\ddd</code></td>
+<td><code>\complement</code></td>
 <!-- ROW END --></tr>
-</table><br><br><br>
-
-
-
-#### <!--       🟥H4🟥--><u>Heading3Wide<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
-
-<table align="center">
-<tr><td width="100" align="center">Sym</td><th width="184" align="left">Command</th><td width="100" align="center">Sym</td><th width="184" align="left">Command</th><td width="100" align="center">Sym</td><th width="184" align="left">Command</th></tr>
 <!--DATA ROW --><tr>
 <td>
 
 ```math
-\aaa
+\nabla
 ```
 </td>
-<td><code>\aaa</code></td>
+<td><code>\nabla</code></td>
 <td>
 
 ```math
-\bbb
+\exists
 ```
 </td>
-<td><code>\bbb</code></td>
+<td><code>\exists</code></td>
 <td>
 
 ```math
-\ccc
+\Finv
 ```
 </td>
-<td><code>\ccc</code></td>
+<td><code>\Finv</code></td>
+<td>
+
+```math
+\triangledown
+```
+</td>
+<td><code>\dtriangledowndd</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\partial
+```
+</td>
+<td><code>\partial</code></td>
+<td>
+
+```math
+\nexists
+```
+</td>
+<td><code>\nexists</code></td>
+<td>
+</td>
+<td></td>
+<td>
+
+```math
+\triangle
+```
+</td>
+<td><code>\triangle</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\eth
+```
+</td>
+<td><code>\eth</code></td>
+<td>
+
+```math
+\emptyset
+```
+</td>
+<td><code>\emptyset</code></td>
+<td>
+
+```math
+\hbar
+```
+</td>
+<td><code>\hbar</code></td>
+<td>
+
+```math
+\vartriangle
+```
+</td>
+<td><code>\vartriangle</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\clubsuit
+```
+</td>
+<td><code>\clubsuit</code></td>
+<td>
+
+```math
+\varnothing
+```
+</td>
+<td><code>\varnothing</code></td>
+<td>
+
+```math
+\hslash
+```
+</td>
+<td><code>\hslash</code></td>
+<td>
+
+```math
+\blacklozenge
+```
+</td>
+<td><code>\blacklozenge</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\diamondsuit
+```
+</td>
+<td><code>\diamondsuit</code></td>
+<td>
+
+```math
+\imath
+```
+</td>
+<td><code>\imath</code></td>
+<td>
+
+```math
+\lozenge
+```
+</td>
+<td><code>\lozenge</code></td>
+<td>
+
+```math
+\blacksquare
+```
+</td>
+<td><code>\blacksquare</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\heartsuit
+```
+</td>
+<td><code>\heartsuit</code></td>
+<td>
+
+```math
+\jmath
+```
+</td>
+<td><code>\jmath</code></td>
+<td>
+
+```math
+\mho
+```
+</td>
+<td><code>\mho</code></td>
+<td>
+
+```math
+\blacktriangle
+```
+</td>
+<td><code>\blacktriangle</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\spadesuit
+```
+</td>
+<td><code>\spadesuit</code></td>
+<td>
+
+```math
+\ell
+```
+</td>
+<td><code>\ell</code></td>
+<td>
+
+```math
+\prime
+```
+</td>
+<td><code>\prime</code></td>
+<td>
+
+```math
+\blacktrinagledown
+```
+</td>
+<td><code>\blacktrinagledown</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\cdots
+```
+</td>
+<td><code>\cdots</code></td>
+<td>
+
+```math
+\sharp
+```
+</td>
+<td><code>\sharp</code></td>
+<td>
+
+```math
+\square
+```
+</td>
+<td><code>\square</code></td>
+<td>
+
+```math
+\backprime
+```
+</td>
+<td><code>\backprime</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\vdots
+```
+</td>
+<td><code>\vdots</code></td>
+<td>
+
+```math
+\flat
+```
+</td>
+<td><code>\flat</code></td>
+<td>
+
+```math
+\surd
+```
+</td>
+<td><code>\surd</code></td>
+<td>
+
+```math
+\circledS
+```
+</td>
+<td><code>\circledS</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\ldots
+```
+</td>
+<td><code>\ldots</code></td>
+<td>
+
+```math
+\natural
+```
+</td>
+<td><code>\natural</code></td>
+<td>
+
+```math
+\wp
+```
+</td>
+<td><code>\wp</code></td>
+<td>
+
+```math
+\measuredangle
+```
+</td>
+<td><code>\measuredangle</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\Im
+```
+</td>
+<td><code>\Im</code></td>
+<td>
+
+```math
+\Re
+```
+</td>
+<td><code>\Re</code></td>
+<td>
+
+```math
+\diagdown
+```
+</td>
+<td><code>\diagdown</code></td>
+<td>
+
+```math
+\diagup
+```
+</td>
+<td><code>\diagup</code></td>
 <!-- ROW END --></tr>
 </table><br><br><br>
+
+#### <!--       🟥H4🟥--><u>Accents<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table align="center">
+<tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\acute{a}
+```
+</td>
+<td><code>\acute{a}</code></td>
+<td>
+
+```math
+\bar{a}
+```
+</td>
+<td><code>\bar{a}</code></td>
+<td>
+
+```math
+\breve{a}
+```
+</td>
+<td><code>\breve{a}</code></td>
+<td>
+
+```math
+\check{a}
+```
+</td>
+<td><code>\check{a}</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\ddot{a}
+```
+</td>
+<td><code>\ddot{a}</code></td>
+<td>
+
+```math
+\dot{a}
+```
+</td>
+<td><code>\dot{a}</code></td>
+<td>
+
+```math
+\grave{a}
+```
+</td>
+<td><code>\grave{a}</code></td>
+<td>
+
+```math
+\hat{a}
+```
+</td>
+<td><code>\hat{a}</code></td>
+<!-- ROW END --></tr>
+<!--DATA ROW --><tr>
+<td>
+
+```math
+\tilde{a}
+```
+</td>
+<td><code>\atilde{a}aa</code></td>
+<td>
+
+```math
+\vec{a}
+```
+</td>
+<td><code>\vec{a}</code></td>
+<td>
+</td>
+<td></td>
+<td>
+</td>
+<td></td>
+<!-- ROW END --></tr>
+</table><br><br><br>
+
 
 
 
@@ -4298,5 +4677,5 @@ Standard functions should appear as Roman regular characters, not italics.
       - [Standard functions     ](#standard-functions)
       - [Operators and relational symbols     ](#operators-and-relational-symbols)
       - [Arrows     ](#arrows)
-      - [Heading4     ](#heading4)
-      - [Heading3Wide     ](#heading3wide)
+      - [Other symbols     ](#other-symbols)
+      - [Accents     ](#accents)
