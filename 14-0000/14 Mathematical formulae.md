@@ -4642,6 +4642,58 @@ The following are some examples (in each case the `x` character preceding matrix
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+<table name="t-e01" align="left"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th width="283" align="left">${\large \color{#00C050}\text{D\ E\ S\ C\ R\ I\ P\ T\ I\ O \N}}$ 🔽</th>
+                        <th width="283" align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                        <th width="283" align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+</table>
+<br clear="all">
+
+<!--- 🔴EQU TABLE START🔴 -->
+<table name="t-e01" align="left">
+<!-- MD row -->     <tr><td width="283">No delimiter</td>
+
+<td width="284"  align="left">
+
+````md
+```math
+\begin{matrix}
+1 & 2 & 3\\
+a & b & c
+\end{matrix}
+```
+````
+<p> </p></td></tr>
+</table><br>
+
+```math
+\begin{matrix}
+1 & 2 & 3\\
+a & b & c
+\end{matrix}
+```
+<br clear="all">
+<!--- 🟥EQU TABLE END🟥 -->
+
+
+
+
+
+
+
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 <br><br><br>
