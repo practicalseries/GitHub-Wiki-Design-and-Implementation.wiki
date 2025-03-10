@@ -5111,7 +5111,7 @@ ${\color{red}lorem\ ipsum}$
 </td>
 <td><code>${\color{red}lorem\ ipsum}$</code></td>
 <td>
-\color{blue} lorem ipsum
+${\color{blue} lorem ipsum}$
 </td>
 <td><code>\color{blue} lorem ipsum</code></td>
 <td>
