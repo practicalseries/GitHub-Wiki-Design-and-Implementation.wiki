@@ -582,7 +582,7 @@ The data in the badge updates each time the webpage is reloaded or refreshed.
 Dynamic badges require information about the repository, in the above example it needed the username and repository name in the format:
 
 
-&emsp;&emsp; ${\color{#446FBD}\text{<img\ src"}\color{#C00000}\text{http:}\text{//img.shields.io/github/}\color{#00B050}\text{alt="[repo-size/]}\color{#ED7D31}\text{[UserName]/}\color{#4B0082}\text{[RepositoryName]}\color{#446FBD}\text{">}}$
+&emsp;&emsp; ${\color{#446FBD}\text{<img\ src"}\color{#C00000}\text{http:}\text{//img.shields.io/github/}\color{#00B050}\text{[repo-size]/}\color{#ED7D31}\text{[UserName]/}\color{#4B0082}\text{[RepositoryName]}\color{#446FBD}\text{">}}$
 
 
 
