@@ -410,7 +410,7 @@ The Markdown behind the heading area is:
 ```md
 <a name="idtop"></a>
 
-<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading">
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo">
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-ccss--eaq-blue"></p>
 
 ```
@@ -422,7 +422,7 @@ The Markdown behind the heading area is:
 
 <a name="idtop"></a>
 
-<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading">
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo">
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-ccss--eaq-blue"></p>
 
 
@@ -431,7 +431,13 @@ The Markdown behind the heading area is:
 <!-- CAPTION TEXT -->Table 16.2 &mdash; Standard_Markdown_HTML_Output_table
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The first line `<a name="idtop"></a>` is the top of page marker
 
+This is followed by the Logo image `<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo">`
+
+and finally, the Web ID badge `<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-ccss--eaq-blue"></p>`
+
+Examining each in turn:
 
 
 
