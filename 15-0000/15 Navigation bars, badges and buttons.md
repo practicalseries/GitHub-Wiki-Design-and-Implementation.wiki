@@ -272,14 +272,32 @@ By default static badges are 20 px high (this is generally about right for the G
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 > [!IMPORTANT]<!-- IMPORTANT ALERT -->
-> ***The Shields IO badges are generated as SVG images and will scale either up or down without distortion***
+> ***The Shields IO badges are generated as SVG images and will scale either up or down without distortion.***
 
 The image source is always the URL: `https://img.shields.io/badge/`, this is followed by the text for the `BadgeName` (the left-hand section of the badge with the grey background), followed by a dash character `-` and then the `BadgeText` (the right-hand section of the badge with the coloured background). 
 
 This is followed by an addition dash `-` and then the colour for the background of the right-hand side of the badge.
 
+The predefined colours are as follows; each is a range of colours from the top to the bottom:
 
-
+<table name="t-15-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th width="20" align="left">Colour</th>
+                        <th width="222" align="left">Name</th>
+                        <th width="224" align="left">Top colour</th>
+                        <th width="224" align="left">Bottom colour</th>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left"><img width="18" src="./15-0000/02-images/figm-15-03a.png" alt="Nav bar details"></td>
+                        <td align="left"><code>brightgreen, success</code></td>
+                        <td align="left"><code>#4FCA21</code></td>
+                        <td align="left"><code>#3DB80F</code></td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
+<!-- CAPTION TEXT -->   Table 15.04 &mdash; Shield.IO predefined colours and names
+                    </sup></th></tr>
+</table>
+<br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 
