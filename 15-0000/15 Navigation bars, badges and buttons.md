@@ -50,21 +50,21 @@ The navigation bar is constructed as a five-column table, each cell is configure
 
 ```html
 <table align="center"><tr><!-- NAVIGATION BAR -->
-        <td align="center"><!-- PREVIOUS PAGE -->
-                <a class="hlink" href="06.04-basic-markdown-and-text-formatting">
-                <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
-        <td align="center"><!-- PREVIOUS CHAPTER -->
-                <a class="hlink" href="05-markdown,-github-markdown-and-html">
-                <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
-        <td align="center"><!-- HOME -->
-                <a class="hlink" href="home">
-                <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
-        <td align="center"><!-- NEXT CHAPTER -->
-                <a class="hlink" href="07-special-characters-and-escaping-characters">
-                <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
-        <td align="center"><!-- NEXT PAGE -->
-                <a class="hlink" href="06.10-basic-markdown-and-text-formatting">
-                <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
+    <td align="center"><!-- PREVIOUS PAGE -->
+        <a class="hlink" href="06.04-basic-markdown-and-text-formatting">
+        <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
+    <td align="center"><!-- PREVIOUS CHAPTER -->
+        <a class="hlink" href="05-markdown,-github-markdown-and-html">
+        <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
+    <td align="center"><!-- HOME -->
+        <a class="hlink" href="home">
+        <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
+    <td align="center"><!-- NEXT CHAPTER -->
+        <a class="hlink" href="07-special-characters-and-escaping-characters">
+        <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
+    <td align="center"><!-- NEXT PAGE -->
+        <a class="hlink" href="06.10-basic-markdown-and-text-formatting">
+        <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 ```
@@ -73,21 +73,21 @@ The navigation bar is constructed as a five-column table, each cell is configure
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 <table align="center"><tr><!-- NAVIGATION BAR -->
-        <td align="center"><!-- PREVIOUS PAGE -->
-                <a class="hlink" href="06.04-basic-markdown-and-text-formatting">
-                <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
-        <td align="center"><!-- PREVIOUS CHAPTER -->
-                <a class="hlink" href="05-markdown,-github-markdown-and-html">
-                <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
-        <td align="center"><!-- HOME -->
-                <a class="hlink" href="home">
-                <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
-        <td align="center"><!-- NEXT CHAPTER -->
-                <a class="hlink" href="07-special-characters-and-escaping-characters">
-                <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
-        <td align="center"><!-- NEXT PAGE -->
-                <a class="hlink" href="06.10-basic-markdown-and-text-formatting">
-                <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
+    <td align="center"><!-- PREVIOUS PAGE -->
+        <a class="hlink" href="06.04-basic-markdown-and-text-formatting">
+        <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
+    <td align="center"><!-- PREVIOUS CHAPTER -->
+        <a class="hlink" href="05-markdown,-github-markdown-and-html">
+        <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
+    <td align="center"><!-- HOME -->
+        <a class="hlink" href="home">
+        <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
+    <td align="center"><!-- NEXT CHAPTER -->
+        <a class="hlink" href="07-special-characters-and-escaping-characters">
+        <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
+    <td align="center"><!-- NEXT PAGE -->
+        <a class="hlink" href="06.10-basic-markdown-and-text-formatting">
+        <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 
