@@ -88,7 +88,7 @@ The unexpanded contents of the root folder are:
 <table name="f-16-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-03.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="822" src="./16-0000/02-images/figm-16-03.png" alt="The root folder">
+<!-- FIGURE -->         <img width="302" src="./16-0000/02-images/figm-16-03.png" alt="The root folder">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.3 &mdash; The root folder
