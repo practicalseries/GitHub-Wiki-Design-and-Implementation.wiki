@@ -99,18 +99,23 @@ The navigation bar is constructed as a five-column table, each cell is configure
 *This is the link from the side bar of <a href="06.07-basic-markdown-and-text-formatting#67emphasis-with-underlining">section&nbsp;6.7</a>.*
 
 Each cell of the table `<td>` contains a link in the form:
-
-<table align="center"><tr>
-<td width="850">
-
 &emsp; ${\color{#446FBD}\text{<td\ align="center">}}$
 
 &emsp;&emsp; ${\color{#446FBD}\text{<a\ class="hlink"\ }\color{#B00000}\text{href="[PageName]"}}$
 
 &emsp;&emsp; ${\color{#446FBD}\text{<img\ height="30px"\ }\color{#00B050}\text{src="00-0000/02-images/[ImageName]"\ }\color{#ED7D31}\text{alt="[AltName]" title="[ToolTip]"}\color{#446FBD}\text{><\/a><\/td>}}$
 
-</td></tr>
-<br clear="all">
+
+
+
+
+
+
+
+
+
+
+
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
