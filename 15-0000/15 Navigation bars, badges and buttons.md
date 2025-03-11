@@ -584,12 +584,42 @@ Dynamic badges require information about the repository, in the above example it
 
 &emsp;&emsp; ${\color{#446FBD}\text{<img\ src"}\color{#C00000}\text{http:}\text{//img.shields.io/github/}\color{#00B050}\text{[repo-size]/}\color{#ED7D31}\text{[UserName]/}\color{#4B0082}\text{[RepositoryName]}\color{#446FBD}\text{">}}$
 
+The `repo-size` entry changes depending on the metric being accessed
 
+There are a great many different dynamic badges available via the Shields.IO website. The website also has a built-in configuration tool that generates and tests the badge from information you supply.
 
+The following is the populated webpage for the above badge, the page is available here:
 
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->https://shields.io/badges/git-hub-repo-size
 
+The populated page looks like this:
 
+<table name="f-15-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./15-0000/02-images/figm-15-03.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./15-0000/02-images/figm-15-03.png" alt="Dynamic badge configuration">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 15.1 &mdash; Dynamic badge configuration
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+Enter the username in point 1 and enter the repository name in point 2.
+
+To see what the badge looks like, click the ${\large \color{#00B050}\langle\text{Execute}\rangle}$ button, point 3 and the badge is displayed point 4.
+
+The populated link can be copied by hovering the mouse over it and clicking the copy button, point 5. This is the `src="https:…"` link in the `<img>` tag above.
+
+There is a very brief description of what each entry means in the centre of the page, point 6. Sometimes these are not very helpful and some experimentation is required.
+
+All the dynamic badges for GitHub are listed in the entries on the left-hand side, in this case it was under Size, point 7 and GitHub repo size, point 8. The biggest problem is guessing the title under which the badge you require is listed.
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *All the dynamic badges that can be used on GitHub start with the word GitHub.*
+
+Some badges require a commit number, generally give this as the full 40-digit sha number. E.g.: `224d0145ba4afb930a9517c91817ed61c732cb2c`.
+
+Dynamic badges can be coloured and the text changed using the same options as for a static badge, see <a href="#152badges">section&nbsp;15.2.2</a>. 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
@@ -612,3 +642,11 @@ Dynamic badges require information about the repository, in the above example it
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
+
+- [15Navigation bars, badges and buttons](#15navigation-bars-badges-and-buttons)
+  - [15.1Navigation bars](#151navigation-bars)
+    - [15.1.1Navigation bar practicalities](#1511navigation-bar-practicalities)
+  - [15.2Badges](#152badges)
+    - [15.2.1Creating a badge](#1521creating-a-badge)
+    - [15.2.2Static badge options](#1522static-badge-options)
+    - [15.2.3Dynamic badges](#1523dynamic-badges)
