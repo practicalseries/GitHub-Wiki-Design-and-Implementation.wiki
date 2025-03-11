@@ -100,13 +100,12 @@ The navigation bar is constructed as a five-column table, each cell is configure
 
 Each cell of the table `<td>` contains a link in the form:
 
-<table align="center">
+<table align="center" width="850">
 <td>
 
-${\large \color{#00B050}\text{<td\ align="center">}}$
-
-&emsp;&emsp; ${\large \color{#00B050}\text{<a\ class="hlink"\ }\color{#B00000}\text{href="[PageName]"}}$
-
+&emsp;${\large \color{#446FBD}\text{<td\ align="center">}}$
+&emsp;&emsp; ${\large \color{#446FBD}\text{<a\ class="hlink"\ }\color{#B00000}\text{href="[PageName]"}}$
+&emsp;&emsp; ${\large \color{#446FBD}\text{<img\ height="30px"\ }\color{#00B050}\text{src="00-0000/02-images/[ImageName]"\ }\color{#ED7D31}\text{alt="[AltName]" title="[ToolTip]"}\color{#446FBD}\text{></a></td>}}$
 
 </td>
 
