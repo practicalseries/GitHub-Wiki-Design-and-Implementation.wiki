@@ -43,6 +43,7 @@ licence
 13-code-fragments
 14-mathematical-formulae
 15-navigation-bars,-badges-and-buttons
+16-practicalseries-wiki-conventions
 -->
 
 <details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
@@ -388,7 +389,22 @@ licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Font restrictions](#font-restrictions)<br>
 &emsp;&ensp;&hairsp;[14.6&emsp;&emsp;&thinsp;&hairsp;Abusing LaTeX](#146abusing-latex)<br>
 &emsp;&ensp;&hairsp;[14.6.1&emsp;&ensp;&nbsp;Changing font colour with LaTeX](#1461using-latex-to-change-the-font-colour)<br>
+</details><!--               🟩🟩🟩 -->
+
+<details><!-- [SECTION 15]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<summary><a href="./16-practicalseries-wiki-conventions">15<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Navigation bars, badges and buttons</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[15.1&emsp;&emsp;&thinsp;&hairsp;Navigation bars](16-practicalseries-wiki-conventions#151navigation-bars)<br>
+&emsp;&ensp;&hairsp;[15.1.1&emsp;&ensp;&nbsp;Navigation bar practicalities](16-practicalseries-wiki-conventions#1511navigation-bar-practicalities)<br>
+&emsp;&ensp;&hairsp;[15.2&emsp;&emsp;&thinsp;&hairsp;Badges](16-practicalseries-wiki-conventions#152badges)<br>
+&emsp;&ensp;&hairsp;[15.2.1&emsp;&ensp;&nbsp;Creating a badge](16-practicalseries-wiki-conventions#1521creating-a-badge)<br>
+&emsp;&ensp;&hairsp;[15.2.2&emsp;&ensp;&nbsp;Static badge options](16-practicalseries-wiki-conventions#1522static-badge-options)<br>
+&emsp;&ensp;&hairsp;[15.2.3&emsp;&ensp;&nbsp;Dynamic badges](16-practicalseries-wiki-conventions#1523dynamic-badges)<br>
+&emsp;&ensp;&hairsp;[15.3&emsp;&emsp;&thinsp;&hairsp;Buttons](16-practicalseries-wiki-conventions#153buttons)<br>
 </details><!--               🟩🟩🟩 x1x1x1-->
+
+
 
 
 
