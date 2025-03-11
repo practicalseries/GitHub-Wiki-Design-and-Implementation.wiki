@@ -24,7 +24,7 @@ All PracticalSeries Wiki pages have a standard arrangement, the following shows 
 <table name="f-16-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-01.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./16-0000/02-images/figm-16-01.png" alt="Clone a Wiki">
+<!-- FIGURE -->         <img width="850" src="./16-0000/02-images/figm-16-01.png" alt="PracticalSeries page">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.1 &mdash; A typical PracticalSeries page
@@ -68,16 +68,32 @@ The folder structure is shown below (split into two columns):
 <table name="f-16-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-02.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="822" src="./16-0000/02-images/figm-16-02.png" alt="Clone a Wiki">
+<!-- FIGURE -->         <img width="822" src="./16-0000/02-images/figm-16-02.png" alt="Wiki folder structure">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.2 &mdash; The folder structure for this Wiki
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 16.2.1<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">The root folder and home page
 
+Examining the contents of the root folder (on the GitHub website, the link to the root folder is: https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/).
 
+The unexpanded contents of the root folder are:
+
+<table name="f-16-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-03.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="822" src="./16-0000/02-images/figm-16-03.png" alt="The root folder">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.3 &mdash; The root folder
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
