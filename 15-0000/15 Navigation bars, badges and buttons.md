@@ -412,15 +412,41 @@ An underscore character `_` is entered as a double underscore `__`
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 15.2.2<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Static badge options
 
 
+The basic form of the static badge:
+
+<table name="t-15-04c" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<img src="https://img.shields.io/badge/BadgeName-BadgeText-Colour">
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+Can be supplemented by various other parameters. These are added to the URL as queries after the `Colour` entry as follows:
 
 
+<table name="t-15-04d" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
-
-
-
-
+```html
+<img src="https://img.shields.io/badge/BadgeName-BadgeText-Colour?style=[style]&logo=[logoCode]&logoColor=[logoCol]&logoSize=[size]&labelColor=[labelCol]&color=[Col]">
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
