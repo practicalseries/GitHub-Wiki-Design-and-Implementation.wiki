@@ -404,7 +404,7 @@ licence
 &emsp;&ensp;&hairsp;[14.6.1&emsp;&ensp;&nbsp;Changing font colour with LaTeX](14-mathematical-formulae#1461using-latex-to-change-the-font-colour)<br>
 </details><!--               🟩🟩🟩 -->
 
-<details><!-- [SECTION 15]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<details open><!-- [SECTION 15]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
 <summary><a href="./15-navigation-bars,-badges-and-buttons">15<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Navigation bars, badges and buttons</a>
 </summary><!-- BLANK LINE BELOW -->
 
