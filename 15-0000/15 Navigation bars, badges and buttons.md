@@ -131,7 +131,7 @@ The ${\color{#00B050}\text{[ImageName]}}$ is one of five images stored in the Wi
                         <th width="250" align="left">Function</th>
                     </tr>
 <!-- Data row -->   <tr>
-                        <td align="left"><img width="25" src="./00-0000/02-images/wi-l.svg" alt="Nav bar details"></td>
+                        <td align="center"><img width="25" src="./00-0000/02-images/wi-l.svg" alt="Nav bar details"></td>
                         <td align="left">Text</td>
                         <td align="left">Text</td>
                         <td align="left">Text</td>
