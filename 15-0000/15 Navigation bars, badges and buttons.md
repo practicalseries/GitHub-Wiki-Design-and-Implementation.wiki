@@ -174,7 +174,7 @@ The ${\color{#00B050}\text{[ImageName]}}$ is one of five images stored in the Wi
 
 If you wish to use these images, I make them available to you, they are contained in the following zip file: 
 
-<p align="center"><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/nav-bar-icons.zip"><img height="30" src="https://img.shields.io/badge/Download_the_nav--bar--icons-1F883D"></a></p>
+<p align="center"><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/nav-bar-icons.zip"><img height="30" src="https://img.shields.io/badge/Download_the_nav--bar--icons_zip_file-1F883D"></a></p>
 
 
 
