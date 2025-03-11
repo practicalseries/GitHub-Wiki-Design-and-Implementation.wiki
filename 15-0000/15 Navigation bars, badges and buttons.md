@@ -115,10 +115,6 @@ Where the ${\color{#B00000}\text{href="[PageName]"}}$ is the name of the Wiki pa
     <td><!-- TEXT -->Any spaces within the ${\color{#B00000}\text{PageName}}$ are replaced with a dash `-`</td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
     <td><!-- TEXT -->All uppercase letters are made lowercase (optional)</td></tr>
-<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
-<!-- CAPTION TEXT --><!-- TEXT -->List 9.3 &mdash; RRules for converting a page name to a link
-                           </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 The ${\color{#00B050}\text{[ImageName]}}$ is one of five images stored in the Wiki directory: 
