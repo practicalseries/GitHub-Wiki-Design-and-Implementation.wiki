@@ -500,7 +500,7 @@ Where:
                         <td align="center"><code>[logoColor]</code></td>
                         <td align="left">Changes the colour of any selected logo (see [logo])</td>
                         <td align="center"><code>red</code></td>
-                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logo=github&logoColor=red"></td>
+                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logo=github&logoColor=blue"></td>
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="center"><code>[style]</code></td>
