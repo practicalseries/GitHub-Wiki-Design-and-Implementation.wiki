@@ -51,6 +51,29 @@ All PracticalSeries Wiki pages have these areas:
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
+The following sections discuss each of these areas in turn and list the various objects and elements contained within each area of the page.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 16.2<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">The PracticalSeries folder structure
+
+<a href="03-a-wiki-folder-structure">Section&nbsp;3</a> gave details of how to structure a Wiki folder arrangement and the naming conventions used to name files within the structure. 
+
+This section shows a practical implementation of that folder structure in relation to this Wiki.
+
+The folder structure is shown below (split into two columns): 
+
+<table name="f-16-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-02.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./16-0000/02-images/figm-16-02.png" alt="Clone a Wiki">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.2 &mdash; The folder structure for this Wiki
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
