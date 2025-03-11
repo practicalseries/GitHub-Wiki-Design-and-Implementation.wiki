@@ -469,7 +469,9 @@ Every page in the PracticalSeries Wikis uses idtop as the name of the element at
 
 This is the point navigated to by the links at the end of each section:
 
-**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+**[:arrow_up: Top](#idtop)**
+<HR>
+<br>
 
 The Markdown behind the link is as follows:
 
@@ -503,6 +505,74 @@ The Markdown behind the link is as follows:
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 The `:arrow_up:` is the emoji ⬆. The link is `#idtop`, this is the same name used in the top of page anchor name attribute preceded with a hash `#`. The link should be preceded with a blank line, the `<hr>` provides the horizontal line separating the sections and the `<br>` at the end give the correct spacing to the following text, there should be a further blank lines between the last `<br>` and the next heading.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 16.4.2<!--  🟥H3🟥--><img width="067" height="1" src="https://psop.uk/wi-s" alt="Spacer">Logo image
+
+The logo image is the first visible element on each Wiki page. It is just a straight forward image (see <a href="11-images#1121a-basic-html-image">section&nbsp;11.2.1</a>):
+
+
+
+<table name="t-16-05" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo">
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo">
+
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.5 &mdash; Logo image Markdown
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
