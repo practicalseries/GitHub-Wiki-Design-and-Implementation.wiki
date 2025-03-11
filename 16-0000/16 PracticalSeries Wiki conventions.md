@@ -95,7 +95,11 @@ The unexpanded contents of the root folder are:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+Here we can see multiple folders organised int chapter, section and division numbers in the format:
 
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{cc-ssdd}}$
+
+Where ${\color{#446FBD}\text{cc}}$ is the chapter number, ${\color{#446FBD}\text{ss}}$ the section and ${\color{#446FBD}\text{dd}}$ the division.
 
 
 
