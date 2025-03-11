@@ -33,7 +33,7 @@ The navigation bars in the sidebar and footer are identical for a particular pag
 <table name="f-15-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./15-0000/02-images/figm-15-02.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./15-0000/02-images/figm-15-02.png" alt="Clone a Wiki">
+<!-- FIGURE -->         <img width="292" src="./15-0000/02-images/figm-15-02.png" alt="Clone a Wiki">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 15.2 &mdash; Navigation bar details
