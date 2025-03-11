@@ -206,13 +206,34 @@ I.e. the cell simply contains the blank image (it has the same dimensions as the
 
 ## 15.2<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Badges
 
-Badges are used extensively in GitHub; they look like this:
+Badges are used extensively in GitHub; these are some examples:
 
 &emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><img height="25" src="https://img.shields.io/badge/Web_ID-1500--eck-blue">
 
 &emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><img height="25" src="https://img.shields.io/badge/Git_Wiki-March_2025-1F883D?style=flat&logo=github">
 
 &emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><img height="25px" src="https://img.shields.io/badge/loc-cc--ssdd-808080">
+
+These types of badges are used on all the PracticalSeries Wiki pages, the Web ID one at the top contains the chapter and section number of the current page, the three letters at the end (eck in this case), are a mechanism for tracking the page revision<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a>.
+
+
+
+
+
+
+<hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
+<a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
+<br><br><br>
+
+> [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->The encoding I use is just the date I posted the page, it helps me keep track of which revision the page is at. The first letter is the year (starting at `a`=2021, `b`=2022 &c.). The second letter is the month (`a`=January, `b`=February &c) and the third is the day (`a`=1, `b`=2, … `A`=27, … `E`=31).
+> 
+> In the example, `eck` corresponds to 11<sup>th</sup> March 2025.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
+
+
+
+
+
 
 
 
