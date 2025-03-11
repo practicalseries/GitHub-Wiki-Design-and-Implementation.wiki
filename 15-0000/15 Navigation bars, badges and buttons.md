@@ -105,7 +105,7 @@ Each cell of the table `<td>` contains a link in the form:
 
 ${\large \color{#00B050}\text{<td\ align="center">}}$
 
-&emsp;&emsp;${\large \color{#00B050}\text{<a\ class="hlink"\ }\color{#B00000}\text{href="[PageName]"}}$
+&emsp;&emsp; ${\large \color{#00B050}\text{<a\ class="hlink"\ }\color{#B00000}\text{href="[PageName]"}}$
 
 
 </td>
