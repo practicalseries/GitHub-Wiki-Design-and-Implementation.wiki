@@ -9,7 +9,11 @@ Navigation bars are convenient mechanisms for switching between pages within the
 
 All are covered in the following sections.
 
-## 10.1<!--     🟥H2🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">Navigation bars
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 15.1<!--     🟥H2🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">Navigation bars
 
 Navigation bars are used in all PracticalSeries sidebars and footers, they are used to navigate around the Wiki, they look like this:
 
@@ -23,9 +27,74 @@ Navigation bars are used in all PracticalSeries sidebars and footers, they are u
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The navigation bars in the sidebar and footer are identical for a particular page, the icons have the following meanings:
 
 
+<table name="f-15-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./15-0000/02-images/figm-15-02.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./15-0000/02-images/figm-15-02.png" alt="Clone a Wiki">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 15.2 &mdash; Navigation bar details
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The navigation bar is constructed as a five-column table, each cell is configured with a link to the relevant page. The table is constructed using HTML, the following is a typical example:
+
+<table name="t-15-01" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<table align="center"><tr><!-- NAVIGATION BAR -->
+        <td align="center"><!-- PREVIOUS PAGE -->
+                <a class="hlink" href="06.04-basic-markdown-and-text-formatting">
+                <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
+        <td align="center"><!-- PREVIOUS CHAPTER -->
+                <a class="hlink" href="05-markdown,-github-markdown-and-html">
+                <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
+        <td align="center"><!-- HOME -->
+                <a class="hlink" href="home">
+                <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
+        <td align="center"><!-- NEXT CHAPTER -->
+                <a class="hlink" href="07-special-characters-and-escaping-characters">
+                <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
+        <td align="center"><!-- NEXT PAGE -->
+                <a class="hlink" href="06.10-basic-markdown-and-text-formatting">
+                <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
+</tr></table><!-- END OF NAVIGATION BAR -->
+
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table align="center"><tr><!-- NAVIGATION BAR -->
+        <td align="center"><!-- PREVIOUS PAGE -->
+                <a class="hlink" href="06.04-basic-markdown-and-text-formatting">
+                <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
+        <td align="center"><!-- PREVIOUS CHAPTER -->
+                <a class="hlink" href="05-markdown,-github-markdown-and-html">
+                <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
+        <td align="center"><!-- HOME -->
+                <a class="hlink" href="home">
+                <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
+        <td align="center"><!-- NEXT CHAPTER -->
+                <a class="hlink" href="07-special-characters-and-escaping-characters">
+                <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
+        <td align="center"><!-- NEXT PAGE -->
+                <a class="hlink" href="06.10-basic-markdown-and-text-formatting">
+                <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
+</tr></table><!-- END OF NAVIGATION BAR -->
+
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 15.1 &mdash; Navigation bar HTML
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
