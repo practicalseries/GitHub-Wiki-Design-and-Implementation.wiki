@@ -411,7 +411,7 @@ The Markdown behind the heading area is:
 <a name="idtop"></a>
 
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo">
-<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-ccss--eaq-blue"></p>
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0200--djy-blue"></p>
 
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
@@ -423,7 +423,7 @@ The Markdown behind the heading area is:
 <a name="idtop"></a>
 
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo">
-<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-ccss--eaq-blue"></p>
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0200--djy-blue"></p>
 
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
@@ -435,7 +435,7 @@ The first line `<a name="idtop"></a>` is the top of page marker
 
 This is followed by the Logo image `<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo">`
 
-and finally, the Web ID badge `<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-ccss--eaq-blue"></p>`
+and finally, the Web ID badge `<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0200--djy-blue"></p>`
 
 Examining each in turn:
 
@@ -514,8 +514,6 @@ The `:arrow_up:` is the emoji ⬆. The link is `#idtop`, this is the same name u
 
 The logo image is the first visible element on each Wiki page. It is just a straight forward image (see <a href="11-images#1121a-basic-html-image">section&nbsp;11.2.1</a>):
 
-
-
 <table name="t-16-05" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
                     </sup></th></tr>
@@ -541,22 +539,84 @@ The logo image is the first visible element on each Wiki page. It is just a stra
 <!-- CAPTION TEXT -->Table 16.5 &mdash; Logo image Markdown
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+It is an HTML image link `<img>` tag that displays the image ps-github-wiki-logo.svg that is stored in the Wiki root folder (hence the `./`, current directory, that precedes the filename in the link, see <a href="09.05-links#98relative-links">section&nbsp;9.8</a>).
+
+The first part `width="896"` sets the image to be the full width of the page.
+
+The `alt` text is simply a textual description of what the image shows.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 16.4.3<!--  🟥H3🟥--><img width="067" height="1" src="https://psop.uk/wi-s" alt="Spacer">Web ID badge
+
+The Web ID is a right aligned <a href="https://shields.io/">Shields.IO</a> badge (see <a href="5-navigation-bars,-badges-and-buttons#152badges">section&nbsp;15.2</a>):
+
+The Markdown is:
+
+<table name="t-16-06" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0200--djy-blue"></p>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-0200--djy-blue"></p>
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.6 &mdash; Web ID badge
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The Web ID badge is a <a href="https://shields.io/">Shields.IO</a> static badge, the badge image is contained in a 
+`<p align="right">` tag, this forces the badge to appear on the right-hand edge of the page.
+
+The badge itself is within an `<img>` tag that sets the image height to 18 px (slightly smaller than the 20 px default). The badge label is `Web_ID` (the underscore appears as a space, see <a href="5-navigation-bars,-badges-and-buttons#152badges">section&nbsp;15.2</a>), the badge text is `0200--djy` (the double dash is the escape code for a dash, <a href="5-navigation-bars,-badges-and-buttons#152badges">section&nbsp;15.2</a>). Finally, the badge text background is set to the default blue colour.
+
+The Web ID badge text `0200--djy` is in two parts: first a four-digit number, this contains the chapter and section number in the form `ccss` (section number is 00 for the start of a chapter).
+
+The second part is three alphabetical characters `djy` in this case. This is an encoded version of the date the page was posted to GitHub.
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *This encoded date is just for me, it would be perfectly possible to just use the modification date in the title area, but I wanted something that I had direct control over &mdash it allows me to break the rules when I want to.*
+
+The characters are in the form `XYZ` and are alphabetical (Roman) characters with the following meanings:
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<table name="t-16-06a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th width="200" align="center">Character</th>
+                        <th width="200" align="left">Meaning</th>
+                        <th width="200" align="left">Encoding</th>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><code>X</code></td>
+                        <td align="left">The year</td>
+                        <td align="left">a=2021, b=2022 … &c.</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><code>Y</code></td>
+                        <td align="left">The month</td>
+                        <td align="left">a=January, b=February … &c.</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><code>Z</code></td>
+                        <td align="left">The day</td>
+                        <td align="left">a=1, b=2, …, z=26, A=27, … E=31</td>
+                    </tr>
+</table>
+<br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 
