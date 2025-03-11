@@ -661,11 +661,13 @@ The first part is an anchor link to the downloadable document (see <a href="09.0
 
 &emsp;`https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf`
 
+*This is the download link to the pdf version of this Wiki, it works if you put it into a web browser.*
 
+This is followed by an `<img>` tag that contains a Shields IO badge *(just like those in the previous sections)*. The only difference is that the BadgeName (the left-hand side of the badge) is missing.
 
+This is a perfectly acceptable arrangement for Shield IO badges. 
 
-
-
+The normal format for a Shields IO badge is:
 
 
 
