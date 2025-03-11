@@ -220,7 +220,7 @@ The `loc` badge is used on sidebar and footer pages to identify which folder the
 
 The badge in the middle is just an example of what can be done with badges.
 
-The badges used by the PracticalSeries Wiki (and judging by appearances, most GitHub repositories), are generated on demand by the <a href="https://shields.io/">Shields.IO</a> website.
+The badges used by the PracticalSeries Wiki *(and judging by appearances, most GitHub repositories)*, are generated on demand by the <a href="https://shields.io/">Shields.IO</a> website.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
@@ -422,7 +422,7 @@ An underscore character `_` is entered as a double underscore `__`
 The basic form of the static badge:
 
 <table name="t-15-03d" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
@@ -437,7 +437,7 @@ Can be supplemented by various other parameters. These are added to the URL as q
 
 
 <table name="t-15-03e" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
