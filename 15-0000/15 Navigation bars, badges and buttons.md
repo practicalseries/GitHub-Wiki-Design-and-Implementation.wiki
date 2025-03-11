@@ -288,7 +288,7 @@ The predefined colours are as follows; each is a range of colours from the top t
                         <th width="224" align="left">Bottom colour</th>
                     </tr>
 <!-- Data row -->   <tr>
-                        <td align="left"><img width="18" src="./15-0000/02-images/figm-15-03a.png" alt="Nav bar details"></td>
+                        <td align="left"><img width="18" src="./15-0000/02-images/figm-15-02a.png" alt="IO colour"></td>
                         <td align="left"><code>brightgreen, success</code></td>
                         <td align="left"><code>#4FCA21</code></td>
                         <td align="left"><code>#3DB80F</code></td>
