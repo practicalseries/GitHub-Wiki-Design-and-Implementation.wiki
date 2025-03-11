@@ -153,7 +153,7 @@ Similarly, if the Home page has any data files *(it does, the pdf version of thi
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 16.2.2<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
+### 16.2.2<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Leading pages
 
 The PracticalSeries Wikis usually have one or more leading pages, they pretty much all have a licence page and during the development stages of the Wiki I include a “CaseNotes” page that contains a brief list of observations and points for current and upcoming items within the Wiki (a sort of *aide-memoire* of things I need to do).
 
