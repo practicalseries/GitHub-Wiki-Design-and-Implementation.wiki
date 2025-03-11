@@ -509,10 +509,10 @@ Where:
                         <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logo=github&logoColor=blue&logoSize=auto"></td>
                     </tr>
 <!-- Data row -->   <tr>
-                        <td align="center"><code>[style]</code></td>
-                        <td align="left">Changes</td>
-                        <td align="center"><code>#flat</code></td>
-                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=flat"></td>
+                        <td align="center"><code>[labelColor]</code></td>
+                        <td align="left">Changes the background colour of the left-hand side of the badge</td>
+                        <td align="center"><code>#C00000</code></td>
+                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?labelColor=C00000"></td>
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="center"><code>[style]</code></td>
