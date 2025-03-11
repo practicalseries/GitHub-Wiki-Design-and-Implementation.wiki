@@ -449,9 +449,34 @@ Can be supplemented by various other parameters. These are added to the URL as q
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+Where:
 
 
 
+<table name="t-15-05" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th width="100" align="center">Parameter</th>
+                        <th width="300" align="left">Function</th>
+                        <th width="200" align="center">Values</th>
+                        <th width="200" align="center">Example</th>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><code>[style]</code></td>
+                        <td align="left">Changes the appearance of the badge.<br><em>Note: any defined colours are ignored if the social style is selected.</em></td>
+                        <td align="center"><code>#flat</code>(default)</td>
+                        <td align="center"><img height="40" src="https://img.shields.io/badge/BadgeName-BadgeText-blue"></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><code>[style]</code></td>
+                        <td align="left">Changes</em></td>
+                        <td align="center"><code>#flat</code></td>
+                        <td align="center"><img height="40" src="https://img.shields.io/badge/BadgeName-BadgeText-blue"></td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
+<!-- CAPTION TEXT -->   Table 15.05 &mdash; Shiels.io static badge parameters
+                    </sup></th></tr>
+</table>
+<br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 
