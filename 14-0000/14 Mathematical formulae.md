@@ -4549,7 +4549,7 @@ Standard functions should appear as Roman regular characters, not italics.
 <!-- ROW END --></tr>
 </table><br><br><br>
 
-### 14.5.11<!--  🟥H3🟥--><img width="060" height="1" src="https://psop.uk/wi-s" alt="Spacer">Accents
+### 14.5.11<!--  🟥H3🟥--><img width="063" height="1" src="https://psop.uk/wi-s" alt="Spacer">Accents
 
 <table align="center">
 <tr><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th><td width="50" align="center">Sym</td><th width="163" align="left">Command</th></tr>
@@ -5023,7 +5023,7 @@ x - 5y &= 8 \\
 
 
 <br><br><br>
-### 14.5.14<!--  🟥H3🟥--><img width="060" height="1" src="https://psop.uk/wi-s" alt="Spacer">Text formatting
+### 14.5.14<!--  🟥H3🟥--><img width="059" height="1" src="https://psop.uk/wi-s" alt="Spacer">Text formatting
 
 LaTeX is a typsetting language and supports various text formatting operations, these are discussed below:
 
