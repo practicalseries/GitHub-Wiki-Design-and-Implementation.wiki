@@ -283,7 +283,7 @@ For the main chapter page (in the form `cc-0000`, i.e. no section number), the `
 
 Where ${\large \color{#446FBD}\text{Chapter\ Heading\ Text}}$ is the plain English chapter title *(in sentence case)*, in this case it is `Images` — the full filename being `11 Images.md`.
 
-The chapter filename should always start with a two-digit number followed by a space character. The${\large \color{#446FBD}\text{Chapter\ Heading\ Text}}$ must be in sentence case and have proper spaces and punctuation between the words, the following are all correct examples:
+The chapter filename should always start with a two-digit number followed by a space character. The ${\large \color{#446FBD}\text{Chapter\ Heading\ Text}}$ must be in sentence case and have proper spaces and punctuation between the words, the following are all correct examples:
 
 &emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{01\ Introducing\ the\ GitHub\ Wiki.md}}$
 
