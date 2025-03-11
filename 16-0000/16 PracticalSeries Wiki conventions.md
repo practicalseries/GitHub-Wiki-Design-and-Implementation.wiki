@@ -751,7 +751,7 @@ Navigation links to the end of page marker are always in the sidebar, itlooks li
 <!-- CAPTION TEXT -->Table 16.9 &mdash; End of page navigation
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
+The `:arrow_down:` is the emoji ⬇. The link is `#idend`, this is the same name used in the end of page anchor name attribute preceded with a hash `#`. The link should be preceded with a blank line, the link is contained within a central table that places a box around the link.
 
 
 
