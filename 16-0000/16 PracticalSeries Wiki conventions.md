@@ -785,6 +785,7 @@ The Markdown is:
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
+
 **[:arrow_up: Top](#idtop)**
 <HR>
 <br>
@@ -805,7 +806,7 @@ The Markdown is:
 <!-- CAPTION TEXT -->Table 16.10 &mdash; End of section
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-There should be a blank line both above and below the shown Markdown to give the correct spacing (copying and pasting the cell above will incorporate these blank lines).
+There should be a blank line both above and below the shown Markdown to give the correct spacing.
 
 
 
