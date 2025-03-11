@@ -68,7 +68,7 @@ The folder structure is shown below (split into two columns):
 <table name="f-16-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-02.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./16-0000/02-images/figm-16-02.png" alt="Clone a Wiki">
+<!-- FIGURE -->         <img width="822" src="./16-0000/02-images/figm-16-02.png" alt="Clone a Wiki">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.2 &mdash; The folder structure for this Wiki
