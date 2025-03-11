@@ -483,6 +483,9 @@ The Markdown behind the link is as follows:
 
 ```md
 **[:arrow_up: Top](#idtop)**
+<HR>
+<br>
+
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
@@ -491,13 +494,15 @@ The Markdown behind the link is as follows:
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 **[:arrow_up: Top](#idtop)**
+<HR>
+<br>
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 16.4 &mdash; Top of page navigation link
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
+The `:arrow_up:` is the emoji ⬆. The link is `#idtop`, this is the same name used in the top of page anchor name attribute preceded with a hash `#`. The link should be preceded with a blank line, the `<hr>` provides the horizontal line separating the sections and the `<br>` at the end give the correct spacing to the following text, there should be a further blank lines between the last `<br>` and the next heading.
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
