@@ -123,7 +123,7 @@ The ${\color{#00B050}\text{[ImageName]}}$ is one of five images stored in the Wi
 &emsp;&emsp;&nbsp;&nbsp; ${\color{#446FBD}\text{00-0000/02-images}}$
 
 
-<table name="t-15-03" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-15-02" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th width="50" align="left">Image</th>
                         <th width="150" align="left">Filename</th>
@@ -167,7 +167,7 @@ The ${\color{#00B050}\text{[ImageName]}}$ is one of five images stored in the Wi
                         <td align="left">Place holder for a blank cell</td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
-<!-- CAPTION TEXT -->   Table 15.3 &mdash; Navigation bar icon images
+<!-- CAPTION TEXT -->   Table 15.2 &mdash; Navigation bar icon images
                     </sup></th></tr>
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
@@ -230,7 +230,7 @@ The badges used by the PracticalSeries Wiki (and judging by appearances, most Gi
 
 These badges are not images stored in the Wiki. They are created dynamically by the <a href="https://shields.io/">Shields.IO</a> website from data passed to it from the Wiki page. Here’s an example:
 
-<table name="t-15-03a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-15-02a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
@@ -252,7 +252,7 @@ This is what Shields IO refer to as a *static* badge. Static badges contain fixe
 
 By default static badges are 20 px high (this is generally about right for the GitHub pages). To make the badges bigger or smaller, include the height attribute:
 
-<table name="t-15-03b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-15-02b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
@@ -279,7 +279,7 @@ This is followed by an addition dash `-` and then the colour for the background 
 
 The predefined colours are as follows; each is a range of colours from the top to the bottom:
 
-<table name="t-15-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-15-03" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th width="100" align="center">Colour</th>
                         <th width="300" align="left">Name</th>
@@ -341,14 +341,14 @@ The predefined colours are as follows; each is a range of colours from the top t
                         <td align="center"><code>#8F8F8F</code></td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
-<!-- CAPTION TEXT -->   Table 15.04 &mdash; Shield.IO predefined colours and names
+<!-- CAPTION TEXT -->   Table 15.3 &mdash; Shield.IO predefined colours and names
                     </sup></th></tr>
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 The colour can also be specified in hexadecimal RGB format:
 
-<table name="t-15-04a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-15-03a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
@@ -371,7 +371,7 @@ The colour can also be specified in hexadecimal RGB format:
 
 Spaces can be inserted into the text strings by using an underscore `_` or by using the `%20` character string (see <a href="09.05-links#962spaces-in-filenames">section&nbsp;9.6.2</a>). For example:
 
-<table name="t-15-04b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-15-03b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
@@ -394,7 +394,7 @@ Other escape sequences are:
 A dash character `-` is entered as a double dash `--`
 An underscore character `_` is entered as a double underscore `__`
 
-<table name="t-15-04b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-15-03c" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
@@ -421,7 +421,7 @@ An underscore character `_` is entered as a double underscore `__`
 
 The basic form of the static badge:
 
-<table name="t-15-04c" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-15-03d" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
@@ -436,7 +436,7 @@ The basic form of the static badge:
 Can be supplemented by various other parameters. These are added to the URL as queries after the `Colour` entry as follows:
 
 
-<table name="t-15-04d" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-15-03e" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
@@ -453,7 +453,7 @@ Where:
 
 
 
-<table name="t-15-05" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-15-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th width="100" align="center">Parameter</th>
                         <th width="250" align="left">Function</th>
@@ -466,24 +466,35 @@ Where:
                         <td align="center"><code>#flat</code> (default)</td>
                         <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue"></td>
                     </tr>
-                    <tr>
-                    <td align="center"><code>#flat-square</code></td>
+<!-- Span row -->   <tr>
+                    <td align="center"><code>flat-square</code></td>
                     <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=flat-square"></td>
                     </tr>
-                    </tr>
                     <tr>
-                    <td align="center"><code>#plastic</code></td>
+                    <td align="center"><code>plastic</code></td>
                     <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=plastic"></td>
                     </tr>
-                    </tr>
                     <tr>
-                    <td align="center"><code>#for-the-badge</code></td>
+                    <td align="center"><code>for-the-badge</code></td>
                     <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=for-the-badge"></td>
                     </tr>
+                    <tr>
+                    <td align="center"><code>social</code></td>
+                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=social"></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center" rowspan="3"><code>[logoCode]</code></td>
+                        <td align="left" rowspan="3">Adds a particular logo to the badge before the BadgeName<br>The full list of logo codes is available here:<br>https://simpleicons.org/</td>
+                        <td align="center"><code>dotenv</code> (default)</td>
+                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logoCode=dotenv"></td>
+                    </tr>
+<!-- Span row -->   <tr>
+                    <td align="center"><code>github</code></td>
+                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logoCode=github"></td>
                     </tr>
                     <tr>
-                    <td align="center"><code>#social</code></td>
-                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=social"></td>
+                    <td align="center"><code>git</code></td>
+                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logoCode=git"></td>
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="center"><code>[style]</code></td>
@@ -492,7 +503,7 @@ Where:
                         <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=flat"></td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
-<!-- CAPTION TEXT -->   Table 15.05 &mdash; Shiels.io static badge parameters
+<!-- CAPTION TEXT -->   Table 15.4 &mdash; Shiels.io static badge parameters
                     </sup></th></tr>
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
