@@ -273,7 +273,7 @@ These can be seen below:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-Expanding the folder shows all the images (11 of them, I’ve abbreviated the list for conciseness) stored in the `11-0000/02-image` folder. The `11-0000/04-data` folder is empty (apart from the`.gitkeep` file).
+Expanding the folder shows all the images (5 of them, I’ve abbreviated the list for conciseness) stored in the `11-0000/02-image` folder. The `11-0000/04-data` folder is empty (apart from the`.gitkeep` file).
 
 There is the `11 Images.md` file and the `_sidebar` and `_footer` files for the page.
 
@@ -295,15 +295,31 @@ The chapter filename should always start with a two-digit number followed by a s
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-#### <!--       🟥H4🟥--><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>Wiki pages that start at a section<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+The above all deal with pages that start at a new chapter. It is possible (for long chapters) that the chapter is broken into more than one page. In the PracticalSeries Wikis, such breaks always occur at a new section (never at a new division).
+
+Where new pages start at a section, that section has its own folder, these are always numbered:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{cc-ss00}}$
+
+Where ${\large \color{#446FBD}\text{cc}}$ is the two-digit chapter number and ${\large \color{#446FBD}\text{cc}}$ the two-digit section number (leading zeros must be usedin both cases).
 
 
+For example the chapter `11 Images` is split into two sections with the split occurring at section 11.5 (the first part is covered in the previous section, it is stored in folder `11-0000`). The second part (and its images and data) is stored in folder:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{11-0500}}$
 
 
-
-
-
-
+<table name="f-16-07" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-07.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="211" src="./16-0000/02-images/figm-16-07.png" alt="The section folder">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.7 &mdash; The section folder
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
