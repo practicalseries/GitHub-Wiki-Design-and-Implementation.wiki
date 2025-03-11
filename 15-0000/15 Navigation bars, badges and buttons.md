@@ -100,8 +100,8 @@ The navigation bar is constructed as a five-column table, each cell is configure
 
 Each cell of the table `<td>` contains a link in the form:
 
-<table align="center" width="850">
-<td>
+<table align="center">
+<td width="850">
 
 &emsp; ${\color{#446FBD}\text{<td\ align="center">}}$
 
@@ -110,10 +110,6 @@ Each cell of the table `<td>` contains a link in the form:
 &emsp;&emsp; ${\color{#446FBD}\text{<img\ height="30px"\ }\color{#00B050}\text{src="00-0000/02-images/[ImageName]"\ }\color{#ED7D31}\text{alt="[AltName]" title="[ToolTip]"}\color{#446FBD}\text{><\/a><\/td>}}$
 
 </td>
-
-&emsp;&emsp; ${\large \color{#446FBD}\text{<img\ height="30px"\ }\color{#00B050}\text{src="00-0000/02-images/[ImageName]"\ }\color{#ED7D31}\text{alt="[AltName]" title="[ToolTip]"}\color{#446FBD}\text{></a></td>}}$
-
-
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
