@@ -584,7 +584,7 @@ Dynamic badges require information about the repository, in the above example it
 
 &emsp;&emsp; ${\color{#446FBD}\text{<img\ src"}\color{#C00000}\text{http:}\text{//img.shields.io/github/}\color{#00B050}\text{[repo-size]/}\color{#ED7D31}\text{[UserName]/}\color{#4B0082}\text{[RepositoryName]}\color{#446FBD}\text{">}}$
 
-The `repo-size` entry changes depending on the metric being accessed
+The `repo-size` entry changes depending on the metric being accessed.
 
 There are a great many different dynamic badges available via the Shields.IO website. The website also has a built-in configuration tool that generates and tests the badge from information you supply.
 
@@ -631,7 +631,7 @@ GitHub doesn’t directly support the use of buttons in Markdown, despite having
 
 It is possible to add a button by creating an image (with any associated text) and pasting it into a Wiki page as a link (see <a href="11-images#1124making-the-image-a-link">section&nbsp;11.2.4</a>).
 
-There is, however, a much easier way using the Shield IO (discussed in the previous sections). Look at the following:
+There is, however, a much easier way using the Shield IO (discussed in the previous sections). Look at the following (it works by the way):
 
 <p align="center"><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf"><img height="30" src="https://img.shields.io/badge/Download_the_pdf_version_of_this_Wiki-1F883D"></a></p>
 
@@ -730,7 +730,7 @@ The `[BadgeText]` is the text that appears on the button.
 The button itself is given the colour `#1F883D` which is the green colour of the GitHub buttons *(obviously, you can choose any colour for your button, I’ve just made mine the same as GitHub)*.
 
 
-To centre a button on the screen put a <p align="center"> before the link and </p> after it:
+To centre a button on the screen put a `<p align="center">` before the link and `</p>` after it:
 
 
 <table name="t-15-06a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
