@@ -517,8 +517,8 @@ Where:
 <!-- Data row -->   <tr>
                         <td align="center"><code>[Color]</code></td>
                         <td align="left">Changes the background colour of the right-hand side of the badge<br><em>(overrides any colour specified in the link)</em></td>
-                        <td align="center"><code>red</code></td>
-                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?color=red"></td>
+                        <td align="center"><code>orange</code></td>
+                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?color=orange"></td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
 <!-- CAPTION TEXT -->   Table 15.4 &mdash; Shiels.io static badge parameters
