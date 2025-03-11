@@ -110,9 +110,9 @@ Where the ${\color{#B00000}\text{href="[PageName]"}}$ is the name of the Wiki pa
 
 <table name="l-15-01" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
-    <td><!-- TEXT -->Do not add the <code>.md</code> extension to the ${\LARGE \color{#1F883D}\text{PageName}}$</td></tr>
+    <td><!-- TEXT -->Do not add the <code>.md</code> extension to the ${\color{#B00000}\text{PageName}}$</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
-    <td><!-- TEXT -->Any spaces within the ${\LARGE \color{#1F883D}\text{PageName}}$ are replaced with a dash `-`</td></tr>
+    <td><!-- TEXT -->Any spaces within the ${\color{#1F883D}\text{B00000}}$ are replaced with a dash `-`</td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
     <td><!-- TEXT -->All uppercase letters are made lowercase (optional)</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
