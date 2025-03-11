@@ -596,9 +596,9 @@ The characters are in the form `XYZ` and are alphabetical (Roman) characters wit
 
 <table name="t-16-06a" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th width="200" align="center">Character</th>
-                        <th width="200" align="left">Meaning</th>
-                        <th width="200" align="left">Encoding</th>
+                        <th width="150" align="center">Character</th>
+                        <th width="150" align="left">Meaning</th>
+                        <th width="400" align="left">Encoding</th>
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="center"><code>X</code></td>
