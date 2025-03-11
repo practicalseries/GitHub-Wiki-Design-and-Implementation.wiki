@@ -589,7 +589,7 @@ The Web ID badge text `0200--djy` is in two parts: first a four-digit number, th
 The second part is three alphabetical characters `djy` in this case. This is an encoded version of the date the page was posted to GitHub.
 
 > [!NOTE]<!-- NOTE ALERT -->
-> *This encoded date is just for me, it would be perfectly possible to just use the modification date in the title area, but I wanted something that I had direct control over &mdash it allows me to break the rules when I want to.*
+> *This encoded date is just for me, it would be perfectly possible to just use the modification date in the title area, but I wanted something that I had direct control over &mdash; it allows me to break the rules when I want to.*
 
 The characters are in the form `XYZ` and are alphabetical (Roman) characters with the following meanings:
 
