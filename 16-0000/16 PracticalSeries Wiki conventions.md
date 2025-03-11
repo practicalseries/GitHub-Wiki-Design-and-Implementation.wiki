@@ -172,8 +172,70 @@ All these leading pages live in the ${\large \color{#446FBD}\text{00-0000}}$ fol
 > [!NOTE]<!-- NOTE ALERT -->
 > *All the leading pages (in this case* `CaseNotes.md` *and* `Licence.md`) *share the same sidebar and footer, this is possible because these leading pages are usually outside the normal next chapter/previous chapter navigation hierarchy.*
 
+The ${\large \color{#446FBD}\text{00-0000/02-images}}$ folder contains the common images files used throughout the Wiki (for navigation bars, see <a href="15-navigation-bars,-badges-and-buttons#151navigation-bars">section&nbsp;15.1</a> and for image spacing, see <a href="11-images#114using-a-spacer-image">section&nbsp;11.4</a>), these all start `wi-` (indicating Wiki image). Any images required by the Home page or any of the leading pages would also be stored in this folder (these would begin `figm-`).
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 16.2.3<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">.gitkeep files
+
+Most folders in the structure have a `.gitkeep` file, this is a text file with the following contents:
+
+<table name="t-16-01" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Text
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#ED7D31}\text{T\ E\ X\ T}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```txt
+# /* PRACTICALSERIES (c) 2021
+# 
+# *******************************************************************************
+# Title :          FOLDER PLACEHOLDER                                    .GITKEEP
+# *******************************************************************************
+# 
+# PRACTICALSERIES: Practical Series of Publications by Michael Gledhill
+#                  Published in the United Kingdom
+# 
+#                  Email: mg@practicalseries.com
+#                  Web:   www.practicalseries.com
+# 
+# -------------------------------------------------------------------------------
+# DETAILS
+# 
+# This is an empty placeholder file.
+# 
+# The Git and GitHub version control system will always ignore empty folders and
+# will exclude them from the version control repository.
+# 
+# With website development it is important to maintain the correct folder 
+# structure and the inclusion of empty folders within that structure is
+# necessary.
+# 
+# The purpose of this file is to force Git and GitHub to include folders that 
+# would otherwise be empty and thus not included in the repository.
+# 
+# There is a somewhat unofficial convention within the Git community that 
+# such files are called .gitkeep.
+# 
+# -------------------------------------------------------------------------------
+# 
+# 
+# MODIFICATION HISTORY:
+# 
+# This is a complete summary of all software modifications. 
+# 
+# Date          Issue    Author         Reason for Modification
+# -------------------------------------------------------------------------------
+# 07 Feb 2020   001.000  M. Gledhill    First release (all files updated)
+# -------------------------------------------------------------------------------
+
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.1 &mdash; .gitkeep file contents
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
