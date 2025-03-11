@@ -483,18 +483,18 @@ Where:
                     <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=social"></td>
                     </tr>
 <!-- Data row -->   <tr>
-                        <td align="center" rowspan="3"><code>[logoCode]</code></td>
+                        <td align="center" rowspan="3"><code>[logo]</code></td>
                         <td align="left" rowspan="3">Adds a particular logo to the badge before the BadgeName<br>The full list of logo codes is available here:<br>https://simpleicons.org/</td>
                         <td align="center"><code>dotenv</code></td>
-                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logoCode=dotenv"></td>
+                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logo=dotenv"></td>
                     </tr>
 <!-- Span row -->   <tr>
                     <td align="center"><code>github</code></td>
-                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logoCode=github"></td>
+                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logo=github"></td>
                     </tr>
                     <tr>
                     <td align="center"><code>git</code></td>
-                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logoCode=git"></td>
+                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logo=git"></td>
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="center"><code>[style]</code></td>
