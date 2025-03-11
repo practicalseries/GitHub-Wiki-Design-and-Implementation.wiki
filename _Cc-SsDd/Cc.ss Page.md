@@ -1164,6 +1164,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 
 ## 🟥 Configured link
 
+<!--  4       --> <a href="04-different-sidebars-and-footers">section&nbsp;4</a>
 <!--  6.1.1   --> <a href="06-basic-markdown-and-text-formatting#611body-text-responsive-design">section&nbsp;6.1.1</a>
 <!--  6.1.3   --> <a href="06-basic-markdown-and-text-formatting#613body-text-markdown-rules">section&nbsp;6.1.3</a>
 <!--  6.2.1   --> <a href="06-basic-markdown-and-text-formatting#621forced-line-break">section&nbsp;6.2.1</a>

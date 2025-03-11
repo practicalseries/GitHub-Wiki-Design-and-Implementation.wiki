@@ -216,6 +216,50 @@ Badges are used extensively in GitHub; these are some examples:
 
 These types of badges are used on all the PracticalSeries Wiki pages, the Web ID one at the top contains the chapter and section number of the current page, the three letters at the end (eck in this case), are a mechanism for tracking the page revision<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a>.
 
+The `loc` badge is used on sidebar and footer pages to identify which folder the sidebar or footer is located in *(it is a mechanism for identifying a particular sidebar or footer, it isn’t always clear which sidebar or footer you are working on, they all have the same name, just the folder is different, see <a href="04-different-sidebars-and-footers">section&nbsp;4</a> for details)*.
+
+The badge in the middle is just an example of what can be done with badges.
+
+The badges used by the PracticalSeries Wiki (and judging by appearances, most GitHub repositories), are generated on demand by the <a href="https://shields.io/">Shields.IO</a> website.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 15.2.1<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Creating a badge
+
+These badges are not images stored in the Wiki. They are created dynamically by the <a href="https://shields.io/">Shields.IO</a> website from data passed to it from the Wiki page. Here’s an example:
+
+<table name="t-15-03a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<img src="https://img.shields.io/badge/BadgeName-BadgeText-blue">
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<img src="https://img.shields.io/badge/BadgeName-BadgeText-blue">
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
