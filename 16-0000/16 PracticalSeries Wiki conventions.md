@@ -139,6 +139,43 @@ The GitHub logo file is the logo at the top of each page:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+If the Home page needs to display any images *(other than the logo)*, then these are contained in the folder:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{00-0000/02-images}}$
+
+The folder ${\large \color{#446FBD}\text{00-0000}}$ being chapter zero, section zero is reserved for the Home page and any leading pages (such as the licence page).
+
+Similarly, if the Home page has any data files *(it does, the pdf version of this document)*, then these files are contained in the folder:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{00-0000/04-data}}$
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 16.2.2<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
+
+The PracticalSeries Wikis usually have one or more leading pages, they pretty much all have a licence page and during the development stages of the Wiki I include a “CaseNotes” page that contains a brief list of observations and points for current and upcoming items within the Wiki (a sort of *aide-memoire* of things I need to do).
+
+All these leading pages live in the ${\large \color{#446FBD}\text{00-0000}}$ folder, they can be seen here:
+
+<table name="f-16-05" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-05.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="302" src="./16-0000/02-images/figm-16-05.png" alt="The 00-0000 folder">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.5 &mdash; The 00-0000 folder
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
