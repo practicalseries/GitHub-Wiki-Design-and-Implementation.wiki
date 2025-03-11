@@ -648,7 +648,7 @@ That said, there are a lot of common things that can appear in main body area an
 &emsp;&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Formulae<br>
 <!-- END OF MAIN LIST --> </td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="400"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 16.3 &mdash; Reverse indexed, mixed list
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
