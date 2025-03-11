@@ -314,7 +314,7 @@ For example the chapter `11 Images` is split into two sections with the split oc
 <table name="f-16-07" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-07.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="211" src="./16-0000/02-images/figm-16-07.png" alt="The section folder">
+<!-- FIGURE -->         <img width="262" src="./16-0000/02-images/figm-16-07.png" alt="The section folder">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.7 &mdash; The section folder
