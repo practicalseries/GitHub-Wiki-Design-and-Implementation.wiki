@@ -472,24 +472,24 @@ Where:
                     </tr>
                     </tr>
                     <tr>
-                    <td align="center"><code>#Plastic</code></td>
-                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue"></td>
+                    <td align="center"><code>#plastic</code></td>
+                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=plastic"></td>
                     </tr>
                     </tr>
                     <tr>
                     <td align="center"><code>#for-the-badge</code></td>
-                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue"></td>
+                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=for-the-badge"></td>
                     </tr>
                     </tr>
                     <tr>
                     <td align="center"><code>#social</code></td>
-                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue"></td>
+                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=social"></td>
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="center"><code>[style]</code></td>
                         <td align="left">Changes</em></td>
                         <td align="center"><code>#flat</code></td>
-                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue"></td>
+                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=flat"></td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
 <!-- CAPTION TEXT -->   Table 15.05 &mdash; Shiels.io static badge parameters
