@@ -499,14 +499,14 @@ Where:
 <!-- Data row -->   <tr>
                         <td align="center"><code>[logoColor]</code></td>
                         <td align="left">Changes the colour of any selected logo (see [logo])</td>
-                        <td align="center"><code>red</code></td>
+                        <td align="center"><code>blue</code></td>
                         <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logo=github&logoColor=blue"></td>
                     </tr>
 <!-- Data row -->   <tr>
-                        <td align="center"><code>[style]</code></td>
-                        <td align="left">Changes</td>
-                        <td align="center"><code>#flat</code></td>
-                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=flat"></td>
+                        <td align="center"><code>[logoSize]</code></td>
+                        <td align="left">The only option is <code>auto</code>, it resizes some logos and make them fit better</td>
+                        <td align="center"><code>auto</code></td>
+                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logo=github&logoColor=blue&logoSize=auto"></td>
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="center"><code>[style]</code></td>
