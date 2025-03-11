@@ -237,6 +237,53 @@ Most folders in the structure have a `.gitkeep` file, this is a text file with t
 <!-- CAPTION TEXT -->Table 16.1 &mdash; .gitkeep file contents
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+By default Git (and by extension, GitHub) ignores any empty folder in a folder structure. An empty folder cannot be added to a repository (and since Wikis are also repositories, the too cannot have empty folders).
+
+The `.gitkeep` file is a small text file that can be copied into an empty folder, forcing that folder to be added to the repository (or Wiki).
+
+The name `.gitkeep` is a longstanding tradition amongst Git users for such a place holder file.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 16.2.4<!--  🟥H3🟥--><img width="067" height="1" src="https://psop.uk/wi-s" alt="Spacer">Folder and Markdown file names
+
+Every chapter has its own folder, these are always numbered:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{cc-0000}}$
+
+
+Where ${\large \color{#446FBD}\text{cc}}$ is the two-digit chapter number (leading zeros must be used)
+
+
+For example the chapter ${\large \color{#446FBD}\text{11\ Images}}$, and its associated images and data files are stored in folder:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{11-0000}}$
+
+
+<table name="f-16-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-06.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="453" src="./16-0000/02-images/figm-16-06.png" alt="The 11-0000 folder">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.6 &mdash; The 11-0000 folder
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
