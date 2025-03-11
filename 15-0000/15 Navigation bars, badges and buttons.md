@@ -621,6 +621,62 @@ Some badges require a commit number, generally give this as the full 40-digit sh
 
 Dynamic badges can be coloured and the text changed using the same options as for a static badge, see <a href="#152badges">section&nbsp;15.2.2</a>. 
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 15.3<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Buttons
+
+GitHub doesn’t directly support the use of buttons in Markdown, despite having its own buttons on the screen (the ${\large \color{#00B050}\langle\text{new\ page}\rangle}$ button at the top of each Wiki page for example).
+
+It is possible to add a button by creating an image (with any associated text) and pasting it into a Wiki page as a link (see <a href="11-images#1124making-the-image-a-link">section&nbsp;11.2.4</a>).
+
+There is, however, a much easier way using the Shield IO (discussed in the previous sections). Look at the following:
+
+<p align="center"><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf" download><img height="30" src="https://img.shields.io/badge/Download_the_pdf_version_of_this_Wiki-1F883D"></a></p>
+
+This uses a Shields IO badge in a HTML link as follows:
+
+<table name="t-15-05" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf" download><img height="30" src="https://img.shields.io/badge/Download_the_pdf_document-1F883D"></a>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf" download><img height="30" src="https://img.shields.io/badge/Download_the_pdf_document-1F883D"></a>
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 15.5 &mdash; An example button
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 <br><br><br>
@@ -650,3 +706,4 @@ Dynamic badges can be coloured and the text changed using the same options as fo
     - [15.2.1Creating a badge](#1521creating-a-badge)
     - [15.2.2Static badge options](#1522static-badge-options)
     - [15.2.3Dynamic badges](#1523dynamic-badges)
+  - [15.3Buttons](#153buttons)

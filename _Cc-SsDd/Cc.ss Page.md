@@ -1172,7 +1172,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  9        --><a href="09-links">section&nbsp;9</a>
 <!--  9.2.1    --><a href="09-links#921rules-for-linking-to-a-wiki-page">section&9.2.1</a>
 <!--  9.6.2    --><a href="09.05-links#962spaces-in-filenames">section&nbsp;9.6.2</a>
-
+<!--  11.2.4   --><a href="11-images#1124making-the-image-a-link">section&nbsp;11.2.4</a>
 
 <br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
