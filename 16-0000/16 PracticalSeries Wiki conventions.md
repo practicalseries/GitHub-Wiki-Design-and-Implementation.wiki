@@ -54,7 +54,7 @@ All PracticalSeries Wiki pages have these areas:
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 10  --><tr><td valign="top">&#x277F;<!-- 10 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
-<!-- CAPTION -->          <tr><th width="170"></th><!-- SPACER -->
+<!-- CAPTION -->          <tr><th width="180"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="550"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List c.n &mdash; Reversed, indexed 2-column
                            </sup></th></tr>
