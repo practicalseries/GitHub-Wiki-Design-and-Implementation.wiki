@@ -208,13 +208,13 @@ I.e. the cell simply contains the blank image (it has the same dimensions as the
 
 Badges are used extensively in GitHub; they look like this:
 
-&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><img height="18" src="https://img.shields.io/badge/Web_ID-1500--eck-blue">
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><img height="25" src="https://img.shields.io/badge/Web_ID-1500--eck-blue">
 
-&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><img height="18" src="https://img.shields.io/badge/Git_Wiki-March_2025-green?style=flat&logo=github">
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><img height="25" src="https://img.shields.io/badge/Git_Wiki-March_2025-1F883D?style=flat&logo=github">
 
-&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><img height="15px" src="https://img.shields.io/badge/loc-cc--ssdd-808080">
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><img height="25px" src="https://img.shields.io/badge/loc-cc--ssdd-808080">
 
-<img src="https://img.shields.io/badge/Git_Wiki-March_2025-green?style=flat&logo=github">
+
 
 
 
