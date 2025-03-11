@@ -463,12 +463,12 @@ Where:
 <!-- Data row -->   <tr>
                         <td align="center" rowspan="5"><code>[style]</code></td>
                         <td align="left" rowspan="5">Changes the appearance of the badge.<br><em>Note: any defined colours are ignored if the social style is selected.</em></td>
-                        <td align="center"><code>#flat</code>(default)</td>
+                        <td align="center"><code>#flat</code> (default)</td>
                         <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue"></td>
                     </tr>
                     <tr>
                     <td align="center"><code>#flat-square</code></td>
-                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue"></td>
+                    <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=flat-square"></td>
                     </tr>
                     </tr>
                     <tr>
