@@ -20,7 +20,7 @@ Navigation bars are used in all PracticalSeries sidebars and footers, they are u
 <table name="f-15-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./15-0000/02-images/figm-15-01.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./15-0000/02-images/figm-15-01.png" alt="Clone a Wiki">
+<!-- FIGURE -->         <img width="850" src="./15-0000/02-images/figm-15-01.png" alt="Nav bar">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 15.1 &mdash; Navigation bars
@@ -33,7 +33,7 @@ The navigation bars in the sidebar and footer are identical for a particular pag
 <table name="f-15-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./15-0000/02-images/figm-15-02.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="292" src="./15-0000/02-images/figm-15-02.png" alt="Clone a Wiki">
+<!-- FIGURE -->         <img width="292" src="./15-0000/02-images/figm-15-02.png" alt="Nav bar details">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 15.2 &mdash; Navigation bar details
@@ -123,7 +123,7 @@ The ${\color{#00B050}\text{[ImageName]}}$ is one of five images stored in the Wi
 &emsp;&emsp;&nbsp;&nbsp; ${\color{#446FBD}\text{00-0000/02-images}}$
 
 
-<table name="t-cc-nn" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-15-03" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th width="50" align="left">Image</th>
                         <th width="250" align="left">Filename</th>
@@ -131,13 +131,13 @@ The ${\color{#00B050}\text{[ImageName]}}$ is one of five images stored in the Wi
                         <th width="250" align="left">Function</th>
                     </tr>
 <!-- Data row -->   <tr>
-                        <td align="left">Text</td>
+                        <td align="left"><img width="25" src="./00-0000/02-images/wi-l.svg" alt="Nav bar details"></td>
                         <td align="left">Text</td>
                         <td align="left">Text</td>
                         <td align="left">Text</td>
                     </tr>
-<!-- CAPTION -->    <tr><th colspan="3" align="left"><sup>
-<!-- CAPTION TEXT -->   Table cc.n &mdash; Markdown escape characters
+<!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
+<!-- CAPTION TEXT -->   Table 15.3 &mdash; Navigation bar icon images
                     </sup></th></tr>
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
