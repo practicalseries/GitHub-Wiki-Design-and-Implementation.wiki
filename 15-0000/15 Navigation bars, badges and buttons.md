@@ -99,6 +99,7 @@ The navigation bar is constructed as a five-column table, each cell is configure
 *This is the link from the side bar of <a href="06.07-basic-markdown-and-text-formatting#67emphasis-with-underlining">section&nbsp;6.7</a>.*
 
 Each cell of the table `<td>` contains a link in the form:
+
 &emsp; ${\color{#446FBD}\text{<td\ align="center">}}$
 
 &emsp;&emsp; ${\color{#446FBD}\text{<a\ class="hlink"\ }\color{#B00000}\text{href="[PageName]"}}$
