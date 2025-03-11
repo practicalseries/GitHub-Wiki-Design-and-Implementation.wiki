@@ -283,15 +283,15 @@ The predefined colours are as follows; each is a range of colours from the top t
 <table name="t-15-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th width="20" align="left">Colour</th>
-                        <th width="222" align="left">Name</th>
-                        <th width="224" align="left">Top colour</th>
-                        <th width="224" align="left">Bottom colour</th>
+                        <th width="300" align="left">Name</th>
+                        <th width="200" align="center">Top colour</th>
+                        <th width="200" align="center">Bottom colour</th>
                     </tr>
 <!-- Data row -->   <tr>
-                        <td align="left"><img width="18" src="./15-0000/02-images/figm-15-02a.png" alt="IO colour"></td>
+                        <td align="center"><img width="18" src="./15-0000/02-images/figm-15-02a.png" alt="IO colour"></td>
                         <td align="left"><code>brightgreen, success</code></td>
-                        <td align="left"><code>#4FCA21</code></td>
-                        <td align="left"><code>#3DB80F</code></td>
+                        <td align="center"><code>#4FCA21</code></td>
+                        <td align="center"><code>#3DB80F</code></td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
 <!-- CAPTION TEXT -->   Table 15.04 &mdash; Shield.IO predefined colours and names
