@@ -214,7 +214,7 @@ Badges are used extensively in GitHub; these are some examples:
 
 &emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><img height="25px" src="https://img.shields.io/badge/loc-cc--ssdd-808080">
 
-These types of badges are used on all the PracticalSeries Wiki pages, the Web ID one at the top contains the chapter and section number of the current page, the three letters at the end (`eck` in this case), are a mechanism for tracking the page revision<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a>.
+These types of badges are used on all the PracticalSeries Wiki pages. The `Web ID` one at the top contains the chapter and section number of the current page, the three letters at the end (`eck` in this case), are a mechanism for tracking the page revision<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><sup>💠1</sup></a>.
 
 The `loc` badge is used on sidebar and footer pages to identify which folder the sidebar or footer is located in *(it is a mechanism for identifying a particular sidebar or footer, it isn’t always clear which sidebar or footer you are working on, they all have the same name, just the folder is different, see <a href="04-different-sidebars-and-footers">section&nbsp;4</a> for details)*.
 
