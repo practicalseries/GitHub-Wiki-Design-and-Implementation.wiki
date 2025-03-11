@@ -408,10 +408,10 @@ The Markdown behind the heading area is:
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-<a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
+<a name="idtop"></a>
 
-<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
-<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-ccss--eaq-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading">
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-ccss--eaq-blue"></p>
 
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
@@ -420,10 +420,10 @@ The Markdown behind the heading area is:
                     </tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-<a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
+<a name="idtop"></a>
 
-<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
-<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-ccss--eaq-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading">
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-ccss--eaq-blue"></p>
 
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
