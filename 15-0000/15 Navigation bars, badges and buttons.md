@@ -271,10 +271,12 @@ By default static badges are 20 px high (this is generally about right for the G
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+> [!IMPORTANT]<!-- IMPORTANT ALERT -->
+> ***The Shields IO badges are generated as SVG images and will scale either up or down without distortion***
 
+The image source is always the URL: `https://img.shields.io/badge/`, this is followed by the text for the `BadgeName` (the left-hand section of the badge with the grey background), followed by a dash character `-` and then the `BadgeText` (the right-hand section of the badge with the coloured background). 
 
-
-
+This is followed by an addition dash `-` and then the colour for the background of the right-hand side of the badge.
 
 
 
