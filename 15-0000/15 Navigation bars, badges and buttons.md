@@ -198,12 +198,22 @@ In these cases, where a cell in the navigation bar is empty, the entry becomes:
 
 &emsp;&emsp; ${\color{#446FBD}\text{<img\ height="30px"\ }\color{#00B050}\text{src="00-0000/02-images/wi-b.svg"\ }\color{#ED7D31}\text{alt="Empty Cell"}\color{#446FBD}\text{><\/a><\/td>}}$
 
+I.e. the cell simply contains the blank image (it has the same dimensions as the link images), this maintains the cell width. The cell does not contain an `<a>` anchor tag, there is no link.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 15.2<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Badges
 
+Badges are used extensively in GitHub; they look like this:
 
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><img height="18" src="https://img.shields.io/badge/Web_ID-1500--eck-blue">
 
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><img height="18" src="https://img.shields.io/badge/Git_Wiki-March_2025-green?style=flat&logo=git
+">
 
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡--><img height="15px" src="https://img.shields.io/badge/loc-cc--ssdd-808080">
 
 
 
