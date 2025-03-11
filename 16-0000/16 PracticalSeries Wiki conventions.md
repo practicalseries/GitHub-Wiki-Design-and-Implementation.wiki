@@ -162,7 +162,7 @@ All these leading pages live in the ${\large \color{#446FBD}\text{00-0000}}$ fol
 <table name="f-16-05" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-05.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="302" src="./16-0000/02-images/figm-16-05.png" alt="The 00-0000 folder">
+<!-- FIGURE -->         <img width="453" src="./16-0000/02-images/figm-16-05.png" alt="The 00-0000 folder">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.5 &mdash; The 00-0000 folder
