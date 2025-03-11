@@ -485,7 +485,7 @@ Where:
 <!-- Data row -->   <tr>
                         <td align="center" rowspan="3"><code>[logoCode]</code></td>
                         <td align="left" rowspan="3">Adds a particular logo to the badge before the BadgeName<br>The full list of logo codes is available here:<br>https://simpleicons.org/</td>
-                        <td align="center"><code>dotenv</code> (default)</td>
+                        <td align="center"><code>dotenv</code></td>
                         <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logoCode=dotenv"></td>
                     </tr>
 <!-- Span row -->   <tr>
@@ -510,7 +510,7 @@ Where:
 
 
 
-
+<img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logoCode=dotenv">
 
 
 
