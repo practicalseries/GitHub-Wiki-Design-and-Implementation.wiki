@@ -132,9 +132,39 @@ The ${\color{#00B050}\text{[ImageName]}}$ is one of five images stored in the Wi
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="center"><img width="25" src="./00-0000/02-images/wi-l.svg" alt="Nav bar details"></td>
-                        <td align="left">Text</td>
-                        <td align="left">Text</td>
-                        <td align="left">Text</td>
+                        <td align="left">wi-l.svg</td>
+                        <td align="left">Wiki image, left arrow</td>
+                        <td align="left">Prev page</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><img width="25" src="./00-0000/02-images/wi-u.svg" alt="Nav bar details"></td>
+                        <td align="left">wi-u.svg</td>
+                        <td align="left">Wiki image, up arrow</td>
+                        <td align="left">Prev chapter</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><img width="25" src="./00-0000/02-images/wi-h.svg" alt="Nav bar details"></td>
+                        <td align="left">wi-h.svg</td>
+                        <td align="left">Wiki image, home</td>
+                        <td align="left">Home page</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><img width="25" src="./00-0000/02-images/wi-d.svg" alt="Nav bar details"></td>
+                        <td align="left">wi-d.svg</td>
+                        <td align="left">Wiki image, down arrow</td>
+                        <td align="left">Next chapter</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><img width="25" src="./00-0000/02-images/wi-r.svg" alt="Nav bar details"></td>
+                        <td align="left">wi-r.svg</td>
+                        <td align="left">Wiki image, right arrow</td>
+                        <td align="left">Next page</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><img width="25" src="./00-0000/02-images/wi-b.svg" alt="Nav bar details"></td>
+                        <td align="left">wi-b.svg</td>
+                        <td align="left">Wiki image, white square (blank)</td>
+                        <td align="left">Place holder for a blank cell</td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
 <!-- CAPTION TEXT -->   Table 15.3 &mdash; Navigation bar icon images
@@ -142,9 +172,9 @@ The ${\color{#00B050}\text{[ImageName]}}$ is one of five images stored in the Wi
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+If you wish to use these images, I make them available to you, they are contained in the following zip file: 
 
-
-
+<p align="center"><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/nav-bar-icons.zip"><img height="30" src="https://img.shields.io/badge/Download_the_nav-bar-icons-1F883D"></a></p>
 
 
 
