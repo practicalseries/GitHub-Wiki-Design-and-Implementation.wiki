@@ -394,16 +394,16 @@ licence
 </details><!--               🟩🟩🟩 -->
 
 <details><!-- [SECTION 15]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
-<summary><a href="./16-practicalseries-wiki-conventions">15<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Navigation bars, badges and buttons</a>
+<summary><a href="./15-navigation-bars,-badges-and-buttons">15<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Navigation bars, badges and buttons</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&ensp;&hairsp;[15.1&emsp;&emsp;&thinsp;&hairsp;Navigation bars](16-practicalseries-wiki-conventions#151navigation-bars)<br>
-&emsp;&ensp;&hairsp;[15.1.1&emsp;&ensp;&nbsp;Navigation bar practicalities](16-practicalseries-wiki-conventions#1511navigation-bar-practicalities)<br>
-&emsp;&ensp;&hairsp;[15.2&emsp;&emsp;&thinsp;&hairsp;Badges](16-practicalseries-wiki-conventions#152badges)<br>
-&emsp;&ensp;&hairsp;[15.2.1&emsp;&ensp;&nbsp;Creating a badge](16-practicalseries-wiki-conventions#1521creating-a-badge)<br>
-&emsp;&ensp;&hairsp;[15.2.2&emsp;&ensp;&nbsp;Static badge options](16-practicalseries-wiki-conventions#1522static-badge-options)<br>
-&emsp;&ensp;&hairsp;[15.2.3&emsp;&ensp;&nbsp;Dynamic badges](16-practicalseries-wiki-conventions#1523dynamic-badges)<br>
-&emsp;&ensp;&hairsp;[15.3&emsp;&emsp;&thinsp;&hairsp;Buttons](16-practicalseries-wiki-conventions#153buttons)<br>
+&emsp;&ensp;&hairsp;[15.1&emsp;&emsp;&thinsp;&hairsp;Navigation bars](15-navigation-bars,-badges-and-buttons#151navigation-bars)<br>
+&emsp;&ensp;&hairsp;[15.1.1&emsp;&ensp;&nbsp;Navigation bar practicalities](15-navigation-bars,-badges-and-buttons#1511navigation-bar-practicalities)<br>
+&emsp;&ensp;&hairsp;[15.2&emsp;&emsp;&thinsp;&hairsp;Badges](15-navigation-bars,-badges-and-buttons#152badges)<br>
+&emsp;&ensp;&hairsp;[15.2.1&emsp;&ensp;&nbsp;Creating a badge](15-navigation-bars,-badges-and-buttons#1521creating-a-badge)<br>
+&emsp;&ensp;&hairsp;[15.2.2&emsp;&ensp;&nbsp;Static badge options](15-navigation-bars,-badges-and-buttons#1522static-badge-options)<br>
+&emsp;&ensp;&hairsp;[15.2.3&emsp;&ensp;&nbsp;Dynamic badges](15-navigation-bars,-badges-and-buttons#1523dynamic-badges)<br>
+&emsp;&ensp;&hairsp;[15.3&emsp;&emsp;&thinsp;&hairsp;Buttons](15-navigation-bars,-badges-and-buttons#153buttons)<br>
 </details><!--               🟩🟩🟩 x1x1x1-->
 
 
