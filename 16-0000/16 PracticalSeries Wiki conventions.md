@@ -624,7 +624,7 @@ Thus `djy` is the date 25th October 2024.
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## 10.2<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Main body area
+## 16.5<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Main body area
 
 This is a big section; the body text can contain absolutely anything (it is whatever you want to write).
 
@@ -649,9 +649,107 @@ That said, there are a lot of common things that can appear in main body area an
 <!-- END OF MAIN LIST --> </td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="400"><sup>
-<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 16.3 &mdash; Reverse indexed, mixed list
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 16.3 &mdash; Main area components
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 16.5.1<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Common page elements
+
+The PracticalSeries Wiki pages have certain common elements within the main body area of a page, the first is an end of page marker, the second is how sections and divisions are separated from each other. Taking these in turn: 
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+#### <!--       🟥H4🟥--><u>End of page marker<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table name="t-16-07" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<br><br>
+<hr>
+<a name="idend"></a>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<br><br>
+<hr>
+<a name="idendx"></a>
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.7 &mdash; Main body end of page
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The horizontal line (see <a href="06-basic-markdown-and-text-formatting#63horizontal-line">section&nbsp;6.3</a>) indicating the end of the page is separated from the last text (the Lorem ipsum in the above image) by two lines, the `<br><br>`. The horizontal line is HTML version `<hr>`.
+
+The end of page marker is analogous to the top of page marker (see <a href="#1641top-of-page-marker">section&nbsp;16.4.1</a>), it is a named anchor element that is used to identify the end of the page and allow navigation back to it (navigation to named elements was covered in <a href="09.05-links#95linking-to-a-named-element">section&nbsp;9.5</a>)
+
+The end of page marker is completely invisible and does not render on the page (it is just a named anchor point, but the anchor point itself is empty, there is no text or `href` attribute). The Markdown for this is:
+
+
+<table name="t-16-08" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<a name="idend"></a>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.8 &mdash; End of page marker
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+This is the last line of every Wiki page
+
+Navigation links to the end of page marker are always in the sidebar, itlooks like this:
+
+
+<table name="t-16-09" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<table align="center"><tr>
+        <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
+</tr></table>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table align="center"><tr><!-- 🟣END OF PAG🟣E -->
+        <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
+</tr></table>
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.9 &mdash; End of page navigation
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -667,3 +765,20 @@ That said, there are a lot of common things that can appear in main body area an
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
+
+- [16PracticalSeries Wiki conventions](#16practicalseries-wiki-conventions)
+  - [16.1The PracticalSeries Wiki page](#161the-practicalseries-wiki-page)
+  - [16.2The PracticalSeries folder structure](#162the-practicalseries-folder-structure)
+    - [16.2.1The root folder and home page](#1621the-root-folder-and-home-page)
+    - [16.2.2Leading pages](#1622leading-pages)
+    - [16.2.3.gitkeep files](#1623gitkeep-files)
+    - [16.2.4Folder and Markdown file names](#1624folder-and-markdown-file-names)
+      - [Wiki pages that start at a section     ](#wiki-pages-that-start-at-a-section)
+  - [16.3The page title area](#163the-page-title-area)
+  - [16.4The page heading area](#164the-page-heading-area)
+    - [16.4.1Top of page marker](#1641top-of-page-marker)
+    - [16.4.2Logo image](#1642logo-image)
+    - [16.4.3Web ID badge](#1643web-id-badge)
+  - [16.5Main body area](#165main-body-area)
+    - [16.5.1Common page elements](#1651common-page-elements)
+      - [End of page marker     ](#end-of-page-marker)
