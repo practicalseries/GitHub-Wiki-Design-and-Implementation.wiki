@@ -261,6 +261,7 @@ For example the chapter ${\large \color{#446FBD}\text{11\ Images}}$, and its ass
 
 &emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{11-0000}}$
 
+These can be seen below:
 
 <table name="f-16-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
@@ -272,9 +273,29 @@ For example the chapter ${\large \color{#446FBD}\text{11\ Images}}$, and its ass
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+Expanding the folder shows all the images (11 of them, I’ve abbreviated the list for conciseness) stored in the `11-0000/02-image` folder. The `11-0000/04-data` folder is empty (apart from the`.gitkeep` file).
 
+There is the `11 Images.md` file and the `_sidebar` and `_footer` files for the page.
 
+For the main chapter page (in the form `cc-0000`, i.e. no section number), the `.md` file name always has the form:
 
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{cc\ Chapter\ Heading\ Text}}$
+
+Where ${\large \color{#446FBD}\text{Chapter\ Heading\ Text}}$ is the plain English chapter title *(in sentence case)*, in this case it is `Images` — the full filename being `11 Images.md`.
+
+The chapter filename should always start with a two-digit number followed by a space character. The${\large \color{#446FBD}\text{Chapter\ Heading\ Text}}$ must be in sentence case and have proper spaces and punctuation between the words, the following are all correct examples:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{01\ Introducing\ the\ GitHub\ Wiki.md}}$
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{11\ Images.md}}$
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{12\ Contents,\ collapsible\ content\ and\ footnotes.md}}$
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+#### <!--       🟥H4🟥--><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 
 
