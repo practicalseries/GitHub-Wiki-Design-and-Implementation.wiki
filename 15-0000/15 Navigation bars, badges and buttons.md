@@ -282,7 +282,7 @@ The predefined colours are as follows; each is a range of colours from the top t
 
 <table name="t-15-04" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th width="100" align="left">Colour</th>
+                        <th width="100" align="center">Colour</th>
                         <th width="300" align="left">Name</th>
                         <th width="200" align="center">Top colour</th>
                         <th width="200" align="center">Bottom colour</th>
@@ -292,6 +292,54 @@ The predefined colours are as follows; each is a range of colours from the top t
                         <td align="left"><code>brightgreen, success</code></td>
                         <td align="center"><code>#4FCA21</code></td>
                         <td align="center"><code>#3DB80F</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><img height="40" width="90" src="./15-0000/02-images/figm-15-02b.png" alt="IO colour"></td>
+                        <td align="left"><code>green</code></td>
+                        <td align="center"><code>#9AC812</code></td>
+                        <td align="center"><code>#89B701</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><img height="40" width="90" src="./15-0000/02-images/figm-15-02c.png" alt="IO colour"></td>
+                        <td align="left"><code>yellow</code></td>
+                        <td align="center"><code>#DBB327</code></td>
+                        <td align="center"><code>#C9A115</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><img height="40" width="90" src="./15-0000/02-images/figm-15-02d.png" alt="IO colour"></td>
+                        <td align="left"><code>yellowgreen</code></td>
+                        <td align="center"><code>#A6A82C</code></td>
+                        <td align="center"><code>#94961A</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><img height="40" width="90" src="./15-0000/02-images/figm-15-02e.png" alt="IO colour"></td>
+                        <td align="left"><code>orange, important</code></td>
+                        <td align="center"><code>#F78344</code></td>
+                        <td align="center"><code>#E57132</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><img height="40" width="90" src="./15-0000/02-images/figm-15-02f.png" alt="IO colour"></td>
+                        <td align="left"><code>red, critical</code></td>
+                        <td align="center"><code>#DC664F</code></td>
+                        <td align="center"><code>#CA543D</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><img height="40" width="90" src="./15-0000/02-images/figm-15-02g.png" alt="IO colour"></td>
+                        <td align="left"><code>blue, informational</code></td>
+                        <td align="center"><code>#4FCA21</code></td>
+                        <td align="center"><code>#3DB80F</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><img height="40" width="90" src="./15-0000/02-images/figm-15-02h.png" alt="IO colour"></td>
+                        <td align="left"><code>grey, gray</code></td>
+                        <td align="center"><code>#5F5F5F</code></td>
+                        <td align="center"><code>#4D4D4D</code></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><img height="40" width="90" src="./15-0000/02-images/figm-15-02i.png" alt="IO colour"></td>
+                        <td align="left"><code>lightgrey, lightgray, inactive</code></td>
+                        <td align="center"><code>#A1A1A1</code></td>
+                        <td align="center"><code>#8F8F8F</code></td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
 <!-- CAPTION TEXT -->   Table 15.04 &mdash; Shield.IO predefined colours and names
