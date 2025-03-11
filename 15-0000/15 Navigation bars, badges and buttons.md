@@ -443,8 +443,8 @@ Can be supplemented by various other parameters. These are added to the URL as q
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<img src="https://img.shields.io/badge/BadgeName-BadgeText-Colour?style=[style]&logo=[logoCode]
-&logoColor=[logoCol]&logoSize=[size]&labelColor=[labelCol]&color=[Col]">
+<img src="https://img.shields.io/badge/BadgeName-BadgeText-Colour?style=[style]&logo=[logo]
+&logoColor=[logoColor]&logoSize=[logoSize]&labelColor=[labelColor]&color=[Color]">
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
@@ -497,8 +497,26 @@ Where:
                     <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logo=git"></td>
                     </tr>
 <!-- Data row -->   <tr>
+                        <td align="center"><code>[logoColor]</code></td>
+                        <td align="left">Changes the colour of any selected logo (see [logo])</td>
+                        <td align="center"><code>red</code></td>
+                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?logo=github&logocolor=red"></td>
+                    </tr>
+<!-- Data row -->   <tr>
                         <td align="center"><code>[style]</code></td>
-                        <td align="left">Changes</em></td>
+                        <td align="left">Changes</td>
+                        <td align="center"><code>#flat</code></td>
+                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=flat"></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><code>[style]</code></td>
+                        <td align="left">Changes</td>
+                        <td align="center"><code>#flat</code></td>
+                        <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=flat"></td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="center"><code>[style]</code></td>
+                        <td align="left">Changes</td>
                         <td align="center"><code>#flat</code></td>
                         <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?style=flat"></td>
                     </tr>
