@@ -659,7 +659,7 @@ This uses a Shields IO badge in a HTML link as follows:
 
 The first part is an anchor link to the downloadable document (see <a href="09.05-links#96downloading-a-file">section&nbsp;9.6</a> for details). In this case it is:
 
-&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->`https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf`
+&emsp;`https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf`
 
 
 
