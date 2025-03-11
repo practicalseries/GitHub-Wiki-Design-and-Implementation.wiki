@@ -620,8 +620,38 @@ The characters are in the form `XYZ` and are alphabetical (Roman) characters wit
 
 Thus `djy` is the date 25th October 2024.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 10.2<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Main body area
+
+This is a big section; the body text can contain absolutely anything (it is whatever you want to write).
+
+That said, there are a lot of common things that can appear in main body area and any page will almost certainly use a subset of them, this section contains examples of all the following:
 
 
+<table name="l-16-03" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Common elements (things on every page)<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->End of page marker</li>
+<li>&emsp;&emsp;<!-- TEXT -->End of section elements</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Heading<br>
+&emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Tables<br>
+&emsp;&#x2779;<!-- 4  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Images<br>
+&emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Lists<br>
+&emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Code fragments<br>
+&emsp;&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT -->Formulae<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 16.3 &mdash; Reverse indexed, mixed list
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 
 
