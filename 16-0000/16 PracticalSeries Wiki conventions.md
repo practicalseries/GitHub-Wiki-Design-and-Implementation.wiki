@@ -99,7 +99,7 @@ Here we can see multiple folders organised int chapter, section and division num
 
 &emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{cc-ssdd}}$
 
-Where ${\color{#446FBD}\text{cc}}$ is the chapter number, ${\color{#446FBD}\text{ss}}$ the section and ${\color{#446FBD}\text{dd}}$ the division.
+Where ${\large \color{#446FBD}\text{cc}}$ is the chapter number, ${\large \color{#446FBD}\text{ss}}$ the section and ${\large \color{#446FBD}\text{dd}}$ the division.
 
 
 
