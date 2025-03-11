@@ -753,22 +753,6 @@ Download_the_pdf_document-1F883D"></a></p>
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
 <a name="idfn" href="#idfn">Footnotes:<!-- 🟡FOOTNOTE TITLE🟡 -->&emsp;&emsp;&emsp;&emsp;&emsp;</a>
 <br><br><br>
@@ -777,15 +761,6 @@ Download_the_pdf_document-1F883D"></a></p>
 > <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->The encoding I use is just the date I posted the page, it helps me keep track of which revision the page is at. The first letter is the year (starting at `a`=2021, `b`=2022 &c.). The second letter is the month (`a`=January, `b`=February &c) and the third is the day (`a`=1, `b`=2, … `A`=27, … `E`=31).
 > 
 > In the example, `eck` corresponds to 11<sup>th</sup> March 2025.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
-
-
-
-
-
-
-
-
-
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
