@@ -709,6 +709,20 @@ By removing the `BadgeName` and the first dash `-` we have:
 
 That’s all we’ve done here, the general format for a button is thus:
 
+<table name="t-15-05" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
+
+```html
+<a href="[LinkURL]" download><img height="30" src="https://img.shields.io/badge/[BadgeText]-1F883D"></a>
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 15.5 &mdash; An example button
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
 
 
 
