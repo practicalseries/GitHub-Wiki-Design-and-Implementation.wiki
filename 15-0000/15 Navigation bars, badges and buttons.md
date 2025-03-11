@@ -106,7 +106,7 @@ Each cell of the table `<td>` contains a link in the form:
 
 &emsp;&emsp; ${\color{#446FBD}\text{<img\ height="30px"\ }\color{#00B050}\text{src="00-0000/02-images/[ImageName]"\ }\color{#ED7D31}\text{alt="[AltName]" title="[ToolTip]"}\color{#446FBD}\text{><\/a><\/td>}}$
 
-Where the ${\color{#B00000}\text{href="[PageName]"}}$ is the name of the Wiki page being linked to in the standard format for a link (see <a href="09-links#921rules-for-linking-to-a-wiki-page">section&9.2.1</a>), i.e.:
+Where the ${\color{#B00000}\text{href="[PageName]"}}$ is the name of the Wiki page being linked to in the standard format for a link (see <a href="09-links#921rules-for-linking-to-a-wiki-page">section&nbsp;9.2.1</a>), i.e.:
 
 <table name="l-15-01" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
