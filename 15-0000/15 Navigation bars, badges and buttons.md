@@ -176,6 +176,36 @@ If you wish to use these images, I make them available to you, they are containe
 
 <p align="center"><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/nav-bar-icons.zip"><img height="30" src="https://img.shields.io/badge/Download_the_nav--bar--icons_zip_file-1F883D"></a></p>
 
+The ${\color{#ED7D31}\text{[AltText]}$ and ${\color{#ED7D31}\text{[ToolTip]}$ are always the same for each entry, they provide the tooltip that shows when the mouse hovers over the link and the alternate text if the image is not present. 
+
+The text for each of these is listed in the Function column of the above table.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 15.1.1<!--  🟥H3🟥--><img width="074" height="1" src="https://psop.uk/wi-s" alt="Spacer">Navigation bar practicalities
+
+Most pages in a Wiki contain a whole chapter. Under these circumstances, the previous page and the previous chapter have the same link (to the previous chapter). Similarly, the next page and the next chapter are also identical.
+
+Where chapters are split, the previous/next page links to the adjacent section in the current chapter, the previous/next chapter always links to the chapter preceding or following the current chapter.
+
+The first page in the Wiki (generally, the `home` page) does not have any previous chapter or previous page options; similarly the last page in the Wiki does not have next chapter or next page entries.
+
+In these cases, where a cell in the navigation bar is empty, the entry becomes:
+
+&emsp; ${\color{#446FBD}\text{<td\ align="center">}}$
+
+&emsp;&emsp; ${\color{#446FBD}\text{<img\ height="30px"\ }\color{#00B050}\text{src="00-0000/02-images/wi-b.svg"\ }\color{#ED7D31}\text{alt="Empty Cell"}\color{#446FBD}\text{><\/a><\/td>}}$
+
+
+
+
+
+
+
+
+
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
