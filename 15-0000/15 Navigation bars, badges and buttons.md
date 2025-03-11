@@ -176,7 +176,7 @@ If you wish to use these images, I make them available to you, they are containe
 
 <p align="center"><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/nav-bar-icons.zip"><img height="30" src="https://img.shields.io/badge/Download_the_nav--bar--icons_zip_file-1F883D"></a></p>
 
-The ${\color{#ED7D31}\text{[AltText]}$ and ${\color{#ED7D31}\text{[ToolTip]}$ are always the same for each entry, they provide the tooltip that shows when the mouse hovers over the link and the alternate text if the image is not present. 
+The ${\color{#ED7D31}\text{[AltText]}}$ and ${\color{#ED7D31}\text{[ToolTip]}}$ are always the same for each entry, they provide the tooltip that shows when the mouse hovers over the link and the alternate text if the image is not present. 
 
 The text for each of these is listed in the Function column of the above table.
 
