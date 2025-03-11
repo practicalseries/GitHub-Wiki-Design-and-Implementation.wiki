@@ -633,7 +633,7 @@ It is possible to add a button by creating an image (with any associated text) a
 
 There is, however, a much easier way using the Shield IO (discussed in the previous sections). Look at the following:
 
-<p align="center"><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf" download><img height="30" src="https://img.shields.io/badge/Download_the_pdf_version_of_this_Wiki-1F883D"></a></p>
+<p align="center"><a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf"><img height="30" src="https://img.shields.io/badge/Download_the_pdf_version_of_this_Wiki-1F883D"></a></p>
 
 This uses a Shields IO badge in a HTML link as follows:
 
@@ -657,7 +657,9 @@ This uses a Shields IO badge in a HTML link as follows:
 <!-- CAPTION TEXT -->Table 15.5 &mdash; An example button
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The first part is an anchor link to the downloadable document (see <a href="09.05-links#96downloading-a-file">section&nbsp;9.6</a> for details). In this case it is:
 
+&emsp;&emsp;&emsp;<!---🟡ENTER URL🟡-->`https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/04-data/github-wiki-design.pdf`
 
 
 
