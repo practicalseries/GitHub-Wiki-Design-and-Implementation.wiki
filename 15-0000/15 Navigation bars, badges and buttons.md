@@ -443,7 +443,8 @@ Can be supplemented by various other parameters. These are added to the URL as q
 <!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
 ```html
-<img src="https://img.shields.io/badge/BadgeName-BadgeText-Colour?style=[style]&logo=[logoCode]&logoColor=[logoCol]&logoSize=[size]&labelColor=[labelCol]&color=[Col]">
+<img src="https://img.shields.io/badge/BadgeName-BadgeText-Colour?style=[style]&logo=[logoCode]
+&logoColor=[logoCol]&logoSize=[size]&labelColor=[labelCol]&color=[Col]">
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
