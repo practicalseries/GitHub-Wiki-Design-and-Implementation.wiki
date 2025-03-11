@@ -120,9 +120,27 @@ Where the ${\color{#B00000}\text{href="[PageName]"}}$ is the name of the Wiki pa
 <br><br>
 The ${\color{#00B050}\text{[ImageName]}}$ is one of five images stored in the Wiki directory: 
 
-&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{00-0000/02-images}}$
+&emsp;&emsp;&nbsp;&nbsp; ${\color{#446FBD}\text{00-0000/02-images}}$
 
 
+<table name="t-cc-nn" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th width="50" align="left">Image</th>
+                        <th width="250" align="left">Filename</th>
+                        <th width="250" align="left">Description</th>
+                        <th width="250" align="left">Function</th>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="3" align="left"><sup>
+<!-- CAPTION TEXT -->   Table cc.n &mdash; Markdown escape characters
+                    </sup></th></tr>
+</table>
+<br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 
 
