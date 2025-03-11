@@ -241,7 +241,7 @@ These badges are not images stored in the Wiki. They are created dynamically by 
 ```
 <p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
 <!-- Header row --> <tr><th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th></tr>
-<!-- GIT row -->    <tr><td align="left" height="50" valign="middle"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<!-- GIT row -->    <tr><td align="left" height="70" valign="middle"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 <img src="https://img.shields.io/badge/BadgeName-BadgeText-blue">
 
