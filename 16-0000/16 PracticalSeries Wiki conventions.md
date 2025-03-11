@@ -11,7 +11,7 @@ This section goes one step further. In this section I go through all the convent
 
 All of the conventions used within the PracticalSeries Wiki pages are given as examples in on the template page of the Wiki, here:
 
-https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/99-Template
+<a href="pagennn#idxxx">section&nbsp;cc_ss_dd</a>
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
@@ -31,8 +31,34 @@ All PracticalSeries Wiki pages have a standard arrangement, the following shows 
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+All PracticalSeries Wiki pages have these areas:
 
-
+<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;&emsp;Main body area<!-- 1  --></td>
+    <td><!-- TEXT -->The footers all have an identical format: a navigation bar (different for each page), copyright information, common links to the top of page, email and the PracticalSeries website and a location badge showing the chapter and section number of the footer</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 05  --><tr><td valign="top">&#x277A;<!-- 5  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 06  --><tr><td valign="top">&#x277B;<!-- 6  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 07  --><tr><td valign="top">&#x277C;<!-- 7  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 08  --><tr><td valign="top">&#x277D;<!-- 8  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 09  --><tr><td valign="top">&#x277E;<!-- 9  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 10  --><tr><td valign="top">&#x277F;<!-- 10 --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- CAPTION -->          <tr><th width="100"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="750"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List c.n &mdash; Reversed, indexed 2-column
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 
 
