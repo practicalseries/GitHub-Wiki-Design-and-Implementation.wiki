@@ -107,10 +107,11 @@ Each cell of the table `<td>` contains a link in the form:
 
 &emsp;&emsp; ${\large \color{#446FBD}\text{<a\ class="hlink"\ }\color{#B00000}\text{href="[PageName]"}}$
 
-&emsp;&emsp; ${\large \color{#446FBD}\text{<img\ height="30px"\ }\color{#00B050}\text{src="00-0000/02-images/[ImageName]"\ }\color{#ED7D31}\text{alt="[AltName]" title="[ToolTip]"}\color{#446FBD}\text{></a></td>}}$
+&emsp;&emsp; ${\large \color{#446FBD}\text{<img\ height="30px"\ }}$
 
 </td>
 
+&emsp;&emsp; ${\large \color{#446FBD}\text{<img\ height="30px"\ }\color{#00B050}\text{src="00-0000/02-images/[ImageName]"\ }\color{#ED7D31}\text{alt="[AltName]" title="[ToolTip]"}\color{#446FBD}\text{></a></td>}}$
 
 
 
