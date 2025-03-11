@@ -265,7 +265,7 @@ For example the chapter ${\large \color{#446FBD}\text{11\ Images}}$, and its ass
 <table name="f-16-06" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-06.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="453" src="./16-0000/02-images/figm-16-06.png" alt="The 11-0000 folder">
+<!-- FIGURE -->         <img width="211" src="./16-0000/02-images/figm-16-06.png" alt="The 11-0000 folder">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.6 &mdash; The 11-0000 folder
