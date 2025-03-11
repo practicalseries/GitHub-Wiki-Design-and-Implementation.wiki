@@ -363,7 +363,7 @@ The point in the above diagram are as follows:
 <em>Clicking will navigate to the modification history</em></td></tr>
 <!-- LIST ROW 05  --><tr><td valign="top"><strong>&#x277A;&emsp;Buttons</strong><!-- 5  --></td>
     <td><!-- TEXT -->Edit and New page buttons (only visible if modification privileges have been granted)</td></tr>
-<!-- CAPTION -->          <tr><th width="180"></th><!-- SPACER -->
+<!-- CAPTION -->          <tr><th width="220"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="550"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 16.2 &mdash; Title area components
                            </sup></th></tr>
