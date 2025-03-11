@@ -117,6 +117,7 @@ Where the ${\color{#B00000}\text{href="[PageName]"}}$ is the name of the Wiki pa
     <td><!-- TEXT -->All uppercase letters are made lowercase (optional)</td></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
+<br><br>
 The ${\color{#00B050}\text{[ImageName]}}$ is one of five images stored in the Wiki directory: 
 
 &emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{00-0000/02-images}}$
