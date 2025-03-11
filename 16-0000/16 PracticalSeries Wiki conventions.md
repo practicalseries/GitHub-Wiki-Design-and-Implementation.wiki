@@ -347,7 +347,27 @@ The main thing about the title page is the title itself, point 1; This is in a 3
 
 The title displayed here is the name of the `.md` file for the page without the extension. In this case, the page file is `02 Cloning a Wiki.md` and the page title is thus ${\large \color{#446FBD}\text{02\ Cloning\ a\ Wiki}}$.
 
+The filename is the only thing we have control over in the title area.
 
+The point in the above diagram are as follows:
+
+<table name="l-16-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top"><strong>&#x2776;&emsp;Title</strong><!-- 1  --></td>
+    <td><!-- TEXT -->TThe page <code>.md</code> filename without the extension</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top"><strong>&#x2777;&emsp;User</strong><!-- 2  --></td>
+    <td><!-- TEXT -->Username of the last person to modify the page</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top"><strong>&#x2778;&emsp;Modification date</strong><!-- 3  --></td>
+    <td><!-- TEXT -->The date of the last modification</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top"><strong>&#x2779;&emsp;Revisions</strong><!-- 4  --></td>
+    <td><!-- TEXT -->The number of revisions made to the page<br>
+<em>Clicking will navigate to the modification history</em></td></tr>
+<!-- LIST ROW 05  --><tr><td valign="top"><strong>&#x277A;&emsp;Buttons</strong><!-- 5  --></td>
+    <td><!-- TEXT -->Edit and New page buttons (only visible if modification privileges have been granted)</td></tr>
+<!-- CAPTION -->          <tr><th width="180"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="550"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 16.2 &mdash; Title area components
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 
 
