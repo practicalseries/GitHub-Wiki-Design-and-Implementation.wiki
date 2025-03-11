@@ -753,7 +753,25 @@ Navigation links to the end of page marker are always in the sidebar, itlooks li
 
 The `:arrow_down:` is the emoji ⬇. The link is `#idend`, this is the same name used in the end of page anchor name attribute preceded with a hash `#`. The link should be preceded with a blank line, the link is contained within a central table that places a box around the link.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+#### <!--       🟥H4🟥--><u>End of section elements<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+Each section in a chapter has a common look and feel before the start of the next section (with the exception of the last section on a page, this is simply followed by the end of page marker discussed in the previous section)
+
+Each section ends with a link to the top of the page and a horizontal bar separating the sections (highlighted below):
+
+<table name="f-16-10" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-10.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="896" src="./16-0000/02-images/figm-16-10.png" alt="Heading area">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.10 &mdash; End of section
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -782,3 +800,4 @@ The `:arrow_down:` is the emoji ⬇. The link is `#idend`, this is the same name
   - [16.5Main body area](#165main-body-area)
     - [16.5.1Common page elements](#1651common-page-elements)
       - [End of page marker     ](#end-of-page-marker)
+      - [End of section elements     ](#end-of-section-elements)
