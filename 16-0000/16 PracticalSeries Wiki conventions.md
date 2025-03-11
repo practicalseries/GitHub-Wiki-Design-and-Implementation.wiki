@@ -34,7 +34,7 @@ All PracticalSeries Wiki pages have a standard arrangement, the following shows 
 All PracticalSeries Wiki pages have these areas:
 
 <table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
-<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;&emsp;Main body area<!-- 1  --></td>
+<!-- LIST ROW 01  --><tr><td valign="top"><strong>&#x2776;&emsp;Main body area</strong><!-- 1  --></td>
     <td><!-- TEXT -->The footers all have an identical format: a navigation bar (different for each page), copyright information, common links to the top of page, email and the PracticalSeries website and a location badge showing the chapter and section number of the footer</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
