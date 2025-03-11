@@ -618,7 +618,7 @@ The characters are in the form `XYZ` and are alphabetical (Roman) characters wit
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
-
+Thus `djy` is the date 25th October 2024.
 
 
 
