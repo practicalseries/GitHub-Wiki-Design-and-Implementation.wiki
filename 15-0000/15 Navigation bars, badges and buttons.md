@@ -246,7 +246,7 @@ These badges are not images stored in the Wiki. They are created dynamically by 
 
 <img src="https://img.shields.io/badge/BadgeName-BadgeText-blue">
 
-<br>
+<br><br>
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
