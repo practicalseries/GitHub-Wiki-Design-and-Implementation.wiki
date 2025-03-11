@@ -456,9 +456,9 @@ Where:
 <table name="t-15-05" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th width="100" align="center">Parameter</th>
-                        <th width="300" align="left">Function</th>
+                        <th width="250" align="left">Function</th>
                         <th width="200" align="center">Values</th>
-                        <th width="200" align="center">Example</th>
+                        <th width="300" align="center">Example</th>
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="center" rowspan="5"><code>[style]</code></td>
