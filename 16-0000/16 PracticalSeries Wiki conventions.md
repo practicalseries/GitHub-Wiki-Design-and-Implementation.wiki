@@ -169,6 +169,8 @@ All these leading pages live in the ${\large \color{#446FBD}\text{00-0000}}$ fol
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+> [!NOTE]<!-- NOTE ALERT -->
+> *All the leading pages (in this case* `CaseNotes.md` *and* `Licence.md`) *share the same sidebar and footer, this is possible because these leading pages are usually outside the normal next chapter/previous chapter navigation hierarchy.*
 
 
 
