@@ -521,15 +521,12 @@ Where:
                         <td align="center"><img src="https://img.shields.io/badge/BadgeName-BadgeText-blue?color=orange"></td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="4" align="left"><sup>
-<!-- CAPTION TEXT -->   Table 15.4 &mdash; Shiels.io static badge parameters
+<!-- CAPTION TEXT -->   Table 15.4 &mdash; Shields.IO static badge parameters
                     </sup></th></tr>
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
 The following produces this badge:
-
-
-
 
 <table name="t-15-04a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
@@ -551,12 +548,34 @@ The following produces this badge:
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 15.2.3<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Dynamic badges
+
+Dynamic badges display some information about a repository (number of commits, repository size, releases status &c.). Dynamic badges are orientated towards the repository itself and not the Wiki associated with a repository so they have limited use as far as the Wiki is concerned.
+
+Dynamic badges are again created by the <a href="https://shields.io/">Shields.IO</a> website from data passed to it from the Wiki page. Here’s an example (repository size):
 
 
+<table name="t-15-04b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>HTML and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr><th align="left">${\large \color{#00C050}\text{H\ T\ M\ L}}$ 🔽</th></tr>
+<!-- HTML row -->   <tr><td align="left"><br><!-- 🟢HTML BELOW🟢 -->
 
+```html
+<img height="40" src="https://img.shields.io/github/repo-size/practicalseries/PS2001-pal-software">
 
+```
+<p> </p></td></tr><!-- 🟢HTML END OF ROW🟢 -->
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
+<img height="40" src="https://img.shields.io/github/repo-size/practicalseries/PS2001-pal-software">
 
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
