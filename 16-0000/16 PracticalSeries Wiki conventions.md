@@ -1646,7 +1646,7 @@ This is the Markdown:
 <table name="f-16-15a" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/fig-16-17.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-17.png" alt="Adult Matilda">
+<!-- FIGURE -->         <img width="200" src="./16-0000/02-images/figm-16-17.png" alt="Adult Matilda">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.15a &mdash; Adult Matilda
@@ -1685,13 +1685,13 @@ It has a link line above the `<img>` line
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-<a href="./16-0000/02-images/fig-16-20.png" title="Use ctrl+click to open image in new tab">
+<a href="./16-0000/02-images/fig-16-17.png" title="Use ctrl+click to open image in new tab">
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-The link itself `href="./16-0000/02-images/fig-16-20.png"` is identical to the `src` link for the image itself. 
+The link itself `href="./16-0000/02-images/fig-16-17.png"` is identical to the `src` link for the image itself. 
 
 The `title` attribute for the link always has the text 
 
@@ -1699,8 +1699,39 @@ The `title` attribute for the link always has the text
 
 This is an instruction that appears if the mouse hovers over the image. Pressing `ctrl` and clicking the image will open the image in a new browser tab.
 
+The image that opens will be full size (or will have it's size restricted by the browser window size).
+
 > [!IMPORTANT]<!-- IMPORTANT ALERT -->
 > **It’s not actually possible to make GitHub open an image automatically in a new tab. This is the closest I could get.**
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>Double images<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+Here’s a double image:
+
+
+<table align="center"><!-- DBL FIGURE START             🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr>
+<!-- FIGURE 1 ID -->    <td name="f-16-16">
+<!-- FIGURE 1 IMAGE --> <img width="300" src="./16-0000/02-images/figm-16-16.png" alt="Matilda the puppy">
+                        </td>
+<!-- FIGURE 2 ID -->    <td name="f-16-17">
+<!-- FIGURE 2 IMAGE --> <img width="300" src="./16-0000/02-images/figm-16-17.png" alt="Matilda the adult">
+                        </td>
+                    </tr>
+<!-- CAPTION -->    <tr>
+                        <th align="center"><sup>
+<!-- CAPTION TEXT 1 --> Figure c.3 &mdash; Matilda the puppy
+                        </sup></th>
+                        <th align="center"><sup>
+<!-- CAPTION TEXT 2 --> Figure c.4 &mdash; Matilda the adult
+                        </sup></th>
+                    </tr>
+</table>                             <!-- DBL FIGURE END🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -1746,3 +1777,4 @@ This is an instruction that appears if the mouse hovers over the image. Pressing
       - [Face Glasses](#face-glasses)
     - [16.5.4Images](#1654images)
       - [Images that open in a new tab     ](#images-that-open-in-a-new-tab)
+      - [Double images     ](#double-images)
