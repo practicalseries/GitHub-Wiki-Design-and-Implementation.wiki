@@ -1895,8 +1895,36 @@ I don’t like the lists that are available via Markdown or HTML (see section 8.
                     </tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The PracticalSeries supports more *“exciting”* lists, here’s some examples:
+
+<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- UNORD LIST -->   <tr><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<!-- END OF LIST -->  </ul></td></tr>
+<!-- CAPTION -->      <tr>
+<!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
+<!-- CAPTION TEXT -->List c.n &mdash; Basic unordered list
+                       </sup></th></tr>
+</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 
+<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- ORD LIST -->     <tr><td><ol>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<!-- END OF LIST -->  </ol></td></tr>
+<!-- CAPTION -->      <tr>
+<!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
+<!-- CAPTION TEXT -->List c.n &mdash; Basic ordered list
+                       </sup></th></tr>
+</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
