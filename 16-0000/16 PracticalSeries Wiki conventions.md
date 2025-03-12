@@ -1654,11 +1654,14 @@ This is the Markdown:
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
 <table name="f-16-15a" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- LINK -->         <a href="./16-0000/02-images/fig-16-17.png" title="Use ctrl+click to open image in new tab">
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-17.png" title="Use ctrl+click to open image in new tab">
 <!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-17.png" alt="Adult Matilda">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
