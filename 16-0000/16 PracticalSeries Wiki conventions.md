@@ -988,11 +988,10 @@ The template page of this Wiki contains a full set of headings, each with the ap
 
 Take a look at the following:
 
-
 <table name="f-16-12" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-12.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="350" src="./16-0000/02-images/figm-16-12.png" alt="Heading area">
+<!-- FIGURE -->         <img width="350" src="./16-0000/02-images/figm-16-12.png" alt="Number widths">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.12 &mdash; Heading number widths
@@ -1019,6 +1018,43 @@ The code here is this:
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 In each case, the spacing image is the same ${\color{#C00000}\text{width="100"}}$ (100 px).
+
+The top heading (with the number 0) is correct, the heading text is 120 px from the left edge of the page.
+
+The next two lines are wrong, the one starting with 1 is too far to the left and the one starting with a 4 is too far to the right.
+
+These inaccuracies arise because the font use to display the numbers and text (Segoe UI) is a non-proportional font. This means the characters in the font are different widths, a “W” is wider than an “i” for example.
+
+This is also true of numbers, with the Segoe UI font, the number 1 is the narrowest, followed by the number 7, numbers 0, 2, 3, 5, 6, 8, and 9 are all the same width and slightly wider than the 7. Number 4 is the widest.
+
+The difference is amplified by repeating each character between blocks (10 repetitions of each number per line):
+
+<table name="f-16-13" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-13.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="350" src="./16-0000/02-images/figm-16-13.png" alt="Relative withs of number characters">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.13 &mdash; Relative withs of different number characters
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+The dotted orange line coincides with the extent of the zero character.
+
+This difference it character widths means that the image spacer in each heading has to be adjusted for the numbers in question whenever the number contains a 1, a 4 or a 7.
+
+This becomes slightly more complicated when the heading incorporates section and division numbers, particularly where each number may be 1 or 2-digits.
+
+Again, the template contains a full set of combinations.
+
+<a href="pagennn#idxxx">section&nbsp;cc_ss_dd</a>
+
+
+
+
+
+
+
 
 
 
