@@ -1002,7 +1002,7 @@ Take a look at the following:
 The code here is this:
 
 <table name="t-16-12b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="350" align="right"><sup>Markdown and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
