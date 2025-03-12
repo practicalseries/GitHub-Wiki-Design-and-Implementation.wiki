@@ -3313,38 +3313,9 @@ This is the code:
                     </tr>
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
-````md
-<table name="c-16-10" align="center"><!-- CODE BLOCK START🔽🔽(BLANK LINE ABOVE) -->
-<!-- Filename --><th align="right"><code>FILENAME.ext</code></th>
-<tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
+```md
+```
 
-```html
-<section class="section-std" id="js--020102a">          <!-- Start of section         -->
-    <div class="rg-row sub-title-row">                  <!-- Start of subtitle row    -->
-        <div class="rg-col rg-span1-5"></div>           <!-- Left column (not used)   -->
-        <div class="rg-col rg-span3-5">                 <!-- Start of subtitle column -->
-            <div class="sub-title-text-box">
-              <h4>Backwashing</h4></div>
-        </div>                                          <!-- End of subtitle column   -->
-        <div class="rg-col rg-span1-5"></div>           <!-- Right column (not used)  -->
-    </div>                                              <!-- End of Subtitle row      -->
-    <div class="rg-row">                                <!-- Start of section content -->
-        <div class="rg-col rg-span1-5">                 <!-- Start of left column     -->
-        <!--     <aside class="aside-left">                  Start of left side bar   -->
-        <!--         <p></p>                                 Side bar content         -->
-        <!--     </aside>                                    End of left side bar     -->
-        </div>                                          <!-- End of left column       -->
-    </div>                                              <!-- End of section content   -->
-</section>                                              <!-- End of section           -->
-```
-````
-</td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
-<!-- CAPTION -->     <tr>
-                       <th align="center" width="200"><sup>
-<!-- CAPTION TEXT -->Code 16.1 &mdash; PS code fragment
-                       </sup></th></tr>
-</table>                             <!-- CODE BLOCK END  🔼🔼(BLANK LINE BELOW) -->
-```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 16.34 &mdash; PS code fragment
