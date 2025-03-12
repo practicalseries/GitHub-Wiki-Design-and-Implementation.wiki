@@ -966,13 +966,61 @@ The image is a 1 pixel by 1 pixel transparent png image. Being transparent, the 
 
 The image tag is in the form:
 
-${\color{#446FBD}\text{<img\ }\color{#C00000}\text{width="nnn"\ }\color{#ED7D31}\text{height="1"\ }\color{#446FBD}\text{src="}\color{#4B0082}\text{00-0000/02-images/wi-spacer.png}\color{#446FBD}\text{"\ alt="Inden">" }}$
+&emsp;&emsp; ${\color{#446FBD}\text{<img\ }\color{#C00000}\text{width="nnn"\ }\color{#ED7D31}\text{height="1"\ }\color{#446FBD}\text{src="}\color{#4B0082}\text{00-0000/02-images/wi-spacer.png}\color{#446FBD}\text{"\ alt="Indent">" }}$
 
 
+Where ${\color{#C00000}\text{width="nnn"}}$ determines the gap between the number and heading text, nnn represents the width of the image in pixels.
+
+It can be seen that the width varies for each heading type and the number of digits in the heading number. The image itself is stored in the folder `00-0000/02-images`. The image is given the `alt` text of `Indent` to clarify its meaning.
+
+Finally comes the heading text. This should always be in sentence case (first letter capitalised along with proper nouns), it is not a title and should not use title case (all words capitalised except for articles, conjunctions and prepositions).
 
 
+The template page of this Wiki contains a full set of headings, each with the appropriately sized image for the various combinations of one-digit and two-digit chapter, section and division numbering.:
 
-&emsp;&emsp; ${\color{#446FBD}\text{<img\ height="30px"\ }\color{#00B050}\text{src="00-0000/02-images/[ImageName]"\ }\color{#ED7D31}\text{alt="[AltName]" title="[ToolTip]"}\color{#446FBD}\text{><\/a><\/td>}}$
+<a href="pagennn#idxxx">section&nbsp;cc_ss_dd</a>
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+#### <!--       🟥H4🟥--><u>Compensating for number widths<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+Take a look at the following:
+
+
+<table name="f-16-12" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-12.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="896" src="./16-0000/02-images/figm-16-12.png" alt="Heading area">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.12 &mdash; Heading number widths
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+The code here is this:
+
+<table name="t-16-12b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+# 0<img width="100" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading 
+# 1<img width="100" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading 
+# 4<img width="100" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading 
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+In each case, the spacing image is the same ${\color{#C00000}\text{width="100"}}$ (100 px).
+
+
 
 
 
@@ -1001,3 +1049,4 @@ ${\color{#446FBD}\text{<img\ }\color{#C00000}\text{width="nnn"\ }\color{#ED7D31}
       - [End of page marker     ](#end-of-page-marker)
       - [End of section elements     ](#end-of-section-elements)
     - [16.5.2Headings](#1652headings)
+      - [Compensating for number widths     ](#compensating-for-number-widths)
