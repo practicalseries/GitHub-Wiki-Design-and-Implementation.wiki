@@ -1195,7 +1195,7 @@ The PracticalSeries Wikis almost always use HTML tables, largely because the tab
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-<br>
+<br><br>
 
 <table name="t-16-14" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
