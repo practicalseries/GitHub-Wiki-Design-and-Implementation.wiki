@@ -830,7 +830,7 @@ Headings in the PracticalSeries Wikis are standardised:
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="left">Level 2</td>
-                        <td align="left">Chapter and section </td>
+                        <td align="left">Chapter and section</td>
                         <td align="left"><h2>1.1<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2</h2>
                         <h2>2.10<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2</h2>
                         <h2>12.5<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2</h2>
@@ -838,14 +838,23 @@ Headings in the PracticalSeries Wikis are standardised:
                         </td>
                     </tr>
 <!-- Data row -->   <tr>
-                        <td align="left">Text</td>
-                        <td align="left">Text</td>
-                        <td align="left">Text</td>
+                        <td align="left">Level 2</td>
+                        <td align="left">Chapter, section and division</td>
+                        <td align="left"><h3>1.1.1<!--   🟥H3🟥--><img width="085" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
+                        <h3>2.1.10<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
+                        <h3>3.10.5<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
+                        <h3>12.1.2<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
+                        <h3>12.13.5<!-- 🟥H3🟥--><img width="060" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
+                        <h3>14.18.21<!--🟥H3🟥--><img width="052" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
+                        </td>
                     </tr>
 <!-- Data row -->   <tr>
-                        <td align="left">Text</td>
-                        <td align="left">Text</td>
-                        <td align="left">Text</td>
+                        <td align="left">Level 4</td>
+                        <td align="left">Inline headings (indented or not)</td>
+                        <td align="left"><h4>Heading_level_4</h4>
+                        <h4><img width="120" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_4</h4>
+                        <h4><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u></h4>                   
+                        </td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="3" align="left"><sup>
 <!-- CAPTION TEXT -->   Table 16.11 &mdash; PracticalSeries headings
