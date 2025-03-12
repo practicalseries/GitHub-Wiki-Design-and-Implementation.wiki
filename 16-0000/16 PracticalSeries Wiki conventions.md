@@ -3415,7 +3415,7 @@ Taking each in turn:
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
 <br><br>
-#### <!--       🟥H4🟥--><u>PS Standard formulae<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>PS standard formulae<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 <table name="e-16-01" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
 <tr><td><!-- START OF FORMULAE BELOW (BLANK LINE BELOW) -->
@@ -3460,6 +3460,118 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 16.34 &mdash; PS Standard formulae code
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+Yes, it has a `name` attribute, just like everything else.
+
+The formula is within a one column, 2 row table. The first row contains the formula itself, this is starts with three backticks followed by the lowercase math designation ` ```math`, which will cause the equation to be rendered by GitHub. The equation terminates with three backticks. 
+
+The starting and terminating backticks must be on their own line and have a blank line both above and below (as shown).
+
+The second row of the table contains the code fragment caption (a number followed by descriptive text) and is identical to those of tables, images and code fragments
+
+The width of the table must be specified (in this case it is a minimum width, the formula itself will determine the actual width of the table) The width of the table is set in the `<th>` tag of the caption with the `width="400"` attribute. In this case the table is set to a minimum width of 400 pixels.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>PS alternate  formulae<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table name="e-16-02" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
+
+```math
+x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
+```
+</td><th width="60"><sup>(16.2)</sup></th></tr><!-- EQUATION NUMBER -->
+</td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
+<!-- CAPTION -->     <tr>
+                       <th align="center" width="400" colspan="2"><sup>
+<!-- CAPTION TEXT --> General quadratic equation
+                       </sup></th></tr>
+</table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
+
+The Markdown is
+
+<table name="t-16-35" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+<table name="e-16-02" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
+
+```math
+x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
+```
+</td><th width="60"><sup>(16.2)</sup></th></tr><!-- EQUATION NUMBER -->
+</td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
+<!-- CAPTION -->     <tr>
+                       <th align="center" width="400" colspan="2"><sup>
+<!-- CAPTION TEXT --> General quadratic equation
+                       </sup></th></tr>
+</table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
+````
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.35 &mdash; PS alternate  formulae code
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+This format allows for multiple formulae rows to be added, each can have its own equation number in brackets in the right-hand column (16.2) in this case
+
+The width of the equation number cell is fixed at 60 pixels. The overall (minimum) width of the table is set in the caption row `width="400"`. This caption row spans both columns.
+
+Multiple rows look like this:
+
+<table align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
+<tr name="e-16-03"><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
+
+```math
+x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
+```
+</td><th width="60"><sup>(16.3)</sup></th></tr><!-- EQUATION NUMBER -->
+</td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
+<tr name="e-16-03"><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
+
+```math
+derived from ax^2+bx+c=0
+```
+</td><th width="60"><sup>(16.4)</sup></th></tr><!-- EQUATION NUMBER -->
+</td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
+<!-- CAPTION -->     <tr>
+                       <th align="center" width="400" colspan="2"><sup>
+<!-- CAPTION TEXT --> General quadratic equation
+                       </sup></th></tr>
+</table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3524,4 +3636,5 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
       - [PS enhanced task list with observations     ](#ps-enhanced-task-list-with-observations)
     - [16.5.6Code fragments](#1656code-fragments)
     - [16.5.7Formulae](#1657formulae)
-      - [PS Standard formulae     ](#ps-standard-formulae)
+      - [PS standard formulae     ](#ps-standard-formulae)
+      - [PS alternate  formulae     ](#ps-alternate--formulae)
