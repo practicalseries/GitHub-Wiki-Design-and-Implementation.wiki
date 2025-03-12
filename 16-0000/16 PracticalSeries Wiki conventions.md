@@ -3356,17 +3356,59 @@ All PracticalSeries code fragments have a `name` attribute (just like everything
 
 The code fragment is within a one column, 3 row table. The first row contains any associated filename, this is right aligned and displayed in a non-proportional font (hence the `<code>` tag).
 
-The second row contains the code fragment itself, this starts with three backticks followed by the lowercase abbreviation for the language type (a full list of these is given in <a href="13-code-fragments#1331supported-languages">section&nbsp;13.3.1</a>), in this case it is ` ```html`, for an HTML code fragment. 
+The second row contains the code fragment itself, this starts with three backticks followed by the lowercase abbreviation for the language type (a full list of these is given in <a href="13-code-fragments#1331supported-languages">section&nbsp;13.3.1</a>), in this case it is ` ```html`, for HTML code fragments. 
 
+The fragment terminates with three backticks. The starting and terminating backticks must be on their own line and have a blank line both above and below (as shown).
 
+The third row of the table contains the code fragment caption. This works in the same way as those for images, tables and lists.
 
+The width of the table must be specified (in this case it is a minimum width, the code fragment itself will determine the actual width of the table) The width of the table is set in the `<th>` tag of the caption with the `width="200"` attribute. In this case the table is set to a minimum width of 200 pixels.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 16.5.7<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Formulae
 
+Formulae (equations) can be displayed in two formats:
 
+Firstly:
 
+<table name="e-16-01" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td><!-- START OF FORMULAE BELOW (BLANK LINE BELOW) -->
 
+```math
+x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
+```
 
+</td></tr><!-- END OF FORMULAE (BLANK LINE ABOVE) --> 
+<!-- CAPTION -->     <tr>
+                       <th align="center" width="400"><sup>
+<!-- CAPTION TEXT --> Equation 16.1 &mdash; General quadratic equation
+                       </sup></th></tr>
+</table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
+
+Secondly (the alternative arrangement):
+
+<table name="e-16-02" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
+
+```math
+x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
+```
+</td><th width="60"><sup>(16.2)</sup></th></tr><!-- EQUATION NUMBER -->
+</td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
+<!-- CAPTION -->     <tr>
+                       <th align="center" width="400" colspan="2"><sup>
+<!-- CAPTION TEXT --> General quadratic equation
+                       </sup></th></tr>
+</table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
+
+The first  form of the formula is the standard arrangement, a one-column, 2 row table with the equation in the top row and a caption in the second row (very similar to the code fragment of the previous section).
+
+The second form of the formula is an alternative form that can be used for multiple rows of equation with each row having its own equation number. 
+
+Taking each in turn:
 
 
 
@@ -3434,3 +3476,4 @@ The second row contains the code fragment itself, this starts with three backtic
       - [PS task list     ](#ps-task-list)
       - [PS enhanced task list with observations     ](#ps-enhanced-task-list-with-observations)
     - [16.5.6Code fragments](#1656code-fragments)
+    - [16.5.7Formulae](#1657formulae)
