@@ -1662,7 +1662,7 @@ This is the Markdown:
 <table name="f-16-15a" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-17.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="400" src="./16-0000/02-images/figm-16-17.png" alt="Adult Matilda">
+<!-- FIGURE -->         <img width="200" src="./16-0000/02-images/figm-16-17.png" alt="Adult Matilda">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.15a &mdash; Adult Matilda
