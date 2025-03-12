@@ -1498,7 +1498,7 @@ PracticalSeries images are always contained in a table *(this time it’s my oth
 <table name="f-16-15" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-15.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./16-0000/02-images/figm-16-15.png" alt="Matilda">
+<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-15.png" alt="Matilda">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.15 &mdash; Matilda the saluki
