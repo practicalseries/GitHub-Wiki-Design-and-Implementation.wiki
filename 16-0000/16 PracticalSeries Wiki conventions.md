@@ -3535,14 +3535,14 @@ Multiple rows look like this:
 x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 ```
 </td><th width="60"><sup>(16.3)</sup></th></tr><!-- EQUATION NUMBER -->
-</td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
+</td></tr><!-- END OF CODE --> 
 <tr name="e-16-03"><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
 
 ```math
 derived \space from \space ax^2+bx+c=0
 ```
 </td><th width="60"><sup>(16.4)</sup></th></tr><!-- EQUATION NUMBER -->
-</td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
+</td></tr><!-- END OF CODE --> 
 <!-- CAPTION -->     <tr>
                        <th align="center" width="400" colspan="2"><sup>
 <!-- CAPTION TEXT --> General quadratic equation
@@ -3550,6 +3550,42 @@ derived \space from \space ax^2+bx+c=0
 </table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
 
 
+The Markdown is
+
+<table name="t-16-36" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+<table align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
+<tr name="e-16-03"><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
+
+```math
+x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
+```
+</td><th width="60"><sup>(16.3)</sup></th></tr><!-- EQUATION NUMBER -->
+</td></tr><!-- END OF CODE --> 
+<tr name="e-16-03"><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
+
+```math
+derived \space from \space ax^2+bx+c=0
+```
+</td><th width="60"><sup>(16.4)</sup></th></tr><!-- EQUATION NUMBER -->
+</td></tr><!-- END OF CODE --> 
+<!-- CAPTION -->     <tr>
+                       <th align="center" width="400" colspan="2"><sup>
+<!-- CAPTION TEXT --> General quadratic equation
+                       </sup></th></tr>
+</table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->                       <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
+````
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.36 &mdash; PS alternate formulae, multiple rows
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
