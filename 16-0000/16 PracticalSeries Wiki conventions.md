@@ -862,6 +862,20 @@ Headings in the PracticalSeries Wikis are standardised:
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+The first three level headings (1 to 3) are numbered with chapters, chapters and sections and chapters, section and divisions respectively.
+
+Examining these on a Wiki page, it looks like this:
+
+<table name="f-16-11" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-11.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="896" src="./16-0000/02-images/figm-16-11.png" alt="Heading area">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.11 &mdash; Headings and different numbering arrangements
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
 
 
 
