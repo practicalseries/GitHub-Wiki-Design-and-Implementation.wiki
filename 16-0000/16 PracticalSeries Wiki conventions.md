@@ -2036,6 +2036,46 @@ The PracticalSeries supports more *“exciting”* lists, here’s some examples
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
+<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2460;<!-- 1  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2461;<!-- 2  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2462;<!-- 3  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2463;<!-- 4  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2464;<!-- 5  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2465;<!-- 6  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2466;<!-- 7  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2467;<!-- 8  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2468;<!-- 9  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2469;<!-- 10 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246A;<!-- 11 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246B;<!-- 12 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246C;<!-- 13 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246D;<!-- 14 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246E;<!-- 15 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246F;<!-- 16 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2470;<!-- 17 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2471;<!-- 18 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2472;<!-- 19 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2473;<!-- 20 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="358"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List c.n &mdash; PS mixed indexed list
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 
 
