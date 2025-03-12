@@ -3580,7 +3580,7 @@ derived \space from \space ax^2+bx+c=0
                        <th align="center" width="400" colspan="2"><sup>
 <!-- CAPTION TEXT --> General quadratic equation
                        </sup></th></tr>
-</table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->                       <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
+</table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
 ````
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
