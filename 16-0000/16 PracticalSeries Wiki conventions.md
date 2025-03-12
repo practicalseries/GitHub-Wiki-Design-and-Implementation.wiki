@@ -850,7 +850,7 @@ Headings in the PracticalSeries Wikis are standardised:
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="left">Level 4</td>
-                        <td align="left">Inline headings (indented or not)</td>
+                        <td align="left">Inline headings<br>(not indented, indented and trailing line)</td>
                         <td align="left"><h4>Heading_level_4</h4>
                         <h4><img width="124" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_4</h4>
                         <h4><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u></h4>                   
