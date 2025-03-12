@@ -1274,29 +1274,96 @@ The header row of the table is optional *(it is not necessary to have a header r
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+This particular table is three columns wide, add or remove `<th>` lines as required to give more or fewer columns. Each cell within the row has its own horizontal alignment (`align` attribute), if vertical alignment is required (by default the cell will vertically align in the middle of the cell), use the `valign` attribute, see <a href="10-tables#1027vertical-alignment">section&nbsp;10.2.7</a> for details.
+
+The header row is also used to specify the width of each column with the `width` attribute. In this case, each row is set to 200 px.
+
+There now follows multiple sets of data rows:
 
 
+<table name="t-16-14c" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<!-- Data row -->   <tr>
+                        <td align="left">\</td>
+                        <td align="left">Backslash</td>
+                        <td align="center">\\</td>
+                    </tr>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+These are similar to the header rows; the alignment of each cell is specified and vertical alignment can also be added if required. Add as many data rows as are required.
+
+The data rows are followed by a caption row (this is the bit at the bottom of the table that gives the table number):
 
 
+<table name="t-16-14c" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
+```md
+<!-- CAPTION -->    <tr><th colspan="3" align="center"><sup>
+<!-- CAPTION TEXT -->   Table 16.14 &mdash; Markdown escape characters
+                    </sup></th></tr>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+There are a few things here.
 
+Firstly, the caption cell is a heading cell `<th>` not `<td>`, this puts the caption in a bold font (saving the use of a `<strong>` tag).
 
+The caption spans the full width of the table; in this case there are three columns, hence the `colspan="3"` attribute, if the table had two columns, this would become `colspan="2"` &c.
 
+The caption is always centred across the width of the table, hence the `align="center"`.
 
+The caption text always has the form: `Table x.y &mdash; Description`.
 
+Where `x` and `y` are the chapter number and sequential table number within the chapter (these are the same as the numbers given in the `t-cc-nn` name at the start of the table, but without leading zeros), in this case it is 16.14.
 
+The `&mdash`; is an em dash (&mdash;) use to separate the table number from the description that follows "Markdown escape characters" in this case. 
 
+The table terminates with:
 
+<table name="t-16-14d" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
+```md
+</table>
+<br clear="all">                     <!-- TABLE END     (BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The `<br clear="all">` is used to stop any text wrapping around the table (see <a href="10-tables#1023text-wrap-and-side-by-side-tables">section&nbsp;10.2.3</a>).
 
+Each table should be preceded and followed by a blank line.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-
-
-
-
+<br><br>
+#### <!--       🟥H4🟥--><u>Links to a table<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 
 
@@ -1346,3 +1413,4 @@ The header row of the table is optional *(it is not necessary to have a header r
     - [C.11.4Heading\_level\_3](#c114heading_level_3)
       - [Converting a heading into a TOC entry     ](#converting-a-heading-into-a-toc-entry)
     - [16.5.3Tables](#1653tables)
+      - [Links to a table     ](#links-to-a-table)
