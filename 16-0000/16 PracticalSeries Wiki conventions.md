@@ -705,7 +705,7 @@ The end of page marker is completely invisible and does not render on the page (
 
 
 <table name="t-16-08" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -890,7 +890,7 @@ Level 4 headings are inline headings and do not have a section number. In this c
 Where headings are numbered, leading zeros are not used (unlike with folder names and Web IDs), this is proper typographical practice for headings. 
 
 <table name="t-16-12" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -919,7 +919,6 @@ Where headings are numbered, leading zeros are not used (unlike with folder name
 
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 16.12 &mdash; Typical heading Markdown
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
@@ -928,9 +927,8 @@ Where headings are numbered, leading zeros are not used (unlike with folder name
 
 Heading levels 1 to 3 all have a very similar format, as follows (I’ve removed the comments to make it fit better on the page):
 
-
 <table name="t-16-12a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -941,7 +939,6 @@ Heading levels 1 to 3 all have a very similar format, as follows (I’ve removed
 ## 1.1<img width="094" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Text
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 Headings are covered in <a href="06.10-basic-markdown-and-text-formatting#610headings">section&nbsp;6.10</a>, but these headings are slightly different.
@@ -1005,7 +1002,7 @@ Take a look at the following:
 The code here is this:
 
 <table name="t-16-12b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1018,7 +1015,6 @@ The code here is this:
 # 4<img width="100" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading 
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 In each case, the spacing image is the same ${\color{#C00000}\text{width="100"}}$ (100 px).
@@ -1117,7 +1113,7 @@ The ${\large \color{#00B050}\text{headingName}}$ is the same as the heading itse
 So the heading:
 
 <table name="t-16-12b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1128,13 +1124,12 @@ So the heading:
 ## 1.1<img width="094" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading name
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 Becomes the following link (in a TOC):
 
 <table name="t-16-12c" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1145,7 +1140,6 @@ Becomes the following link (in a TOC):
 [Heading name](#11heading-name)
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 The `<img>` tag is completely ignored as are any comments `<!-- -->`.
@@ -1237,7 +1231,7 @@ The PracticalSeries Wikis almost always use HTML tables, largely because the tab
 The table starts with the HTML `<table>` tag with various attributes:
 
 <table name="t-16-14a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1248,7 +1242,6 @@ The table starts with the HTML `<table>` tag with various attributes:
 <table name="t-16-14" align="center">
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 All PracticalSeries tables have a `name` attribute, in the form: `t-cc-nn`, where `cc` is the chapter number containing the table and `nn` is the consecutive numbering of the tables within the chapter, in this case it is `t-16-14` meaning it is the fourteenth table in chapter 16.
@@ -1261,7 +1254,7 @@ The header row of the table is optional *(it is not necessary to have a header r
 
 
 <table name="t-16-14b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1276,7 +1269,6 @@ The header row of the table is optional *(it is not necessary to have a header r
                     </tr>
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 This particular table is three columns wide, add or remove `<th>` lines as required to give more or fewer columns. Each cell within the row has its own horizontal alignment (`align` attribute), if vertical alignment is required (by default the cell will vertically align in the middle of the cell), use the `valign` attribute, see <a href="10-tables#1027vertical-alignment">section&nbsp;10.2.7</a> for details.
@@ -1287,7 +1279,7 @@ There now follows multiple sets of data rows:
 
 
 <table name="t-16-14c" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1302,7 +1294,6 @@ There now follows multiple sets of data rows:
                     </tr>
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 These are similar to the header rows; the alignment of each cell is specified and vertical alignment can also be added if required. Add as many data rows as are required.
@@ -1310,7 +1301,7 @@ These are similar to the header rows; the alignment of each cell is specified an
 The data rows are followed by a caption row (this is the bit at the bottom of the table that gives the table number):
 
 <table name="t-16-14d" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1323,7 +1314,6 @@ The data rows are followed by a caption row (this is the bit at the bottom of th
                     </sup></th></tr>
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 There are a few things here.
@@ -1343,7 +1333,7 @@ The `&mdash`; is an em dash (&mdash;) use to separate the table number from the 
 The table terminates with:
 
 <table name="t-16-14e" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1355,7 +1345,6 @@ The table terminates with:
 <br clear="all">                     <!-- TABLE END     (BLANK LINE BELOW) -->
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 The `<br clear="all">` is used to stop any text wrapping around the table (see <a href="10-tables#1023text-wrap-and-side-by-side-tables">section&nbsp;10.2.3</a>).
@@ -1400,7 +1389,7 @@ This is a link to <a href="#t-16-14">Table 16.14</a>.
 If linking from a different page in the Wiki, the destination page must also be referenced, in this case it is on the this page, so the link becomes:
 
 <table name="t-16-15a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1411,7 +1400,6 @@ If linking from a different page in the Wiki, the destination page must also be 
 This is a link to <a href="pagennn#t-16-14">Table 16.14</a>.
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 The destination page is added prior to the `#`.
@@ -1419,7 +1407,7 @@ The destination page is added prior to the `#`.
 Finally, to link to the table from an external website, the full URL for the Wiki page must be used, in this case it is:
 
 <table name="t-16-15a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1431,7 +1419,6 @@ This is a link to <a href="https://github.com/practicalseries/GitHub-Wiki-Design
 wiki/pagennn#t-04-06">Table 16.14</a>.
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 A full discussion of these types of links is given in <a href="09.05-links#95linking-to-a-named-element">section&nbsp;9.5</a>.
@@ -1509,7 +1496,7 @@ The code behind this is very similar to the table code:
 
 
 <table name="t-16-17" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1535,7 +1522,6 @@ The figure table starts with the HTML `<table>` tag with various attributes:
 
 <table name="t-16-17a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
-                    </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
                     </tr>
@@ -1545,7 +1531,6 @@ The figure table starts with the HTML `<table>` tag with various attributes:
 <table name="t-16-17a" align="center">
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 All PracticalSeries figures have a name attribute, in the form: `f-cc-nn`, where `cc` is the chapter number containing the figure and `nn` is the consecutive numbering of the figure within the chapter, in this case it is `f-16-15` meaning it is the fifteenth figure in chapter 16.
@@ -1557,7 +1542,7 @@ Figures are always aligned in the centre of the page `align="center"`.
 The figure image itself occupies a single row of the table (first row) and for single images, the row only has one cell (a single column tables):
 
 <table name="t-16-17b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1570,7 +1555,6 @@ The figure image itself occupies a single row of the table (first row) and for s
                     </td></tr>
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 The image displayed as the Figure is within an `<img>` tag, the `width` attribute determines the size of the image (in this case the image is restricted to a maximum width of 600 pixels, `width="600"`). 
@@ -1582,7 +1566,7 @@ The `alt` text entry should always be used and give some textual description of 
 The figure row is followed by a caption row (this is the bit at the bottom of the figure that gives the figure number and description):
 
 <table name="t-16-17c" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1595,7 +1579,6 @@ The figure row is followed by a caption row (this is the bit at the bottom of th
                     </sup></th></tr>
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 The caption is very similar to the caption used in tables (see the previous section).
@@ -1677,7 +1660,7 @@ This is the Markdown:
 It has a link line above the `<img>` line
 
 <table name="t-16-18a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1688,7 +1671,6 @@ It has a link line above the `<img>` line
 <a href="./16-0000/02-images/fig-16-17.png" title="Use ctrl+click to open image in new tab">
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 The link itself `href="./16-0000/02-images/fig-16-17.png"` is identical to the `src` link for the image itself. 
@@ -1738,7 +1720,7 @@ The code is:
 
 
 <table name="t-16-19" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1824,7 +1806,7 @@ This is a link to <a href="#f-16-16">Figure 16.16</a>.
 If linking from a different page in the Wiki, the destination page must also be referenced, in this case it is on the this page, so the link becomes:
 
 <table name="t-16-18a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1835,7 +1817,6 @@ If linking from a different page in the Wiki, the destination page must also be 
 This is a link to <a href="pagennn#f-16-16">Figure 16.14</a>.
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 The destination page is added prior to the `#`.
@@ -1843,7 +1824,7 @@ The destination page is added prior to the `#`.
 Finally, to link to the table from an external website, the full URL for the Wiki page must be used, in this case it is:
 
 <table name="t-16-18b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1855,7 +1836,6 @@ This is a link to <a href="https://github.com/practicalseries/GitHub-Wiki-Design
 wiki/pagennn#f-16-16">Figure 16.14</a>.
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 A full discussion of these types of links is given in <a href="09.05-links#95linking-to-a-named-element">section&nbsp;9.5</a>.
@@ -2184,7 +2164,7 @@ All the lists are within a `<table>` tag with a `name` attribute, the list table
 
 
 <table name="t-16-20" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -2234,7 +2214,7 @@ The lists are largely similar in construction, the first list below covers the m
 This is the simplest of the PracticalSeries lists, the code is:
 
 <table name="t-16-21" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -2302,7 +2282,7 @@ The width of the table must be specified and must be wide enough that each point
 The code is:
 
 <table name="t-16-22" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -2333,6 +2313,162 @@ The code is:
 This is identical to the unordered list of the previous section with the exception of using the ordered list tag `<ol>` in place of the unordered tag `<ul>`. Change the `start` value to renumber the list (by default, it is set to 1).
 
 Again the width of the table must be set in the caption `<th>` tag.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>PS mixed ordered and unordered lists<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table name="l-16-07" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- MAIN LIST - START --><tr><td colspan="2"><ol start="1">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2"><ol start="3">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2"><ol start="5">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="400"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 16.7 &mdash; PS mixed ordered and unordered lists
+                          </sup></th></tr>
+</table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+
+This is a mixture of ordered (numbered) list points and unorder list points, referred to here a *“staged”* list.
+
+The list is in a two column, multiple row table. 
+
+The main points are ordered (numbered) and span both columns in a row, the unordered sub-points (unnumbered) are in the second column of the next row down (generally, main points are in an unshaded row and sub-points in the shaded rows).
+
+The width of the first column is fixed and is arranged such that the point character of the sub-points aligns with the text of the main points.
+
+The code is:
+
+<table name="t-16-23" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<table name="l-16-07" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- MAIN LIST - START --><tr><td colspan="2"><ol start="1">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2"><ol start="3">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2"><ol start="5">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="400"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 16.7 &mdash; PS mixed ordered and unordered lists
+                          </sup></th></tr>
+</table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.23 &mdash; PS basic unordered list code
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The main points are all ordered lists `<ol>` that span both columns of the table `colspan="2"`, as follows: 
+
+<table name="t-16-23a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<!-- MAIN LIST - START --><tr><td colspan="2"><ol start="1">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.23 &mdash; PS basic unordered list code
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+Again, each numbered point `MainPoint` is in its own `<li>` tag, add and remove lines as required. 
+
+The starting number for each main list is specified in the `start="1"` attribute, these have to be set for each set of main points in the list (1, 3 and 5 in this case).
+
+The sub-points are just unordered lists `<ul>`. Again add and remove as necessary.
+
+
+<table name="t-16-23b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.23 &mdash; PS basic unordered list code
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The caption is very similar to the caption used in the previous lists, in this case there are two columns, the first is set to a fixed width of 52 pixels. The second is set to give the required width of the list table.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2386,3 +2522,4 @@ Again the width of the table must be set in the caption `<th>` tag.
       - [Common points for all lists     ](#common-points-for-all-lists)
       - [PS basic unordered list     ](#ps-basic-unordered-list)
       - [PS basic ordered list     ](#ps-basic-ordered-list)
+      - [PS mixed ordered and unordered lists     ](#ps-mixed-ordered-and-unordered-lists)
