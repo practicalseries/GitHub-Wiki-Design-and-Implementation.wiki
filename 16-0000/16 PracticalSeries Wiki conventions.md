@@ -2698,7 +2698,7 @@ The downside is that there are only ten such numbers, so the list can’t be mor
 
 <table name="l-16-11" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2460;<!-- 1  --></td>
-    <td><!-- TEXT -->MainPoint lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus efficitur, nisi at euismod fringilla, elit libero molestie mauris, in porta metus quam ut libero. Nulla facilisi. Vestibulum tristique risus et pharetra tempor.</td></tr>
+    <td><!-- TEXT -->MainPoint lorem ipsum dolor sit amet, consectetur adipiscing elit.</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2461;<!-- 2  --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2462;<!-- 3  --></td>
