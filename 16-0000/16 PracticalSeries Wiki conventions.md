@@ -3539,7 +3539,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <tr name="e-16-03"><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
 
 ```math
-\text{derived\ from\ }ax^2+bx+c=0
+derived \space from \space ax^2+bx+c=0
 ```
 </td><th width="60"><sup>(16.4)</sup></th></tr><!-- EQUATION NUMBER -->
 </td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
