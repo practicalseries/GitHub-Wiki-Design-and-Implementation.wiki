@@ -921,6 +921,8 @@ Where headings are numbered, leading zeros are not used (unlike with folder name
 <!-- CAPTION TEXT -->Table 16.12 &mdash; Typical heading Markdown
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+<br><br>
+
 Heading levels 1 to 3 all have a very similar format, as follows (I’ve removed the comments to make it fit better on the page):
 
 
