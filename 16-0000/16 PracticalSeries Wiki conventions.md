@@ -1948,7 +1948,7 @@ The PracticalSeries supports more *“exciting”* lists, here’s some examples
 <li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
 <!-- END OF MAIN LIST --> </ol></td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="400"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="358"><sup>
 <!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List c.n &mdash; PS mixed, basic list
                           </sup></th></tr>
 </table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
@@ -1975,7 +1975,7 @@ The PracticalSeries supports more *“exciting”* lists, here’s some examples
 <!-- LIST ROW 10  --><tr><td valign="top">&#x25CF;</td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="358"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List c.n &mdash; PS unnumberd 2-column list
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
@@ -2002,7 +2002,7 @@ The PracticalSeries supports more *“exciting”* lists, here’s some examples
 <!-- LIST ROW 10  --><tr><td valign="top">&#x2469;<!-- 10 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="358"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List c.n &mdash; PS indexed 2-column list
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
@@ -2031,7 +2031,7 @@ The PracticalSeries supports more *“exciting”* lists, here’s some examples
 <!-- LIST ROW 10  --><tr><td valign="top">&#x277F;<!-- 10 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="358"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List c.n &mdash; PS Reversed indexed 2-column list
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
