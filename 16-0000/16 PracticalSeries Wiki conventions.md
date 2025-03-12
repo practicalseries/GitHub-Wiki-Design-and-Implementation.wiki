@@ -1643,17 +1643,30 @@ This is the Markdown:
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-<table name="f-16-15" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-16-15a" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- LINK -->         <a href="./16-0000/02-images/fig-16-20.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-15.png" alt="Matilda the saluki">
+<!-- LINK -->         <a href="./16-0000/02-images/fig-16-17.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-17.png" alt="Adult Matilda">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 16.15 &mdash; Matilda the saluki
+<!-- CAPTION TEXT -->   Figure 16.15a &mdash; Adult Matilda
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table name="f-16-15a" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/fig-16-17.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-17.png" alt="Adult Matilda">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.15a &mdash; Adult Matilda
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 16.18 &mdash; An image that opens in a new tab
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
