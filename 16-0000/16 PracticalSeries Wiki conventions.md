@@ -842,7 +842,7 @@ Headings in the PracticalSeries Wikis are standardised:
                         <td align="left">Chapter, section and division</td>
                         <td align="left"><h3>1.1.1<!--   🟥H3🟥--><img width="081" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
                         <h3>2.1.10<!--  🟥H3🟥--><img width="069" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
-                        <h3>3.10.5<!--  🟥H3🟥--><img width="069" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
+                        <h3>3.10.5<!--  🟥H3🟥--><img width="070" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
                         <h3>12.1.2<!--  🟥H3🟥--><img width="069" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
                         <h3>12.13.5<!-- 🟥H3🟥--><img width="058" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
                         <h3>14.18.21<!--🟥H3🟥--><img width="047" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
@@ -852,7 +852,7 @@ Headings in the PracticalSeries Wikis are standardised:
                         <td align="left">Level 4</td>
                         <td align="left">Inline headings (indented or not)</td>
                         <td align="left"><h4>Heading_level_4</h4>
-                        <h4><img width="124" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_4</h4>
+                        <h4><img width="128" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_4</h4>
                         <h4><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u></h4>                   
                         </td>
                     </tr>
