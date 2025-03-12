@@ -3313,7 +3313,7 @@ This is the code:
                     </tr>
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
-```md
+````md
 <table name="c-16-10" align="center"><!-- CODE BLOCK START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Filename --><th align="right"><code>FILENAME.ext</code></th>
 <tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
@@ -3337,7 +3337,7 @@ This is the code:
     </div>                                              <!-- End of section content   -->
 </section>                                              <!-- End of section           -->
 ```
-
+````
 </td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
 <!-- CAPTION -->     <tr>
                        <th align="center" width="200"><sup>
