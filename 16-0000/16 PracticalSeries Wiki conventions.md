@@ -465,7 +465,7 @@ This top of page marker is completely invisible and does not render on the page 
 <!-- CAPTION TEXT -->Table 16.3 &mdash; Top of page marker
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-Every page in the PracticalSeries Wikis uses idtop as the name of the element at the top of the page.
+Every page in the PracticalSeries Wikis uses `idtop` as the name of the element at the top of the page.
 
 This is the point navigated to by the links at the end of each section:
 
@@ -504,7 +504,7 @@ The Markdown behind the link is as follows:
 <!-- CAPTION TEXT -->Table 16.4 &mdash; Top of page navigation link
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-The `:arrow_up:` is the emoji ⬆. The link is `#idtop`, this is the same name used in the top of page anchor name attribute preceded with a hash `#`. The link should be preceded with a blank line, the `<hr>` provides the horizontal line separating the sections and the `<br>` at the end give the correct spacing to the following text, there should be a further blank lines between the last `<br>` and the next heading.
+The `:arrow_up:` is the emoji ⬆. The link is `#idtop`, this is the same name used in the top of page anchor name attribute preceded with a hash `#`. The link should be preceded with a blank line, the `<hr>` provides the horizontal line separating the sections and the `<br>` at the end give the correct spacing to the following text, there should be a further blank line between the last `<br>` and the next heading.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
@@ -697,7 +697,7 @@ The PracticalSeries Wiki pages have certain common elements within the main body
 
 The horizontal line (see <a href="06-basic-markdown-and-text-formatting#63horizontal-line">section&nbsp;6.3</a>) indicating the end of the page is separated from the last text (the Lorem ipsum in the above image) by two lines, the `<br><br>`. The horizontal line is HTML version `<hr>`.
 
-The end of page marker is analogous to the top of page marker (see <a href="#1641top-of-page-marker">section&nbsp;16.4.1</a>), it is a named anchor element that is used to identify the end of the page and allow navigation back to it (navigation to named elements was covered in <a href="09.05-links#95linking-to-a-named-element">section&nbsp;9.5</a>)
+The end of page marker is analogous to the top of page marker (see <a href="pagennn#idxxx">section&nbsp;16.4.1</a>), it is a named anchor element that is used to identify the end of the page and allow navigation back to it (navigation to named elements was covered in <a href="09.05-links#95linking-to-a-named-element">section&nbsp;9.5</a>)
 
 The end of page marker is completely invisible and does not render on the page (it is just a named anchor point, but the anchor point itself is empty, there is no text or `href` attribute). The Markdown for this is:
 
@@ -806,7 +806,50 @@ The Markdown is:
 <!-- CAPTION TEXT -->Table 16.10 &mdash; End of section
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-There should be a blank line both above and below the shown Markdown to give the correct spacing.
+The `:arrow_up:` is the emoji ⬆. The link is `#idtop`, this is the same name used in the top of page anchor name attribute preceded with a hash `#`. The link should be preceded with a blank line, the `<hr>` provides the horizontal line separating the sections and the `<br>` at the end give the correct spacing to the following text, there should be a further blank line between the last `<br>` and the next heading.
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *This was also discussed in <a href="pagennn#idxxx">section&nbsp;16.4.1</a>*
+
+### 16.5.2<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Headings
+
+Headings in the PracticalSeries Wikis are standardised:
+
+<table name="t-16-11" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th width="200" align="left">Level</th>
+                        <th width="200" align="left">Chapter, section, division</th>
+                        <th width="200" align="left">Examples</th>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">Level 3</td>
+                        <td align="left">Chapter, section and division (CC.SS.DD) </td>
+                        <td align="left"># 1<!--         🟥H1🟥--><img width="105" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="3" align="left"><sup>
+<!-- CAPTION TEXT -->   Table 16.11 &mdash; PracticalSeries headings
+                    </sup></th></tr>
+</table>
+<br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
 
 
 
@@ -833,3 +876,4 @@ There should be a blank line both above and below the shown Markdown to give the
     - [16.5.1Common page elements](#1651common-page-elements)
       - [End of page marker     ](#end-of-page-marker)
       - [End of section elements     ](#end-of-section-elements)
+    - [16.5.2Headings](#1652headings)
