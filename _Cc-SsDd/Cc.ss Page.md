@@ -1177,6 +1177,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  9.6      --><a href="09.05-links#96downloading-a-file">section&nbsp;9.6</a>
 <!--  9.6.2    --><a href="09.05-links#962spaces-in-filenames">section&nbsp;9.6.2</a>
 <!--  9.8      --><a href="09.05-links#98relative-links">section&nbsp;9.8</a>
+<!--  10.1     --><a href="10-tables#101markdown-tables">section&nbsp;10.1</a>
 <!--  10.2.3   --><a href="10-tables#1023text-wrap-and-side-by-side-tables">section&nbsp;10.2.3</a>
 <!--  11.2.1   --><a href="11-images#1121a-basic-html-image">section&nbsp;11.2.1</a>
 <!--  11.2.4   --><a href="11-images#1124making-the-image-a-link">section&nbsp;11.2.4</a>

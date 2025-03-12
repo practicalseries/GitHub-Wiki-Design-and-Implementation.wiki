@@ -1482,6 +1482,28 @@ The PracticalSeries predominantly uses HTML tables, it does, however, use Markdo
 <!-- CAPTION TEXT -->Table 16.16 &mdash; A Markdown table
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+It is a straight forward Markdown table of the type discussed in <a href="10-tables#101markdown-tables">section&nbsp;10.1</a> (albeit with more `<br>` tags than is usual). These tables do not have captions or table numbers (`name`). 
+
+Such tables are used where required. If the data is in a spread sheet or something that can easily be converted to Markdown and doesn’t require the formatting that can only be achieved with HTML.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 16.5.4<!--  🟥H3🟥--><img width="067" height="1" src="https://psop.uk/wi-s" alt="Spacer">Images
+
+PracticalSeries images are always contained in a table *(this time it’s my other dog, Matilda, a puppy, or possibly a space alien, at the time the picture was taken)*:
+
+
+<table name="f-16-16" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-16.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./16-0000/02-images/figm-16-16.png" alt="Matilda">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.16 &mdash; Matilda the saluki
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -1536,3 +1558,4 @@ The PracticalSeries predominantly uses HTML tables, it does, however, use Markdo
       - [Links to a table     ](#links-to-a-table)
       - [A note on Markdown tables     ](#a-note-on-markdown-tables)
       - [Face Glasses](#face-glasses)
+    - [16.5.4Images](#1654images)
