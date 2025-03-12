@@ -1771,6 +1771,165 @@ The code is:
 <!-- CAPTION TEXT -->Table 16.19 &mdash; A PracticalSeries double figure
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+This is basically the same table as before, just with two cells on each row (one for each image on the first row and one for each of the two captions on the second row).
+
+The main difference between this and the single figure is that there are two `name` attributes and they have been moved to the `<td>` cells. 
+
+The reason for this is that it is not possible to give a tag multiple `name` attributes, i.e. The following wouldn’t work:
+
+&emsp;&emsp;&emsp;`<table name="f-16-21" name="f-16-22" align="center">`
+
+By moving the name attributes to the `<td>` element, it allows navigation to either image to work.
+
+
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>Links to a figure<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+These are very similar to the links to a table discussed in <a href="pagennn#idxxx">section&nbsp;16.5.3</a>.
+
+
+The naming of each table figure  that a link can be made to the figure from any page within the Wiki (or even from an external website).
+
+Using the previous figure as an example, this had the name f-16-16. To link to this figure from a point within the same Wiki page, the link would be:
+
+<table name="t-16-18" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+This is a link to <a href="#f-16-16">Figure 16.16</a>.
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+This is a link to <a href="#f-16-16">Figure 16.16</a>.
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.18 &mdash; Link to a figure 
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+If linking from a different page in the Wiki, the destination page must also be referenced, in this case it is on the this page, so the link becomes:
+
+<table name="t-16-18a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+This is a link to <a href="pagennn#f-16-16">Figure 16.14</a>.
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The destination page is added prior to the `#`.
+
+Finally, to link to the table from an external website, the full URL for the Wiki page must be used, in this case it is:
+
+<table name="t-16-18b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+This is a link to <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/
+wiki/pagennn#f-16-16">Figure 16.14</a>.
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+A full discussion of these types of links is given in <a href="09.05-links#95linking-to-a-named-element">section&nbsp;9.5</a>.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 16.5.5<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Lists
+
+I don’t like the lists that are available via Markdown or HTML (see section 8.2 & 8.3), they are too simplistic and they don’t look very good:
+
+<table name="t-16-18c" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --> <tr>
+                        <th width="400" align="center">An ordered (numbered) list</th>
+                        <th width="400" align="center">An unordered (unnumbered) list</th>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">
+                        <table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- ORD LIST -->     <tr><td><ol>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<!-- END OF LIST -->  </ol></td></tr>
+<!-- CAPTION -->      <tr>
+<!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
+<!-- CAPTION TEXT -->List c.n &mdash; Basic ordered list
+                       </sup></th></tr>
+</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+                        </td>
+                        <td align="left">
+                        <table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- UNORD LIST -->   <tr><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<!-- END OF LIST -->  </ul></td></tr>
+<!-- CAPTION -->      <tr>
+<!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
+<!-- CAPTION TEXT -->List c.n &mdash; Basic unordered list
+                       </sup></th></tr>
+</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+                        </td>
+                    </tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
@@ -1811,3 +1970,5 @@ The code is:
     - [16.5.4Images](#1654images)
       - [Images that open in a new tab     ](#images-that-open-in-a-new-tab)
       - [Double images     ](#double-images)
+      - [Links to a figure     ](#links-to-a-figure)
+    - [16.5.5Lists](#1655lists)
