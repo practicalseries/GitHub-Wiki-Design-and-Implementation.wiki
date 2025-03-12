@@ -977,7 +977,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Basic task list
 
-<table name="l-cc-nn" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
+<table name="l-cc-nn" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ✅⭕-->
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
 ⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
 ✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>

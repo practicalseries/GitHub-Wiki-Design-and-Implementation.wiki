@@ -2416,8 +2416,6 @@ The main points are all ordered lists `<ol>` that span both columns of the table
 <!-- END OF MAIN LIST --> </ol></td></tr>
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-<!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 16.23 &mdash; PS mixed ordered and unordered list code
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 Again, each numbered point `MainPoint` is in its own `<li>` tag, add and remove lines as required. 
@@ -2442,8 +2440,6 @@ The sub-points are just unordered lists `<ul>`. Again add and remove as necessar
 <!-- END OF SUB LIST -->  </ul></td></tr>
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-<!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 16.23 &mdash; PS basic unordered list code
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 The caption is very similar to the caption used in the previous lists, in this case there are two columns, the first is set to a fixed width of 52 pixels. The second is set to give the required width of the list table.
@@ -2655,7 +2651,7 @@ This looks better than the indexed list, the numbers are larger and more readabl
 The downside is that there are only ten such numbers, so the list can’t be more than 10 points long: This is the code, the only difference between this and the indexed link are the Unicode characters and the spacing characters.
 
 
-<table name="t-16-25" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-16-26" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
@@ -2749,7 +2745,7 @@ This list has two columns per index number, the first column contains the point 
 The second column contains the text for the ordered point, because this is a separate column, the text can be allowed to wrap without interfering with subsequent rows (as shown in point &#x2460;)
 
 
-<table name="t-16-26" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-16-27" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
@@ -2807,7 +2803,7 @@ The second column contains the text for the ordered point, because this is a sep
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 16.26 &mdash; PS index list with text wrap
+<!-- CAPTION TEXT -->Table 16.27 &mdash; PS index list with text wrap
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
@@ -2848,7 +2844,7 @@ The second column contains the text for the ordered point, because this is a sep
 This is identical to the previous list, but uses the reverse index characters. There are only 10 such characters, hence the list cannot have more than 10 points
 
 
-<table name="t-16-27" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-16-28" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
@@ -2886,9 +2882,272 @@ This is identical to the previous list, but uses the reverse index characters. T
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 16.27 &mdash; PS index list with text wrap
+<!-- CAPTION TEXT -->Table 16.28 &mdash; PS index list with text wrap
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>PS indexed, mixed list<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table name="l-16-13" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2460;<!-- 1  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2461;<!-- 2  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2462;<!-- 3  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2463;<!-- 4  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2464;<!-- 5  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2465;<!-- 6  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2466;<!-- 7  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2467;<!-- 8  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2468;<!-- 9  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2469;<!-- 10 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246A;<!-- 11 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246B;<!-- 12 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246C;<!-- 13 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246D;<!-- 14 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246E;<!-- 15 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246F;<!-- 16 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2470;<!-- 17 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2471;<!-- 18 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2472;<!-- 19 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2473;<!-- 20 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 16.13 &mdash; PS indexed, mixed list
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+This is a combination of the index list and the staged list
+
+The code is similar except that the main point lists are replaced with the reverse index lists
+
+<table name="t-16-29" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<table name="l-16-13" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2460;<!-- 1  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2461;<!-- 2  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2462;<!-- 3  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2463;<!-- 4  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2464;<!-- 5  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2465;<!-- 6  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2466;<!-- 7  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2467;<!-- 8  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2468;<!-- 9  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2469;<!-- 10 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246A;<!-- 11 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246B;<!-- 12 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246C;<!-- 13 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246D;<!-- 14 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246E;<!-- 15 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246F;<!-- 16 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2470;<!-- 17 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2471;<!-- 18 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2472;<!-- 19 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2473;<!-- 20 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 16.13 &mdash; PS indexed, mixed list
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.29 &mdash; PS indexed, mixed list
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>PS reverse indexed, mixed list<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table name="l-16-14" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2779;<!-- 4  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277D;<!-- 8  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277E;<!-- 9  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277F;<!-- 10 -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 16.14 &mdash; PS reverse indexed, mixed list
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+This is identical to the previous list, but uses the reverse index characters (of which there are only 10).
+
+<table name="t-16-30" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<table name="l-16-14" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2776;<!-- 1  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2777;<!-- 2  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x2778;<!-- 3  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2779;<!-- 4  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- SUB LIST - START --> <tr><td></td><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td colspan="2">
+&emsp;&#x277A;<!-- 5  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277B;<!-- 6  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277C;<!-- 7  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277D;<!-- 8  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277E;<!-- 9  -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x277F;<!-- 10 -->&emsp;&ensp;&thinsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN LIST --> </td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 16.14 &mdash; PS reverse indexed, mixed list
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+                             <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.30 &mdash; PS indexed, mixed list
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>PS task list<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table name="l-16-15" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
+<!-- MAIN LIST -->     <tr><th colspan="2" align="left">
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN -->   </th></tr>
+<!-- SUBLIST -->       <tr><td></td><td>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+<!-- END OF SUBLIST --></td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="300"><sup>&#8202;
+<!-- CAPTION TEXT -->List 16.15 &mdash; PS task list
+                       </sup></th></tr>
+</table>                             <!-- TASK LIST END  🔼🔼(BLANK LINE BELOW) -->
+
+The task list is a two-column table constructed using emoji characters for the red circles ⭕ and green ticks ✅.
+
+The construction is very similar to the indexed, mixed lists, except that sub-points (like the main points of the indexed list) have no list tags `<ul>` or `<li>`.
+
+To mark a task as complete, simply replace the circle emojis with the ticked emoji. There is a copy of both in the comment field of the first `<table>` tag.
+
+
+<table name="t-16-31" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<table name="l-16-15" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
+<!-- MAIN LIST -->     <tr><th colspan="2" align="left">
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN -->   </th></tr>
+<!-- SUBLIST -->       <tr><td></td><td>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+<!-- END OF SUBLIST --></td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="348"><sup>&#8202;
+<!-- CAPTION TEXT -->List 16.15 &mdash; PS task list
+                       </sup></th></tr>
+</table>                             <!-- TASK LIST END  🔼🔼(BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.31 &mdash; PS task list code
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -2975,3 +3234,6 @@ This is identical to the previous list, but uses the reverse index characters. T
       - [PS reverse index list     ](#ps-reverse-index-list)
       - [PS index list with text wrap     ](#ps-index-list-with-text-wrap)
       - [PS reverse index list with text wrap     ](#ps-reverse-index-list-with-text-wrap)
+      - [PS indexed, mixed list     ](#ps-indexed-mixed-list)
+      - [PS reverse indexed, mixed list     ](#ps-reverse-indexed-mixed-list)
+      - [PS task list     ](#ps-task-list)
