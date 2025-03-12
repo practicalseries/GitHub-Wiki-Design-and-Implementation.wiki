@@ -1495,13 +1495,13 @@ Such tables are used where required. If the data is in a spread sheet or somethi
 PracticalSeries images are always contained in a table *(this time it’s my other dog, Matilda, a puppy, or possibly a space alien, at the time the picture was taken)*:
 
 
-<table name="f-16-16" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-16-15" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- LINK -->         <a href="./16-0000/02-images/figm-16-16.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="850" src="./16-0000/02-images/figm-16-16.png" alt="Matilda">
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-15.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./16-0000/02-images/figm-16-15.png" alt="Matilda">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 16.16 &mdash; Matilda the saluki
+<!-- CAPTION TEXT -->   Figure 16.15 &mdash; Matilda the saluki
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
