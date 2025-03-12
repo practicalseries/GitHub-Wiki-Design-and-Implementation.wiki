@@ -1165,9 +1165,9 @@ The PracticalSeries Wikis almost always use HTML tables, largely because the tab
 ```md
 <table name="t-16-14" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th align="left">Character</th>
-                        <th align="left">Name</th>
-                        <th align="center">Escape symbol</th>
+                        <th width="200" align="left">Character</th>
+                        <th width="200" align="left">Name</th>
+                        <th width="200" align="center">Escape symbol</th>
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="left">\</td>
@@ -1199,9 +1199,9 @@ The PracticalSeries Wikis almost always use HTML tables, largely because the tab
 
 <table name="t-16-14" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th align="left">Character</th>
-                        <th align="left">Name</th>
-                        <th align="center">Escape symbol</th>
+                        <th width="200" align="left">Character</th>
+                        <th width="200" align="left">Name</th>
+                        <th width="200" align="center">Escape symbol</th>
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="left">\</td>
@@ -1228,6 +1228,79 @@ The PracticalSeries Wikis almost always use HTML tables, largely because the tab
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 16.14 &mdash; A simple table
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The table starts with the HTML `<table>` tag with various attributes:
+
+<table name="t-16-14a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<table name="t-16-14" align="center">
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+All PracticalSeries tables have a `name` attribute, in the form: `t-cc-nn`, where `cc` is the chapter number containing the table and `nn` is the consecutive numbering of the tables within the chapter, in this case it is `t-16-14` meaning it is the fourteenth table in chapter 16.
+
+This `name` attribute allows navigation to the table from any point in the Wiki where it is referenced (see below for the navigation link details).
+
+The `align` attribute determines where the table appears on the page, PracticalSeries Wiki tables are usually centred on the page so the alignment is set to `center`. Use `left` or `right` to align the table to either side of the page. Be aware of the word wrap problems that this can entail (see <a href="10-tables#1023text-wrap-and-side-by-side-tables">section&nbsp;10.2.3</a>)
+
+The header row of the table is optional *(it is not necessary to have a header row, unlike Markdown tables which have to have one)*. The header row looks like this:
+
+
+<table name="t-16-14b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<!-- Header row --> <tr>
+                        <th width="200" align="left">Character</th>
+                        <th width="200" align="left">Name</th>
+                        <th width="200" align="center">Escape symbol</th>
+                    </tr>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
