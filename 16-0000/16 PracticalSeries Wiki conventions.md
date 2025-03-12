@@ -1049,7 +1049,20 @@ Again, the template contains a full set of combinations.
 
 <a href="pagennn#idxxx">section&nbsp;cc_ss_dd</a>
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+#### <!--       🟥H4🟥--><u>Appendices headings<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+Heading for appendices are also supported, these have the following appearances:
+
+# A<!--         🟥H1🟥--><img width="097" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1
+## A.1<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
+## B.20<!--     🟥H2🟥--><img width="072" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
+### A.1.1<!--   🟥H3🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
+### B.1.10<!--  🟥H3🟥--><img width="070" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
+### C.11.4<!--  🟥H3🟥--><img width="069" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 
 
 
@@ -1086,3 +1099,10 @@ Again, the template contains a full set of combinations.
       - [End of section elements     ](#end-of-section-elements)
     - [16.5.2Headings](#1652headings)
       - [Compensating for number widths     ](#compensating-for-number-widths)
+      - [Appendices headings     ](#appendices-headings)
+- [AHeading\_level\_1](#aheading_level_1)
+  - [A.1Heading\_level\_2](#a1heading_level_2)
+  - [B.20Heading\_level\_2](#b20heading_level_2)
+    - [A.1.1Heading\_level\_3](#a11heading_level_3)
+    - [B.1.10Heading\_level\_3](#b110heading_level_3)
+    - [C.11.4Heading\_level\_3](#c114heading_level_3)
