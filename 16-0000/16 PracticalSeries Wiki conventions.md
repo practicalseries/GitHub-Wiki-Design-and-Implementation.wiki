@@ -3417,6 +3417,20 @@ Taking each in turn:
 <br><br>
 #### <!--       🟥H4🟥--><u>PS Standard formulae<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
+<table name="e-16-01" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td><!-- START OF FORMULAE BELOW (BLANK LINE BELOW) -->
+
+```math
+x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
+```
+
+</td></tr><!-- END OF FORMULAE (BLANK LINE ABOVE) --> 
+<!-- CAPTION -->     <tr>
+                       <th align="center" width="400"><sup>
+<!-- CAPTION TEXT --> Equation 16.1 &mdash; General quadratic equation
+                       </sup></th></tr>
+</table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
+
 The Markdown is
 
 <table name="t-16-34" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
@@ -3443,25 +3457,6 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 </table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
 ````
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-                    </tr>
-<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-<table name="e-16-01" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
-<tr><td><!-- START OF FORMULAE BELOW (BLANK LINE BELOW) -->
-
-```math
-x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
-```
-
-</td></tr><!-- END OF FORMULAE (BLANK LINE ABOVE) --> 
-<!-- CAPTION -->     <tr>
-                       <th align="center" width="400"><sup>
-<!-- CAPTION TEXT --> Equation 16.1 &mdash; General quadratic equation
-                       </sup></th></tr>
-</table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
-</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 16.34 &mdash; PS Standard formulae code
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
