@@ -1089,7 +1089,7 @@ The answer is it doesn’t, when converting the heading to a TOC or link, the ru
 
 The ${\large \color{#00B050}\text{headingName}}$ is the same as the heading itself with the following changes:
 
-<table name="l-16-05" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-16-04" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
     <td><!-- TEXT -->There is only one hash `#` before the ${\large \color{#00B050}\text{headingName}}$ irrespective of the heading level</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
@@ -1110,7 +1110,7 @@ The ${\large \color{#00B050}\text{headingName}}$ is the same as the heading itse
     <td><!-- TEXT -->All non-alphanumeric characters are ignored</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="798"><sup>
-<!-- CAPTION TEXT --><!-- TEXT -->List 9.5 &mdash; Rules for converting a heading
+<!-- CAPTION TEXT --><!-- TEXT -->List 16.4 &mdash; Rules for converting a heading
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
@@ -2159,6 +2159,89 @@ Task lists are catered for too:
                        </sup></th></tr>
 </table>                             <!-- TASK LIST END  🔼🔼(BLANK LINE BELOW) -->
 
+The one thing all these lists have in common is that they are all contained within tables.
+
+*I think it is fair to say that this list looks better than a default GitHub list.*
+
+The default lists don’t stand out enough, putting it in a table applies more emphasis to the table and allows them to become navigable objects.
+
+The following sections go through the various PracticalSeries list formats, some are easy to use, others are more esoteric and don’t self-number. 
+
+I go through each in turn (unfortunately, there are quite a few of them). Each starts with an example showing how the list appears on a page, ignore the ones you don’t like.
+
+The terminology I use is this: mixed lists have a combination of ordered and unnumbered lists, indexed lists use numbers in circles (&#x2460, &#x2461, &#x2462 &c.), reverse index have numbers in a black circle (&#x2776;, &#x2777;, &#x2778; &c.). Task lists have either a tick ✅ or a circle ⭕.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>Common points for all lists<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+All lists discussed here are contained within a HTML table, in fact the lists themselves are also in HTML format (this is necessary, it is not possible to use Markdown within a HTML table).
+
+All the lists are within a `<table>` tag with a `name` attribute, the list table is always centred on the page `align="center"`.
+
+
+<table name="t-16-20" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.20 &mdash; Common points for lists
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+All PracticalSeries lists (like tables and figures) have a `name` attribute, in the form: `l-cc-nn`, where `cc` is the chapter number containing the list and `nn` is the consecutive numbering of the list within the chapter, example `l-01-05` meaning it is the fifth list in chapter 1.
+
+These lists can be linked to in exactly the same way as that for tables and figures discussed in the previous sections.
+
+Lists are either one, two or three columns wide, the width of each column is set at some point within the table by the `width` attribute (usually in the caption area and sometimes in the heading area). The `width` attribute is contained with a `<td>` or `<th>` tag and sets the width of the column in pixels.
+
+
+**Generally, each point within a list should fit on a single line (without wrapping onto the next line), there are some lists that specifically manage wrapped text, but for most lists, stick to one line.
+
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>PS basic unordered lists<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table name="l-16-05" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- UNORD LIST -->   <tr><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<!-- END OF LIST -->  </ul></td></tr>
+<!-- CAPTION -->      <tr>
+<!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
+<!-- CAPTION TEXT -->List 16.5 &mdash; PS basic unordered list
+                       </sup></th></tr>
+</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2214,3 +2297,5 @@ Task lists are catered for too:
       - [Double images     ](#double-images)
       - [Links to a figure     ](#links-to-a-figure)
     - [16.5.5Lists](#1655lists)
+      - [Common points for all lists     ](#common-points-for-all-lists)
+      - [PS basic unordered lists     ](#ps-basic-unordered-lists)
