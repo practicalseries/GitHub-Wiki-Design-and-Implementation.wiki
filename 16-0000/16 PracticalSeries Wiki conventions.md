@@ -2744,9 +2744,9 @@ The downside is that there are only ten such numbers, so the list can’t be mor
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 
-This looks better than the indexed list, the numbers are larger and more readable.
+This list has two columns per index number, the first column contains the point number and is vertically aligned (number is always at the top).
 
-The downside is that there are only ten such numbers, so the list can’t be more than 10 points long: This is the code, the only difference between this and the indexed link are the Unicode characters and the spacing characters.
+The second column contains the text for the ordered point, because this is a separate column, the text can be allowed to wrap without interfering with subsequent rows (as shown in point &#x2460;)
 
 
 <table name="t-16-26" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
@@ -2795,12 +2795,12 @@ The downside is that there are only ten such numbers, so the list can’t be mor
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 18  --><tr><td valign="top">&#x2471;<!-- 18 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 19  --><tr><td valign="top">&#x24672;<!-- 19 --></td>
+<!-- LIST ROW 19  --><tr><td valign="top">&#x2472;<!-- 19 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 20  --><tr><td valign="top">&#x2473;<!-- 20 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="348"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 16.11 &mdash; PS index list with text wrap<
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
