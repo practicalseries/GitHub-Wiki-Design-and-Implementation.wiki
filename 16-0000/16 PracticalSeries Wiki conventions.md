@@ -895,51 +895,27 @@ Where headings are numbered, leading zeros are not used (unlike with folder name
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-# 1<!--          H1 --><img width="105" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 1
-# 20<!--         H1 --><img width="083" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 1
+# 1<!--         H1--><img width="105" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 1
+# 20<!--        H1--><img width="083" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 1
 
-## 1.1<!--       H2 --><img width="094" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 2
-## 2.20<!--      H2 --><img width="073" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 2
-## 12.5<!--      H2 --><img width="077" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 2
-## 13.21<!--     H2 --><img width="067" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 2
+## 1.1<!--      H2--><img width="094" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 2
+## 2.20<!--     H2--><img width="073" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 2
+## 12.5<!--     H2--><img width="077" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 2
+## 13.21<!--    H2--><img width="067" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 2
 
-### 1.1.1<!--    H3 --><img width="085" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
-### 2.1.10<!--   H3 --><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
-### 3.11.4<!--   H3 --><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
-### 12.1.2<!--   H3 --><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
-### 12.13.5<!--  H3 --><img width="060" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
-### 14.18.21<!-- H3 --><img width="052" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
+### 1.1.1<!--   H3--><img width="085" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
+### 2.1.10<!--  H3--><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
+### 3.11.4<!--  H3--><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
+### 12.1.2<!--  H3--><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
+### 12.13.5<!-- H3--><img width="060" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
+### 14.18.21<!--H3--><img width="052" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
 
-#### <!--        H4 --><img width="120" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 4 
-#### <!--        H4 -->Heading level 4
-#### <!--       🟥H4🟥--><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       H4--><img width="120" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 4 
+#### <!--       H4-->Heading level 4
+#### <!--       H4--><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
-                    </tr>
-<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
-
-# 1<!--          H1 --><img width="105" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 1
-# 20<!--         H1 --><img width="083" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 1
-
-## 1.1<!--       H2 --><img width="094" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 2
-## 2.20<!--      H2 --><img width="073" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 2
-## 12.5<!--      H2 --><img width="077" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 2
-## 13.21<!--     H2 --><img width="067" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 2
-
-### 1.1.1<!--    H3 --><img width="085" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
-### 2.1.10<!--   H3 --><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
-### 3.11.4<!--   H3 --><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
-### 12.1.2<!--   H3 --><img width="071" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
-### 12.13.5<!--  H3 --><img width="060" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
-### 14.18.21<!-- H3 --><img width="052" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 3
-
-#### <!--        H4 --><img width="120" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading level 4 
-#### <!--        H4 -->Heading level 4
-#### <!--       🟥H4🟥--><u>Heading_level_4<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
-
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
 <!-- CAPTION TEXT -->Table 16.12 &mdash; Typical heading Markdown
@@ -971,18 +947,3 @@ Where headings are numbered, leading zeros are not used (unlike with folder name
       - [End of page marker     ](#end-of-page-marker)
       - [End of section elements     ](#end-of-section-elements)
     - [16.5.2Headings](#1652headings)
-- [1Heading level 1](#1heading-level-1)
-- [20Heading level 1](#20heading-level-1)
-  - [1.1Heading level 2](#11heading-level-2)
-  - [2.20Heading level 2](#220heading-level-2)
-  - [12.5Heading level 2](#125heading-level-2)
-  - [13.21Heading level 2](#1321heading-level-2)
-    - [1.1.1Heading level 3](#111heading-level-3)
-    - [2.1.10Heading level 3](#2110heading-level-3)
-    - [3.11.4Heading level 3](#3114heading-level-3)
-    - [12.1.2Heading level 3](#1212heading-level-3)
-    - [12.13.5Heading level 3](#12135heading-level-3)
-    - [14.18.21Heading level 3](#141821heading-level-3)
-      - [Heading level 4](#heading-level-4)
-      - [Heading level 4](#heading-level-4-1)
-      - [Heading\_level\_4     ](#heading_level_4)
