@@ -2098,8 +2098,66 @@ The PracticalSeries supports more *“exciting”* lists, here’s some examples
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
+Task lists are catered for too:
 
+<table name="l-cc-nn" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
+<!-- MAIN LIST -->     <tr><th colspan="2" align="left">
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF MAIN -->   </th></tr>
+<!-- SUBLIST -->       <tr><td></td><td>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+<!-- END OF SUBLIST --></td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="358"><sup>&#8202;
+<!-- CAPTION TEXT -->List c.n &mdash; PS task list 
+                       </sup></th></tr>
+</table>                             <!-- TASK LIST END  🔼🔼(BLANK LINE BELOW) -->
 
+<table name="l-cc-nn" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
+<tr><th width="52"></th><th align="left" width="179">Points and subpoints</th><th align="left" width="179">Observations</th></tr>
+<!-- MAIN LIST -->     <tr><th colspan="2" align="left">
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF POINTS -->   </th>
+<!-- OBSERVATIONS -->    <td>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+<!-- END OF OBS -->      </td>
+<!-- END OF MAIN -->   </tr>
+<!-- SUBLIST -->       <tr><td></td><td>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+<!-- END OF SUBLIST --></td></td>
+<!-- OBSERVATIONS -->  <td>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+<!-- END OF OBS -->    </td>
+<!-- END OF MAIN --> </tr>
+<!-- CAPTION -->     <tr><th></th><!-- SPACER -->
+                       <th align="left" colspan="2"><sup>&#8202;
+<!-- CAPTION TEXT -->List c.n &mdash; PS enhanced task list
+                       </sup></th></tr>
+</table>                             <!-- TASK LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
