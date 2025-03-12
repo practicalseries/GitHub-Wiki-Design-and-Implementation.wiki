@@ -1869,10 +1869,6 @@ A full discussion of these types of links is given in <a href="09.05-links#95lin
 I don’t like the lists that are available via Markdown or HTML (see section 8.2 & 8.3), they are too simplistic and they don’t look very good:
 
 <table name="t-16-18c" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- HEADER ROW --> <tr>
-                        <th width="400" align="left">An ordered (numbered) list</th>
-                        <th width="400" align="left">An unordered (unnumbered) list</th>
-                    </tr>
 <!-- DATA ROW -->   <tr>
                         <td align="left">
                         <ol>
@@ -1892,6 +1888,10 @@ I don’t like the lists that are available via Markdown or HTML (see section 8.
 <li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
 <!-- END OF LIST -->  </ul>
                         </td>
+                    </tr>
+<!-- HEADER ROW --> <tr>
+                        <th width="400" align="left">An ordered (numbered) list</th>
+                        <th width="400" align="left">An unordered (unnumbered) list</th>
                     </tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
