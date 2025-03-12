@@ -2215,8 +2215,7 @@ The lists are largely similar in construction, the first list below covers the m
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
 <br><br>
-#### <!--       🟥H4🟥--><u>PS basic unordered list
-.<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>PS basic unordered list<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 <table name="l-16-05" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- UNORD LIST -->   <tr><td><ul>
@@ -2284,8 +2283,7 @@ The width of the table must be specified and must be wide enough that each point
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
 <br><br>
-#### <!--       🟥H4🟥--><u>PS basic ordered list
-.<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>PS basic ordered list<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 <table name="l-16-06" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- ORD LIST -->     <tr><td><ol start="1">
@@ -2386,5 +2384,5 @@ Again the width of the table must be set in the caption `<th>` tag.
       - [Links to a figure     ](#links-to-a-figure)
     - [16.5.5Lists](#1655lists)
       - [Common points for all lists     ](#common-points-for-all-lists)
-      - [PS basic unordered list](#ps-basic-unordered-list)
-      - [PS basic ordered list](#ps-basic-ordered-list)
+      - [PS basic unordered list     ](#ps-basic-unordered-list)
+      - [PS basic ordered list     ](#ps-basic-ordered-list)
