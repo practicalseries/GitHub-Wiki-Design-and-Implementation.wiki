@@ -3156,7 +3156,7 @@ To mark a task as complete, simply replace the circle emojis with the ticked emo
 #### <!--       🟥H4🟥--><u>PS enhanced task list with observations<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 <table name="l-16-16" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
-<tr><th width="52"></th><th align="left" width="174">Points and subpoints</th>
+<tr><th width="52"></th><th align="left" width="174">Points/subpoints</th>
                     <th align="left" width="174">Observations</th></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
 ⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
@@ -3214,7 +3214,7 @@ The third column in the list table allows observations to be entered.
 
 ```md
 table name="l-16-16" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
-<tr><th width="52"></th><th align="left" width="174">Points and subpoints</th>
+<tr><th width="52"></th><th align="left" width="174">Points/subpoints</th>
                     <th align="left" width="174">Observations</th></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
 ⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
