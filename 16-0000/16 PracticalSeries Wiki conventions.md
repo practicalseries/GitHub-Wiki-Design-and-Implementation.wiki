@@ -825,10 +825,7 @@ Headings in the PracticalSeries Wikis are standardised:
                         <td align="left">Level 3</td>
                         <td align="left">Chapter, section and division (CC.SS.DD) </td>
                         <td align="left"><h1>1<!--         🟥H1🟥--><img width="105" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1</h1>
-                        <h1>20<!--        🟥H1🟥--><img width="083" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1
-</h1>                     
-                        
-                        
+                        <h1>20<!--        🟥H1🟥--><img width="083" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_1</h1>                     
                         </td>
                     </tr>
 <!-- Data row -->   <tr>
