@@ -295,6 +295,7 @@ The chapter filename should always start with a two-digit number followed by a s
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+<br><br>
 #### <!--       🟥H4🟥--><u>Wiki pages that start at a section<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 The above all deal with pages that start at a new chapter. It is possible (for long chapters) that the chapter is broken into more than one page. In the PracticalSeries Wikis, such breaks always occur at a new section (never at a new division).
@@ -665,6 +666,7 @@ The PracticalSeries Wiki pages have certain common elements within the main body
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+<br><br>
 #### <!--       🟥H4🟥--><u>End of page marker<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 <table name="t-16-07" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
@@ -757,6 +759,7 @@ The `:arrow_down:` is the emoji ⬇. The link is `#idend`, this is the same name
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+<br><br>
 #### <!--       🟥H4🟥--><u>End of section elements<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 Each section in a chapter has a common look and feel before the start of the next section (with the exception of the last section on a page, this is simply followed by the end of page marker discussed in the previous section)
@@ -984,6 +987,7 @@ The template page of this Wiki contains a full set of headings, each with the ap
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+<br><br>
 #### <!--       🟥H4🟥--><u>Compensating for number widths<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 Take a look at the following:
@@ -1053,6 +1057,7 @@ Again, the template contains a full set of combinations.
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+<br><br>
 #### <!--       🟥H4🟥--><u>Appendices headings<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 Heading for appendices are also supported, these have the following appearances:
@@ -1197,7 +1202,7 @@ The PracticalSeries Wikis almost always use HTML tables, largely because the tab
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 <br><br>
 
-<table name="t-16-14" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
+<table name="t-16-14x" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
                         <th width="200" align="left">Character</th>
                         <th width="200" align="left">Name</th>
@@ -1304,8 +1309,7 @@ These are similar to the header rows; the alignment of each cell is specified an
 
 The data rows are followed by a caption row (this is the bit at the bottom of the table that gives the table number):
 
-
-<table name="t-16-14c" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-16-14d" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
@@ -1338,7 +1342,7 @@ The `&mdash`; is an em dash (&mdash;) use to separate the table number from the 
 
 The table terminates with:
 
-<table name="t-16-14d" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-16-14e" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
@@ -1365,7 +1369,33 @@ Each table should be preceded and followed by a blank line.
 <br><br>
 #### <!--       🟥H4🟥--><u>Links to a table<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
+The naming of each table means that a link can be made to the table from any page within the Wiki (or even from an external website).
 
+Using the previous table as an example, this had the name t-16-14. To link to this table from a point within the same Wiki page, the link would be:
+
+<table name="t-16-15" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+This is a link to <a href="template#t-16-14">Table 16.14</a>.
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+This is a link to <a href="template#t-16-14">Table 16.14</a>.
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.15 &mdash; Link to a table 
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
