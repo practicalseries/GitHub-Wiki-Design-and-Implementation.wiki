@@ -1428,13 +1428,72 @@ Finally, to link to the table from an external website, the full URL for the Wik
 
 ```md
 This is a link to <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/
-wiki/pagennn#t-04-06">Table 4.6</a>.
+wiki/pagennn#t-04-06">Table 16.14</a>.
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 A full discussion of these types of links is given in <a href="09.05-links#95linking-to-a-named-element">section&nbsp;9.5</a>.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>A note on Markdown tables<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+The PracticalSeries predominantly uses HTML tables, it does, however, use Markdown tables occasionally. These are usually in appendices, for example the emoji tables of <a href="pagennn#idxxx">appendix&nbsp;B</a> are Markdown tables:
+
+
+<table name="t-16-16" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+#### Face Glasses
+|Emoji<br>(No.)|Short Name (gitHub)<br>Short Name (Unicode CDLR)|Esc code (Dec)<br>Esc Code (Hex)|
+|:---:|:---|:---|
+|😎<br>74|GitHub: `:sunglasses:`<br>CLDR:&emsp;`smiling face with sunglasses`|<sub>&amp;#128526;</sub><br><sup>&amp;#x1F60E;</sup>|
+|🤓<br>75|GitHub: `:nerd_face:`<br>CLDR:&emsp;`nerd face`|<sub>&amp;#129299;</sub><br><sup>&amp;#x1F913;</sup>|
+|🧐<br>76|GitHub: `:monocle_face:`<br>CLDR:&emsp;`face with monocle`|<sub>&amp;#129488;</sub><br><sup>&amp;#x1F9D0;</sup>|
+
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+#### Face Glasses
+|Emoji<br>(No.)|Short Name (gitHub)<br>Short Name (Unicode CDLR)|Esc code (Dec)<br>Esc Code (Hex)|
+|:---:|:---|:---|
+|😎<br>74|GitHub: `:sunglasses:`<br>CLDR:&emsp;`smiling face with sunglasses`|<sub>&amp;#128526;</sub><br><sup>&amp;#x1F60E;</sup>|
+|🤓<br>75|GitHub: `:nerd_face:`<br>CLDR:&emsp;`nerd face`|<sub>&amp;#129299;</sub><br><sup>&amp;#x1F913;</sup>|
+|🧐<br>76|GitHub: `:monocle_face:`<br>CLDR:&emsp;`face with monocle`|<sub>&amp;#129488;</sub><br><sup>&amp;#x1F9D0;</sup>|
+
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.16 &mdash; A Markdown table
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1475,3 +1534,5 @@ A full discussion of these types of links is given in <a href="09.05-links#95lin
       - [Converting a heading into a TOC entry     ](#converting-a-heading-into-a-toc-entry)
     - [16.5.3Tables](#1653tables)
       - [Links to a table     ](#links-to-a-table)
+      - [A note on Markdown tables     ](#a-note-on-markdown-tables)
+      - [Face Glasses](#face-glasses)
