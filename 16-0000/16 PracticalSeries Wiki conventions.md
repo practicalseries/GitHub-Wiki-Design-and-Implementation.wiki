@@ -3433,7 +3433,7 @@ The Markdown is
 
 ```math
 x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
-````
+```
 
 </td></tr><!-- END OF FORMULAE (BLANK LINE ABOVE) --> 
 <!-- CAPTION -->     <tr>
@@ -3441,7 +3441,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!-- CAPTION TEXT --> Equation 16.1 &mdash; General quadratic equation
                        </sup></th></tr>
 </table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
-```
+````
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
