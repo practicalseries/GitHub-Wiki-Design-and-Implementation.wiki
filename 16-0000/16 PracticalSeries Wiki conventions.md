@@ -829,6 +829,15 @@ Headings in the PracticalSeries Wikis are standardised:
                         </td>
                     </tr>
 <!-- Data row -->   <tr>
+                        <td align="left">Level 2</td>
+                        <td align="left">Chapter and section </td>
+                        <td align="left"><h2>1.1<!--      🟥H2🟥--><img width="094" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2</h2>
+                        <h2>2.10<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2</h2>
+                        <h2>12.5<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2</h2>
+                        <h2>13.21<!--    🟥H2🟥--><img width="067" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2</h2>                 
+                        </td>
+                    </tr>
+<!-- Data row -->   <tr>
                         <td align="left">Text</td>
                         <td align="left">Text</td>
                         <td align="left">Text</td>
