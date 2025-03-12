@@ -2417,9 +2417,8 @@ The main points are all ordered lists `<ol>` that span both columns of the table
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 16.23 &mdash; PS basic unordered list code
+<!-- CAPTION TEXT -->Table 16.23 &mdash; PS mixed ordered and unordered list code
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
 
 Again, each numbered point `MainPoint` is in its own `<li>` tag, add and remove lines as required. 
 
@@ -2449,6 +2448,231 @@ The sub-points are just unordered lists `<ul>`. Again add and remove as necessar
 
 The caption is very similar to the caption used in the previous lists, in this case there are two columns, the first is set to a fixed width of 52 pixels. The second is set to give the required width of the list table.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>PS enhanced mixed ordered and unordered lists<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table name="l-16-08" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- MAIN LIST - START --><tr><td></td><!-- first cell is empty (spacer) -->
+<!-- MAIN LIST - NUMBER --> <td colspan="2"><ol start="1">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+<!-- SUB LIST - START --> <tr><td colspan="2"></td><td><ul><!-- Entry in third column -->
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td></td> <!-- first cell is empty (spacer) -->
+<!-- MAIN LIST - NUMBER --> <td colspan="2"><ol start="3">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+<!-- SUB LIST - START --> <tr><td colspan="2"></td><td><ul><!-- Entry in third column -->
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td></td> <!-- first cell is empty (spacer) -->
+<!-- MAIN LIST - NUMBER --> <td colspan="2"><ol start="5">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+<!-- CAPTION -->          <tr><th width="50"></th><th width="52"></th><!-- SPACERS -->
+<!-- LIST WIDTH -->         <th align="left" width="400"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 16.8 &mdash; PS mixed ordered and unordered lists
+                          </sup></th></tr>
+</table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+
+This is very similar to the previous list; it just has a blank column to the left to give additional indentation to the list.
+
+<table name="t-16-24" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<table name="l-16-08" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- MAIN LIST - START --><tr><td></td><!-- first cell is empty (spacer) -->
+<!-- MAIN LIST - NUMBER --> <td colspan="2"><ol start="1">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+<!-- SUB LIST - START --> <tr><td colspan="2"></td><td><ul><!-- Entry in third column -->
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td></td> <!-- first cell is empty (spacer) -->
+<!-- MAIN LIST - NUMBER --> <td colspan="2"><ol start="3">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+<!-- SUB LIST - START --> <tr><td colspan="2"></td><td><ul><!-- Entry in third column -->
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->SubPoint</li>
+<!-- END OF SUB LIST -->  </ul></td></tr>
+<!-- MAIN LIST - START --><tr><td></td> <!-- first cell is empty (spacer) -->
+<!-- MAIN LIST - NUMBER --> <td colspan="2"><ol start="5">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+<!-- CAPTION -->          <tr><th width="50"></th><th width="52"></th><!-- SPACERS -->
+<!-- LIST WIDTH -->         <th align="left" width="400"><sup>
+<!-- CAPTION TEXT -->&emsp;<!-- TEXT -->List 16.8 &mdash; PS mixed ordered and unordered lists
+                          </sup></th></tr>
+</table>                               <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.23 &mdash; PS basic unordered list code
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The main points are all ordered lists `<ol>` that span both columns of the table `colspan="2"`, as follows: 
+
+<table name="t-16-23a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<!-- MAIN LIST - START --><tr><td colspan="2"><ol start="1">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.24 &mdash; PS enhanced mixed ordered and unordered list code
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+Refer to the previous table for instructions, the main difference is that the first line of the caption sets the width for the first two columns, these are fixed at 50 pixels and 52 pixels.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>PS Index list<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table name="l-16-09" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- INDEXED LIST -->      <tr><td>
+&emsp;&#x2460;<!-- 1  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2461;<!-- 2  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2462;<!-- 3  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2463;<!-- 4  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2464;<!-- 5  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2465;<!-- 6  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2466;<!-- 7  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2467;<!-- 8  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2468;<!-- 9  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2469;<!-- 10 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246A;<!-- 11 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246B;<!-- 12 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246C;<!-- 13 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246D;<!-- 14 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246E;<!-- 15 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246F;<!-- 16 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2470;<!-- 17 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2471;<!-- 18 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2472;<!-- 19 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2473;<!-- 20 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF LIST -->      </td></tr>
+<!-- CAPTION -->          <tr>
+<!-- LIST WIDTH -->         <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
+<!-- CAPTION TEXT -->List 16.8 &mdash; PS Index list
+                          </sup></th></tr>
+</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+
+
+This is very similar to the previous list; it just has a blank column to the left to give additional indentation to the list.
+
+<table name="t-16-25" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<table name="l-16-09" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- INDEXED LIST -->      <tr><td>
+&emsp;&#x2460;<!-- 1  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2461;<!-- 2  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2462;<!-- 3  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2463;<!-- 4  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2464;<!-- 5  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2465;<!-- 6  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2466;<!-- 7  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2467;<!-- 8  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2468;<!-- 9  -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2469;<!-- 10 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246A;<!-- 11 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246B;<!-- 12 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246C;<!-- 13 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246D;<!-- 14 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246E;<!-- 15 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x246F;<!-- 16 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2470;<!-- 17 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2471;<!-- 18 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2472;<!-- 19 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+&emsp;&#x2473;<!-- 20 -->&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF LIST -->      </td></tr>
+<!-- CAPTION -->          <tr>
+<!-- LIST WIDTH -->         <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
+<!-- CAPTION TEXT -->List 16.8 &mdash; PS Index list
+                          </sup></th></tr>
+</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.25 &mdash; PS Index list code
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The main points are all ordered lists `<ol>` that span both columns of the table `colspan="2"`, as follows: 
+
+<table name="t-16-23a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<!-- MAIN LIST - START --><tr><td colspan="2"><ol start="1">
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
+<!-- END OF MAIN LIST --> </ol></td></tr>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.24 &mdash; PS enhanced mixed ordered and unordered list code
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -2523,3 +2747,5 @@ The caption is very similar to the caption used in the previous lists, in this c
       - [PS basic unordered list     ](#ps-basic-unordered-list)
       - [PS basic ordered list     ](#ps-basic-ordered-list)
       - [PS mixed ordered and unordered lists     ](#ps-mixed-ordered-and-unordered-lists)
+      - [PS enhanced mixed ordered and unordered lists     ](#ps-enhanced-mixed-ordered-and-unordered-lists)
+      - [PS Index list     ](#ps-index-list)
