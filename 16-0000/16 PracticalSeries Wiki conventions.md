@@ -2760,7 +2760,7 @@ The second column contains the text for the ordered point, because this is a sep
 ```md
 <table name="l-16-11" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2460;<!-- 1  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->MainPoint lorem ipsum dolor sit amet, consectetur adipiscing elit.</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2461;<!-- 2  --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2462;<!-- 3  --></td>
