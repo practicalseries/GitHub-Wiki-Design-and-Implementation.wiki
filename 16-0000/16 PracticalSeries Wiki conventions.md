@@ -2733,12 +2733,12 @@ The downside is that there are only ten such numbers, so the list can’t be mor
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 18  --><tr><td valign="top">&#x2471;<!-- 18 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 19  --><tr><td valign="top">&#x24672;<!-- 19 --></td>
+<!-- LIST ROW 19  --><tr><td valign="top">&#x2472;<!-- 19 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 20  --><tr><td valign="top">&#x2473;<!-- 20 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="348"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 16.11 &mdash; PS index list with text wrap
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
