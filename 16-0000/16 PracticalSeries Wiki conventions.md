@@ -1713,7 +1713,6 @@ The image that opens will be full size (or will have it's size restricted by the
 
 Here’s a double image:
 
-
 <table align="center"><!-- DBL FIGURE START             🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr>
 <!-- FIGURE 1 ID -->    <td name="f-16-16">
@@ -1725,18 +1724,52 @@ Here’s a double image:
                     </tr>
 <!-- CAPTION -->    <tr>
                         <th align="center"><sup>
-<!-- CAPTION TEXT 1 --> Figure c.3 &mdash; Matilda the puppy
+<!-- CAPTION TEXT 1 --> Figure 16.16 &mdash; Matilda the puppy
                         </sup></th>
                         <th align="center"><sup>
-<!-- CAPTION TEXT 2 --> Figure c.4 &mdash; Matilda the adult
+<!-- CAPTION TEXT 2 --> Figure 16.17 &mdash; Matilda the adult
                         </sup></th>
                     </tr>
 </table>                             <!-- DBL FIGURE END🔼🔼(BLANK LINE BELOW) -->
 
+*She’s quite a pretty dog really.*
+
+The code is:
 
 
+<table name="t-16-19" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
+```md
+<table align="center"><!-- DBL FIGURE START             🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr>
+<!-- FIGURE 1 ID -->    <td name="f-16-16">
+<!-- FIGURE 1 IMAGE --> <img width="300" src="./16-0000/02-images/figm-16-16.png" alt="Matilda the puppy">
+                        </td>
+<!-- FIGURE 2 ID -->    <td name="f-16-17">
+<!-- FIGURE 2 IMAGE --> <img width="300" src="./16-0000/02-images/figm-16-17.png" alt="Matilda the adult">
+                        </td>
+                    </tr>
+<!-- CAPTION -->    <tr>
+                        <th align="center"><sup>
+<!-- CAPTION TEXT 1 --> Figure 16.16 &mdash; Matilda the puppy
+                        </sup></th>
+                        <th align="center"><sup>
+<!-- CAPTION TEXT 2 --> Figure 16.17 &mdash; Matilda the adult
+                        </sup></th>
+                    </tr>
+</table>                             <!-- DBL FIGURE END🔼🔼(BLANK LINE BELOW) -->
 
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.19 &mdash; A PracticalSeries double figure
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
