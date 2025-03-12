@@ -3202,7 +3202,7 @@ To mark a task as complete, simply replace the circle emojis with the ticked emo
 
 The third column in the list table allows observations to be entered.
 
-<table name="t-16-33" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-16-32" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
@@ -3252,7 +3252,7 @@ The third column in the list table allows observations to be entered.
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 16.33 &mdash; PS enhanced task list with observations code
+<!-- CAPTION TEXT -->Table 16.32 &mdash; PS enhanced task list with observations code
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 The main difference here is the addition of the observation cells (one for main points, one for sub-points).
@@ -3305,7 +3305,7 @@ The header need not be included, it is generally used to hold a filename, but th
 This is the code:
 
 
-<table name="t-16-34" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="t-16-33" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
 <!-- Header row --> <tr>
@@ -3349,7 +3349,7 @@ This is the code:
 
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 16.34 &mdash; PS code fragment
+<!-- CAPTION TEXT -->Table 16.33 &mdash; PS code fragment
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 All PracticalSeries code fragments have a `name` attribute (just like everything else covered here) In this case it is in the form: `c-cc-nn`, where `cc` is the chapter number containing the list and `nn` is the consecutive numbering of the code fragment within the chapter, in this case it is c-16-01 meaning it is the first code fragment in chapter 16.
@@ -3410,9 +3410,61 @@ The second form of the formula is an alternative form that can be used for multi
 
 Taking each in turn:
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+<br><br>
+#### <!--       🟥H4🟥--><u>PS Standard formulae<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
+The Markdown is
 
+<table name="t-16-34" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+````md
+<table name="e-16-01" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td><!-- START OF FORMULAE BELOW (BLANK LINE BELOW) -->
+
+```math
+x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
+````
+
+</td></tr><!-- END OF FORMULAE (BLANK LINE ABOVE) --> 
+<!-- CAPTION -->     <tr>
+                       <th align="center" width="400"><sup>
+<!-- CAPTION TEXT --> Equation 16.1 &mdash; General quadratic equation
+                       </sup></th></tr>
+</table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table name="e-16-01" align="center"><!-- FORMULAE START🔽🔽(BLANK LINE ABOVE) -->
+<tr><td><!-- START OF FORMULAE BELOW (BLANK LINE BELOW) -->
+
+```math
+x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
+```
+
+</td></tr><!-- END OF FORMULAE (BLANK LINE ABOVE) --> 
+<!-- CAPTION -->     <tr>
+                       <th align="center" width="400"><sup>
+<!-- CAPTION TEXT --> Equation 16.1 &mdash; General quadratic equation
+                       </sup></th></tr>
+</table>                             <!-- FORMULAE END  🔼🔼(BLANK LINE BELOW) -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.34 &mdash; PS Standard formulae code
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -3477,3 +3529,4 @@ Taking each in turn:
       - [PS enhanced task list with observations     ](#ps-enhanced-task-list-with-observations)
     - [16.5.6Code fragments](#1656code-fragments)
     - [16.5.7Formulae](#1657formulae)
+      - [PS Standard formulae     ](#ps-standard-formulae)
