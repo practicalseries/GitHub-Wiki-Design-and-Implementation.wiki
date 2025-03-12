@@ -1195,6 +1195,7 @@ The PracticalSeries Wikis almost always use HTML tables, largely because the tab
                         <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
                     </tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+<br>
 
 <table name="t-16-14" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
@@ -1237,38 +1238,6 @@ The PracticalSeries Wikis almost always use HTML tables, largely because the tab
 
 
 
-
-
-
-
-
-
-<table name="t-16-14" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
-<!-- Header row --> <tr>
-                        <th align="left">Character</th>
-                        <th align="left">Name</th>
-                        <th align="center">Escape symbol</th>
-                    </tr>
-<!-- Data row -->   <tr>
-                        <td align="left">\</td>
-                        <td align="left">Backslash</td>
-                        <td align="center">\\</td>
-                    </tr>
-<!-- Data row -->   <tr>
-                        <td align="left">`</td>
-                        <td align="left">Backtick</td>
-                        <td align="center">\`</td>
-                    </tr>
-<!-- Data row -->   <tr>
-                        <td align="left">*</td>
-                        <td align="left">Asterisk</td>
-                        <td align="center">\*</td>
-                    </tr>
-<!-- CAPTION -->    <tr><th colspan="3" align="center"><sup>
-<!-- CAPTION TEXT -->   Table 16.14 &mdash; Markdown escape characters
-                    </sup></th></tr>
-</table>
-<br clear="all">                     <!-- TABLE END     (BLANK LINE BELOW) -->
 
 
 
