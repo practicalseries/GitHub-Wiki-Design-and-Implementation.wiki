@@ -1064,13 +1064,84 @@ Heading for appendices are also supported, these have the following appearances:
 ### B.1.10<!--  🟥H3🟥--><img width="070" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### C.11.4<!--  🟥H3🟥--><img width="069" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 
+The difference here is that the chapter number is always a capital letter.
 
+This leads to more combinations for the image spacer, particularly since most of the capital letter widths vary.
 
+Again a full *(probably)* set of combinations is available on the template page:
 
+<a href="pagennn#idxxx">section&nbsp;cc_ss_dd</a>
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+#### <!--       🟥H4🟥--><u>Converting a heading into a TOC entry<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
+You may be wondering how the inclusion of an `<img>` tag in a heading affects any links to that heading in a table of contents (TOC) or other link.
 
+The answer is it doesn’t, when converting the heading to a TOC or link, the rules first discussed in <a href="09-links#931rules-for-converting-a-heading-to-a-link">section&nbsp;9.3.1</a> and reproduces here still apply:
+
+The ${\large \color{#00B050}\text{headingName}}$ is the same as the heading itself with the following changes:
+
+<table name="l-16-05" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
+    <td><!-- TEXT -->There is only one hash `#` before the ${\large \color{#00B050}\text{headingName}}$ irrespective of the heading level</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
+    <td><!-- TEXT -->All text is converted to lowercase</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
+    <td><!-- TEXT -->Spaces are converted to a single dash</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
+    <td><!-- TEXT -->If multiple consecutive spaces are present, they are converted to a single dash</td></tr>
+<!-- LIST ROW 05  --><tr><td valign="top">&#x277A;<!-- 5  --></td>
+    <td><!-- TEXT -->Special space characters (see <a href="07-special-characters-and-escaping-characters#72special-space-characters">section&nbsp;7.2</a>) are ignored</td></tr>
+<!-- LIST ROW 06  --><tr><td valign="top">&#x277B;<!-- 6  --></td>
+    <td><!-- TEXT -->Any HTML tags are ignored (tags and attributes between `<>`)</td></tr>
+<!-- LIST ROW 07  --><tr><td valign="top">&#x277C;<!-- 7  --></td>
+    <td><!-- TEXT -->Any comments within the heading (text between `<!--  -->`) are ignored</td></tr>
+<!-- LIST ROW 08  --><tr><td valign="top">&#x277D;<!-- 8  --></td>
+    <td><!-- TEXT -->Numbers (0 to 9) are included</td></tr>
+<!-- LIST ROW 09  --><tr><td valign="top">&#x277E;<!-- 9  --></td>
+    <td><!-- TEXT -->All non-alphanumeric characters are ignored</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 9.5 &mdash; Rules for converting a heading
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+So the heading:
+
+<table name="t-16-12b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+## 1.1<img width="094" height="1" src="00-0000/02-images/wi-spacer.png" alt="Indent">Heading name
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+Becomes the link (in a TOC):
+
+<table name="t-16-12c" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+[Heading name](#11heading-name)
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -1106,3 +1177,4 @@ Heading for appendices are also supported, these have the following appearances:
     - [A.1.1Heading\_level\_3](#a11heading_level_3)
     - [B.1.10Heading\_level\_3](#b110heading_level_3)
     - [C.11.4Heading\_level\_3](#c114heading_level_3)
+      - [Converting a heading into a TOC entry     ](#converting-a-heading-into-a-toc-entry)
