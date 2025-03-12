@@ -966,7 +966,7 @@ The image is a 1 pixel by 1 pixel transparent png image. Being transparent, the 
 
 The image tag is in the form:
 
-${\color{#446FBD}\text{<img\ }\color{#ED7D31}\text{width="nnn"\ }\color{#0050C0}\text{height="1"\ }\color{#446FBD}\text{src="}\color{#4B0082}\text{00-0000/02-images/wi-spacer.png}\color{#446FBD}\text{"\ alt="Inden">" }}$
+${\color{#446FBD}\text{<img\ }\color{#C00000}\text{width="nnn"\ }\color{#ED7D31}\text{height="1"\ }\color{#446FBD}\text{src="}\color{#4B0082}\text{00-0000/02-images/wi-spacer.png}\color{#446FBD}\text{"\ alt="Inden">" }}$
 
 
 
