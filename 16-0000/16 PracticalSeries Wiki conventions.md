@@ -2208,13 +2208,15 @@ Lists are either one, two or three columns wide, the width of each column is set
 
 **Generally, each point within a list should fit on a single line (without wrapping onto the next line), there are some lists that specifically manage wrapped text, but for most lists, stick to one line.
 
+The lists are largely similar in construction, the first list below covers the main points of a list, subsequent lists explain the differences.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
 <br><br>
-#### <!--       🟥H4🟥--><u>PS basic unordered lists<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+#### <!--       🟥H4🟥--><u>PS basic unordered list
+.<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 <table name="l-16-05" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- UNORD LIST -->   <tr><td><ul>
@@ -2230,23 +2232,109 @@ Lists are either one, two or three columns wide, the width of each column is set
                        </sup></th></tr>
 </table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
+This is the simplest of the PracticalSeries lists, the code is:
+
+<table name="t-16-21" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<table name="l-16-05" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- UNORD LIST -->   <tr><td><ul>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
+<!-- END OF LIST -->  </ul></td></tr>
+<!-- CAPTION -->      <tr>
+<!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
+<!-- CAPTION TEXT -->List 16.5 &mdash; PS basic unordered list
+                       </sup></th></tr>
+</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.21 &mdash; PS basic unordered list code
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The unordered list is within a one column, 2 row table. The first row contains the individual points in the list (the UnorderedPoint in the above code), these should be changed to reflect the required points in the list. Lines can be deleted or added as required.
+
+The list itself is within with the `<ul>` unordered list HMTL tag, and each entry in the list is within its own `<li>` list tag, see <a href="08-block-quotes,-lists-and-alerts#82unordered-unnumbered-lists">section&nbsp;8.2</a>.
+
+The text of each point within the list (the UnorderedPoint text in the above code), is indented by two em-spaces, these add whitespace between the point character and the text, it just makes things look nicer.
+
+The second row of the table contains the list caption (a list number followed by a descriptive text)
+
+The caption is very similar to the caption used in tables (see <a href="pagennn#idxxx">section&nbsp;16.5.3</a>).
+
+The caption is indented by several space characters, to make the text align with the text of the individual list points (again, just to make the thing look better). 
+
+Other points in the caption are comparible with table captions, again see <a href="pagennn#idxxx">section&nbsp;16.5.3</a>.
+
+The width of the table must be specified and must be wide enough that each point within the list does not wrap onto a second line. The width of the table is set in the `<th>` tag of the caption with the `width="400"` attribute. In this case the table is set to a width of 400 pixels.
 
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+<br><br>
+#### <!--       🟥H4🟥--><u>PS basic ordered list
+.<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
+<table name="l-16-06" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- ORD LIST -->     <tr><td><ol start="1">
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<!-- END OF LIST -->  </ol></td></tr>
+<!-- CAPTION -->      <tr>
+<!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
+<!-- CAPTION TEXT -->List 16.6 &mdash; PS basic ordered list
+                       </sup></th></tr>
+</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
+The code is:
 
+<table name="t-16-22" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
+```md
+<table name="l-16-06" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- ORD LIST -->     <tr><td><ol start="1">
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
+<!-- END OF LIST -->  </ol></td></tr>
+<!-- CAPTION -->      <tr>
+<!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
+<!-- CAPTION TEXT -->List 16.6 &mdash; PS basic ordered list
+                       </sup></th></tr>
+</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.22 &mdash; PS basic ordered list code
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+This is identical to the unordered list of the previous section with the exception of using the ordered list tag `<ol>` in place of the unordered tag `<ul>`. Change the `start` value to renumber the list (by default, it is set to 1).
 
-
-
-
-
-
-
-
-
+Again the width of the table must be set in the caption `<th>` tag.
 
 
 
@@ -2298,4 +2386,5 @@ Lists are either one, two or three columns wide, the width of each column is set
       - [Links to a figure     ](#links-to-a-figure)
     - [16.5.5Lists](#1655lists)
       - [Common points for all lists     ](#common-points-for-all-lists)
-      - [PS basic unordered lists     ](#ps-basic-unordered-lists)
+      - [PS basic unordered list](#ps-basic-unordered-list)
+      - [PS basic ordered list](#ps-basic-ordered-list)
