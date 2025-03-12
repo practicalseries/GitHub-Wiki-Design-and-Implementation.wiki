@@ -1032,7 +1032,7 @@ The difference is amplified by repeating each character between blocks (10 repet
 <table name="f-16-13" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-13.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="350" src="./16-0000/02-images/figm-16-13.png" alt="Relative withs of number characters">
+<!-- FIGURE -->         <img width="240" src="./16-0000/02-images/figm-16-13.png" alt="Relative withs of number characters">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.13 &mdash; Relative withs of different number characters
