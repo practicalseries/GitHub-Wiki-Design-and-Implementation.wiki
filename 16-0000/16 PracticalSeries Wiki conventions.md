@@ -1126,7 +1126,7 @@ So the heading:
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-Becomes the link (in a TOC):
+Becomes the following link (in a TOC):
 
 <table name="t-16-12c" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
@@ -1143,7 +1143,132 @@ Becomes the link (in a TOC):
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The `<img>` tag is completely ignored as are any comments `<!-- -->`.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 16.5.3<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Tables
+
+The PracticalSeries Wikis almost always use HTML tables, largely because the tables are usually centred on the page (not possible with Markdown tables) and each table has a caption at the bottom that spans the columns (again not possible with Markdown tables). This being an example:
+
+
+<table name="t-16-14" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<table name="t-16-14" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th align="left">Character</th>
+                        <th align="left">Name</th>
+                        <th align="center">Escape symbol</th>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">\</td>
+                        <td align="left">Backslash</td>
+                        <td align="center">\\</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">`</td>
+                        <td align="left">Backtick</td>
+                        <td align="center">\`</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">*</td>
+                        <td align="left">Asterisk</td>
+                        <td align="center">\*</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="3" align="center"><sup>
+<!-- CAPTION TEXT -->   Table 16.14 &mdash; Markdown escape characters
+                    </sup></th></tr>
+</table>
+<br clear="all">                     <!-- TABLE END     (BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#B00000}\text{G\ I\ T\ H\ U\ B}\space\ \space\text{O\ U\ T\ P\ U\ T}}$ 🔽</th>
+                    </tr>
+<!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
+
+<table name="t-16-14" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th align="left">Character</th>
+                        <th align="left">Name</th>
+                        <th align="center">Escape symbol</th>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">\</td>
+                        <td align="left">Backslash</td>
+                        <td align="center">\\</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">`</td>
+                        <td align="left">Backtick</td>
+                        <td align="center">\`</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">*</td>
+                        <td align="left">Asterisk</td>
+                        <td align="center">\*</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="3" align="center"><sup>
+<!-- CAPTION TEXT -->   Table 16.14 &mdash; Markdown escape characters
+                    </sup></th></tr>
+</table>
+<br clear="all">                     <!-- TABLE END     (BLANK LINE BELOW) -->
+
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.14 &mdash; A simple table
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table name="t-16-14" align="center"><!-- TABLE START   (BLANK LINE ABOVE) -->
+<!-- Header row --> <tr>
+                        <th align="left">Character</th>
+                        <th align="left">Name</th>
+                        <th align="center">Escape symbol</th>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">\</td>
+                        <td align="left">Backslash</td>
+                        <td align="center">\\</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">`</td>
+                        <td align="left">Backtick</td>
+                        <td align="center">\`</td>
+                    </tr>
+<!-- Data row -->   <tr>
+                        <td align="left">*</td>
+                        <td align="left">Asterisk</td>
+                        <td align="center">\*</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="3" align="center"><sup>
+<!-- CAPTION TEXT -->   Table 16.14 &mdash; Markdown escape characters
+                    </sup></th></tr>
+</table>
+<br clear="all">                     <!-- TABLE END     (BLANK LINE BELOW) -->
 
 
 
@@ -1178,3 +1303,4 @@ Becomes the link (in a TOC):
     - [B.1.10Heading\_level\_3](#b110heading_level_3)
     - [C.11.4Heading\_level\_3](#c114heading_level_3)
       - [Converting a heading into a TOC entry     ](#converting-a-heading-into-a-toc-entry)
+    - [16.5.3Tables](#1653tables)
