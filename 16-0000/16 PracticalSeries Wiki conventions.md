@@ -2810,6 +2810,85 @@ The second column contains the text for the ordered point, because this is a sep
 <!-- CAPTION TEXT -->Table 16.26 &mdash; PS index list with text wrap
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>PS reverse index list with text wrap<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table name="l-16-12" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
+    <td><!-- TEXT -->MainPoint lorem ipsum dolor sit amet, consectetur adipiscing elit.</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 05  --><tr><td valign="top">&#x277A;<!-- 5  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 06  --><tr><td valign="top">&#x277B;<!-- 6  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 07  --><tr><td valign="top">&#x277C;<!-- 7  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 08  --><tr><td valign="top">&#x277D;<!-- 8  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 09  --><tr><td valign="top">&#x277E;<!-- 9  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 10  --><tr><td valign="top">&#x277F;<!-- 10 --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 16.12 &mdash; PS reverse index list with text wrap
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+
+This is identical to the previous list, but uses the reverse index characters. There are only 10 such characters, hence the list cannot have more than 10 points
+
+
+<table name="t-16-27" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<table name="l-16-12" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 05  --><tr><td valign="top">&#x277A;<!-- 5  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 06  --><tr><td valign="top">&#x277B;<!-- 6  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 07  --><tr><td valign="top">&#x277C;<!-- 7  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 08  --><tr><td valign="top">&#x277D;<!-- 8  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 09  --><tr><td valign="top">&#x277E;<!-- 9  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 10  --><tr><td valign="top">&#x277F;<!-- 10 --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 16.12 &mdash; PS reverse index list with text wrap
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.27 &mdash; PS index list with text wrap
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
 
 
 
@@ -2895,3 +2974,4 @@ The second column contains the text for the ordered point, because this is a sep
       - [PS index list     ](#ps-index-list)
       - [PS reverse index list     ](#ps-reverse-index-list)
       - [PS index list with text wrap     ](#ps-index-list-with-text-wrap)
+      - [PS reverse index list with text wrap     ](#ps-reverse-index-list-with-text-wrap)
