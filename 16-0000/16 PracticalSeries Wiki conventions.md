@@ -1382,7 +1382,7 @@ Using the previous table as an example, this had the name t-16-14. To link to th
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-This is a link to <a href="template#t-16-14">Table 16.14</a>.
+This is a link to <a href="#t-16-14">Table 16.14</a>.
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
@@ -1390,7 +1390,7 @@ This is a link to <a href="template#t-16-14">Table 16.14</a>.
                     </tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-This is a link to <a href="template#t-16-14">Table 16.14</a>.
+This is a link to <a href="#t-16-14">Table 16.14</a>.
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
