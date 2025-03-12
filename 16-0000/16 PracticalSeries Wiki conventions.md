@@ -1498,7 +1498,7 @@ PracticalSeries images are always contained in a table *(this time it’s my oth
 <table name="f-16-15" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-15.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-15.png" alt="Matilda">
+<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-15.png" alt="Matilda the saluki">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.15 &mdash; Matilda the saluki
@@ -1519,7 +1519,7 @@ The code behind this is very similar to the table code:
 ```md
 <table name="f-16-15" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-15.png" alt="Matilda">
+<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-15.png" alt="Matilda the saluki">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.15 &mdash; Matilda the saluki
@@ -1531,14 +1531,160 @@ The code behind this is very similar to the table code:
 <!-- CAPTION TEXT -->Table 16.17 &mdash; A PracticalSeries figure
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The figure table starts with the HTML `<table>` tag with various attributes:
+
+<table name="t-16-17a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<table name="t-16-17a" align="center">
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+All PracticalSeries figures have a name attribute, in the form: `f-cc-nn`, where `cc` is the chapter number containing the figure and `nn` is the consecutive numbering of the figure within the chapter, in this case it is `f-16-15` meaning it is the fifteenth figure in chapter 16.
+
+This `name` attribute allows navigation to the table from any point in the Wiki where it is referenced (see below for the navigation link details).
+
+Figures are always aligned in the centre of the page `align="center"`.
+
+The figure image itself occupies a single row of the table (first row) and for single images, the row only has one cell (a single column tables):
+
+<table name="t-16-17b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<!-- Figure row --> <tr><td>
+<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-15.png" alt="Matilda the saluki">
+                    </td></tr>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The image displayed as the Figure is within an `<img>` tag, the `width` attribute determines the size of the image (in this case the image is restricted to a maximum width of 600 pixels, `width="600"`). 
+
+The `src` attributes gives (in this case) the relative path to the image, the image itself is the file: `figm-16-125.png`.
+
+The `alt` text entry should always be used and give some textual description of the image *(as a general rule of thumb, make the `alt` text the same as the figure caption text)*.
+
+The figure row is followed by a caption row (this is the bit at the bottom of the figure that gives the figure number and description):
+
+<table name="t-16-17c" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.15 &mdash; Matilda the saluki
+                    </sup></th></tr>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The caption is very similar to the caption used in tables (see the previous section).
+
+The caption cell is a heading cell `<th>` not `<td>`, this puts the caption in a bold font (saving the use of a `<strong>` tag).
+
+The caption is always centred across the width of the table, hence the `align="center"`.
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *The figure is a contained in a table with a single column, hence there is no need for a* 1colspan1 *attribute*
+
+The caption is within a `<sup>`, superscript tag. This makes the text smaller than normal and give it a caption type appearance.
+
+The caption text always has the form: `Figure x.y &mdash; Description`.
+
+Where `x` and `y `are the chapter number and sequential figure number within the chapter (these are the same as the numbers given in the `f-cc-nn` name at the start of the table, but without leading zeros), in this case it is `16.15`.
+
+The &mdash; is an em dash (&mdash;) use to separate the table number from the description text.
+
+The table terminates with a simple `</table>`
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *There is no* `<br clear="all">`* tag after the table; figures are always centred on the page and are not floating tables (see <a href="10-tables#1023text-wrap-and-side-by-side-tables">section&nbsp;10.2.3</a> for details of floating elements).*
+
+Each table should be preceded and followed by a blank line.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>Images that open in a new tab<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+It is possible to add a link in the image table that allows the image to open in a new window *(sort of)*.
+
+This is the Markdown:
 
 
+<table name="t-16-18" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
+```md
+<table name="f-16-15" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/fig-16-20.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-15.png" alt="Matilda the saluki">
+                    </td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.15 &mdash; Matilda the saluki
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.18 &mdash; An image that opens in a new tab
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+It has a link line above the `<img>` line
 
+<table name="t-16-18a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
+```md
+<a href="./16-0000/02-images/fig-16-20.png" title="Use ctrl+click to open image in new tab">
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+</td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The link itself `href="./16-0000/02-images/fig-16-20.png"` is identical to the `src` link for the image itself. 
 
+The `title` attribute for the link always has the text 
+
+&emsp;&emsp;&emsp;`Use ctrl+click to open image in new tab`
+
+This is an instruction that appears if the mouse hovers over the image. Pressing `ctrl` and clicking the image will open the image in a new browser tab.
+
+> [!IMPORTANT]<!-- IMPORTANT ALERT -->
+> **It’s not actually possible to make GitHub open an image automatically in a new tab. This is the closest I could get.**
 
 
 
@@ -1583,3 +1729,4 @@ The code behind this is very similar to the table code:
       - [A note on Markdown tables     ](#a-note-on-markdown-tables)
       - [Face Glasses](#face-glasses)
     - [16.5.4Images](#1654images)
+      - [Images that open in a new tab     ](#images-that-open-in-a-new-tab)
