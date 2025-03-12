@@ -817,7 +817,7 @@ Headings in the PracticalSeries Wikis are standardised:
 
 <table name="t-16-11" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Header row --> <tr>
-                        <th width="75" align="left">Level</th>
+                        <th width="80" align="left">Level</th>
                         <th width="250" align="left">Chapter, section, division</th>
                         <th width="526" align="left">Examples</th>
                     </tr>
