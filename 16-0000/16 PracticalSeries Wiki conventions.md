@@ -3202,8 +3202,6 @@ To mark a task as complete, simply replace the circle emojis with the ticked emo
 
 The third column in the list table allows observations to be entered.
 
-
-
 <table name="t-16-33" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
@@ -3213,7 +3211,7 @@ The third column in the list table allows observations to be entered.
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-table name="l-16-16" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
+<table name="l-16-16" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
 <tr><th width="52"></th><th align="left" width="174">Points/subpoints</th>
                     <th align="left" width="174">Observations</th></tr>
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
@@ -3269,7 +3267,7 @@ This table has a header row at the top, the widths of each column is set in this
 
 Code fragments are fairly easy, they generally use syntax highlighting (although this is very limited within GitHub). The following is an example of an HTML code fragment:
 
-<table name="c-cc-nn" align="center"><!-- CODE BLOCK START🔽🔽(BLANK LINE ABOVE) -->
+<table name="c-16-10" align="center"><!-- CODE BLOCK START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Filename --><th align="right"><code>FILENAME.ext</code></th>
 <tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
 
@@ -3296,12 +3294,61 @@ Code fragments are fairly easy, they generally use syntax highlighting (although
 </td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
 <!-- CAPTION -->     <tr>
                        <th align="center" width="200"><sup>
-<!-- CAPTION TEXT -->Code c.n &mdash; HTML code fragment
+<!-- CAPTION TEXT -->Code 16.1 &mdash; PS code fragment
                        </sup></th></tr>
 </table>                             <!-- CODE BLOCK END  🔼🔼(BLANK LINE BELOW) -->
 
+Like most other objects, the code fragment is placed in table, in this case with a header and a caption.
+
+The header need not be included, it is generally used to hold a filename, but this is optional.
+
+This is the code:
 
 
+<table name="t-16-34" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<table name="c-16-10" align="center"><!-- CODE BLOCK START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Filename --><th align="right"><code>FILENAME.ext</code></th>
+<tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
+
+```html
+<section class="section-std" id="js--020102a">          <!-- Start of section         -->
+    <div class="rg-row sub-title-row">                  <!-- Start of subtitle row    -->
+        <div class="rg-col rg-span1-5"></div>           <!-- Left column (not used)   -->
+        <div class="rg-col rg-span3-5">                 <!-- Start of subtitle column -->
+            <div class="sub-title-text-box">
+              <h4>Backwashing</h4></div>
+        </div>                                          <!-- End of subtitle column   -->
+        <div class="rg-col rg-span1-5"></div>           <!-- Right column (not used)  -->
+    </div>                                              <!-- End of Subtitle row      -->
+    <div class="rg-row">                                <!-- Start of section content -->
+        <div class="rg-col rg-span1-5">                 <!-- Start of left column     -->
+        <!--     <aside class="aside-left">                  Start of left side bar   -->
+        <!--         <p></p>                                 Side bar content         -->
+        <!--     </aside>                                    End of left side bar     -->
+        </div>                                          <!-- End of left column       -->
+    </div>                                              <!-- End of section content   -->
+</section>                                              <!-- End of section           -->
+```
+
+</td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
+<!-- CAPTION -->     <tr>
+                       <th align="center" width="200"><sup>
+<!-- CAPTION TEXT -->Code 16.1 &mdash; PS code fragment
+                       </sup></th></tr>
+</table>                             <!-- CODE BLOCK END  🔼🔼(BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.34 &mdash; PS code fragment
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
