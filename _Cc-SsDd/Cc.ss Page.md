@@ -1169,6 +1169,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  6.1.3    --><a href="06-basic-markdown-and-text-formatting#613body-text-markdown-rules">section&nbsp;6.1.3</a>
 <!--  6.2.1    --><a href="06-basic-markdown-and-text-formatting#621forced-line-break">section&nbsp;6.2.1</a>
 <!--  6.3      --><a href="06-basic-markdown-and-text-formatting#63horizontal-line">section&nbsp;6.3</a>
+<!--  6.10     --><a href="06.10-basic-markdown-and-text-formatting#610headings">section&nbsp;6.10</a>
 <!--  7.2      --><a href="07-special-characters-and-escaping-characters#72special-space-characters">section&nbsp;7.2</a>
 <!--  9        --><a href="09-links">section&nbsp;9</a>
 <!--  9.2.1    --><a href="09-links#921rules-for-linking-to-a-wiki-page">section&9.2.1</a>

@@ -941,6 +941,41 @@ Heading levels 1 to 3 all have a very similar format, as follows (I’ve removed
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+Headings are covered in <a href="06.10-basic-markdown-and-text-formatting#610headings">section&nbsp;6.10</a>, but these headings are slightly different.
+
+The heading starts with hashes, one hash `#` for level 1, two `##` for level 2, three `###` for level 3 and four `####` for level 4. 
+
+The PracticalSeries Wikis only use four level headings.
+
+The starting hashes are always followed by a space for clarity.
+
+> [!NOTE]<!-- NOTE ALERT -->
+> *The space is not actually required, the heading will render in exactly the same way if the space is not included (the space doesn’t add any space to the rendered output, GitHub ignores it). By convention, the space is always included, it makes the Markdown easier to read.*
+
+The space is followed by the number of the chapter (and section and division depending on the heading level).
+
+Level 1 headings just have the chapter number, level 2 headings have the chapter number and section number separated by a full stop. Level 3 have chapter, section and division number with a full stop between chapter and section and another full stop between section and division.
+
+In all cases, there is no full stop at the end of the number.
+
+The number is followed by a comment field that identifies the heading level (e.g. `<1-- H1 -->`).
+
+The next bit is an image that gives the spacing between the end of the number and the start of the heading text. This is an `<img>` tag, linking to the image `wi-spacer.png` (this image is available to down load here: <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/00-0000/02-images/wi-spacer.png">wi-spacer.png</a> and is discussed in <a href="11-images#114using-a-spacer-image">section&nbsp;11.4</a>).
+
+The image is a 1 pixel by 1 pixel transparent png image. Being transparent, the image is always invisible on a web page, but by setting its width (and keeping its height at 1 px), it can be used to create a space between the heading number and the heading text (again see <a href="11-images#114using-a-spacer-image">section&nbsp;11.4</a> for details).
+
+The image tag is in the form:
+
+${\color{#446FBD}\text{<img\ }\color{#ED7D31}\text{width="nnn"\ }\color{#0050C0}\text{height="1"\ }\color{#446FBD}\text{src="}\color{#4B0082}\text{00-0000/02-images/wi-spacer.png}\color{#446FBD}\text{"\ alt="Inden">" }}$
+
+
+
+
+
+&emsp;&emsp; ${\color{#446FBD}\text{<img\ height="30px"\ }\color{#00B050}\text{src="00-0000/02-images/[ImageName]"\ }\color{#ED7D31}\text{alt="[AltName]" title="[ToolTip]"}\color{#446FBD}\text{><\/a><\/td>}}$
+
+
+
 
 
 
