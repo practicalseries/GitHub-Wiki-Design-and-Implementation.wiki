@@ -2839,7 +2839,7 @@ The second column contains the text for the ordered point, because this is a sep
 <!-- LIST ROW 10  --><tr><td valign="top">&#x277F;<!-- 10 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="348"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 16.12 &mdash; PS reverse index list with text wrap
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
@@ -2879,7 +2879,7 @@ This is identical to the previous list, but uses the reverse index characters. T
 <!-- LIST ROW 10  --><tr><td valign="top">&#x277F;<!-- 10 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="348"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 16.12 &mdash; PS reverse index list with text wrap
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
