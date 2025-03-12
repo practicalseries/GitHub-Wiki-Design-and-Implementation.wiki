@@ -819,7 +819,7 @@ Headings in the PracticalSeries Wikis are standardised:
 <!-- Header row --> <tr>
                         <th width="80" align="left">Level</th>
                         <th width="250" align="left">Chapter, section, division</th>
-                        <th width="526" align="left">Examples</th>
+                        <th width="566" align="left">Examples</th>
                     </tr>
 <!-- Data row -->   <tr>
                         <td align="left">Level 3</td>
