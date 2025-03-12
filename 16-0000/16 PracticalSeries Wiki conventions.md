@@ -2528,28 +2528,7 @@ This is very similar to the previous list; it just has a blank column to the lef
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 16.23 &mdash; PS basic unordered list code
-</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
-
-The main points are all ordered lists `<ol>` that span both columns of the table `colspan="2"`, as follows: 
-
-<table name="t-16-23a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
-                    </sup></th></tr>
-<!-- Header row --> <tr>
-                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
-                    </tr>
-<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
-
-```md
-<!-- MAIN LIST - START --><tr><td colspan="2"><ol start="1">
-<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
-<li>&emsp;&emsp;<!-- TEXT -->MainPoint</li>
-<!-- END OF MAIN LIST --> </ol></td></tr>
-```
-<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
-<!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 16.24 &mdash; PS enhanced mixed ordered and unordered list code
+<!-- CAPTION TEXT -->Table 16.24 &mdash; PS basic unordered list code
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 Refer to the previous table for instructions, the main difference is that the first line of the caption sets the width for the first two columns, these are fixed at 50 pixels and 52 pixels.
@@ -2591,7 +2570,11 @@ Refer to the previous table for instructions, the main difference is that the fi
 </table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 
-This is very similar to the previous list; it just has a blank column to the left to give additional indentation to the list.
+This isn’t actually a list at all *(and in truth I’m not the biggest fan of it, the numbers are too small — the reverse index is better, it has larger numbers, see below)*, it is a series of circled numbers that are entered individually *(there is no automatic numbering)* to create the list. 
+
+There are only 20 of these numbers in circles (there are actually some more, all the way up to fifty I think, but after 20 the numbers changes size and the list looks silly).
+
+The code is this (this is for all 20 numbers):
 
 <table name="t-16-25" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
@@ -2636,7 +2619,9 @@ This is very similar to the previous list; it just has a blank column to the lef
 <!-- CAPTION TEXT -->Table 16.25 &mdash; PS Index list code
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+It is very similar to the basic ordered list, but doesn’t have an ordered list tag `<ol>` and the entries are not within `<li>` tags. 
 
+Instead the entire list is constructed using the Unicode escape sequences, here `&#x2460`; corresponds to the character &#x2460; and `&#x2473;` corresponds to the character &#x2473;.
 
 
 
