@@ -992,7 +992,7 @@ Take a look at the following:
 <table name="f-16-12" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-12.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="896" src="./16-0000/02-images/figm-16-12.png" alt="Heading area">
+<!-- FIGURE -->         <img width="350" src="./16-0000/02-images/figm-16-12.png" alt="Heading area">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.12 &mdash; Heading number widths
@@ -1002,7 +1002,7 @@ Take a look at the following:
 The code here is this:
 
 <table name="t-16-12b" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
-<!-- TOP & WIDTH --><tr><th width="350" align="right"><sup>Markdown and GitHub output
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
                     </sup></th></tr>
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
