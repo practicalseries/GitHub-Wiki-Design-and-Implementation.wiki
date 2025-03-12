@@ -3078,7 +3078,6 @@ This is identical to the previous list, but uses the reverse index characters (o
 <!-- CAPTION TEXT -->Table 16.30 &mdash; PS indexed, mixed list
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
@@ -3149,6 +3148,116 @@ To mark a task as complete, simply replace the circle emojis with the ticked emo
 <!-- CAPTION TEXT -->Table 16.31 &mdash; PS task list code
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>PS enhanced task list with observations<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table name="l-16-16" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
+<tr><th width="52"></th><th align="left" width="300">Points and subpoints</th><th align="left" width="300">Observations</th></tr>
+<!-- MAIN LIST -->     <tr><th colspan="2" align="left">
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF POINTS -->   </th>
+<!-- OBSERVATIONS -->    <td>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+<!-- END OF OBS -->      </td>
+<!-- END OF MAIN -->   </tr>
+<!-- SUBLIST -->       <tr><td></td><td>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+<!-- END OF SUBLIST --></td></td>
+<!-- OBSERVATIONS -->  <td>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+<!-- END OF OBS -->    </td>
+<!-- END OF MAIN --> </tr>
+<!-- CAPTION -->     <tr><th></th><!-- SPACER -->
+                       <th align="left" colspan="2"><sup>&#8202;
+<!-- CAPTION TEXT -->List 16.16 &mdash; PS enhanced task list with observations
+                       </sup></th></tr>
+</table>                             <!-- TASK LIST END  🔼🔼(BLANK LINE BELOW) -->
+
+The task list is a three-column table constructed using emoji characters for the red circles ⭕ and green ticks ✅.
+
+The construction is very similar to the indexed, mixed lists, except that sub-points (like the main points of the indexed list) have no list tags `<ul>` or `<li>`.
+
+To mark a task as complete, simply replace the circle emojis with the ticked emoji. There is a copy of both in the comment field of the first `<table>` tag.
+
+The third column in the list table allows observations to be entered.
+
+
+
+<table name="t-16-33" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+table name="l-16-16" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
+<tr><th width="52"></th><th align="left" width="174">Points and subpoints</th><th align="left" width="174">Observations</th></tr>
+<!-- MAIN LIST -->     <tr><th colspan="2" align="left">
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
+<!-- END OF POINTS -->   </th>
+<!-- OBSERVATIONS -->    <td>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+<!-- END OF OBS -->      </td>
+<!-- END OF MAIN -->   </tr>
+<!-- SUBLIST -->       <tr><td></td><td>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Subpoint<br>
+<!-- END OF SUBLIST --></td></td>
+<!-- OBSERVATIONS -->  <td>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+<!-- END OF OBS -->    </td>
+<!-- END OF MAIN --> </tr>
+<!-- CAPTION -->     <tr><th></th><!-- SPACER -->
+                       <th align="left" colspan="2"><sup>&#8202;
+<!-- CAPTION TEXT -->List 16.16 &mdash; PS enhanced task list with observations
+                       </sup></th></tr>
+</table>                             <!-- TASK LIST END  🔼🔼(BLANK LINE BELOW) -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.33 &mdash; PS enhanced task list with observations code
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+The main difference here is the addition of the observation cells (one for main points, one for sub-points).
+
+This table has a header row at the top, the widths of each column is set in this header row rather than in the caption row at the bottom.
 
 
 
@@ -3237,3 +3346,4 @@ To mark a task as complete, simply replace the circle emojis with the ticked emo
       - [PS indexed, mixed list     ](#ps-indexed-mixed-list)
       - [PS reverse indexed, mixed list     ](#ps-reverse-indexed-mixed-list)
       - [PS task list     ](#ps-task-list)
+      - [PS enhanced task list with observations     ](#ps-enhanced-task-list-with-observations)
