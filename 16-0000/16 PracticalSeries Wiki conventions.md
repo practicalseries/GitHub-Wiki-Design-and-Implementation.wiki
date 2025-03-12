@@ -1427,7 +1427,8 @@ Finally, to link to the table from an external website, the full URL for the Wik
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-This is a link to <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/pagennn#t-04-06">Table 4.6</a>.
+This is a link to <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/
+wiki/pagennn#t-04-06">Table 4.6</a>.
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
