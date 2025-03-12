@@ -3261,9 +3261,44 @@ The main difference here is the addition of the observation cells (one for main 
 
 This table has a header row at the top, the widths of each column is set in this header row rather than in the caption row at the bottom.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 16.5.6<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Code fragments
 
+Code fragments are fairly easy, they generally use syntax highlighting (although this is very limited within GitHub). The following is an example of an HTML code fragment:
 
+<table name="c-cc-nn" align="center"><!-- CODE BLOCK START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Filename --><th align="right"><code>FILENAME.ext</code></th>
+<tr><td><!-- START OF CODE BELOW (BLANK LINE BELOW) -->
+
+```html
+<section class="section-std" id="js--020102a">          <!-- Start of section         -->
+    <div class="rg-row sub-title-row">                  <!-- Start of subtitle row    -->
+        <div class="rg-col rg-span1-5"></div>           <!-- Left column (not used)   -->
+        <div class="rg-col rg-span3-5">                 <!-- Start of subtitle column -->
+            <div class="sub-title-text-box">
+              <h4>Backwashing</h4></div>
+        </div>                                          <!-- End of subtitle column   -->
+        <div class="rg-col rg-span1-5"></div>           <!-- Right column (not used)  -->
+    </div>                                              <!-- End of Subtitle row      -->
+    <div class="rg-row">                                <!-- Start of section content -->
+        <div class="rg-col rg-span1-5">                 <!-- Start of left column     -->
+        <!--     <aside class="aside-left">                  Start of left side bar   -->
+        <!--         <p></p>                                 Side bar content         -->
+        <!--     </aside>                                    End of left side bar     -->
+        </div>                                          <!-- End of left column       -->
+    </div>                                              <!-- End of section content   -->
+</section>                                              <!-- End of section           -->
+```
+
+</td></tr><!-- END OF CODE (BLANK LINE ABOVE) --> 
+<!-- CAPTION -->     <tr>
+                       <th align="center" width="200"><sup>
+<!-- CAPTION TEXT -->Code c.n &mdash; HTML code fragment
+                       </sup></th></tr>
+</table>                             <!-- CODE BLOCK END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -3349,3 +3384,4 @@ This table has a header row at the top, the widths of each column is set in this
       - [PS reverse indexed, mixed list     ](#ps-reverse-indexed-mixed-list)
       - [PS task list     ](#ps-task-list)
       - [PS enhanced task list with observations     ](#ps-enhanced-task-list-with-observations)
+    - [16.5.6Code fragments](#1656code-fragments)
