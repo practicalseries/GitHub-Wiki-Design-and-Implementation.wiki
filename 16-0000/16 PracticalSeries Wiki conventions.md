@@ -1870,39 +1870,27 @@ I don’t like the lists that are available via Markdown or HTML (see section 8.
 
 <table name="t-16-18c" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- HEADER ROW --> <tr>
-                        <th width="400" align="center">An ordered (numbered) list</th>
-                        <th width="400" align="center">An unordered (unnumbered) list</th>
+                        <th width="400" align="left">An ordered (numbered) list</th>
+                        <th width="400" align="left">An unordered (unnumbered) list</th>
                     </tr>
 <!-- DATA ROW -->   <tr>
                         <td align="left">
-                        <table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
-<!-- ORD LIST -->     <tr><td><ol>
+                        <ol>
 <li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
 <li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
 <li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
 <li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
 <li>&emsp;&emsp;<!-- TEXT -->OrderedPoint</li>
-<!-- END OF LIST -->  </ol></td></tr>
-<!-- CAPTION -->      <tr>
-<!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
-<!-- CAPTION TEXT -->List c.n &mdash; Basic ordered list
-                       </sup></th></tr>
-</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+<!-- END OF LIST -->  </ol>
                         </td>
                         <td align="left">
-                        <table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
-<!-- UNORD LIST -->   <tr><td><ul>
+                        <ul>
 <li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
 <li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
 <li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
 <li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
 <li>&emsp;&emsp;<!-- TEXT -->UnorderedPoint</li>
-<!-- END OF LIST -->  </ul></td></tr>
-<!-- CAPTION -->      <tr>
-<!-- LIST WIDTH -->     <th align="left" width="400">&emsp;&emsp;&emsp;&ensp;&nbsp;<sup>
-<!-- CAPTION TEXT -->List c.n &mdash; Basic unordered list
-                       </sup></th></tr>
-</table>                                <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
+<!-- END OF LIST -->  </ul>
                         </td>
                     </tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
