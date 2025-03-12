@@ -840,12 +840,12 @@ Headings in the PracticalSeries Wikis are standardised:
 <!-- Data row -->   <tr>
                         <td align="left">Level 2</td>
                         <td align="left">Chapter, section and division</td>
-                        <td align="left"><h3>1.1.1<!--   🟥H3🟥--><img width="085" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
-                        <h3>2.1.10<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
+                        <td align="left"><h3>1.1.1<!--   🟥H3🟥--><img width="081" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
+                        <h3>2.1.10<!--  🟥H3🟥--><img width="069" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
                         <h3>3.10.5<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
-                        <h3>12.1.2<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
-                        <h3>12.13.5<!-- 🟥H3🟥--><img width="060" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
-                        <h3>14.18.21<!--🟥H3🟥--><img width="052" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
+                        <h3>12.1.2<!--  🟥H3🟥--><img width="069" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
+                        <h3>12.13.5<!-- 🟥H3🟥--><img width="058" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
+                        <h3>14.18.21<!--🟥H3🟥--><img width="047" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3</h3>
                         </td>
                     </tr>
 <!-- Data row -->   <tr>
