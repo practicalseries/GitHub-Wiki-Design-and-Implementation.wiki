@@ -3352,11 +3352,11 @@ This is the code:
 <!-- CAPTION TEXT -->Table 16.34 &mdash; PS code fragment
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+All PracticalSeries code fragments have a `name` attribute (just like everything else covered here) In this case it is in the form: `c-cc-nn`, where `cc` is the chapter number containing the list and `nn` is the consecutive numbering of the code fragment within the chapter, in this case it is c-16-01 meaning it is the first code fragment in chapter 16.
 
+The code fragment is within a one column, 3 row table. The first row contains any associated filename, this is right aligned and displayed in a non-proportional font (hence the `<code>` tag).
 
-
-
-
+The second row contains the code fragment itself, this starts with three backticks followed by the lowercase abbreviation for the language type (a full list of these is given in <a href="13-code-fragments#1331supported-languages">section&nbsp;13.3.1</a>), in this case it is ` ```html`, for an HTML code fragment. 
 
 
 

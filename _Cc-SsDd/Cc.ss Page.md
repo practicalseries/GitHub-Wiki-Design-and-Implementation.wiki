@@ -977,7 +977,7 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 
 ## 🟥 Basic task list
 
-<table name="l-cc-nn" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ✅⭕-->
+<table name="l-cc-nn" align="center"><!-- TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
 <!-- MAIN LIST -->     <tr><th colspan="2" align="left">
 ⭕&emsp;&emsp;<!-- TEXT -->MainPoint<br>
 ✅&emsp;&emsp;<!-- TEXT -->MainPoint<br>
@@ -1183,7 +1183,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  11.2.1   --><a href="11-images#1121a-basic-html-image">section&nbsp;11.2.1</a>
 <!--  11.2.4   --><a href="11-images#1124making-the-image-a-link">section&nbsp;11.2.4</a>
 <!--  11.4     --><a href="11-images#114using-a-spacer-image">section&nbsp;11.4</a>
-<!--  15.1     --><a href="15-navigation-bars,-badges-and-buttons#151navigation-bars">
+<!--  13.3.1   --><a href="13-code-fragments#1331supported-languages">section&nbsp;13.3.1</a><!--  15.1     --><a href="15-navigation-bars,-badges-and-buttons#151navigation-bars">
 <!--  15.2     --><a href="5-navigation-bars,-badges-and-buttons#152badges">section&nbsp;15.2</a>
 
 <a href="https://shields.io/">Shields.IO</a>
