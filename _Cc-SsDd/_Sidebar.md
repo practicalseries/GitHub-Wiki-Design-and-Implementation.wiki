@@ -349,7 +349,7 @@ licence
 &emsp;&ensp;&hairsp;[11.3&emsp;&emsp;&thinsp;&hairsp;Forcing an image refresh](11-images#113forcing-an-image-refresh)<br>
 &emsp;&ensp;&hairsp;[11.4&emsp;&emsp;&thinsp;&hairsp;Using a spacer image](11-images#114using-a-spacer-image)<br>
 &emsp;&ensp;&hairsp;[11.5&emsp;&emsp;&thinsp;&hairsp;Mermaid diagrams](11.05-images#115mermaid-diagrams)<br>
-&emsp;&ensp;&hairsp;[11.5.1&emsp;&ensp;&nhairspsp;Inserting a Mermaid diagram](11.05-images#1151inserting-a-mermaid-diagram)<br>
+&emsp;&ensp;&hairsp;[11.5.1&emsp;&ensp;&hairsp;Inserting a Mermaid diagram](11.05-images#1151inserting-a-mermaid-diagram)<br>
 &emsp;&ensp;&hairsp;[11.5.2&emsp;&ensp;&hairsp;The rendered Mermaid diagram](11.05-images#1152the-rendered-mermaid-diagram)<br>
 &emsp;&ensp;&hairsp;[11.5.3&emsp;&ensp;&hairsp;Supported version of Mermaid](11.05-images#1153supported-version-of-mermaid)<br>
 &emsp;&ensp;&hairsp;[11.6&emsp;&emsp;&thinsp;&hairsp;Interactive maps](11.05-images#116interactive-maps)<br>
