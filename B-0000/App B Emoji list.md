@@ -9,7 +9,7 @@ This is a full list of all Unicode emojis. It is specifically orientated towards
 
 This page shows the emojis split into various categories (smiley faces, travel &c.). The categories are allocated by the Unicode Consortium.
 
-ALternatively, there is a full list of emojis in a single table arranged by Unicode character, this is available in [Section B.2](#b2full-list-of-emojis-by-category)
+ALternatively, there is a full list of emojis in a single table arranged by Unicode character, this is available in [section B.2](#b2full-list-of-emojis-by-category)
 
 All the data in these tables is available as an Excel spread sheet *(for convenience)*. Download it here:
 
