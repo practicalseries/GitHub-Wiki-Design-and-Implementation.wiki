@@ -3728,7 +3728,7 @@ The table of contents is the same for every sidebar (they all have a full table 
 <table name="f-16-20" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-20.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="292" src="./16-0000/02-images/figm-16-20.png" alt="Sidebar TOC">
+<!-- FIGURE -->         <img width="306" src="./16-0000/02-images/figm-16-20.png" alt="Sidebar TOC">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.20 &mdash; Sidebar TOC
