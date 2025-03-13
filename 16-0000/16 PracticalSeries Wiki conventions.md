@@ -3954,7 +3954,7 @@ To make the list default to open replace `<details>` with `<details open>`.
 <table name="f-16-24" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-24.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="304" src="./16-0000/02-images/figm-16-24.png" alt="Unnumbered, collapsible TOC">
+<!-- FIGURE -->         <img width="306" src="./16-0000/02-images/figm-16-24.png" alt="Unnumbered, collapsible TOC">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.24 &mdash; Single digit chapter, collapsible TOC
@@ -3995,7 +3995,7 @@ This has the following appearance:
 <table name="f-16-25" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-25.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="304" src="./16-0000/02-images/figm-16-25.png" alt="Unnumbered, collapsible TOC">
+<!-- FIGURE -->         <img width="303" src="./16-0000/02-images/figm-16-25.png" alt="Unnumbered, collapsible TOC">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.25 &mdash; Single digit chapter, collapsible TOC pro-forma
