@@ -1482,13 +1482,13 @@ Such tables are used where required. If the data is in a spread sheet or somethi
 PracticalSeries images are always contained in a table *(this time it’s my other dog, Matilda, a puppy, or possibly a space alien, at the time the picture was taken)*:
 
 
-<table name="f-16-15" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-16-14" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- LINK -->         <a href="./16-0000/02-images/figm-16-15.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-15.png" alt="Matilda the saluki">
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-14.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-14.png" alt="Matilda the saluki">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 16.15 &mdash; Matilda the saluki
+<!-- CAPTION TEXT -->   Figure 16.14 &mdash; Matilda the saluki
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -1504,12 +1504,12 @@ The code behind this is very similar to the table code:
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-<table name="f-16-15" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-16-14" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-15.png" alt="Matilda the saluki">
+<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-14.png" alt="Matilda the saluki">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 16.15 &mdash; Matilda the saluki
+<!-- CAPTION TEXT -->   Figure 16.14 &mdash; Matilda the saluki
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 ```
@@ -1533,7 +1533,7 @@ The figure table starts with the HTML `<table>` tag with various attributes:
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-All PracticalSeries figures have a name attribute, in the form: `f-cc-nn`, where `cc` is the chapter number containing the figure and `nn` is the consecutive numbering of the figure within the chapter, in this case it is `f-16-15` meaning it is the fifteenth figure in chapter 16.
+All PracticalSeries figures have a name attribute, in the form: `f-cc-nn`, where `cc` is the chapter number containing the figure and `nn` is the consecutive numbering of the figure within the chapter, in this case it is `f-16-14` meaning it is the forteenth figure in chapter 16.
 
 This `name` attribute allows navigation to the table from any point in the Wiki where it is referenced (see below for the navigation link details).
 
@@ -1626,13 +1626,13 @@ This is the Markdown:
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-<table name="f-16-15a" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-16-14a" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- LINK -->         <a href="./16-0000/02-images/fig-16-17.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="200" src="./16-0000/02-images/figm-16-17.png" alt="Adult Matilda">
+<!-- LINK -->         <a href="./16-0000/02-images/fig-16-16.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="200" src="./16-0000/02-images/figm-16-16.png" alt="Adult Matilda">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 16.15a &mdash; Adult Matilda
+<!-- CAPTION TEXT -->   Figure 16.14a &mdash; Adult Matilda
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 ```
@@ -1642,13 +1642,13 @@ This is the Markdown:
                     </tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-<table name="f-16-15a" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-16-14a" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
-<!-- LINK -->         <a href="./16-0000/02-images/figm-16-17.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="200" src="./16-0000/02-images/figm-16-17.png" alt="Adult Matilda">
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-16.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="200" src="./16-0000/02-images/figm-16-16.png" alt="Adult Matilda">
                     </td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 16.15a &mdash; Adult Matilda
+<!-- CAPTION TEXT -->   Figure 16.14a &mdash; Adult Matilda
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
@@ -1697,19 +1697,19 @@ Here’s a double image:
 
 <table align="center"><!-- DBL FIGURE START             🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr>
-<!-- FIGURE 1 ID -->    <td name="f-16-16">
-<!-- FIGURE 1 IMAGE --> <img width="300" src="./16-0000/02-images/figm-16-16.png" alt="Matilda the puppy">
+<!-- FIGURE 1 ID -->    <td name="f-16-15">
+<!-- FIGURE 1 IMAGE --> <img width="300" src="./16-0000/02-images/figm-16-15.png" alt="Matilda the puppy">
                         </td>
-<!-- FIGURE 2 ID -->    <td name="f-16-17">
-<!-- FIGURE 2 IMAGE --> <img width="300" src="./16-0000/02-images/figm-16-17.png" alt="Matilda the adult">
+<!-- FIGURE 2 ID -->    <td name="f-16-16">
+<!-- FIGURE 2 IMAGE --> <img width="300" src="./16-0000/02-images/figm-16-16.png" alt="Matilda the adult">
                         </td>
                     </tr>
 <!-- CAPTION -->    <tr>
                         <th align="center"><sup>
-<!-- CAPTION TEXT 1 --> Figure 16.16 &mdash; Matilda the puppy
+<!-- CAPTION TEXT 1 --> Figure 16.15 &mdash; Matilda the puppy
                         </sup></th>
                         <th align="center"><sup>
-<!-- CAPTION TEXT 2 --> Figure 16.17 &mdash; Matilda the adult
+<!-- CAPTION TEXT 2 --> Figure 16.16 &mdash; Matilda the adult
                         </sup></th>
                     </tr>
 </table>                             <!-- DBL FIGURE END🔼🔼(BLANK LINE BELOW) -->
@@ -1730,19 +1730,19 @@ The code is:
 ```md
 <table align="center"><!-- DBL FIGURE START             🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr>
-<!-- FIGURE 1 ID -->    <td name="f-16-16">
-<!-- FIGURE 1 IMAGE --> <img width="300" src="./16-0000/02-images/figm-16-16.png" alt="Matilda the puppy">
+<!-- FIGURE 1 ID -->    <td name="f-16-15">
+<!-- FIGURE 1 IMAGE --> <img width="300" src="./16-0000/02-images/figm-16-15.png" alt="Matilda the puppy">
                         </td>
-<!-- FIGURE 2 ID -->    <td name="f-16-17">
-<!-- FIGURE 2 IMAGE --> <img width="300" src="./16-0000/02-images/figm-16-17.png" alt="Matilda the adult">
+<!-- FIGURE 2 ID -->    <td name="f-16-16">
+<!-- FIGURE 2 IMAGE --> <img width="300" src="./16-0000/02-images/figm-16-16.png" alt="Matilda the adult">
                         </td>
                     </tr>
 <!-- CAPTION -->    <tr>
                         <th align="center"><sup>
-<!-- CAPTION TEXT 1 --> Figure 16.16 &mdash; Matilda the puppy
+<!-- CAPTION TEXT 1 --> Figure 16.15 &mdash; Matilda the puppy
                         </sup></th>
                         <th align="center"><sup>
-<!-- CAPTION TEXT 2 --> Figure 16.17 &mdash; Matilda the adult
+<!-- CAPTION TEXT 2 --> Figure 16.16 &mdash; Matilda the adult
                         </sup></th>
                     </tr>
 </table>                             <!-- DBL FIGURE END🔼🔼(BLANK LINE BELOW) -->
@@ -1777,7 +1777,7 @@ These are very similar to the links to a table discussed in <a href="pagennn#idx
 
 The naming of each table figure  that a link can be made to the figure from any page within the Wiki (or even from an external website).
 
-Using the previous figure as an example, this had the name f-16-16. To link to this figure from a point within the same Wiki page, the link would be:
+Using the previous figure as an example, this had the name f-16-15. To link to this figure from a point within the same Wiki page, the link would be:
 
 <table name="t-16-18" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
@@ -1788,7 +1788,7 @@ Using the previous figure as an example, this had the name f-16-16. To link to t
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-This is a link to <a href="#f-16-16">Figure 16.16</a>.
+This is a link to <a href="#f-16-15">Figure 16.15</a>.
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
@@ -1796,7 +1796,7 @@ This is a link to <a href="#f-16-16">Figure 16.16</a>.
                     </tr>
 <!-- GIT row -->    <tr><td align="left" valign="top"><!-- 🔵GITHUB OUTPUT BELOW (BLANK LINE BELOW)🔵 -->
 
-This is a link to <a href="#f-16-16">Figure 16.16</a>.
+This is a link to <a href="#f-16-15">Figure 16.15</a>.
 
 </td></tr><!-- 🔵GITHUB OUTPUT END (BLANK LINE ABOVE)🔵 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
@@ -1814,7 +1814,7 @@ If linking from a different page in the Wiki, the destination page must also be 
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
 ```md
-This is a link to <a href="pagennn#f-16-16">Figure 16.14</a>.
+This is a link to <a href="pagennn#f-16-15">Figure 16.15</a>.
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
@@ -1833,7 +1833,7 @@ Finally, to link to the table from an external website, the full URL for the Wik
 
 ```md
 This is a link to <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/
-wiki/pagennn#f-16-16">Figure 16.14</a>.
+wiki/pagennn#f-16-15">Figure 16.15</a>.
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
@@ -3587,10 +3587,13 @@ derived \space from \space ax^2+bx+c=0
 <!-- CAPTION TEXT -->Table 16.36 &mdash; PS alternate formulae, multiple rows
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 16.6<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Sidebar
 
-
-
+The PracticalSeries sidebar is primarily a navigation bar and a table of contents (TOC) for the Wiki. It looks like this:
 
 
 
@@ -3674,3 +3677,4 @@ derived \space from \space ax^2+bx+c=0
     - [16.5.7Formulae](#1657formulae)
       - [PS standard formulae     ](#ps-standard-formulae)
       - [PS alternate  formulae     ](#ps-alternate--formulae)
+  - [16.6Sidebar](#166sidebar)
