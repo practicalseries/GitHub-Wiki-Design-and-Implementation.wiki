@@ -422,13 +422,3 @@ GitHub Wikis are definitely searchable from the GitHub search box.
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
-
-
-- [17Managing a Wiki](#17managing-a-wiki)
-  - [17.1Revision control](#171revision-control)
-    - [17.1.1Managing commits](#1711managing-commits)
-  - [17.2Finding the first Wiki commit](#172finding-the-first-wiki-commit)
-  - [17.3Rebasing the Wiki](#173rebasing-the-wiki)
-    - [17.3.1Summarising the rebase process](#1731summarising-the-rebase-process)
-    - [17.3.2Executing the rebase process](#1732executing-the-rebase-process)
-  - [17.4Wikis and search engine visibility](#174wikis-and-search-engine-visibility)
