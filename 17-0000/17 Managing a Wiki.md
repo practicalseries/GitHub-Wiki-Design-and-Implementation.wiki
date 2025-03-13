@@ -305,8 +305,101 @@ I.e. all the intervening commits are gone and the Wiki is back in the same state
 
 ***Not nerve wracking at all.***
 
+## 17.4<!--     🟥H2🟥--><img width="076" height="1" src="https://psop.uk/wi-s" alt="Spacer">Wikis and search engine visibility
+
+This is a confusing topic and I’m not clear what the situation is. 
+
+Currently, search engines are allowed to craw GitHub Wiki files, at least they are not excluded in the GitHub.com `robots.txt` file:
+
+<table name="t-cc-01" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --> <tr>
+                        <th colspan="2"">GitHub: robots.txt file</th>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td width="400" align="left">
+```txt
+# If you would like to crawl GitHub contact us via https://support.github.com?tags=dotcom-robots
+# We also provide an extensive API: https://docs.github.com
+User-agent: baidu
+crawl-delay: 1
 
 
+User-agent: *
+
+Disallow: /*/*/pulse
+Disallow: /*/*/projects
+Disallow: /*/*/forks
+Disallow: /*/*/issues/new
+Disallow: /*/*/issues/search
+Disallow: /*/*/commits/
+Disallow: /*/*/branches
+Disallow: /*/*/contributors
+Disallow: /*/*/tags
+Disallow: /*/*/stargazers
+Disallow: /*/*/watchers
+Disallow: /*/*/network
+Disallow: /*/*/graphs
+Disallow: /*/*/compare
+
+Disallow: /*/tree/
+Disallow: /gist/
+Disallow: /*/download
+Disallow: /*/revisions
+Disallow: /*/commits/*?author
+Disallow: /*/commits/*?path
+Disallow: /*/comments
+Disallow: /*/archive/
+Disallow: /*/blame/
+Disallow: /*/raw/
+```
+</td>
+                        <td width="400" align="left">
+```txt
+Disallow: /*/cache/
+Disallow: /.git/
+Disallow: */.git/
+Disallow: /*.git$
+Disallow: /search/advanced
+Disallow: /search$
+Disallow: /*q=
+Disallow: /*.atom$
+Disallow: /ekansa/Open-Context-Data
+Disallow: /ekansa/opencontext-*
+Disallow: */tarball/
+Disallow: */zipball/
+
+Disallow: /*source=*
+Disallow: /*ref_cta=*
+Disallow: /*plan=*
+Disallow: /*return_to=*
+Disallow: /*ref_loc=*
+Disallow: /*setup_organization=*
+Disallow: /*source_repo=*
+Disallow: /*ref_page=*
+Disallow: /*source=*
+Disallow: /*referrer=*
+Disallow: /*report=*
+Disallow: /*author=*
+Disallow: /*since=*
+Disallow: /*until=*
+Disallow: /*commits?author=*
+Disallow: /*report-abuse?report=*
+Disallow: /*tab=*
+Allow: /*?tab=achievements&achievement=*
+
+Disallow: /account-login
+Disallow: /Explodingstuff/
+```
+</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
+<!-- CAPTION TEXT -->Table c.n &mdash; Description
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -357,3 +450,4 @@ I.e. all the intervening commits are gone and the Wiki is back in the same state
   - [17.2Rebasing the Wiki](#172rebasing-the-wiki)
     - [17.2.1Summarising the rebase process](#1721summarising-the-rebase-process)
     - [17.2.2Executing the rebase process](#1722executing-the-rebase-process)
+  - [17.4Wikis and search engine visibility](#174wikis-and-search-engine-visibility)
