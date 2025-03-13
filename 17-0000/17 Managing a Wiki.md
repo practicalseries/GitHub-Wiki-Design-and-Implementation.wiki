@@ -228,9 +228,13 @@ In my case the commit point is: <code>dd06e43</code>
 Make sure that the folder has a <code>.git</code> directory within it (highlighted)    
     </td></tr>
 <!-- LIST ROW 04  --><tr><td valign="top">&#x2463;<!-- 4  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->Copy the folder (in my case the <code>GitHub-Wiki-Design-and-Implementation.wiki</code> folder) and paste it into some other location — I.e. make a backup of the whole Wiki repository
+Make sure the backup has the <code>.git</code> directory within it
+</td></tr>
 <!-- LIST ROW 05  --><tr><td valign="top">&#x2464;<!-- 5  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->In VS Code, select Terminal and then New Terminal to open the Git terminal Window at the bottom:
+<a href="./17-0000/02-images/figm-17-03b.png" title="Use ctrl+click to open image in new tab"><img src="./17-0000/02-images/figm-17-03b.png" alt="Git directory"></a>    
+    </td></tr>
 <!-- LIST ROW 06  --><tr><td valign="top">&#x2465;<!-- 6  --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 07  --><tr><td valign="top">&#x2466;<!-- 7  --></td>
