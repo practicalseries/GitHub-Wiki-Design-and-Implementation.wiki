@@ -13,8 +13,6 @@ All the data in this table is available as an Excel spread sheet *(for convenien
 
 <p align="center"><a href="./A-0000/04-data/html_escape_codes.xlsx"><img height="30" src="https://img.shields.io/badge/Download_the_pdf_version_of_this_Wiki-1F883D"></a></p>
 
-&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/A-0000/04-data/html_escape_codes.xlsx">HTML escape code data spread sheet — click to download</a>
-
 <br><br>
 |Unicode&nbsp;(dec)<br>Unicode (hex)|Symbol|HTML|Escape&nbsp;(dec)<br>Escape (hex)|Description|
 |:---|:---|:---|:---|:---|
