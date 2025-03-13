@@ -269,7 +269,7 @@ Navigate to the proper repository and paste it in (replacing the <code>Home.md</
     <td><!-- TEXT -->Stage all the files, enter a commit message and commit the changes:<br><br>
 <a href="./17-0000/02-images/figm-17-03h.png" title="Use ctrl+click to open image in new tab"><img src="./17-0000/02-images/figm-17-03h.png" alt="Git directory"></a>
 
-${\large \color{#C00000}\text{[DO\ NOT\ SYNC\ THE\ REPOSITORY\ IF\ PROMPTED\ TO\ DO\ SO]}}$
+${\large \color{#C00000}\text{DO\ NOT\ SYNC\ THE\ REPOSITORY\ IF\ PROMPTED\ TO\ DO\ SO}}$
 </td></tr>
 <!-- LIST ROW 13  --><tr><td valign="top">&#x246C;<!-- 13 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
