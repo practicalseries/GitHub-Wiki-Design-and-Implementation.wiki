@@ -461,7 +461,7 @@ licence
 &emsp;&ensp;&hairsp;[16.4.2&emsp;&ensp;&nbsp;Logo image](16-practicalseries-wiki-conventions#1642logo-image)<br>
 &emsp;&ensp;&hairsp;[16.4.3&emsp;&ensp;&nbsp;Web ID badge](16-practicalseries-wiki-conventions#1643web-id-badge)<br>
 &emsp;&ensp;&hairsp;[16.5&emsp;&emsp;&thinsp;&hairsp;Main body area](16.05-practicalseries-wiki-conventions#165main-body-area)<br>
-&emsp;&ensp;&hairsp;[16.5.1&emsp;&ensp;&thinsp;Common page elements](16.05-practicalseries-wiki-conventions#1651common-page-elements)<br>
+&emsp;&ensp;&hairsp;[16.5.1&emsp;&ensp;&hairsp;Common page elements](16.05-practicalseries-wiki-conventions#1651common-page-elements)<br>
 
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[End of page marker](16.05-practicalseries-wiki-conventions#end-of-page-marker)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[End of section elements](16.05-practicalseries-wiki-conventions#end-of-section-elements)<br>
