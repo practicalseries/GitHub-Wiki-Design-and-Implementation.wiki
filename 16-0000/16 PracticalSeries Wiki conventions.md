@@ -624,17 +624,3 @@ Thus `djy` is the date 25th October 2024.
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
-
-- [16PracticalSeries Wiki conventions](#16practicalseries-wiki-conventions)
-  - [16.1The PracticalSeries Wiki page](#161the-practicalseries-wiki-page)
-  - [16.2The PracticalSeries folder structure](#162the-practicalseries-folder-structure)
-    - [16.2.1The root folder and home page](#1621the-root-folder-and-home-page)
-    - [16.2.2Leading pages](#1622leading-pages)
-    - [16.2.3.gitkeep files](#1623gitkeep-files)
-    - [16.2.4Folder and Markdown file names](#1624folder-and-markdown-file-names)
-      - [Wiki pages that start at a section     ](#wiki-pages-that-start-at-a-section)
-  - [16.3The page title area](#163the-page-title-area)
-  - [16.4The page heading area](#164the-page-heading-area)
-    - [16.4.1Top of page marker](#1641top-of-page-marker)
-    - [16.4.2Logo image](#1642logo-image)
-    - [16.4.3Web ID badge](#1643web-id-badge)
