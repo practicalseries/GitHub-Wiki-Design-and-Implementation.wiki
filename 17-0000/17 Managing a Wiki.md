@@ -175,10 +175,43 @@ My thought process was this: I’m never going to wade through 2000 commit point
 
 ***That said, this process is brutal and is not for the faint hearted. I would practice it on a development Wiki that you don’t care about first.***
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 17.2.1<!--  🟥H3🟥--><img width="072" height="1" src="https://psop.uk/wi-s" alt="Spacer">Summarising the rebase process 
+
+To summarise, the process does the following *(I've included this so you know what will happen before you actually do it for real)*:
 
 
+<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
+    <td><!-- TEXT -->Back up the full Wiki repository, everything, the whole folder including the <code>.git</code> directory. *This is so I can put everything back when I inevitably screw things up*</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
+    <td><!-- TEXT -->Rebase the Wiki repository back to the very first commit. This deletes everything in the repository <em>(all the work you have done, all the intervening commits, everything &mdash; all gone)</em></td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
+    <td><!-- TEXT -->${\huge \color{#C00000}\text{It’s\ at\ this\ point\ you\ start\ panicking.\ Never\ fear,\ hold\ your\ nerve}}$</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
+    <td><!-- TEXT -->From the backup (step 1), copy everything <strong>except</strong> the <code>.git</code> directory and paste it into the (now empty) Wiki folder <em>(if you were to copy the .git directory you would just put the re-pository back to where it was)</em></td></tr>
+<!-- LIST ROW 05  --><tr><td valign="top">&#x277A;<!-- 5  --></td>
+    <td><!-- TEXT -->VS Code will now be showing a whole load of files that need to be staged and committed (every file in the final version of the Wiki will now be showing as added or modified). Enter an appropriate commit message, stage and commit everything</td></tr>
+<!-- LIST ROW 06  --><tr><td valign="top">&#x277B;<!-- 6  --></td>
+    <td><!-- TEXT -->The Wiki now has two commits, the first when it was initially created in GitHub and the second, the finished article</td></tr>
+<!-- LIST ROW 07  --><tr><td valign="top">&#x277C;<!-- 7  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 08  --><tr><td valign="top">&#x277D;<!-- 8  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 09  --><tr><td valign="top">&#x277E;<!-- 9  --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 10  --><tr><td valign="top">&#x277F;<!-- 10 --></td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List c.n &mdash; Reversed, indexed 2-column
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
-
+That’s the theory, this is how you do it:
 
 
 
