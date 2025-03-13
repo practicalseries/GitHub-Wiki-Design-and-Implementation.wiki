@@ -3664,7 +3664,7 @@ Also on this line is a badge that has the folder name that contains the `_sideba
 <table name="f-16-18" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-18.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="497" src="./16-0000/02-images/figm-16-18.png" alt="Sidebar title and badge">
+<!-- FIGURE -->         <img width="309" src="./16-0000/02-images/figm-16-18.png" alt="Sidebar title and badge">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.18 &mdash; Sidebar title and badge
