@@ -450,32 +450,31 @@ licence
 
 &emsp;&ensp;&hairsp;[16.1&emsp;&emsp;&thinsp;&hairsp;The PracticalSeries Wiki page](16-practicalseries-wiki-conventions#161the-practicalseries-wiki-page)<br>
 &emsp;&ensp;&hairsp;[16.2&emsp;&emsp;&thinsp;&hairsp;The PracticalSeries folder structure](16-practicalseries-wiki-conventions#162the-practicalseries-folder-structure)<br>
-&emsp;&ensp;&hairsp;[16.2.1&emsp;&ensp;&nbsp;The root folder and home page](16-practicalseries-wiki-conventions#1621the-root-folder-and-home-page)<br>
-&emsp;&ensp;&hairsp;[16.2.2&emsp;&ensp;&nbsp;Leading pages](16-practicalseries-wiki-conventions#1622leading-pages)<br>
-&emsp;&ensp;&hairsp;[16.2.3&emsp;&ensp;&nbsp;.gitkeep files](16-practicalseries-wiki-conventions#1623gitkeep-files)<br>
-&emsp;&ensp;&hairsp;[16.2.4&emsp;&ensp;&nbsp;Folder and Markdown file names](16-practicalseries-wiki-conventions#1624folder-and-markdown-file-names)<br>
+&emsp;&ensp;&hairsp;[16.2.1&emsp;&ensp;&hairsp;The root folder and home page](16-practicalseries-wiki-conventions#1621the-root-folder-and-home-page)<br>
+&emsp;&ensp;&hairsp;[16.2.2&emsp;&ensp;&hairsp;Leading pages](16-practicalseries-wiki-conventions#1622leading-pages)<br>
+&emsp;&ensp;&hairsp;[16.2.3&emsp;&ensp;&hairsp;.gitkeep files](16-practicalseries-wiki-conventions#1623gitkeep-files)<br>
+&emsp;&ensp;&hairsp;[16.2.4&emsp;&ensp;&hairsp;Folder and Markdown file names](16-practicalseries-wiki-conventions#1624folder-and-markdown-file-names)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Wiki pages that start at a section](16-practicalseries-wiki-conventions#wiki-pages-that-start-at-a-section)<br>
 &emsp;&ensp;&hairsp;[16.3&emsp;&emsp;&thinsp;&hairsp;The page title area](16-practicalseries-wiki-conventions#163the-page-title-area)<br>
 &emsp;&ensp;&hairsp;[16.4&emsp;&emsp;&thinsp;&hairsp;The page heading area](16-practicalseries-wiki-conventions#164the-page-heading-area)<br>
-&emsp;&ensp;&hairsp;[16.4.1&emsp;&ensp;&nbsp;Top of page marker](16-practicalseries-wiki-conventions#1641top-of-page-marker)<br>
-&emsp;&ensp;&hairsp;[16.4.2&emsp;&ensp;&nbsp;Logo image](16-practicalseries-wiki-conventions#1642logo-image)<br>
-&emsp;&ensp;&hairsp;[16.4.3&emsp;&ensp;&nbsp;Web ID badge](16-practicalseries-wiki-conventions#1643web-id-badge)<br>
+&emsp;&ensp;&hairsp;[16.4.1&emsp;&ensp;&hairsp;Top of page marker](16-practicalseries-wiki-conventions#1641top-of-page-marker)<br>
+&emsp;&ensp;&hairsp;[16.4.2&emsp;&ensp;&hairsp;Logo image](16-practicalseries-wiki-conventions#1642logo-image)<br>
+&emsp;&ensp;&hairsp;[16.4.3&emsp;&ensp;&hairsp;Web ID badge](16-practicalseries-wiki-conventions#1643web-id-badge)<br>
 &emsp;&ensp;&hairsp;[16.5&emsp;&emsp;&thinsp;&hairsp;Main body area](16.05-practicalseries-wiki-conventions#165main-body-area)<br>
 &emsp;&ensp;&hairsp;[16.5.1&emsp;&ensp;&hairsp;Common page elements](16.05-practicalseries-wiki-conventions#1651common-page-elements)<br>
-
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[End of page marker](16.05-practicalseries-wiki-conventions#end-of-page-marker)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[End of section elements](16.05-practicalseries-wiki-conventions#end-of-section-elements)<br>
-&emsp;&ensp;&hairsp;[16.5.2&emsp;&ensp;&nbsp;Headings](16.05-practicalseries-wiki-conventions#1652headings)<br>
+&emsp;&ensp;&hairsp;[16.5.2&emsp;&ensp;&hairsp;Headings](16.05-practicalseries-wiki-conventions#1652headings)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Compensating for number widths](16.05-PracticalSeries-Wiki-conventions#compensating-for-number-widths)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Appendices headings](16.05-PracticalSeries-Wiki-conventions#appendices-headings)<br>
-&emsp;&ensp;&hairsp;[16.5.3&emsp;&ensp;&nbsp;Tables](16.05-PracticalSeries-Wiki-conventions#1653tables)<br>
+&emsp;&ensp;&hairsp;[16.5.3&emsp;&ensp;&hairsp;Tables](16.05-PracticalSeries-Wiki-conventions#1653tables)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Links to a table](16.05-PracticalSeries-Wiki-conventions#links-to-a-table)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note on Markdown tables](16.05-PracticalSeries-Wiki-conventions#a-note-on-markdown-tables)<br>
-&emsp;&ensp;&hairsp;[16.5.4&emsp;&ensp;&nbsp;Images](16.05-PracticalSeries-Wiki-conventions#1654images)<br>
+&emsp;&ensp;&hairsp;[16.5.4&emsp;&ensp;&hairsp;Images](16.05-PracticalSeries-Wiki-conventions#1654images)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Images that open in a new tab](16.05-PracticalSeries-Wiki-conventions#images-that-open-in-a-new-tab)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Double images](16.05-PracticalSeries-Wiki-conventions#double-images)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Links to a figure](16.05-PracticalSeries-Wiki-conventions#links-to-a-figure)<br>
-&emsp;&ensp;&hairsp;[16.5.5&emsp;&ensp;&nbsp;Lists](16.05-PracticalSeries-Wiki-conventions#1655lists)<br>
+&emsp;&ensp;&hairsp;[16.5.5&emsp;&ensp;&hairsp;Lists](16.05-PracticalSeries-Wiki-conventions#1655lists)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Common points for all lists](16.05-PracticalSeries-Wiki-conventions#common-points-for-all-lists)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Basic unordered list](16.05-PracticalSeries-Wiki-conventions#ps-basic-unordered-list)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Basic ordered list](16.05-PracticalSeries-Wiki-conventions#ps-basic-ordered-list)<br>
@@ -489,27 +488,27 @@ licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Reverse indexed, mixed list](16.05-PracticalSeries-Wiki-conventions#ps-reverse-indexed-mixed-list)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Task list](16.05-PracticalSeries-Wiki-conventions#ps-task-list)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Enhanced task list with observations](16.05-PracticalSeries-Wiki-conventions#ps-enhanced-task-list-with-observations)<br>
-&emsp;&ensp;&hairsp;[16.5.6&emsp;&ensp;&nbsp;Code fragments](16.05-PracticalSeries-Wiki-conventions#1656code-fragments)<br>
-&emsp;&ensp;&hairsp;[16.5.7&emsp;&ensp;&nbsp;Formulae](16.05-PracticalSeries-Wiki-conventions#1657formulae)<br>
+&emsp;&ensp;&hairsp;[16.5.6&emsp;&ensp;&hairsp;Code fragments](16.05-PracticalSeries-Wiki-conventions#1656code-fragments)<br>
+&emsp;&ensp;&hairsp;[16.5.7&emsp;&ensp;&hairsp;Formulae](16.05-PracticalSeries-Wiki-conventions#1657formulae)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Standard formulae](16.05-PracticalSeries-Wiki-conventions#ps-standard-formulae)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Alternate  formulae](16.05-PracticalSeries-Wiki-conventions#ps-alternate--formulae)<br>
 &emsp;&ensp;&hairsp;[16.6&emsp;&emsp;&thinsp;&hairsp;Sidebar](16.06-practicalseries-wiki-conventions#166sidebar)<br>
-&emsp;&ensp;&hairsp;[16.6.1&emsp;&ensp;&nbsp;sidebar files and locations](16.06-practicalseries-wiki-conventions#1661names-and-locations-of-the-sidebar-files)<br>
-&emsp;&ensp;&hairsp;[16.6.2&emsp;&ensp;&nbsp;Sidebar title and location badge](16.06-practicalseries-wiki-conventions#1662sidebar-title-and-location-badge)<br>
-&emsp;&ensp;&hairsp;[16.6.3&emsp;&ensp;&nbsp;Navigation bar](16.06-practicalseries-wiki-conventions#1663navigation-bar)<br>
-&emsp;&ensp;&hairsp;[16.6.4&emsp;&ensp;&nbsp;Table of contents](16.06-practicalseries-wiki-conventions#1664table-of-contents)<br>
+&emsp;&ensp;&hairsp;[16.6.1&emsp;&ensp;&hairsp;sidebar files and locations](16.06-practicalseries-wiki-conventions#1661names-and-locations-of-the-sidebar-files)<br>
+&emsp;&ensp;&hairsp;[16.6.2&emsp;&ensp;&hairsp;Sidebar title and location badge](16.06-practicalseries-wiki-conventions#1662sidebar-title-and-location-badge)<br>
+&emsp;&ensp;&hairsp;[16.6.3&emsp;&ensp;&hairsp;Navigation bar](16.06-practicalseries-wiki-conventions#1663navigation-bar)<br>
+&emsp;&ensp;&hairsp;[16.6.4&emsp;&ensp;&hairsp;Table of contents](16.06-practicalseries-wiki-conventions#1664table-of-contents)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Unnumbered, non-collapsible TOC](16.06-practicalseries-wiki-conventions#unnumbered-non-collapsible-toc)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Unnumbered, collapsible TOC](16.06-practicalseries-wiki-conventions#unnumbered-collapsible-toc)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Single digit, collapsible TOC](16.06-practicalseries-wiki-conventions#single-digit-chapter-collapsible-toc)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Double digit, collapsible TOC](16.06-practicalseries-wiki-conventions#double-digit-chapter-collapsible-toc)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[TOCs for appendices](16.06-practicalseries-wiki-conventions#tocs-for-appendices)<br>
-&emsp;&ensp;&hairsp;[16.6.5&emsp;&ensp;&nbsp;End of page link](16.06-practicalseries-wiki-conventions#1665end-of-page-link)<br>
+&emsp;&ensp;&hairsp;[16.6.5&emsp;&ensp;&hairsp;End of page link](16.06-practicalseries-wiki-conventions#1665end-of-page-link)<br>
 &emsp;&ensp;&hairsp;[16.7&emsp;&emsp;&thinsp;&hairsp;Footer](16.06-practicalseries-wiki-conventions#167footer)<br>
-&emsp;&ensp;&hairsp;[16.7.1&emsp;&ensp;&nbsp;Footer files and locations](16.06-practicalseries-wiki-conventions#1671names-and-locations-of-the-footer-files)<br>
-&emsp;&ensp;&hairsp;[16.7.2&emsp;&ensp;&nbsp;Location badge](16.06-practicalseries-wiki-conventions#1672location-badge)<br>
-&emsp;&ensp;&hairsp;[16.7.3&emsp;&ensp;&nbsp;Navigation bar](16.06-practicalseries-wiki-conventions#1673navigation-bar)<br>
-&emsp;&ensp;&hairsp;[16.7.4&emsp;&ensp;&nbsp;Colophon](16.06-practicalseries-wiki-conventions#1674colophon)<br>
-&emsp;&ensp;&hairsp;[16.7.5&emsp;&ensp;&nbsp;Links and contacts](16.06-practicalseries-wiki-conventions#1675links-and-contacts)<br>
+&emsp;&ensp;&hairsp;[16.7.1&emsp;&ensp;&hairsp;Footer files and locations](16.06-practicalseries-wiki-conventions#1671names-and-locations-of-the-footer-files)<br>
+&emsp;&ensp;&hairsp;[16.7.2&emsp;&ensp;&hairsp;Location badge](16.06-practicalseries-wiki-conventions#1672location-badge)<br>
+&emsp;&ensp;&hairsp;[16.7.3&emsp;&ensp;&hairsp;Navigation bar](16.06-practicalseries-wiki-conventions#1673navigation-bar)<br>
+&emsp;&ensp;&hairsp;[16.7.4&emsp;&ensp;&hairsp;Colophon](16.06-practicalseries-wiki-conventions#1674colophon)<br>
+&emsp;&ensp;&hairsp;[16.7.5&emsp;&ensp;&hairsp;Links and contacts](16.06-practicalseries-wiki-conventions#1675links-and-contacts)<br>
 
 </details><!--               🟩🟩🟩 16.06-practicalseries-wiki-conventions-->
 
