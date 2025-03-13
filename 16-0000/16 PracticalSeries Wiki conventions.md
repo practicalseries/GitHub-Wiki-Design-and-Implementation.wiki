@@ -3771,6 +3771,10 @@ In all these examples the following definitions are applied
 ${\large \color{#B00000}\text{page}}$
                         <td align="left">Text</td>
                     </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">Text</td>
+                        <td align="left">Text</td>
+                    </tr>
 <!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
 <!-- CAPTION TEXT -->Table 16.38 &mdash; TOC common elements
                      </sup></th></tr>
