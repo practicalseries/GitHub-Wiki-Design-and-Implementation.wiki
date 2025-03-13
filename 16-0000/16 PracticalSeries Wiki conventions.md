@@ -4137,7 +4137,7 @@ TOCs for appendices are contained within an additional collapsible block:
 <table name="f-16-28" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-28.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="304" src="./16-0000/02-images/figm-16-28.png" alt="Collapsed appendices TOC">
+<!-- FIGURE -->         <img width="305" src="./16-0000/02-images/figm-16-28.png" alt="Collapsed appendices TOC">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.28 &mdash; Collapsed appendices TOC
@@ -4149,7 +4149,7 @@ When expanded, the TOC looks like this:
 <table name="f-16-29" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-29.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="304" src="./16-0000/02-images/figm-16-29.png" alt="Expanded appendices TOC">
+<!-- FIGURE -->         <img width="302" src="./16-0000/02-images/figm-16-29.png" alt="Expanded appendices TOC">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.29 &mdash; Expanded appendices TOC
