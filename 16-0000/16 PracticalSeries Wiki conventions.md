@@ -3758,7 +3758,23 @@ The following Markdown examples cover all the various types of TOC:
 
 Taking each in turn:
 
+In all these examples the following definitions are applied
 
+<table name="t-16-38" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- HEADER ROW --> <tr>
+                        <th width="400" align="center">Item</th>
+                        <th width="400" align="center">Definition</th>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">
+                        
+${\large \color{#B00000}\text{page}}$
+                        <td align="left">Text</td>
+                    </tr>
+<!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.38 &mdash; TOC common elements
+                     </sup></th></tr>
+</table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
