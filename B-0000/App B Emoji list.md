@@ -3,7 +3,7 @@
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-B00--ecm-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
-# A<!--         🟥H1🟥--><img width="097" height="1" src="https://psop.uk/wi-s" alt="Spacer">Full list of all emoji characters
+# B<!--         🟥H1🟥--><img width="097" height="1" src="https://psop.uk/wi-s" alt="Spacer">Full list of all emoji characters
 
 This is a full list of all Unicode emojis. It is specifically orientated towards GitHub and lists all emojis available to GitHub Markdown and Wiki pages. 
 
