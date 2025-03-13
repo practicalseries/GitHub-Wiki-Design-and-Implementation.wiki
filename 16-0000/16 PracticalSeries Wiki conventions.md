@@ -4379,13 +4379,48 @@ The code for each group is as follows:
 <!-- CAPTION TEXT -->Table 16.47 &mdash; Individual TOC for all 26 Appendix letters
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 16.6.5<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">End of page link
+
+The end of page link is identical on every sidebar:
+
+<table name="f-16-30" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-30.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="302" src="./16-0000/02-images/figm-16-30.png" alt="End of page link">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.30 &mdash; End of page link
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+This is simply the end of page link discussed in <a href="09.05-links#a-note-by-the-author">section&nbsp;9.5</a>, wrapped in a table.
+
+The code is:
 
 
+<table name="t-16-48" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
+```md
+<table align="center"><tr><!-- 🟣END OF PAG🟣E -->
+        <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
+</tr></table>
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.48 &mdash; End of page link
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
-
-
+It requires the end of page anchor point to be the last thing on the associated Wiki page, see <a href="pagennn#idxxx">section&nbsp;16.5.1</a.
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
@@ -4455,3 +4490,4 @@ The code for each group is as follows:
       - [Single digit chapter, collapsible TOC     ](#single-digit-chapter-collapsible-toc)
       - [Double digit chapter, collapsible TOC     ](#double-digit-chapter-collapsible-toc)
       - [TOCs for appendices     ](#tocs-for-appendices)
+    - [16.6.5End of page link](#1665end-of-page-link)
