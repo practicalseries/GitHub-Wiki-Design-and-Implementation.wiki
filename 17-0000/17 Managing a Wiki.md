@@ -217,9 +217,11 @@ This is the step-by-step guide (with pictures).
 
 <table name="l-16-11" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2460;<!-- 1  --></td>
-    <td><!-- TEXT -->MainPoint lorem ipsum dolor sit amet, consectetur adipiscing elit.</td></tr>
+    <td><!-- TEXT -->Commit any outstanding changes to the Wiki repository and synchronise everything with GitHub</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2461;<!-- 2  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->Identify the very first commit point for the Wiki using the mechanism given in <a href="#172finding-the-first-wiki-commit">section&nbsp;17.2</a>.
+In my case the commit point is: <code>dd06e43</code>
+</td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2462;<!-- 3  --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 04  --><tr><td valign="top">&#x2463;<!-- 4  --></td>
@@ -257,7 +259,7 @@ This is the step-by-step guide (with pictures).
 <!-- LIST ROW 20  --><tr><td valign="top">&#x2473;<!-- 20 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="600"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="800"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 16.11 &mdash; PS index list with text wrap<
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
@@ -307,3 +309,12 @@ This is the step-by-step guide (with pictures).
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
+
+
+- [17Managing a Wiki](#17managing-a-wiki)
+  - [17.1Revision control](#171revision-control)
+    - [17.1.1Managing commits](#1711managing-commits)
+  - [17.2Finding the first Wiki commit](#172finding-the-first-wiki-commit)
+  - [17.2Rebasing the Wiki](#172rebasing-the-wiki)
+    - [17.2.1Summarising the rebase process](#1721summarising-the-rebase-process)
+    - [17.2.2Executing the rebase process](#1722executing-the-rebase-process)
