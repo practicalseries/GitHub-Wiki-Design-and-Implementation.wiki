@@ -47,7 +47,9 @@ So, while you have all the facilities to manage the Wiki as a full-blown reposit
 
 Don’t think of the Wiki as a development environment where you can create branches, assign them to different development teams and merge everything back together at some later date.
 
-**Think of a Wiki as a document that only one person can work on at a time, each time the document is changed and reposted to GitHub, the document revision is updated.**
+${\large \color{#C00000}\text{Thin\ of\ a\ Wiki\ as\ a\ document\ that\ only\ one\ person\ can\ work\ on\ at\ a\ time.}}$
+
+**Each time the document is changed and reposted to GitHub, the document revision is updated.**
 
 Obviously, more than one person can clone the Wiki and each person can modify bits of it as they like, but there is no structure (like branches) that allows for different development paths or group working. Essentially, you would have to incorporate everybody else’s changes into your cloned copy before pushing your own changes back to GitHub. *It’s a bit of a nightmare.*
 
