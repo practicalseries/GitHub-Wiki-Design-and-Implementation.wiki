@@ -479,7 +479,7 @@ licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Basic unordered list](16.05-PracticalSeries-Wiki-conventions#ps-basic-unordered-list)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Basic ordered list](16.05-PracticalSeries-Wiki-conventions#ps-basic-ordered-list)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Mixed ordered and unordered lists](16.05-PracticalSeries-Wiki-conventions#ps-mixed-ordered-and-unordered-lists)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Enhanced mixed ordered and unordered lists](16.05-PracticalSeries-Wiki-conventions#ps-enhanced-mixed-ordered-and-unordered-lists)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Enhanced mixed lists](16.05-PracticalSeries-Wiki-conventions#ps-enhanced-mixed-ordered-and-unordered-lists)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Index list](16.05-PracticalSeries-Wiki-conventions#ps-index-list)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Reverse index list](16.05-PracticalSeries-Wiki-conventions#ps-reverse-index-list)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Index list with text wrap](16.05-PracticalSeries-Wiki-conventions#ps-index-list-with-text-wrap)<br>
@@ -493,18 +493,18 @@ licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Standard formulae](16.05-PracticalSeries-Wiki-conventions#ps-standard-formulae)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Alternate  formulae](16.05-PracticalSeries-Wiki-conventions#ps-alternate--formulae)<br>
 &emsp;&ensp;&hairsp;[16.6&emsp;&emsp;&thinsp;&hairsp;Sidebar](16.06-practicalseries-wiki-conventions#166sidebar)<br>
-&emsp;&ensp;&hairsp;[16.6.1&emsp;&ensp;&nbsp;Names and locations of the sidebar files](16.06-practicalseries-wiki-conventions#1661names-and-locations-of-the-sidebar-files)<br>
+&emsp;&ensp;&hairsp;[16.6.1&emsp;&ensp;&nbsp;sidebar files and locations](16.06-practicalseries-wiki-conventions#1661names-and-locations-of-the-sidebar-files)<br>
 &emsp;&ensp;&hairsp;[16.6.2&emsp;&ensp;&nbsp;Sidebar title and location badge](16.06-practicalseries-wiki-conventions#1662sidebar-title-and-location-badge)<br>
 &emsp;&ensp;&hairsp;[16.6.3&emsp;&ensp;&nbsp;Navigation bar](16.06-practicalseries-wiki-conventions#1663navigation-bar)<br>
 &emsp;&ensp;&hairsp;[16.6.4&emsp;&ensp;&nbsp;Table of contents](16.06-practicalseries-wiki-conventions#1664table-of-contents)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Unnumbered, non-collapsible TOC](16.06-practicalseries-wiki-conventions#unnumbered-non-collapsible-toc)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Unnumbered, collapsible TOC](16.06-practicalseries-wiki-conventions#unnumbered-collapsible-toc)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Single digit chapter, collapsible TOC](16.06-practicalseries-wiki-conventions#single-digit-chapter-collapsible-toc)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Double digit chapter, collapsible TOC](16.06-practicalseries-wiki-conventions#double-digit-chapter-collapsible-toc)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Single digit, collapsible TOC](16.06-practicalseries-wiki-conventions#single-digit-chapter-collapsible-toc)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Double digit, collapsible TOC](16.06-practicalseries-wiki-conventions#double-digit-chapter-collapsible-toc)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[TOCs for appendices](16.06-practicalseries-wiki-conventions#tocs-for-appendices)<br>
 &emsp;&ensp;&hairsp;[16.6.5&emsp;&ensp;&nbsp;End of page link](16.06-practicalseries-wiki-conventions#1665end-of-page-link)<br>
 &emsp;&ensp;&hairsp;[16.7&emsp;&emsp;&thinsp;&hairsp;Footer](16.06-practicalseries-wiki-conventions#167footer)<br>
-&emsp;&ensp;&hairsp;[16.7.1&emsp;&ensp;&nbsp;Names and locations of the footer files](16.06-practicalseries-wiki-conventions#1671names-and-locations-of-the-footer-files)<br>
+&emsp;&ensp;&hairsp;[16.7.1&emsp;&ensp;&nbsp;Footer files and locations](16.06-practicalseries-wiki-conventions#1671names-and-locations-of-the-footer-files)<br>
 &emsp;&ensp;&hairsp;[16.7.2&emsp;&ensp;&nbsp;Location badge](16.06-practicalseries-wiki-conventions#1672location-badge)<br>
 &emsp;&ensp;&hairsp;[16.7.3&emsp;&ensp;&nbsp;Navigation bar](16.06-practicalseries-wiki-conventions#1673navigation-bar)<br>
 &emsp;&ensp;&hairsp;[16.7.4&emsp;&ensp;&nbsp;Colophon](16.06-practicalseries-wiki-conventions#1674colophon)<br>
