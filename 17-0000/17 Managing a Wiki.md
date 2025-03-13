@@ -316,7 +316,7 @@ Currently, search engines are allowed to craw GitHub Wiki files, at least they a
                         <th colspan="2"">GitHub: robots.txt file</th>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td width="400" align="left">
+                        <td width="400" align="left" valign="top">
 
 ```txt
 # If you would like to crawl GitHub contact us 
@@ -356,7 +356,8 @@ Disallow: /*/blame/
 Disallow: /*/raw/
 ```
 </td>
-                        <td width="400" align="left">
+                        <td width="400" align="left" valign="top">
+
 ```txt
 Disallow: /*/cache/
 Disallow: /.git/
