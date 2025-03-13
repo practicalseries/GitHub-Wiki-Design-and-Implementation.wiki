@@ -4045,7 +4045,7 @@ To make the list default to open replace `<details>` with `<details open>`.
 <table name="f-16-26" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-26.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="306" src="./16-0000/02-images/figm-16-26.png" alt="Double digit chapter TOC">
+<!-- FIGURE -->         <img width="304" src="./16-0000/02-images/figm-16-26.png" alt="Double digit chapter TOC">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.26 &mdash; Double digit chapter, collapsible TOC
@@ -4085,7 +4085,7 @@ This has the following appearance:
 <table name="f-16-27" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-27.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="303" src="./16-0000/02-images/figm-16-27.png" alt="Double digit chapter">
+<!-- FIGURE -->         <img width="304" src="./16-0000/02-images/figm-16-27.png" alt="Double digit chapter">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.27 &mdash; Double digit chapter, collapsible TOC pro-forma
