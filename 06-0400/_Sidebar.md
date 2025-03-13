@@ -44,6 +44,8 @@ licence
 14-mathematical-formulae
 15-navigation-bars,-badges-and-buttons
 16-practicalseries-wiki-conventions
+16.05-practicalseries-wiki-conventions
+16.06-practicalseries-wiki-conventions
 -->
 
 
@@ -283,25 +285,25 @@ licence
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;&hairsp;[10.1&emsp;&emsp;&thinsp;&hairsp;Markdown tables](10-tables#101markdown-tables)<br>
-&emsp;&ensp;&hairsp;[10.1.1&emsp;&ensp;&nbsp;Horizontal alignment](10-tables#1011horizontal-alignment)<br>
-&emsp;&ensp;&hairsp;[10.1.2&emsp;&ensp;&nbsp;Table construction](10-tables#1012table-construction)<br>
-&emsp;&ensp;&hairsp;[10.1.3&emsp;&ensp;&nbsp;Vertical line breaks and alignment](10-tables#1013vertical-line-breaks-and-alignment)<br>
-&emsp;&ensp;&hairsp;[10.1.4&emsp;&ensp;&nbsp;Making columns wider](10-tables#1014making-columns-wider)<br>
-&emsp;&ensp;&hairsp;[10.1.5&emsp;&ensp;&nbsp;Other elements in a table](10-tables#1015other-elements-in-a-table)<br>
-&emsp;&ensp;&hairsp;[10.1.6&emsp;&ensp;&nbsp;Markdown table restrictions](10-tables#1016markdown-table-restrictions)<br>
+&emsp;&ensp;&hairsp;[10.1.1&emsp;&ensp;&hairsp;Horizontal alignment](10-tables#1011horizontal-alignment)<br>
+&emsp;&ensp;&hairsp;[10.1.2&emsp;&ensp;&hairsp;Table construction](10-tables#1012table-construction)<br>
+&emsp;&ensp;&hairsp;[10.1.3&emsp;&ensp;&hairsp;Vertical line breaks and alignment](10-tables#1013vertical-line-breaks-and-alignment)<br>
+&emsp;&ensp;&hairsp;[10.1.4&emsp;&ensp;&hairsp;Making columns wider](10-tables#1014making-columns-wider)<br>
+&emsp;&ensp;&hairsp;[10.1.5&emsp;&ensp;&hairsp;Other elements in a table](10-tables#1015other-elements-in-a-table)<br>
+&emsp;&ensp;&hairsp;[10.1.6&emsp;&ensp;&hairsp;Markdown table restrictions](10-tables#1016markdown-table-restrictions)<br>
 &emsp;&ensp;&hairsp;[10.2&emsp;&emsp;&thinsp;&hairsp;HTML tables](10-tables#102html-tables)<br>
-&emsp;&ensp;&hairsp;[10.2.1&emsp;&ensp;&nbsp;A basic HTML table](10-tables#1021a-basic-html-table)<br>
-&emsp;&ensp;&hairsp;[10.2.2&emsp;&ensp;&nbsp;Aligning a table on a page](10-tables#1022aligning-a-table-on-a-page)<br>
-&emsp;&ensp;&hairsp;[10.2.3&emsp;&ensp;&nbsp;Text wrap and side-by-side tables](10-tables#1023text-wrap-and-side-by-side-tables)<br>
+&emsp;&ensp;&hairsp;[10.2.1&emsp;&ensp;&hairsp;A basic HTML table](10-tables#1021a-basic-html-table)<br>
+&emsp;&ensp;&hairsp;[10.2.2&emsp;&ensp;&hairsp;Aligning a table on a page](10-tables#1022aligning-a-table-on-a-page)<br>
+&emsp;&ensp;&hairsp;[10.2.3&emsp;&ensp;&hairsp;Text wrap and side-by-side tables](10-tables#1023text-wrap-and-side-by-side-tables)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[What this means in practice](10-tables#what-this-means-in-practice)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The problem with the align attribute](10-tables#the-problem-with-the-align-attribute)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[How to stop text wrapping](10-tables#how-to-stop-text-wrapping)<br>
-&emsp;&ensp;&hairsp;[10.2.4&emsp;&ensp;&nbsp;Setting the width of a table column](10-tables#1024setting-the-width-of-a-table-column)<br>
-&emsp;&ensp;&hairsp;[10.2.5&emsp;&ensp;&nbsp;Setting the height of a table row](10-tables#1025setting-the-height-of-a-table-row)<br>
-&emsp;&ensp;&hairsp;[10.2.6&emsp;&ensp;&nbsp;Horizontal alignment](10-tables#1026horizontal-alignment)<br>
-&emsp;&ensp;&hairsp;[10.2.7&emsp;&ensp;&nbsp;Vertical alignment](10-tables#1027vertical-alignment)<br>
-&emsp;&ensp;&hairsp;[10.2.8&emsp;&ensp;&nbsp;Spanning columns and rows](10-tables#1028spanning-columns-and-rows)<br>
-&emsp;&ensp;&hairsp;[10.2.9&emsp;&ensp;&nbsp;Table border](10-tables#1029table-border)<br>
+&emsp;&ensp;&hairsp;[10.2.4&emsp;&ensp;&hairsp;Setting the width of a table column](10-tables#1024setting-the-width-of-a-table-column)<br>
+&emsp;&ensp;&hairsp;[10.2.5&emsp;&ensp;&hairsp;Setting the height of a table row](10-tables#1025setting-the-height-of-a-table-row)<br>
+&emsp;&ensp;&hairsp;[10.2.6&emsp;&ensp;&hairsp;Horizontal alignment](10-tables#1026horizontal-alignment)<br>
+&emsp;&ensp;&hairsp;[10.2.7&emsp;&ensp;&hairsp;Vertical alignment](10-tables#1027vertical-alignment)<br>
+&emsp;&ensp;&hairsp;[10.2.8&emsp;&ensp;&hairsp;Spanning columns and rows](10-tables#1028spanning-columns-and-rows)<br>
+&emsp;&ensp;&hairsp;[10.2.9&emsp;&ensp;&hairsp;Table border](10-tables#1029table-border)<br>
 &emsp;&ensp;&hairsp;[10.2.10&ensp;&nbsp;&nbsp;Giving a table a navigable name](10-tables#10210giving-a-table-a-navigable-name)<br>
 &emsp;&ensp;&hairsp;[10.2.11&ensp;&nbsp;&nbsp;Additional HTML tags](10-tables#10211additional-html-tags)<br>
 </details><!--               🟩🟩🟩 -->
@@ -311,22 +313,22 @@ licence
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;&hairsp;[11.1&emsp;&emsp;&thinsp;&hairsp;Markdown images](11-images#111markdown-images)<br>
-&emsp;&ensp;&hairsp;[11.1.1&emsp;&ensp;&nbsp;Image size in Markdown](11-images#1111image-size-in-markdown)<br>
-&emsp;&ensp;&hairsp;[11.1.2&emsp;&ensp;&nbsp;Making the image a link](11-images#1112making-the-image-a-link)<br>
-&emsp;&ensp;&hairsp;[11.1.3&emsp;&ensp;&nbsp;Drag and drop image link](11-images#1113drag-and-drop-image-link)<br>
+&emsp;&ensp;&hairsp;[11.1.1&emsp;&ensp;&hairsp;Image size in Markdown](11-images#1111image-size-in-markdown)<br>
+&emsp;&ensp;&hairsp;[11.1.2&emsp;&ensp;&hairsp;Making the image a link](11-images#1112making-the-image-a-link)<br>
+&emsp;&ensp;&hairsp;[11.1.3&emsp;&ensp;&hairsp;Drag and drop image link](11-images#1113drag-and-drop-image-link)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author](11-images#a-note-by-the-author)<br>
 &emsp;&ensp;&hairsp;[11.2&emsp;&emsp;&thinsp;&hairsp;HTML images](11-images#112html-images)<br>
-&emsp;&ensp;&hairsp;[11.2.1&emsp;&ensp;&nbsp;A basic HTML image](11-images#1121a-basic-html-image)<br>
-&emsp;&ensp;&hairsp;[11.2.2&emsp;&ensp;&nbsp;Image size in HTML](11-images#1122image-size-in-html)<br>
-&emsp;&ensp;&hairsp;[11.2.3&emsp;&ensp;&nbsp;Horizontal alignment](11-images#1123horizontal-alignment)<br>
-&emsp;&ensp;&hairsp;[11.2.4&emsp;&ensp;&nbsp;Making the image a link](11-images#1124making-the-image-a-link)<br>
-&emsp;&ensp;&hairsp;[11.2.5&emsp;&ensp;&nbsp;Using a table to contain an image](11-images#1125using-a-table-to-contain-an-image)<br>
+&emsp;&ensp;&hairsp;[11.2.1&emsp;&ensp;&hairsp;A basic HTML image](11-images#1121a-basic-html-image)<br>
+&emsp;&ensp;&hairsp;[11.2.2&emsp;&ensp;&hairsp;Image size in HTML](11-images#1122image-size-in-html)<br>
+&emsp;&ensp;&hairsp;[11.2.3&emsp;&ensp;&hairsp;Horizontal alignment](11-images#1123horizontal-alignment)<br>
+&emsp;&ensp;&hairsp;[11.2.4&emsp;&ensp;&hairsp;Making the image a link](11-images#1124making-the-image-a-link)<br>
+&emsp;&ensp;&hairsp;[11.2.5&emsp;&ensp;&hairsp;Using a table to contain an image](11-images#1125using-a-table-to-contain-an-image)<br>
 &emsp;&ensp;&hairsp;[11.3&emsp;&emsp;&thinsp;&hairsp;Forcing an image refresh](11-images#113forcing-an-image-refresh)<br>
 &emsp;&ensp;&hairsp;[11.4&emsp;&emsp;&thinsp;&hairsp;Using a spacer image](11-images#114using-a-spacer-image)<br>
 &emsp;&ensp;&hairsp;[11.5&emsp;&emsp;&thinsp;&hairsp;Mermaid diagrams](11.05-images#115mermaid-diagrams)<br>
-&emsp;&ensp;&hairsp;[11.5.1&emsp;&ensp;&nbsp;Inserting a Mermaid diagram](11.05-images#1151inserting-a-mermaid-diagram)<br>
-&emsp;&ensp;&hairsp;[11.5.2&emsp;&ensp;&nbsp;The rendered Mermaid diagram](11.05-images#1152the-rendered-mermaid-diagram)<br>
-&emsp;&ensp;&hairsp;[11.5.3&emsp;&ensp;&nbsp;Supported version of Mermaid](11.05-images#1153supported-version-of-mermaid)<br>
+&emsp;&ensp;&hairsp;[11.5.1&emsp;&ensp;&hairsp;Inserting a Mermaid diagram](11.05-images#1151inserting-a-mermaid-diagram)<br>
+&emsp;&ensp;&hairsp;[11.5.2&emsp;&ensp;&hairsp;The rendered Mermaid diagram](11.05-images#1152the-rendered-mermaid-diagram)<br>
+&emsp;&ensp;&hairsp;[11.5.3&emsp;&ensp;&hairsp;Supported version of Mermaid](11.05-images#1153supported-version-of-mermaid)<br>
 &emsp;&ensp;&hairsp;[11.6&emsp;&emsp;&thinsp;&hairsp;Interactive maps](11.05-images#116interactive-maps)<br>
 &emsp;&ensp;&hairsp;[11.7&emsp;&emsp;&thinsp;&hairsp;3D models](11.05-images#1173d-models)<br>
 </details><!--               🟩🟩🟩 -->
@@ -338,13 +340,12 @@ licence
 &emsp;&ensp;&hairsp;[12.1&emsp;&emsp;&thinsp;&hairsp;A basic table of contents](12-Contents,-collapsible-content-and-footnotes#121a-basic-table-of-contents)<br>
 &emsp;&ensp;&hairsp;[12.2&emsp;&emsp;&thinsp;&hairsp;Understanding the space characters](12-Contents,-collapsible-content-and-footnotes#122understanding-the-space-characters)<br>
 &emsp;&ensp;&hairsp;[12.3&emsp;&emsp;&thinsp;&hairsp;Collapsible content](12-Contents,-collapsible-content-and-footnotes#123collapsible-content)<br>
-&emsp;&ensp;&hairsp;[12.3.1&emsp;&ensp;&nbsp;Defaulting to open](12-Contents,-collapsible-content-and-footnotes#1231defaulting-to-open)<br>
-&emsp;&ensp;&hairsp;[12.3.2&emsp;&ensp;&nbsp;Markdown restrictions](12-Contents,-collapsible-content-and-footnotes#1232markdown-restrictions)<br>
+&emsp;&ensp;&hairsp;[12.3.1&emsp;&ensp;&hairsp;Defaulting to open](12-Contents,-collapsible-content-and-footnotes#1231defaulting-to-open)<br>
+&emsp;&ensp;&hairsp;[12.3.2&emsp;&ensp;&hairsp;Markdown restrictions](12-Contents,-collapsible-content-and-footnotes#1232markdown-restrictions)<br>
 &emsp;&ensp;&hairsp;[12.4&emsp;&emsp;&thinsp;&hairsp;Collapsible TOC](12-Contents,-collapsible-content-and-footnotes#124collapsible-toc)<br>
 &emsp;&ensp;&hairsp;[12.5&emsp;&emsp;&thinsp;&hairsp;TOCs in tables](12-Contents,-collapsible-content-and-footnotes#125tocs-in-tables)<br>
 &emsp;&ensp;&hairsp;[12.6&emsp;&emsp;&thinsp;&hairsp;Footnotes](12-Contents,-collapsible-content-and-footnotes#126footnotes)<br>
 </details><!--               🟩🟩🟩 -->
-
 
 <details><!-- [SECTION 13]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
 <summary><a href="./13-code-fragments">13<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Code fragments</a>
@@ -352,11 +353,11 @@ licence
 
 &emsp;&ensp;&hairsp;[13.1&emsp;&emsp;&thinsp;&hairsp;Inline code](13-code-fragments#131inline-code)<br>
 &emsp;&ensp;&hairsp;[13.2&emsp;&emsp;&thinsp;&hairsp;Code blocks](13-code-fragments#132code-blocks)<br>
-&emsp;&ensp;&hairsp;[13.2.1&emsp;&ensp;&nbsp;Preferred mechanism](13-code-fragments#1321preferred-mechanism-for-code-blocks)<br>
+&emsp;&ensp;&hairsp;[13.2.1&emsp;&ensp;&hairsp;Preferred mechanism](13-code-fragments#1321preferred-mechanism-for-code-blocks)<br>
 &emsp;&ensp;&hairsp;[13.3&emsp;&emsp;&thinsp;&hairsp;Syntax highlighting](13-code-fragments#133syntax-highlighting)<br>
-&emsp;&ensp;&hairsp;[13.3.1&emsp;&ensp;&nbsp;Supported languages](13-code-fragments#1331supported-languages)<br>
+&emsp;&ensp;&hairsp;[13.3.1&emsp;&ensp;&hairsp;Supported languages](13-code-fragments#1331supported-languages)<br>
 &emsp;&ensp;&hairsp;[13.4&emsp;&emsp;&thinsp;&hairsp;HTML code fragments](13-code-fragments#134html-code-fragments)<br>
-&emsp;&ensp;&hairsp;[13.4.1&emsp;&ensp;&nbsp;Converting HTML to code](13-code-fragments#1341converting-html-to-code-fragments)<br>
+&emsp;&ensp;&hairsp;[13.4.1&emsp;&ensp;&hairsp;Converting HTML to code](13-code-fragments#1341converting-html-to-code-fragments)<br>
 </details><!--               🟩🟩🟩 -->
 
 <details><!-- [SECTION 14]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
@@ -369,15 +370,15 @@ licence
 &emsp;&ensp;&hairsp;[14.3&emsp;&emsp;&thinsp;&hairsp;A formula block](14-mathematical-formulae#143a-formula-block)<br>
 &emsp;&ensp;&hairsp;[14.4&emsp;&emsp;&thinsp;&hairsp;Some example formulae](14-mathematical-formulae#144some-example-formulae)<br>
 &emsp;&ensp;&hairsp;[14.5&emsp;&emsp;&thinsp;&hairsp;LaTeX syntax](14-mathematical-formulae#145latex-syntax)<br>
-&emsp;&ensp;&hairsp;[14.5.1&emsp;&ensp;&nbsp;Greek lowercase](14-mathematical-formulae#1451greek-lowercase)<br>
-&emsp;&ensp;&hairsp;[14.5.2&emsp;&ensp;&nbsp;Greek uppercase and Hebrew](14-mathematical-formulae#1452greek-uppercase-variations-and-hebrew)<br>
-&emsp;&ensp;&hairsp;[14.5.3&emsp;&ensp;&nbsp;Mathematical constructions](14-mathematical-formulae#1453mathematical-constructions)<br>
-&emsp;&ensp;&hairsp;[14.5.4&emsp;&ensp;&nbsp;Variable sized delimiters](14-mathematical-formulae#1454variable-sized-delimiters)<br>
-&emsp;&ensp;&hairsp;[14.5.5&emsp;&ensp;&nbsp;Variable sized symbols](14-mathematical-formulae#1455variable-sized-symbols)<br>
-&emsp;&ensp;&hairsp;[14.5.6&emsp;&ensp;&nbsp;Variable sized symbols with limits](14-mathematical-formulae#1456variable-sized-symbols-with-limits)<br>
-&emsp;&ensp;&hairsp;[14.5.7&emsp;&ensp;&nbsp;Standard functions](14-mathematical-formulae#1457standard-functions)<br>
-&emsp;&ensp;&hairsp;[14.5.8&emsp;&ensp;&nbsp;Operators and relational symbols](14-mathematical-formulae#1458operators-and-relational-symbols)<br>
-&emsp;&ensp;&hairsp;[14.5.9&emsp;&ensp;&nbsp;Arrows](14-mathematical-formulae#1459arrows)<br>
+&emsp;&ensp;&hairsp;[14.5.1&emsp;&ensp;&hairsp;Greek lowercase](14-mathematical-formulae#1451greek-lowercase)<br>
+&emsp;&ensp;&hairsp;[14.5.2&emsp;&ensp;&hairsp;Greek uppercase and Hebrew](14-mathematical-formulae#1452greek-uppercase-variations-and-hebrew)<br>
+&emsp;&ensp;&hairsp;[14.5.3&emsp;&ensp;&hairsp;Mathematical constructions](14-mathematical-formulae#1453mathematical-constructions)<br>
+&emsp;&ensp;&hairsp;[14.5.4&emsp;&ensp;&hairsp;Variable sized delimiters](14-mathematical-formulae#1454variable-sized-delimiters)<br>
+&emsp;&ensp;&hairsp;[14.5.5&emsp;&ensp;&hairsp;Variable sized symbols](14-mathematical-formulae#1455variable-sized-symbols)<br>
+&emsp;&ensp;&hairsp;[14.5.6&emsp;&ensp;&hairsp;Variable sized symbols with limits](14-mathematical-formulae#1456variable-sized-symbols-with-limits)<br>
+&emsp;&ensp;&hairsp;[14.5.7&emsp;&ensp;&hairsp;Standard functions](14-mathematical-formulae#1457standard-functions)<br>
+&emsp;&ensp;&hairsp;[14.5.8&emsp;&ensp;&hairsp;Operators and relational symbols](14-mathematical-formulae#1458operators-and-relational-symbols)<br>
+&emsp;&ensp;&hairsp;[14.5.9&emsp;&ensp;&hairsp;Arrows](14-mathematical-formulae#1459arrows)<br>
 &emsp;&ensp;&hairsp;[14.5.10&ensp;&nbsp;&nbsp;Other symbols](14-mathematical-formulae#14510other-symbols)<br>
 &emsp;&ensp;&hairsp;[14.5.11&ensp;&nbsp;&nbsp;Accents](14-mathematical-formulae#14511accents)<br>
 &emsp;&ensp;&hairsp;[14.5.12&ensp;&nbsp;&nbsp;Matrices](14-mathematical-formulae#14512matrices)<br>
@@ -389,25 +390,89 @@ licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[The text command](14-mathematical-formulae#the-text-command)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Font restrictions](14-mathematical-formulae#font-restrictions)<br>
 &emsp;&ensp;&hairsp;[14.6&emsp;&emsp;&thinsp;&hairsp;Abusing LaTeX](14-mathematical-formulae#146abusing-latex)<br>
-&emsp;&ensp;&hairsp;[14.6.1&emsp;&ensp;&nbsp;Changing font colour with LaTeX](14-mathematical-formulae#1461using-latex-to-change-the-font-colour)<br>
-</details><!--               🟩🟩🟩 -->
+&emsp;&ensp;&hairsp;[14.6.1&emsp;&ensp;&hairsp;Changing font colour with LaTeX](14-mathematical-formulae#1461using-latex-to-change-the-font-colour)<br>
+</details><!--               🟩🟩🟩 x1x1x1-->
 
 <details><!-- [SECTION 15]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
 <summary><a href="./15-navigation-bars,-badges-and-buttons">15<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Navigation bars, badges and buttons</a>
 </summary><!-- BLANK LINE BELOW -->
 
 &emsp;&ensp;&hairsp;[15.1&emsp;&emsp;&thinsp;&hairsp;Navigation bars](15-navigation-bars,-badges-and-buttons#151navigation-bars)<br>
-&emsp;&ensp;&hairsp;[15.1.1&emsp;&ensp;&nbsp;Navigation bar practicalities](15-navigation-bars,-badges-and-buttons#1511navigation-bar-practicalities)<br>
+&emsp;&ensp;&hairsp;[15.1.1&emsp;&ensp;&hairsp;Navigation bar practicalities](15-navigation-bars,-badges-and-buttons#1511navigation-bar-practicalities)<br>
 &emsp;&ensp;&hairsp;[15.2&emsp;&emsp;&thinsp;&hairsp;Badges](15-navigation-bars,-badges-and-buttons#152badges)<br>
-&emsp;&ensp;&hairsp;[15.2.1&emsp;&ensp;&nbsp;Creating a badge](15-navigation-bars,-badges-and-buttons#1521creating-a-badge)<br>
-&emsp;&ensp;&hairsp;[15.2.2&emsp;&ensp;&nbsp;Static badge options](15-navigation-bars,-badges-and-buttons#1522static-badge-options)<br>
-&emsp;&ensp;&hairsp;[15.2.3&emsp;&ensp;&nbsp;Dynamic badges](15-navigation-bars,-badges-and-buttons#1523dynamic-badges)<br>
+&emsp;&ensp;&hairsp;[15.2.1&emsp;&ensp;&hairsp;Creating a badge](15-navigation-bars,-badges-and-buttons#1521creating-a-badge)<br>
+&emsp;&ensp;&hairsp;[15.2.2&emsp;&ensp;&hairsp;Static badge options](15-navigation-bars,-badges-and-buttons#1522static-badge-options)<br>
+&emsp;&ensp;&hairsp;[15.2.3&emsp;&ensp;&hairsp;Dynamic badges](15-navigation-bars,-badges-and-buttons#1523dynamic-badges)<br>
 &emsp;&ensp;&hairsp;[15.3&emsp;&emsp;&thinsp;&hairsp;Buttons](15-navigation-bars,-badges-and-buttons#153buttons)<br>
-</details><!--               🟩🟩🟩 x1x1x1-->
+</details><!--               🟩🟩🟩 -->
 
 
+<details><!-- [SECTION 16]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<summary><a href="./16-practicalseries-wiki-conventions">16<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->PracticalSeries Wiki conventions</a>
+</summary><!-- BLANK LINE BELOW -->
 
-
+&emsp;&ensp;&hairsp;[16.1&emsp;&emsp;&thinsp;&hairsp;The PracticalSeries Wiki page](16-practicalseries-wiki-conventions#161the-practicalseries-wiki-page)<br>
+&emsp;&ensp;&hairsp;[16.2&emsp;&emsp;&thinsp;&hairsp;The PracticalSeries folder structure](16-practicalseries-wiki-conventions#162the-practicalseries-folder-structure)<br>
+&emsp;&ensp;&hairsp;[16.2.1&emsp;&ensp;&hairsp;The root folder and home page](16-practicalseries-wiki-conventions#1621the-root-folder-and-home-page)<br>
+&emsp;&ensp;&hairsp;[16.2.2&emsp;&ensp;&hairsp;Leading pages](16-practicalseries-wiki-conventions#1622leading-pages)<br>
+&emsp;&ensp;&hairsp;[16.2.3&emsp;&ensp;&hairsp;.gitkeep files](16-practicalseries-wiki-conventions#1623gitkeep-files)<br>
+&emsp;&ensp;&hairsp;[16.2.4&emsp;&ensp;&hairsp;Folder and Markdown file names](16-practicalseries-wiki-conventions#1624folder-and-markdown-file-names)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Wiki pages that start at a section](16-practicalseries-wiki-conventions#wiki-pages-that-start-at-a-section)<br>
+&emsp;&ensp;&hairsp;[16.3&emsp;&emsp;&thinsp;&hairsp;The page title area](16-practicalseries-wiki-conventions#163the-page-title-area)<br>
+&emsp;&ensp;&hairsp;[16.4&emsp;&emsp;&thinsp;&hairsp;The page heading area](16-practicalseries-wiki-conventions#164the-page-heading-area)<br>
+&emsp;&ensp;&hairsp;[16.4.1&emsp;&ensp;&hairsp;Top of page marker](16-practicalseries-wiki-conventions#1641top-of-page-marker)<br>
+&emsp;&ensp;&hairsp;[16.4.2&emsp;&ensp;&hairsp;Logo image](16-practicalseries-wiki-conventions#1642logo-image)<br>
+&emsp;&ensp;&hairsp;[16.4.3&emsp;&ensp;&hairsp;Web ID badge](16-practicalseries-wiki-conventions#1643web-id-badge)<br>
+&emsp;&ensp;&hairsp;[16.5&emsp;&emsp;&thinsp;&hairsp;Main body area](16.05-practicalseries-wiki-conventions#165main-body-area)<br>
+&emsp;&ensp;&hairsp;[16.5.1&emsp;&ensp;&hairsp;Common page elements](16.05-practicalseries-wiki-conventions#1651common-page-elements)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[End of page marker](16.05-practicalseries-wiki-conventions#end-of-page-marker)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[End of section elements](16.05-practicalseries-wiki-conventions#end-of-section-elements)<br>
+&emsp;&ensp;&hairsp;[16.5.2&emsp;&ensp;&hairsp;Headings](16.05-practicalseries-wiki-conventions#1652headings)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Compensating for number widths](16.05-PracticalSeries-Wiki-conventions#compensating-for-number-widths)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Appendices headings](16.05-PracticalSeries-Wiki-conventions#appendices-headings)<br>
+&emsp;&ensp;&hairsp;[16.5.3&emsp;&ensp;&hairsp;Tables](16.05-PracticalSeries-Wiki-conventions#1653tables)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Links to a table](16.05-PracticalSeries-Wiki-conventions#links-to-a-table)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note on Markdown tables](16.05-PracticalSeries-Wiki-conventions#a-note-on-markdown-tables)<br>
+&emsp;&ensp;&hairsp;[16.5.4&emsp;&ensp;&hairsp;Images](16.05-PracticalSeries-Wiki-conventions#1654images)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Images that open in a new tab](16.05-PracticalSeries-Wiki-conventions#images-that-open-in-a-new-tab)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Double images](16.05-PracticalSeries-Wiki-conventions#double-images)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Links to a figure](16.05-PracticalSeries-Wiki-conventions#links-to-a-figure)<br>
+&emsp;&ensp;&hairsp;[16.5.5&emsp;&ensp;&hairsp;Lists](16.05-PracticalSeries-Wiki-conventions#1655lists)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Common points for all lists](16.05-PracticalSeries-Wiki-conventions#common-points-for-all-lists)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Basic unordered list](16.05-PracticalSeries-Wiki-conventions#ps-basic-unordered-list)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Basic ordered list](16.05-PracticalSeries-Wiki-conventions#ps-basic-ordered-list)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Mixed ordered and unordered lists](16.05-PracticalSeries-Wiki-conventions#ps-mixed-ordered-and-unordered-lists)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Enhanced mixed lists](16.05-PracticalSeries-Wiki-conventions#ps-enhanced-mixed-ordered-and-unordered-lists)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Index list](16.05-PracticalSeries-Wiki-conventions#ps-index-list)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Reverse index list](16.05-PracticalSeries-Wiki-conventions#ps-reverse-index-list)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Index list with text wrap](16.05-PracticalSeries-Wiki-conventions#ps-index-list-with-text-wrap)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Reverse index list with text wrap](16.05-PracticalSeries-Wiki-conventions#ps-reverse-index-list-with-text-wrap)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Indexed, mixed list](16.05-PracticalSeries-Wiki-conventions#ps-indexed-mixed-list)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Reverse indexed, mixed list](16.05-PracticalSeries-Wiki-conventions#ps-reverse-indexed-mixed-list)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Task list](16.05-PracticalSeries-Wiki-conventions#ps-task-list)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Enhanced task list with observations](16.05-PracticalSeries-Wiki-conventions#ps-enhanced-task-list-with-observations)<br>
+&emsp;&ensp;&hairsp;[16.5.6&emsp;&ensp;&hairsp;Code fragments](16.05-PracticalSeries-Wiki-conventions#1656code-fragments)<br>
+&emsp;&ensp;&hairsp;[16.5.7&emsp;&ensp;&hairsp;Formulae](16.05-PracticalSeries-Wiki-conventions#1657formulae)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Standard formulae](16.05-PracticalSeries-Wiki-conventions#ps-standard-formulae)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Alternate  formulae](16.05-PracticalSeries-Wiki-conventions#ps-alternate--formulae)<br>
+&emsp;&ensp;&hairsp;[16.6&emsp;&emsp;&thinsp;&hairsp;Sidebar](16.06-practicalseries-wiki-conventions#166sidebar)<br>
+&emsp;&ensp;&hairsp;[16.6.1&emsp;&ensp;&hairsp;sidebar files and locations](16.06-practicalseries-wiki-conventions#1661names-and-locations-of-the-sidebar-files)<br>
+&emsp;&ensp;&hairsp;[16.6.2&emsp;&ensp;&hairsp;Sidebar title and location badge](16.06-practicalseries-wiki-conventions#1662sidebar-title-and-location-badge)<br>
+&emsp;&ensp;&hairsp;[16.6.3&emsp;&ensp;&hairsp;Navigation bar](16.06-practicalseries-wiki-conventions#1663navigation-bar)<br>
+&emsp;&ensp;&hairsp;[16.6.4&emsp;&ensp;&hairsp;Table of contents](16.06-practicalseries-wiki-conventions#1664table-of-contents)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Unnumbered, non-collapsible TOC](16.06-practicalseries-wiki-conventions#unnumbered-non-collapsible-toc)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Unnumbered, collapsible TOC](16.06-practicalseries-wiki-conventions#unnumbered-collapsible-toc)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Single digit, collapsible TOC](16.06-practicalseries-wiki-conventions#single-digit-chapter-collapsible-toc)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Double digit, collapsible TOC](16.06-practicalseries-wiki-conventions#double-digit-chapter-collapsible-toc)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[TOCs for appendices](16.06-practicalseries-wiki-conventions#tocs-for-appendices)<br>
+&emsp;&ensp;&hairsp;[16.6.5&emsp;&ensp;&hairsp;End of page link](16.06-practicalseries-wiki-conventions#1665end-of-page-link)<br>
+&emsp;&ensp;&hairsp;[16.7&emsp;&emsp;&thinsp;&hairsp;Footer](16.06-practicalseries-wiki-conventions#167footer)<br>
+&emsp;&ensp;&hairsp;[16.7.1&emsp;&ensp;&hairsp;Footer files and locations](16.06-practicalseries-wiki-conventions#1671names-and-locations-of-the-footer-files)<br>
+&emsp;&ensp;&hairsp;[16.7.2&emsp;&ensp;&hairsp;Location badge](16.06-practicalseries-wiki-conventions#1672location-badge)<br>
+&emsp;&ensp;&hairsp;[16.7.3&emsp;&ensp;&hairsp;Navigation bar](16.06-practicalseries-wiki-conventions#1673navigation-bar)<br>
+&emsp;&ensp;&hairsp;[16.7.4&emsp;&ensp;&hairsp;Colophon](16.06-practicalseries-wiki-conventions#1674colophon)<br>
+&emsp;&ensp;&hairsp;[16.7.5&emsp;&ensp;&hairsp;Links and contacts](16.06-practicalseries-wiki-conventions#1675links-and-contacts)<br>
+</details><!--               🟩🟩🟩 16.06-practicalseries-wiki-conventions-->
 
 <table align="center"><tr><!-- 🟣END OF PAG🟣E -->
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
