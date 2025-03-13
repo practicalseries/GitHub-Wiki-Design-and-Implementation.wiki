@@ -4156,7 +4156,64 @@ When expanded, the TOC looks like this:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The appendices TOC is separated from the main TOC with a horizontal bar, the code for this and the top-level collapsible block is:
 
+The Markdown is:
+
+<table name="t-16-46" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<!-- APPENDICES -->
+<hr><!-- SEPARATOR -->
+<details><!-- APPENDICES TOP 🔴🔴🔴 LEVEL COLLAPSE -->
+<summary><a href="./page"><!-- APP TOP LEVEL -->Appendices</a>
+</summary>
+<br><!-- BLANK LINE BELOW -->
+
+
+<!--INDIVIDUAL TOCs FOR EACH APPENDIX GO HERE -->
+
+</details><!-- APPENDICES TOP🟥🟥🟥 LEVEL COLLAPSE -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.46 &mdash; Top level Appendices TOC collapsible block
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
+
+Individual TOCs for each appendix go in the orange area, these are very similar to the Single digit chapter, collapsible TOCs.
+
+The only differences are to do with the spacings. Appendices use a capital letter in place of a chapter number and whereas the numbers (at the reduced size of the sidebar text) are all approximately the same width, the capital letters vary considerably. 
+
+There are some commonalities, the following letters are grouped in matching widths:
+
+<table name="l-16-19" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->A, C, V, R</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->B, K, P, S, T, X, Y, Z</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->D, G, H, N, O, Q, U</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->E, F, L</td></tr>
+<!-- LIST ROW 05  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->I</td></tr>
+<!-- LIST ROW 06  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->J</td></tr>
+<!-- LIST ROW 07  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->M</td></tr>
+<!-- LIST ROW 08  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->W</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="300"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 16.19 &mdash; Letter groups
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 
 
