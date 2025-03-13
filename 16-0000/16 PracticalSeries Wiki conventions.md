@@ -552,7 +552,7 @@ The `alt` text is simply a textual description of what the image shows.
 
 ### 16.4.3<!--  🟥H3🟥--><img width="067" height="1" src="https://psop.uk/wi-s" alt="Spacer">Web ID badge
 
-The Web ID is a right aligned <a href="https://shields.io/">Shields.IO</a> badge (see <a href="5-navigation-bars,-badges-and-buttons#152badges">section&nbsp;15.2</a>):
+The Web ID is a right aligned <a href="https://shields.io/">Shields.IO</a> badge (see <a href="15-navigation-bars,-badges-and-buttons#152badges">section&nbsp;15.2</a>):
 
 The Markdown is:
 
@@ -583,7 +583,7 @@ The Markdown is:
 The Web ID badge is a <a href="https://shields.io/">Shields.IO</a> static badge, the badge image is contained in a 
 `<p align="right">` tag, this forces the badge to appear on the right-hand edge of the page.
 
-The badge itself is within an `<img>` tag that sets the image height to 18 px (slightly smaller than the 20 px default). The badge label is `Web_ID` (the underscore appears as a space, see <a href="5-navigation-bars,-badges-and-buttons#152badges">section&nbsp;15.2</a>), the badge text is `0200--djy` (the double dash is the escape code for a dash, <a href="5-navigation-bars,-badges-and-buttons#152badges">section&nbsp;15.2</a>). Finally, the badge text background is set to the default blue colour.
+The badge itself is within an `<img>` tag that sets the image height to 18 px (slightly smaller than the 20 px default). The badge label is `Web_ID` (the underscore appears as a space, see <a href="15-navigation-bars,-badges-and-buttons#152badges">section&nbsp;15.2</a>), the badge text is `0200--djy` (the double dash is the escape code for a dash, <a href="15-navigation-bars,-badges-and-buttons#152badges">section&nbsp;15.2</a>). Finally, the badge text background is set to the default blue colour.
 
 The Web ID badge text `0200--djy` is in two parts: first a four-digit number, this contains the chapter and section number in the form `ccss` (section number is 00 for the start of a chapter).
 
