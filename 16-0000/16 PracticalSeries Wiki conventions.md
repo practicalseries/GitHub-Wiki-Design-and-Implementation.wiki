@@ -3715,7 +3715,7 @@ The navigation bar has the following appearance:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-This navigation bar is exactly the same as that discussed in <a href="15-navigation-bars,-badges-and-buttons#151navigation-bars"> and I refer you there for the details of its construction.
+This navigation bar is exactly the same as that discussed in <a href="15-navigation-bars,-badges-and-buttons#151navigation-bars">section&nbsp;15.1</a> and I refer you there for the details of its construction.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
