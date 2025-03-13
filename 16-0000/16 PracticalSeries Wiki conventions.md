@@ -4034,7 +4034,6 @@ The following is a worked example for the `02 Cloning a Wiki` page:
 
 To make the list default to open replace `<details>` with `<details open>`.
 
-
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
@@ -4115,7 +4114,7 @@ The following is a worked example for the `15 Navigation bars, badges and button
 &emsp;&ensp;&hairsp;[15.2.2&emsp;&ensp;&nbsp;Static badge options](15-navigation-bars,-badges-and-buttons#1522static-badge-options)<br>
 &emsp;&ensp;&hairsp;[15.2.3&emsp;&ensp;&nbsp;Dynamic badges](15-navigation-bars,-badges-and-buttons#1523dynamic-badges)<br>
 &emsp;&ensp;&hairsp;[15.3&emsp;&emsp;&thinsp;&hairsp;Buttons](15-navigation-bars,-badges-and-buttons#153buttons)<br>
-</details><!--               🟩🟩🟩 x1x1x1-->
+</details><!--               🟩🟩🟩 -->
 
 
 ```
@@ -4126,6 +4125,36 @@ The following is a worked example for the `15 Navigation bars, badges and button
 
 To make the list default to open replace `<details>` with `<details open>`.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>TOCs for appendices<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+TOCs for appendices are contained within an additional collapsible block:
+
+<table name="f-16-28" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-28.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="304" src="./16-0000/02-images/figm-16-28.png" alt="Collapsed appendices TOC">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.28 &mdash; Collapsed appendices TOC
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+When expanded, the TOC looks like this:
+
+<table name="f-16-29" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-29.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="304" src="./16-0000/02-images/figm-16-29.png" alt="Expanded appendices TOC">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.29 &mdash; Expanded appendices TOC
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -4205,3 +4234,4 @@ To make the list default to open replace `<details>` with `<details open>`.
       - [Unnumbered, collapsible TOC     ](#unnumbered-collapsible-toc)
       - [Single digit chapter, collapsible TOC     ](#single-digit-chapter-collapsible-toc)
       - [Double digit chapter, collapsible TOC     ](#double-digit-chapter-collapsible-toc)
+      - [TOCs for appendices     ](#tocs-for-appendices)
