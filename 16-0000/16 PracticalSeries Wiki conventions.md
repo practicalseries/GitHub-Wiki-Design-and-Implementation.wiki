@@ -3691,15 +3691,29 @@ Also on this line is a badge that has the folder name that contains the `_sideba
 <!-- CAPTION TEXT -->Table 16.37 &mdash; Sidebar title and location badge
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-### Wiki contents<img width="107" height="1" src="https://psop.uk/wi-s" alt="Spacer"><!-- 
-LOCATION BADGE --><img height="15px" src="https://img.shields.io/badge/loc-06--0700-808080">
+It is a standard Markdown level 3 title (3 hashes, see <a href="06.10-basic-markdown-and-text-formatting#610headings">section&nbsp;6.10</a>) with the text: `Wiki contents`.
 
+This is followed by spacing image (107 pixels wide by 1 pixel high), see <a href="11-images#114using-a-spacer-image">section&nbsp;11.4</a>. this creates the gap between the title text and pushes the badge to the right-hand side of the sidebar.
 
+The badge is a <a href="https://shields.io/">Shields.IO</a> badge, it has the label `loc` followed by the folder name where the `sidebar.md` file is located, in this case it is the folder `06-0700`, this is written in the badge URL as `06--0700`, the double dash being an escape code to display a single dash, see <a href="5-navigation-bars,-badges-and-buttons#152badges">section&nbsp;15.2</a>. The number `808080` is the light grey background colour for the badge
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 16.6.3<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Navigation bar
 
+The navigation bar has the following appearance:
 
-
+<table name="f-16-19" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-19.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="309" src="./16-0000/02-images/figm-16-19.png" alt="Navigation bar">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.19 &mdash; Navigation bar icons and meaning
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -3767,4 +3781,4 @@ LOCATION BADGE --><img height="15px" src="https://img.shields.io/badge/loc-06--0
   - [16.6Sidebar](#166sidebar)
     - [16.6.1Names and locations of the sidebar filesHeading\_level\_3](#1661names-and-locations-of-the-sidebar-filesheading_level_3)
     - [16.6.2Sidebar title and location badge](#1662sidebar-title-and-location-badge)
-    - [Wiki contents\<!--](#wiki-contents--)
+    - [16.6.3Navigation bar](#1663navigation-bar)
