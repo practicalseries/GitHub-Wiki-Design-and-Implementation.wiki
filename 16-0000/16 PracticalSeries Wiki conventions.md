@@ -3819,7 +3819,7 @@ ${\large \color{#404030}\text{SECTION NAME}}$
 <table name="f-16-22" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-22.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="308" src="./16-0000/02-images/figm-16-22.png" alt="Unnumbered, non-collapsible TOC">
+<!-- FIGURE -->         <img width="306" src="./16-0000/02-images/figm-16-22.png" alt="Unnumbered, non-collapsible TOC">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.22 &mdash; Unnumbered, non-collapsible TOC examples
