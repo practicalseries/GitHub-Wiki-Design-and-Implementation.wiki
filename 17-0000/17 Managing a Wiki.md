@@ -396,22 +396,28 @@ Disallow: /Explodingstuff/
 ```
 </td>
                     </tr>
-<!-- DATA ROW -->   <tr>
-                        <td align="left">Text</td>
-                        <td align="left">Text</td>
-                    </tr>
 <!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
-<!-- CAPTION TEXT -->Table c.n &mdash; Description
+<!-- CAPTION TEXT -->Table 17.1 &mdash; GitHub robots.txt file
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+That said, the GitHub documentations (<a href="https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis">here</a>) says the following:
+
+“Search engines will only index wikis with 500 or more stars that you configure to prevent public editing.”
+I don’t have 500 stars, so I can’t tell if this is true
+
+*“Search engines will only index wikis with 500 or more stars that you configure to prevent public editing.”*
+
+I don’t have 500 stars, so I can’t tell if this is true
+
+I’ve also noted that when I’ve searched for things in the process of writing this, GitHub Wikis tend not to come up in the search results.
+
+Either way, if your Wiki is configured for public editing (see <a href="h01-introducing-the-github-wiki#f-01-02">here</a>) it won’t feature in 
+
+To turn this off, click ${\large \color{#00B050}\langle\text{Settings}\rangle}$ for the repository, select ${\large \color{#00B050}\langle\text{General}\rangle}$ in the left-hand menu bar and then in the Features area (main section) tick the ${\large \color{#00B050}\langle\text{Restrict\ editing...}\rangle}$ box:
 
 
-
-
-
-
-
+GitHub Wikis are definitely searchable from the GitHub search box.
 
 
 
