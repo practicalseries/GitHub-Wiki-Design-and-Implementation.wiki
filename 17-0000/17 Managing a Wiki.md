@@ -240,7 +240,9 @@ Make sure the backup has the <code>.git</code> directory within it
 <a href="./17-0000/02-images/figm-17-03c.png" title="Use ctrl+click to open image in new tab"><img src="./17-0000/02-images/figm-17-03c.png" alt="Git directory"></a>
 </td></tr>
 <!-- LIST ROW 07  --><tr><td valign="top">&#x2466;<!-- 7  --></td>
-    <td><!-- TEXT -->Enter the command:<br>
+    <td><!-- TEXT -->
+
+Enter the command:<br>
     
 ${\large \color{#0050C0}\text{git\ reset\ --hard\ }\color{#C00000}\text{[commitNo]}}$    
     
