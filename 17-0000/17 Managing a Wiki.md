@@ -184,7 +184,7 @@ My thought process was this: I’m never going to wade through 2000 commit point
 To summarise, the process does the following *(I've included this so you know what will happen before you actually do it for real)*:
 
 
-<table name="l-cc-nn" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-17-02" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
     <td><!-- TEXT -->Back up the full Wiki repository, everything, the whole folder including the <code>.git</code> directory. *This is so I can put everything back when I inevitably screw things up*</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
@@ -201,7 +201,7 @@ To summarise, the process does the following *(I've included this so you know wh
     <td><!-- TEXT -->The Wiki now has two commits, the first when it was initially created in GitHub and the second, the finished article</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="798"><sup>
-<!-- CAPTION TEXT --><!-- TEXT -->List c.n &mdash; Reversed, indexed 2-column
+<!-- CAPTION TEXT --><!-- TEXT -->List 17.2 &mdash; Summarising the rebase process
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
@@ -215,7 +215,7 @@ That’s the theory, this is how you do it:
 
 This is the step-by-step guide (with pictures).
 
-<table name="l-16-11" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<table name="l-17-03" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2460;<!-- 1  --></td>
     <td><!-- TEXT -->Commit any outstanding changes to the Wiki repository and synchronise everything with GitHub</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2461;<!-- 2  --></td>
@@ -297,21 +297,13 @@ There are just two commits, the original commit (when the Wiki was created) and 
 
 I.e. all the intervening commits are gone and the Wiki is back in the same state as it was at the final commit before all this started
 </td></tr>
-<!-- LIST ROW 17  --><tr><td valign="top">&#x2470;<!-- 17 --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 18  --><tr><td valign="top">&#x2471;<!-- 18 --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 19  --><tr><td valign="top">&#x2472;<!-- 19 --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 20  --><tr><td valign="top">&#x2473;<!-- 20 --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width=844"><sup>
-<!-- CAPTION TEXT --><!-- TEXT -->List 16.11 &mdash; PS index list with text wrap<
+<!-- CAPTION TEXT --><!-- TEXT -->List 17.3 &mdash; Executing the rebase process
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
-
+***Not nerve wracking at all.***
 
 
 
