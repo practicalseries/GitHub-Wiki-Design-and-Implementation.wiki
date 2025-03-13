@@ -272,9 +272,18 @@ Navigate to the proper repository and paste it in (replacing the <code>Home.md</
 ${\large \color{#C00000}\text{DO\ NOT\ SYNC\ THE\ REPOSITORY\ IF\ PROMPTED\ TO\ DO\ SO}}$
 </td></tr>
 <!-- LIST ROW 13  --><tr><td valign="top">&#x246C;<!-- 13 --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->At this stage, the Wiki on the GitHub site is still as it was, it has a full history of all the commits made. If we were to sync the local repository and GitHub, everything would just be copied back from GitHub and everything would be as it was</td></tr>
 <!-- LIST ROW 14  --><tr><td valign="top">&#x246D;<!-- 14 --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->
+    
+The local repository currently just has two commits (the original one, and the one we have just made by adding all the files back in).
+
+To make those changes permanent, the local Wiki must be pushed to GitHub overwriting what is there. This requires a forced push (i.e. it pushes the changes to GitHub without pulling any existing changes first).
+
+In the terminal, enter the command:
+
+${\large \color{#0050C0}\text{git\ push\ origin\ HEAD\ --force}}$    
+</td></tr>
 <!-- LIST ROW 15  --><tr><td valign="top">&#x246E;<!-- 15 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 16  --><tr><td valign="top">&#x246F;<!-- 16 --></td>
