@@ -154,7 +154,7 @@ I discuss this process in the next section.
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-## 17.2<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Rebasing the Wiki
+## 17.3<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Rebasing the Wiki
 
 **Rebasing scares the shit out of most people, no one really understands it and if you get it wrong you can lose all your stuff.**
 
@@ -179,7 +179,7 @@ My thought process was this: I’m never going to wade through 2000 commit point
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 17.2.1<!--  🟥H3🟥--><img width="072" height="1" src="https://psop.uk/wi-s" alt="Spacer">Summarising the rebase process 
+### 17.3.1<!--  🟥H3🟥--><img width="072" height="1" src="https://psop.uk/wi-s" alt="Spacer">Summarising the rebase process 
 
 To summarise, the process does the following *(I've included this so you know what will happen before you actually do it for real)*:
 
@@ -211,7 +211,7 @@ That’s the theory, this is how you do it:
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-### 17.2.2<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Executing the rebase process
+### 17.3.2<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Executing the rebase process
 
 This is the step-by-step guide (with pictures).
 
@@ -419,35 +419,6 @@ To turn this off, click ${\large \color{#00B050}\langle\text{Settings}\rangle}$ 
 
 GitHub Wikis are definitely searchable from the GitHub search box.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
@@ -457,7 +428,7 @@ GitHub Wikis are definitely searchable from the GitHub search box.
   - [17.1Revision control](#171revision-control)
     - [17.1.1Managing commits](#1711managing-commits)
   - [17.2Finding the first Wiki commit](#172finding-the-first-wiki-commit)
-  - [17.2Rebasing the Wiki](#172rebasing-the-wiki)
-    - [17.2.1Summarising the rebase process](#1721summarising-the-rebase-process)
-    - [17.2.2Executing the rebase process](#1722executing-the-rebase-process)
+  - [17.3Rebasing the Wiki](#173rebasing-the-wiki)
+    - [17.3.1Summarising the rebase process](#1731summarising-the-rebase-process)
+    - [17.3.2Executing the rebase process](#1732executing-the-rebase-process)
   - [17.4Wikis and search engine visibility](#174wikis-and-search-engine-visibility)
