@@ -444,8 +444,46 @@ licence
 </details><!--               🟩🟩🟩 x1x1x1-->
 
 
+<details><!-- [SECTION_NAME] 🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<summary><a href="./16-practicalseries-wiki-conventions">16<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->PracticalSeries Wiki conventions</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[16.1&emsp;&emsp;&thinsp;&hairsp;The PracticalSeries Wiki page](16-practicalseries-wiki-conventions#161the-practicalseries-wiki-page)<br>
+&emsp;&ensp;&hairsp;[16.2&emsp;&emsp;&thinsp;&hairsp;The PracticalSeries folder structure](16-practicalseries-wiki-conventions#162the-practicalseries-folder-structure)<br>
+&emsp;&ensp;&hairsp;[16.2.1&emsp;&ensp;&nbsp;The root folder and home page](16-practicalseries-wiki-conventions#1621the-root-folder-and-home-page)<br>
+&emsp;&ensp;&hairsp;[16.2.2&emsp;&ensp;&nbsp;Leading pages](16-practicalseries-wiki-conventions#1622leading-pages)<br>
+&emsp;&ensp;&hairsp;[16.2.3&emsp;&ensp;&nbsp;.gitkeep files](16-practicalseries-wiki-conventions#1623gitkeep-files)<br>
+&emsp;&ensp;&hairsp;[16.2.4&emsp;&ensp;&nbsp;Folder and Markdown file names](16-practicalseries-wiki-conventions#1624folder-and-markdown-file-names)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Wiki pages that start at a section](16-practicalseries-wiki-conventions#wiki-pages-that-start-at-a-section)<br>
+&emsp;&ensp;&hairsp;[16.3&emsp;&emsp;&thinsp;&hairsp;The page title area](16-practicalseries-wiki-conventions#163the-page-title-area)<br>
+&emsp;&ensp;&hairsp;[16.4&emsp;&emsp;&thinsp;&hairsp;The page heading area](16-practicalseries-wiki-conventions#164the-page-heading-area)<br>
+&emsp;&ensp;&hairsp;[16.4.1&emsp;&ensp;&nbsp;Top of page marker](16-practicalseries-wiki-conventions#1641top-of-page-marker)<br>
+&emsp;&ensp;&hairsp;[16.4.2&emsp;&ensp;&nbsp;Logo image](16-practicalseries-wiki-conventions#1642logo-image)<br>
+&emsp;&ensp;&hairsp;[16.4.3&emsp;&ensp;&nbsp;Web ID badge](16-practicalseries-wiki-conventions#1643web-id-badge)<br>
+
+&emsp;&ensp;&hairsp;[16.5&emsp;&emsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[16.5.1&emsp;&ensp;&nbsp;The root folder and home page](16-practicalseries-wiki-conventions#1621the-root-folder-and-home-page)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+&emsp;&ensp;&hairsp;[16.5.2&emsp;&ensp;&nbsp;Leading pages](16-practicalseries-wiki-conventions#1622leading-pages)<br>
+&emsp;&ensp;&hairsp;[16.6&emsp;&emsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[16.7&emsp;&emsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
 
 
+
+&emsp;&ensp;&hairsp;[00.00&emsp;&ensp;&nbsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[00.0.0&emsp;&ensp;&nbsp;HeadingSecHeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[00.00.0&ensp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[00.00.00&ensp;Heading](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+</details><!--               🟩🟩🟩 -->
+<!--
+16-practicalseries-wiki-conventions
+16.05-practicalseries-wiki-conventions
+16.06-practicalseries-wiki-conventions
+-->
+
+https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/16.05-PracticalSeries-Wiki-conventions_DiskStation_Mar-13-1241-2025_DownloadConflict#1651common-page-elements
 
 
 <hr>
