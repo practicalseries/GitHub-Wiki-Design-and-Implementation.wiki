@@ -1205,7 +1205,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 
 
 > [!NOTE]<!-- NOTE ALERT -->
-> *Sidenotes** and footnotes for reference*
+> *Sidenotes and footnotes for reference*
 
 > [!TIP]<!-- TIP ALERT -->
 > *Advice or guidance for doing something*
