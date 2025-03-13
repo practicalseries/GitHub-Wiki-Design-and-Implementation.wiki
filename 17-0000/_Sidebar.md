@@ -14,6 +14,7 @@
                 <img height="30px" src="https://psop.uk/wi-b"></td>
         <td align="center"><!-- NEXT PAGE -->
                 <img height="30px" src="https://psop.uk/wi-b"></td>
+</tr></table><!-- END OF NAVIGATION BAR -->
 
 <!-- PAGE REFERENCES FOR LINKS
 https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/
