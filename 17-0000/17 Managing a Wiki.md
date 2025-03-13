@@ -232,7 +232,7 @@ Make sure that the folder has a <code>.git</code> directory within it (highlight
 Make sure the backup has the <code>.git</code> directory within it
 </td></tr>
 <!-- LIST ROW 05  --><tr><td valign="top">&#x2464;<!-- 5  --></td>
-    <td><!-- TEXT -->In VS Code, select Terminal and then New Terminal to open the Git terminal Window at the bottom:
+    <td><!-- TEXT -->In VS Code, select Terminal and then New Terminal to open the Git terminal Window at the bottom:<br><br>
 <a href="./17-0000/02-images/figm-17-03b.png" title="Use ctrl+click to open image in new tab"><img src="./17-0000/02-images/figm-17-03b.png" alt="Git directory"></a>   
     </td></tr>
 <!-- LIST ROW 06  --><tr><td valign="top">&#x2465;<!-- 6  --></td>
