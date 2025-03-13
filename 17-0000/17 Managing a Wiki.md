@@ -53,6 +53,36 @@ Don’t think of the Wiki as a development environment where you can create bran
 
 Obviously, more than one person can clone the Wiki and each person can modify bits of it as they like, but there is no structure (like branches) that allows for different development paths or group working. Essentially, you would have to incorporate everybody else’s changes into your cloned copy before pushing your own changes back to GitHub. *It’s a bit of a nightmare.*
 
+The best mechanism for managing a Wiki that I’ve come up with, is to have a single person controlling the Wiki, let’s call them the *“Lead”* (in my case, it is me). 
+
+That person sets up the underlying folder structure and pushes the result to GitHub.
+
+If someone else wants to work on the Wiki, the Lead sets up a new folder in the structure and assigns it to that person, that person can work in that folder (add, delete, change files &c.), but only in that folder (no other part of the Wiki). 
+
+This process is repeated for each person working on the Wiki, the each get their own folder.
+
+When an individual changes a file in their folder and wants to push it to GitHub to test it, they must first pull any other changes made to the Wiki to their local machine. Since all these changes will have been made in other folders (allocated to other people), their will be no impact on the local modified files. The whole lot can then be pushed back to GitHub.
+
+Where common files or files in directories outside an individual’s development folder, these must be managed by the Lead.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
