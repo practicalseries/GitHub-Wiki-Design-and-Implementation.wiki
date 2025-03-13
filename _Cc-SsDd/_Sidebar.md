@@ -444,7 +444,7 @@ licence
 </details><!--               🟩🟩🟩 x1x1x1-->
 
 
-<details><!-- [SECTION_NAME] 🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<details><!-- [SECTION 16]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
 <summary><a href="./16-practicalseries-wiki-conventions">16<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->PracticalSeries Wiki conventions</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -460,7 +460,6 @@ licence
 &emsp;&ensp;&hairsp;[16.4.1&emsp;&ensp;&nbsp;Top of page marker](16-practicalseries-wiki-conventions#1641top-of-page-marker)<br>
 &emsp;&ensp;&hairsp;[16.4.2&emsp;&ensp;&nbsp;Logo image](16-practicalseries-wiki-conventions#1642logo-image)<br>
 &emsp;&ensp;&hairsp;[16.4.3&emsp;&ensp;&nbsp;Web ID badge](16-practicalseries-wiki-conventions#1643web-id-badge)<br>
-
 &emsp;&ensp;&hairsp;[16.5&emsp;&emsp;&thinsp;&hairsp;Main body area](16.05-practicalseries-wiki-conventions#165main-body-area)<br>
 &emsp;&ensp;&hairsp;[16.5.1&emsp;&ensp;&nbsp;Common page elements](16.05-practicalseries-wiki-conventions#1651common-page-elements)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[End of page marker](16.05-practicalseries-wiki-conventions#end-of-page-marker)<br>
@@ -468,7 +467,6 @@ licence
 &emsp;&ensp;&hairsp;[16.5.2&emsp;&ensp;&nbsp;Headings](16.05-practicalseries-wiki-conventions#1652headings)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Compensating for number widths](16.05-PracticalSeries-Wiki-conventions#compensating-for-number-widths)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Appendices headings](16.05-PracticalSeries-Wiki-conventions#appendices-headings)<br>
-
 &emsp;&ensp;&hairsp;[16.5.3&emsp;&ensp;&nbsp;Tables](16.05-PracticalSeries-Wiki-conventions#1653tables)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Links to a table](16.05-PracticalSeries-Wiki-conventions#links-to-a-table)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note on Markdown tables](16.05-PracticalSeries-Wiki-conventions#a-note-on-markdown-tables)<br>
@@ -494,26 +492,26 @@ licence
 &emsp;&ensp;&hairsp;[16.5.7&emsp;&ensp;&nbsp;Formulae](16.05-PracticalSeries-Wiki-conventions#1657formulae)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS standard formulae](16.05-PracticalSeries-Wiki-conventions#ps-standard-formulae)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS alternate  formulae](16.05-PracticalSeries-Wiki-conventions#ps-alternate--formulae)<br>
+&emsp;&ensp;&hairsp;[16.6&emsp;&emsp;&thinsp;&hairsp;Sidebar](16.06-practicalseries-wiki-conventions#166sidebar)<br>
+&emsp;&ensp;&hairsp;[16.6.1&emsp;&ensp;&nbsp;Names and locations of the sidebar files](16.06-practicalseries-wiki-conventions#1661names-and-locations-of-the-sidebar-files)<br>
+&emsp;&ensp;&hairsp;[16.6.2&emsp;&ensp;&nbsp;Sidebar title and location badge](16.06-practicalseries-wiki-conventions#1662sidebar-title-and-location-badge)<br>
+&emsp;&ensp;&hairsp;[16.6.3&emsp;&ensp;&nbsp;Navigation bar](16.06-practicalseries-wiki-conventions#1663navigation-bar)<br>
+&emsp;&ensp;&hairsp;[16.6.4&emsp;&ensp;&nbsp;Table of contents](16.06-practicalseries-wiki-conventions#1664table-of-contents)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Unnumbered, non-collapsible TOC](16.06-practicalseries-wiki-conventions#unnumbered-non-collapsible-toc)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Unnumbered, collapsible TOC](16.06-practicalseries-wiki-conventions#unnumbered-collapsible-toc)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Single digit chapter, collapsible TOC](16.06-practicalseries-wiki-conventions#single-digit-chapter-collapsible-toc)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Double digit chapter, collapsible TOC](16.06-practicalseries-wiki-conventions#double-digit-chapter-collapsible-toc)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[TOCs for appendices](16.06-practicalseries-wiki-conventions#tocs-for-appendices)<br>
+&emsp;&ensp;&hairsp;[16.6.5&emsp;&ensp;&nbsp;End of page link](16.06-practicalseries-wiki-conventions#1665end-of-page-link)<br>
+&emsp;&ensp;&hairsp;[16.7&emsp;&emsp;&thinsp;&hairsp;Footer](16.06-practicalseries-wiki-conventions#167footer)<br>
+&emsp;&ensp;&hairsp;[16.7.1&emsp;&ensp;&nbsp;Names and locations of the footer files](16.06-practicalseries-wiki-conventions#1671names-and-locations-of-the-footer-files)<br>
+&emsp;&ensp;&hairsp;[16.7.2&emsp;&ensp;&nbsp;Location badge](16.06-practicalseries-wiki-conventions#1672location-badge)<br>
+&emsp;&ensp;&hairsp;[16.7.3&emsp;&ensp;&nbsp;Navigation bar](16.06-practicalseries-wiki-conventions#1673navigation-bar)<br>
+&emsp;&ensp;&hairsp;[16.7.4&emsp;&ensp;&nbsp;Colophon](16.06-practicalseries-wiki-conventions#1674colophon)<br>
+&emsp;&ensp;&hairsp;[16.7.5&emsp;&ensp;&nbsp;Links and contacts](16.06-practicalseries-wiki-conventions#1675links-and-contacts)<br>
 
+</details><!--               🟩🟩🟩 16.06-practicalseries-wiki-conventions-->
 
-&emsp;&ensp;&hairsp;[16.6&emsp;&emsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
-&emsp;&ensp;&hairsp;[16.7&emsp;&emsp;&thinsp;&hairsp;HeadingSec](page#heading)<br>
-
-
-
-&emsp;&ensp;&hairsp;[00.00&emsp;&ensp;&nbsp;HeadingSec](page#heading)<br>
-&emsp;&ensp;&hairsp;[00.0.0&emsp;&ensp;&nbsp;HeadingSecHeadingDiv](page#heading)<br>
-&emsp;&ensp;&hairsp;[00.00.0&ensp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
-&emsp;&ensp;&hairsp;[00.00.00&ensp;Heading](page#heading)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
-</details><!--               🟩🟩🟩 -->
-<!--
-16-practicalseries-wiki-conventions
-16.05-practicalseries-wiki-conventions
-16.06-practicalseries-wiki-conventions
--->
-
-https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/16.05-PracticalSeries-Wiki-conventions#compensating-for-number-widths
 
 <hr>
 <hr>
