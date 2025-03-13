@@ -3741,17 +3741,17 @@ Obviously, the TOCs are different for different Wikis, however, the general appe
 
 Each line of the TOC has indentation to separate the chapter/section/division numbers from the text, it can be seen here:
 
-
 <table name="f-16-21" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-21.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="306" src="./16-0000/02-images/figm-16-21.png" alt="TOC indentation">
+<!-- FIGURE -->         <img width="308" src="./16-0000/02-images/figm-16-21.png" alt="TOC indentation">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.21 &mdash; TOC indentation
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The indentations are designed to allow the widest number: `cc.ss.dd`, all with double digits to fit in the gap before the section and division headings. Chapter headings are less indented. The whole thing has a symmetrical and pleasing appearance.
 
 The following Markdown examples cover all the various types of TOC:
 
@@ -3809,9 +3809,43 @@ ${\large \color{#404030}\text{SECTION NAME}}$
                      </sup></th></tr>
 </table>                             <!-- TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+<br><br>
+#### <!--       🟥H4🟥--><u>Unnumbered, non-collapsible TOC<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
+
+<table name="f-16-22" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-22.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="308" src="./16-0000/02-images/figm-16-22.png" alt="Unnumbered, non-collapsible TOC">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.22 &mdash; Unnumbered, non-collapsible TOC examples
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+The Markdown is:
 
 
+<table name="t-16-39" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
+```md
+<!--          [SECTION_NAME] 🟢🟢🟢 UNNUMBERED, NO COLLAPSE -->
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="./page"><!-- HEAD -->Heading_Unnumbered_noCollapse</a>
+<!--                         🟩🟩🟩 -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.39 &mdash; TOC entry: unnumbered, non-collapsible
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -3894,3 +3928,4 @@ ${\large \color{#404030}\text{SECTION NAME}}$
     - [16.6.2Sidebar title and location badge](#1662sidebar-title-and-location-badge)
     - [16.6.3Navigation bar](#1663navigation-bar)
     - [16.6.4Table of contents](#1664table-of-contents)
+      - [Unnumbered, non-collapsible TOC     ](#unnumbered-non-collapsible-toc)
