@@ -3619,7 +3619,7 @@ It is made up of five parts:
 <!-- LIST ROW 05  --><tr><td valign="top">&#x277A;<!-- 5  --></td>
     <td><!-- TEXT -->A link to the bottom of the page (end of page link)</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- LIST WIDTH -->         <th align="left" width="348"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 16.17 &mdash; Sidebar components
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
