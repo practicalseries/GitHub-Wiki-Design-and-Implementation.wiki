@@ -65,9 +65,25 @@ When an individual changes a file in their folder and wants to push it to GitHub
 
 Where common files or files in directories outside an individual’s development folder, these must be managed by the Lead.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+### 17.1.1<!--  🟥H3🟥--><img width="074" height="1" src="https://psop.uk/wi-s" alt="Spacer">Managing commits
 
+When I first started writing a Wiki, I was meticulous about commit messages *(as I am with a proper repository)*, it rapidly dawned on me that this was a pointless exercise.
 
+This is a screen shot of part of my modification history for this Wiki:
+
+<table name="f-17-01" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./17-0000/02-images/figm-17-01.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./17-0000/02-images/figm-17-01.png" alt="Wiki development revisions">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 17.1 &mdash; Wiki development revisions
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
