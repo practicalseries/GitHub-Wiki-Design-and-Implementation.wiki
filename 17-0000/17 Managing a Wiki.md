@@ -189,7 +189,7 @@ To summarise, the process does the following *(I've included this so you know wh
     <td><!-- TEXT -->Back up the full Wiki repository, everything, the whole folder including the <code>.git</code> directory. *This is so I can put everything back when I inevitably screw things up*</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
     <td><!-- TEXT -->Rebase the Wiki repository back to the very first commit. This deletes everything in the repository <em>(all the work you have done, all the intervening commits, everything &mdash; all gone)</em></td></tr>
-<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
+<!-- LIST ROW 03  --><tr><td valign="top" height="61">&#x2778;<!-- 3  --></td>
     <td><!-- TEXT -->${\huge \color{#C00000}\text{It’s\ at\ this\ point\ you\ start\ panicking.\ Never\ fear,\ hold\ your\ nerve}}$</td></tr>
 <!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
     <td><!-- TEXT -->From the backup (step 1), copy everything <strong>except</strong> the <code>.git</code> directory and paste it into the (now empty) Wiki folder <em>(if you were to copy the .git directory you would just put the re-pository back to where it was)</em></td></tr>
