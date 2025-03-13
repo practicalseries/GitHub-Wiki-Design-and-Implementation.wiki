@@ -3737,12 +3737,26 @@ The table of contents is the same for every sidebar (they all have a full table 
 
 The chapter 1 TOC is open *(collapsible arrow pointing down)*, all other chapter TOCs are closed (collapsible arrow pointing right).
 
-Obviously, the TOCs are different for different Wikis, however, the general appearance of the TOCs is consistent, the heading text all lines up for example.
+Obviously, the TOCs are different for different Wikis, however, the general appearance of the TOC is consistent, the heading text all lines up for example.
 
-The following Markdown is for various different types of TOC:
+The following Markdown examples cover all the various types of TOC:
 
+<table name="l-16-18" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
+    <td><!-- TEXT -->Unnumbered heading without collapsible content (like <code>Home</code> and <code>CaseNotes</code> in the above image)</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
+    <td><!-- TEXT -->Unnumbered, collapsible TOC (like <code>Licence</code> in the above image)</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
+    <td><!-- TEXT -->Single digit chapter, collapsible (like chapter 1 in the above image)</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
+    <td><!-- TEXT -->Double digit chapter, collapsible (as above but with at two-digit chapter number)</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 16.18 &mdash; Types of TOC
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
-
+Taking each in turn:
 
 
 
