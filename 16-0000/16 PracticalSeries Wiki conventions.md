@@ -3708,7 +3708,7 @@ The navigation bar has the following appearance:
 <table name="f-16-19" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-19.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="309" src="./16-0000/02-images/figm-16-19.png" alt="Navigation bar">
+<!-- FIGURE -->         <img width="292" src="./16-0000/02-images/figm-16-19.png" alt="Navigation bar">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.19 &mdash; Navigation bar icons and meaning
