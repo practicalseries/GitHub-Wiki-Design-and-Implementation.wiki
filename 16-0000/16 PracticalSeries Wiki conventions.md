@@ -3715,6 +3715,54 @@ The navigation bar has the following appearance:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+This navigation bar is exactly the same as that discussed in <a href="15-navigation-bars,-badges-and-buttons#151navigation-bars"> and I refer you there for the details of its construction.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 16.6.4<!--  🟥H3🟥--><img width="067" height="1" src="https://psop.uk/wi-s" alt="Spacer">Table of contents
+
+The table of contents is the same for every sidebar (they all have a full table of contents for every page in the Wiki). The only difference being that the TOC associated with the chapter of the current page is shown opened, this is the sidebar TOC for chapter 1:
+
+<table name="f-16-20" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-20.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="292" src="./16-0000/02-images/figm-16-20.png" alt="Sidebar TOC">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.20 &mdash; Sidebar TOC
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+The chapter 1 TOC is open *(collapsible arrow pointing down)*, all other chapter TOCs are closed (collapsible arrow pointing right).
+
+Obviously, the TOCs are different for different Wikis, however, the general appearance of the TOCs is consistent, the heading text all lines up for example.
+
+The following Markdown is for various different types of TOC:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -3782,3 +3830,4 @@ The navigation bar has the following appearance:
     - [16.6.1Names and locations of the sidebar filesHeading\_level\_3](#1661names-and-locations-of-the-sidebar-filesheading_level_3)
     - [16.6.2Sidebar title and location badge](#1662sidebar-title-and-location-badge)
     - [16.6.3Navigation bar](#1663navigation-bar)
+    - [16.6.4Table of contents](#1664table-of-contents)
