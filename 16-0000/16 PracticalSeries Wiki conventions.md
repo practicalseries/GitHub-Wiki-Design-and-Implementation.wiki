@@ -3762,8 +3762,8 @@ In all these examples the following definitions are applied
 
 <table name="t-16-38" align="center"><!-- TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- HEADER ROW --> <tr>
-                        <th width="400" align="center">Item</th>
-                        <th width="400" align="center">Definition</th>
+                        <th width="200" align="center">Item</th>
+                        <th width="500" align="center">Definition</th>
                     </tr>
 <!-- DATA ROW -->   <tr>
                         <td align="left">
