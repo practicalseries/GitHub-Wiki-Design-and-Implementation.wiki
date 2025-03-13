@@ -4440,34 +4440,24 @@ The PracticalSeries footer is primarily a navigation bar *(identical to that isn
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+It is made up of four parts:
+
 <table name="l-16-20" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
 <!-- LIST ROW 01  --><tr><td valign="top">&#x25CF;</td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->Location badge</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x25CF;</td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->Navigation bar</td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x25CF;</td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->Colophon</td></tr>
 <!-- LIST ROW 04  --><tr><td valign="top">&#x25CF;</td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 05  --><tr><td valign="top">&#x25CF;</td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 06  --><tr><td valign="top">&#x25CF;</td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 07  --><tr><td valign="top">&#x25CF;</td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 08  --><tr><td valign="top">&#x25CF;</td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 09  --><tr><td valign="top">&#x25CF;</td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 10  --><tr><td valign="top">&#x25CF;</td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->Links and contacts</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="798"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 16.20 &mdash; Footer components
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
-
+Each of these is examined in turn in the following sections.
 
 ### 16.7.1<!--  🟥H3🟥--><img width="070" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 
