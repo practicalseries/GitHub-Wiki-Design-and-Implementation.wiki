@@ -4420,7 +4420,7 @@ The code is:
 <!-- CAPTION TEXT -->Table 16.48 &mdash; End of page link
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-It requires the end of page anchor point to be the last thing on the associated Wiki page, see <a href="pagennn#idxxx">section&nbsp;16.5.1</a.
+It requires the end of page anchor point to be the last thing on the associated Wiki page, see <a href="pagennn#idxxx">section&nbsp;16.5.1</a>.
 
 
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
