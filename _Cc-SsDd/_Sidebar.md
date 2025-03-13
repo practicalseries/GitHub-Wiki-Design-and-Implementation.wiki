@@ -476,22 +476,22 @@ licence
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Links to a figure](16.05-PracticalSeries-Wiki-conventions#links-to-a-figure)<br>
 &emsp;&ensp;&hairsp;[16.5.5&emsp;&ensp;&nbsp;Lists](16.05-PracticalSeries-Wiki-conventions#1655lists)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Common points for all lists](16.05-PracticalSeries-Wiki-conventions#common-points-for-all-lists)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS basic unordered list](16.05-PracticalSeries-Wiki-conventions#ps-basic-unordered-list)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS basic ordered list](16.05-PracticalSeries-Wiki-conventions#ps-basic-ordered-list)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS mixed ordered and unordered lists](16.05-PracticalSeries-Wiki-conventions#ps-mixed-ordered-and-unordered-lists)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS enhanced mixed ordered and unordered lists](16.05-PracticalSeries-Wiki-conventions#ps-enhanced-mixed-ordered-and-unordered-lists)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS index list](16.05-PracticalSeries-Wiki-conventions#ps-index-list)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS reverse index list](16.05-PracticalSeries-Wiki-conventions#ps-reverse-index-list)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS index list with text wrap](16.05-PracticalSeries-Wiki-conventions#ps-index-list-with-text-wrap)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS reverse index list with text wrap](16.05-PracticalSeries-Wiki-conventions#ps-reverse-index-list-with-text-wrap)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS indexed, mixed list](16.05-PracticalSeries-Wiki-conventions#ps-indexed-mixed-list)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS reverse indexed, mixed list](16.05-PracticalSeries-Wiki-conventions#ps-reverse-indexed-mixed-list)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS task list](16.05-PracticalSeries-Wiki-conventions#ps-task-list)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS enhanced task list with observations](16.05-PracticalSeries-Wiki-conventions#ps-enhanced-task-list-with-observations)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Basic unordered list](16.05-PracticalSeries-Wiki-conventions#ps-basic-unordered-list)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Basic ordered list](16.05-PracticalSeries-Wiki-conventions#ps-basic-ordered-list)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Mixed ordered and unordered lists](16.05-PracticalSeries-Wiki-conventions#ps-mixed-ordered-and-unordered-lists)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Enhanced mixed ordered and unordered lists](16.05-PracticalSeries-Wiki-conventions#ps-enhanced-mixed-ordered-and-unordered-lists)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Index list](16.05-PracticalSeries-Wiki-conventions#ps-index-list)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Reverse index list](16.05-PracticalSeries-Wiki-conventions#ps-reverse-index-list)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Index list with text wrap](16.05-PracticalSeries-Wiki-conventions#ps-index-list-with-text-wrap)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Reverse index list with text wrap](16.05-PracticalSeries-Wiki-conventions#ps-reverse-index-list-with-text-wrap)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Indexed, mixed list](16.05-PracticalSeries-Wiki-conventions#ps-indexed-mixed-list)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Reverse indexed, mixed list](16.05-PracticalSeries-Wiki-conventions#ps-reverse-indexed-mixed-list)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Task list](16.05-PracticalSeries-Wiki-conventions#ps-task-list)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Enhanced task list with observations](16.05-PracticalSeries-Wiki-conventions#ps-enhanced-task-list-with-observations)<br>
 &emsp;&ensp;&hairsp;[16.5.6&emsp;&ensp;&nbsp;Code fragments](16.05-PracticalSeries-Wiki-conventions#1656code-fragments)<br>
 &emsp;&ensp;&hairsp;[16.5.7&emsp;&ensp;&nbsp;Formulae](16.05-PracticalSeries-Wiki-conventions#1657formulae)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS standard formulae](16.05-PracticalSeries-Wiki-conventions#ps-standard-formulae)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[PS alternate  formulae](16.05-PracticalSeries-Wiki-conventions#ps-alternate--formulae)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Standard formulae](16.05-PracticalSeries-Wiki-conventions#ps-standard-formulae)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Alternate  formulae](16.05-PracticalSeries-Wiki-conventions#ps-alternate--formulae)<br>
 &emsp;&ensp;&hairsp;[16.6&emsp;&emsp;&thinsp;&hairsp;Sidebar](16.06-practicalseries-wiki-conventions#166sidebar)<br>
 &emsp;&ensp;&hairsp;[16.6.1&emsp;&ensp;&nbsp;Names and locations of the sidebar files](16.06-practicalseries-wiki-conventions#1661names-and-locations-of-the-sidebar-files)<br>
 &emsp;&ensp;&hairsp;[16.6.2&emsp;&ensp;&nbsp;Sidebar title and location badge](16.06-practicalseries-wiki-conventions#1662sidebar-title-and-location-badge)<br>
