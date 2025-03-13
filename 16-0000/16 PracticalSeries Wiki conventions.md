@@ -3828,7 +3828,6 @@ ${\large \color{#404030}\text{SECTION NAME}}$
 
 The Markdown is:
 
-
 <table name="t-16-39" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
                     </sup></th></tr>
@@ -3847,7 +3846,26 @@ The Markdown is:
 <!-- CAPTION TEXT -->Table 16.39 &mdash; TOC entry: unnumbered, non-collapsible
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
+The following is a worked example for the `home` page:
 
+
+<table name="t-16-40" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+<!--          [CASENOTES]    🟢🟢🟢 UNNUMBERED, NO COLLAPSE -->
+&emsp;&emsp;&ensp;&thinsp;&hairsp;<a href="casenotes"><!-- HEAD -->CaseNotes</a>
+<!--                         🟩🟩🟩 -->
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.40 &mdash; TOC entry: unnumbered, non-collapsible example
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
