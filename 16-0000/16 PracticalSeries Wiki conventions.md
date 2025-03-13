@@ -4422,7 +4422,54 @@ The code is:
 
 It requires the end of page anchor point to be the last thing on the associated Wiki page, see <a href="pagennn#idxxx">section&nbsp;16.5.1</a>.
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+## 16.7<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Footer
+
+The PracticalSeries footer is primarily a navigation bar *(identical to that isn the sidebar)*, a colophon and a list of contacts and web links. It looks like this:
+
+<table name="f-16-31" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-31.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="305" src="./16-0000/02-images/figm-16-31.png" alt="End of page link">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.31 &mdash; PracticalSeries footer format
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
+
+<table name="l-16-20" align="center">   <!-- LIST START🔽🔽(BLANK LINE ABOVE) -->
+<!-- LIST ROW 01  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 02  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 03  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 04  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 05  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 06  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 07  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 08  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 09  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- LIST ROW 10  --><tr><td valign="top">&#x25CF;</td>
+    <td><!-- TEXT -->MainPoint</td></tr>
+<!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
+<!-- LIST WIDTH -->         <th align="left" width="798"><sup>
+<!-- CAPTION TEXT --><!-- TEXT -->List 16.20 &mdash; Footer components
+                           </sup></th></tr>
+</table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
+
+
+
+### 16.7.1<!--  🟥H3🟥--><img width="070" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 
 
 
@@ -4524,3 +4571,5 @@ It requires the end of page anchor point to be the last thing on the associated 
       - [Double digit chapter, collapsible TOC     ](#double-digit-chapter-collapsible-toc)
       - [TOCs for appendices     ](#tocs-for-appendices)
     - [16.6.5End of page link](#1665end-of-page-link)
+  - [16.7Footer](#167footer)
+    - [16.7.1Heading\_level\_3](#1671heading_level_3)
