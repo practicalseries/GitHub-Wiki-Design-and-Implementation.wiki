@@ -61,7 +61,7 @@ If someone else wants to work on the Wiki, the Lead sets up a new folder in the 
 
 This process is repeated for each person working on the Wiki, the each get their own folder.
 
-When an individual changes a file in their folder and wants to push it to GitHub to test it, they must first pull any other changes made to the Wiki to their local machine. Since all these changes will have been made in other folders (allocated to other people), their will be no impact on the local modified files. The whole lot can then be pushed back to GitHub.
+When an individual changes a file in their folder and wants to push it to GitHub to test it, they must first pull any other changes made to the Wiki to their local machine. Since all these changes will have been made in other folders (allocated to other people), there will be no impact on the local modified files. The whole lot can then be pushed back to GitHub.
 
 Where common files or files in directories outside an individual’s development folder, these must be managed by the Lead.
 
@@ -85,19 +85,60 @@ This is a screen shot of part of my modification history for this Wiki:
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+There are pages of it. At the time of writing I’d made 2,229 commits to the Wiki and they all had the same commit message:
+
+&emsp;&emsp;&emsp;🚧 Wiki construction — initial development
+
+While you are developing a Wiki, there is absolutely no point in trying to record changes or manage the revisions in anyway. Think how many changes you make to a Word document, spelling mistakes, changing an image, updating the contents and links, not to mention incorporating comments from other people.
+
+There are thousands of changes and not much point in trying to explain each one, at best you enter commit message such as: *“typographical corrections”, “incorporated comments from MG”* &c. Such commit messages do not impart much information. 
+
+The only useful information for previous commits is the date of the commit. Along the lines of: *“I’m pretty sure that section was OK last Tuesday, let’s load that one and see what I screwed up in the meantime”*.
+
+It’s different once the Wiki is complete, reviewed and published. At that point, changes will be fewer and probably associated with a revision of a particular section &c. Under these circumstances more meaningful commits may be a practical option.
+
+**Until then don’t worry about commit messages.**
+
+In VS Code, with Source Control active, there is a list of the most recent commits in the left-pane. If you right-click one of these messages you can copy the commit message and just paste it into the commit box at the top and then commit the changes. It's an easy way to re-use the same commit message.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 17.2<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Finding the first Wiki commit
+
+GitHub can display the history of any Wiki page (this was discussed in <a href="01-introducing-the-github-wiki#141viewing-a-wiki-page-history">section&nbsp;1.4.1</a>). Broadly, go to the Wiki page you want to see the history of and click the revisions link (this is in the title area of the page, just below the title text).
+
+This is the current history for the Home page of this repository:
+
+<table name="f-17-02" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./17-0000/02-images/figm-17-02.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./17-0000/02-images/figm-17-02.png" alt="Wiki page revision">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 17.2 &mdash; Wiki page revision
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
+As was said in <a href="01-introducing-the-github-wiki#141viewing-a-wiki-page-history">section&nbsp;1.4.1</a>, this history isn’t particularly useful, for a start you cannot see the complete history for the whole Wiki, just a page at a time.
 
+The only practical use for the GitHub Wiki history is for finding the first commit number for the Wiki. This is only needed if you rebase the Wiki to get rid of all the commits that accrue in the creation process (this is discussed in detail in the next section).
 
+To find the first commit for the repository, go to the Home page of the Wiki and click the revisions link at the top-left of the page to open the history page (shown above).
 
+Scroll to the bottom of the page and keep clicking Older until you get to the oldest commit:
 
-
-
-
-
-
-
-
+<table name="f-17-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./17-0000/02-images/figm-17-03.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="850" src="./17-0000/02-images/figm-17-03.png" alt="Wiki first commit">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 17.3 &mdash; Wiki first commit
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
