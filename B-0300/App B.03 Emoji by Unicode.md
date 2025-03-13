@@ -1,17 +1,15 @@
-<a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
+<a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
 
-<!-- PAL LOGO AND WEB ID START-->
-<img width="896px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/ps-github-wiki-logo.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-B--03--dkg-blue.svg"></p>
-<!-- PAL LOGO AND WEB ID END-->
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-B03--ecm-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
-## B.3.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;<!-- H2 -->Full list of all emoji characters by Unicode value
+## B.3<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Full list of all emoji characters by Unicode value
 
 This is a full list of all emojis available to GitHub Wiki pages. 
 
 This page shows a full list of emojis in a single table arranged by ascending  order of the leading Unicode character number.
 
-To see the emojis organised by category, see [Section B.1](App-B-Emoji-list).
+To see the emojis organised by category, see [dection B.1](App-B-Emoji-list#b1emojis-a-brief-explanation).
 
 The number shown under the emoji *(in the Emoji column of the tables)* refers to the Unicode emoji number (listed here https://unicode.org/emoji/charts/full-emoji-list.html). These are assign by the Unicode Consortium and form an index of all emojis. 
 
@@ -19,7 +17,7 @@ At the time of writing (October 2024), there were **1910** emojis in the list.
 
 All the data in this table is available as an Excel spread sheet *(for convenience)*. Download it here:
 
-&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/B-0000/04-data/emoji_data.xlsx" download>Emoji data spread sheet — click to download</a>
+&emsp;&emsp;&emsp;<a href="../B-0000/04-data/emoji_data.xlsx">Emoji data spread sheet — click to download</a>
 <br><br>
 
 |Emoji<br>No.|Short&nbsp;Name (gitHub<br>Short Name (Unicode CDLR)|Esc code (Dec)<br>Esc Code (Hex)|
@@ -1934,8 +1932,8 @@ All the data in this table is available as an Excel spread sheet *(for convenien
 |🫷<br>179|GitHub: `:leftwards_pushing_hand:`<br>CLDR:&emsp;`leftwards pushing hand`|<sub>&amp;#129783;</sub><br><sup>&amp;#x1FAF7;</sup>|
 |🫸<br>180|GitHub: `:rightwards_pushing_hand:`<br>CLDR:&emsp;`rightwards pushing hand`|<sub>&amp;#129784;</sub><br><sup>&amp;#x1FAF8;</sup>|
 
+<br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
 
-
-<br><br><!--END OF PAGE PADDING -->
-<hr><!-- BOTTOM LINE (END OF PAGE) -->
-<a name="idend"></a><!-- END OF PAGE IDENTIFIER -->
+- [B.3Full list of all emoji characters by Unicode value](#b3full-list-of-all-emoji-characters-by-unicode-value)
