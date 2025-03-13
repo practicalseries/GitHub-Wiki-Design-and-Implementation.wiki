@@ -252,11 +252,14 @@ ${\large \color{#0050C0}\text{git\ reset\ --hard\ dd06e43}}$<br><br>
 <a href="./17-0000/02-images/figm-17-03d.png" title="Use ctrl+click to open image in new tab"><img src="./17-0000/02-images/figm-17-03d.png" alt="Git directory"></a>
     </td></tr>
 <!-- LIST ROW 08  --><tr><td valign="top">&#x2467;<!-- 8  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->The repository now only has the single Home.md file within it (everything else has gone)<br><br>
+<a href="./17-0000/02-images/figm-17-03e.png" title="Use ctrl+click to open image in new tab"><img src="./17-0000/02-images/figm-17-03e.png" alt="Git directory"></a></td></tr>
 <!-- LIST ROW 09  --><tr><td valign="top">&#x2468;<!-- 9  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->Now go to the backup created in step &#x2463; and select everything apart from the <code>.git</code> directory<br><br>
+<a href="./17-0000/02-images/figm-17-03f.png" title="Use ctrl+click to open image in new tab"><img src="./17-0000/02-images/figm-17-03f.png" alt="Git directory"></a></td></tr>
 <!-- LIST ROW 10  --><tr><td valign="top">&#x2469;<!-- 10 --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->Copy the selection <strong>(everything but the <code>.git</code> directory)</strong> from the backup.<br><br>    
+Navigate to the proper repository and paste it in (replacing the <code>Home.md</code> file in the process)</td></tr>
 <!-- LIST ROW 11  --><tr><td valign="top">&#x246A;<!-- 11 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 12  --><tr><td valign="top">&#x246B;<!-- 12 --></td>
