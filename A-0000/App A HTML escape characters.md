@@ -1,19 +1,17 @@
-<a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
+<a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
 
-<!-- PAL LOGO AND WEB ID START-->
-<img width="896px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/ps-github-wiki-logo.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-A--00--djd-blue.svg"></p>
-<!-- PAL LOGO AND WEB ID END-->
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-A00--ecm-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
-# A.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H1 -->Unicode and HTML escape characters
+# A<!--         🟥H1🟥--><img width="097" height="1" src="https://psop.uk/wi-s" alt="Spacer">Unicode and HTML escape characters
 
-The following is a list of common Unicode characters *(to a point, there are 155 thousand of them)* and all the HTML escape sequences. I think this is a complete list of HTML escape sequences.
+This appendix contains a full list of all the HTML escape sequences for reserved (and non-keyboard) characters.
 
-All numberes are given in both in decimal and hexadecimal and all work in GitHub Markdown files and WIki pages.
+All numberes are given in both in decimal and hexadecimal and all work in GitHub Markdown files and Wiki pages.
 
 All the data in this table is available as an Excel spread sheet *(for convenience)*. Download it here:
 
-&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/A-0000/04-data/html_escape_codes.xlsx" download>HTML escape code data spread sheet — click to download</a>
+&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/A-0000/04-data/html_escape_codes.xlsx">HTML escape code data spread sheet — click to download</a>
 
 <br><br>
 |Unicode&nbsp;(dec)<br>Unicode (hex)|Symbol|HTML|Escape&nbsp;(dec)<br>Escape (hex)|Description|
@@ -551,6 +549,6 @@ All the data in this table is available as an Excel spread sheet *(for convenien
 
 I'm not sure why the north west and south east arrows are in blue &mdash; GitHub
 
-<br><br><!--END OF PAGE PADDING -->
-<hr><!-- BOTTOM LINE (END OF PAGE) -->
-<a name="idend"></a><!-- END OF PAGE IDENTIFIER -->
+<br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->

@@ -1,11 +1,9 @@
-<a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
+<a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
 
-<!-- PAL LOGO AND WEB ID START-->
-<img width="896px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/ps-github-wiki-logo.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-B--00--dkg-blue.svg"></p>
-<!-- PAL LOGO AND WEB ID END-->
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-B00--ecm-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
-# B.&emsp;&emsp;&ensp;&nbsp;&thinsp;<!-- H1 -->Full list of all emoji characters
+# A<!--         🟥H1🟥--><img width="097" height="1" src="https://psop.uk/wi-s" alt="Spacer">Full list of all emoji characters
 
 This is a full list of all Unicode emojis. It is specifically orientated towards GitHub and lists all emojis available to GitHub Markdown and Wiki pages. 
 
@@ -17,9 +15,11 @@ All the data in these tables is available as an Excel spread sheet *(for conveni
 
 &emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/B-0000/04-data/emoji_data.xlsx" download>Emoji data spread sheet — click to download</a>
 
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-## B.1.&ensp;&emsp;&emsp;&ensp;&emsp14;&emsp13;<!-- H2 -->Emojis, a brief explanation
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## B.1<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Emojis, a brief explanation
 
 Emojis and emoticons are pictograms that can be embedded in text to convey some form of emotion, smiley face symbols, that sort of thing. They are popular with teenagers and the intellectually challenged.
 
@@ -27,9 +27,11 @@ GitHub supports a full set of Unicode emojis and these can be pasted directly in
 
 Examining each in turn:
 
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### B.1.1&emsp;&emsp;&emsp;&emsp;&nbsp;<!-- H3 -->Emoji short names
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### B.1.1<!--   🟥H3🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">Emoji short names
 
 There is a standard version of the short names that can be used for emojis, these are managed by the Unicode CLDR (Common Locale Data Repository): https://cldr.unicode.org/. This provides a full list of all emoji characters, their Unicode character (or string of characters) and the formal short form name, the list is available here: https://unicode.org/emoji/charts/full-emoji-list.html.
 
@@ -41,21 +43,26 @@ The problem with this approach is that GitHub in its wisdom decided not to use t
 
 For completeness, the following tables show both the GitHub short name and the standardised CDLR short name.
 
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### B.1.2&emsp;&emsp;&emsp;&numsp;&numsp;<!-- H3 -->Emoji escape codes
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### B.1.2<!--   🟥H3🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">Emoji escape codes
 
 Most emojis are a single Unicode character. Unicode characters are listed in the form `U+HHHHH` where `HHHHH` is the character number in hexadecimal form; `U+1F600` is the standard smiley face emoji 😀. The number following the `U+` can be used directly in a hexadecimal escape code, Unicode character `U+1F600` has the hexadecimal escape code `&#x1F600;`. It can also be given in a decimal escape code format `&#128512;`.
 
 GitHub supports all these escape codes in either decimal format or hexadecimal format, both versions are included in the follow-ing tables.
 
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### B.1.3&emsp;&emsp;&emsp;&numsp;&numsp;<!-- H3 -->Emoji variations
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### B.1.3<!--   🟥H3🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">Emoji variations
 
 Most emojis are a single Unicode character; however, there are emojis made up of several Unicode characters, these additional characters modify the original emoji to change some aspect of it (commonly used to change skin tone &c.).
 
 For example, the emoji `:face_in_clouds:` (it looks like this: 😶‍🌫️) has the escape code: `&#x1F636;&#x200D;&#x1F32B;&#xFE0F;`.
+
 The escape code here is made up of four Unicode characters: 
 
 &emsp;&emsp;&emsp;`&#x1F636;` Face without mouth (&#x1F636;)<br>
@@ -69,17 +76,21 @@ In most cases short names have been assigned to these combinations.
 
 In the current list of emojis, no emoji has more than eight Unicode characters in its definition.
 
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-### B.1.4&emsp;&emsp;&emsp;&numsp;&numsp;<!-- H3 -->Emoji numbers
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### B.1.4<!--   🟥H3🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">Emoji numbers
 
 The number shown under the emoji *(in the Emoji column of the tables)* refers to the Unicode emoji number (listed here https://unicode.org/emoji/charts/full-emoji-list.html). These are assign by the Unicode Consortium and form an index of all emojis. 
 
 At the time of writing (October 2024), there were **1910** emojis in the list.
 
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-## B.2.&ensp;&emsp;&emsp;&ensp;&puncsp;&thinsp;<!-- H2 -->Full list of emojis by category
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## B.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Full list of emojis by category
 
 This is a full list of all Unicode emojis along with the short names (both Unicode CLDR and GitHub). All emojis are shown with both deciaml and hexadecimal espcape codes. All work within GitHub Markdown and Wiki pages.
 
