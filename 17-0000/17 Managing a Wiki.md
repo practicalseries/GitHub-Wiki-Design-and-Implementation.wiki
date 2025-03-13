@@ -224,7 +224,7 @@ In my case the commit point is: <code>dd06e43</code>
 </td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2462;<!-- 3  --></td>
     <td><!-- TEXT -->Using Windows File Explorer navigate to the Wiki folder, in my case it looks like this:
-<img src="./17-0000/02-images/figm-17-03a.png" alt="Git directory">    
+<a href="./17-0000/02-images/figm-17-03a.png" title="Use ctrl+click to open image in new tab"><img src="./17-0000/02-images/figm-17-03a.png" alt="Git directory"></a>   
 Make sure that the folder has a <code>.git</code> directory within it (highlighted)    
     </td></tr>
 <!-- LIST ROW 04  --><tr><td valign="top">&#x2463;<!-- 4  --></td>
