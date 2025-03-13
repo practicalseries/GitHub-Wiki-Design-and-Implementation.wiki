@@ -3767,7 +3767,6 @@ In all these examples the following definitions are applied
                     </tr>
 <!-- DATA ROW -->   <tr>
                         <td align="left">
-                        
 ${\large \color{#B00000}\text{page}}$
                         <td align="left">Text</td>
                     </tr>
