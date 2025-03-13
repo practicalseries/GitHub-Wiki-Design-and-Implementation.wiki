@@ -4296,7 +4296,7 @@ The code for each group is as follows:
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- CAPTION -->    <tr><th align="left"><sup>
-<!-- CAPTION TEXT -->Table 16.46 &mdash; Top level Appendices TOC collapsible block
+<!-- CAPTION TEXT -->Table 16.47 &mdash; Individual TOC for all 26 Appendix letters
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
