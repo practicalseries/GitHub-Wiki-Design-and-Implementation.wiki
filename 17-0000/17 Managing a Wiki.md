@@ -158,7 +158,22 @@ I discuss this process in the next section.
 
 **Rebasing scares the shit out of most people, no one really understands it and if you get it wrong you can lose all your stuff.**
 
-**I have a golden rule about rebase:** ${\huge \color{#C00000}\text{Never\ use\ rebase.}}$ 
+I have a golden rule about rebase: ${\huge \color{#C00000}\text{Never\ use\ rebase.}}$ 
+
+*So why do I want to use it?*
+
+*Well*, what I’m describing here breaks most of the rules about version control and repositories, but it can be used to tidy up all those unwanted commits in a Wiki.
+
+Let’s say you find yourself in the position that I’m in: I’ve finished the Wiki and I want to publish it to GitHub, but I’ve got 2000+ commits from developing, testing, correcting &c. and I don’t want any of them. Essentially, what I want is for the finished version to be the first (or more practically, the second) commit.
+
+In short, I don’t want all the intervening commits for every spelling correction and minor document tweak that was made. I want to go from the initial commit (when the Wiki was created) to the finished article.
+
+
+ ${\huge \color{#C00000}\text{Yep,\ it\ breaks\ the\ basic\ rule\ of\ a\ version\ control\ system.}}$
+
+My thought process was this: I’m never going to wade through 2000 commit point looking for a particular change, so what’s the point in having them. Surely it is better to get rid of all those commits and start with the finished article. I can then monitor the commits from there on, these being more relevant, smaller in scope and more traceable.
+
+***That said, this process is brutal and is not for the faint hearted. I would practice it on a development Wiki that you don’t care about first.***
 
 
 
