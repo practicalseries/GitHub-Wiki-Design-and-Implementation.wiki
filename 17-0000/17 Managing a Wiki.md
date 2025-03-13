@@ -236,7 +236,9 @@ Make sure the backup has the <code>.git</code> directory within it
 <a href="./17-0000/02-images/figm-17-03b.png" title="Use ctrl+click to open image in new tab"><img src="./17-0000/02-images/figm-17-03b.png" alt="Git directory"></a>   
     </td></tr>
 <!-- LIST ROW 06  --><tr><td valign="top">&#x2465;<!-- 6  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->The terminal window looks like this:<br><br>
+<a href="./17-0000/02-images/figm-17-03c.png" title="Use ctrl+click to open image in new tab"><img src="./17-0000/02-images/figm-17-03c.png" alt="Git directory"></a>
+</td></tr>
 <!-- LIST ROW 07  --><tr><td valign="top">&#x2466;<!-- 7  --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 08  --><tr><td valign="top">&#x2467;<!-- 8  --></td>
