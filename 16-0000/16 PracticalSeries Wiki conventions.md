@@ -3877,7 +3877,7 @@ The following is a worked example for the `home` page:
 <table name="f-16-23" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-23.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="306" src="./16-0000/02-images/figm-16-23.png" alt="Unnumbered, collapsible TOC">
+<!-- FIGURE -->         <img width="304" src="./16-0000/02-images/figm-16-23.png" alt="Unnumbered, collapsible TOC">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.23 &mdash; Unnumbered, collapsible TOC
