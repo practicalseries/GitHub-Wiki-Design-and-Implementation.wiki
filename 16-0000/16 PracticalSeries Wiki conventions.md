@@ -3598,7 +3598,7 @@ The PracticalSeries sidebar is primarily a navigation bar and a table of content
 <table name="f-16-17" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-17.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="497" src="./16-0000/02-images/figm-16-17.png" alt="Clone a Wiki">
+<!-- FIGURE -->         <img width="497" src="./16-0000/02-images/figm-16-17.png" alt="Sidebar format">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.17 &mdash; PracticalSeries sidebar format
@@ -3625,6 +3625,51 @@ It is made up of five parts:
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
 Each of these is examined in turn in the following sections.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 16.6.1<!--  🟥H3🟥--><img width="071" height="1" src="https://psop.uk/wi-s" alt="Spacer">Names and locations of the sidebar filesHeading_level_3
+
+The PracticalSeries Wiki pages all have a unique sidebar page (the exceptions being the CaseNotes and Licence pages which share a sidebar page).
+
+Every sidebar has its own Markdown file called: `_sidebar.md`
+
+The only thing that differentiates one sidebar from another is the location (folder) where it is stored. This was explained full in <a href="04-different-sidebars-and-footers">section&nbsp;4</a>, but a brief recap is given below.
+
+The PracticalSeries folder structure has a separate folder of each page in the Wiki, the folder and page name for this section being:
+
+&emsp;&emsp;&emsp;`16-0000/16 PracticalSeries Wiki conventions.md`
+
+It is in the folder `16-0000`; if a file called `_sidebar.md` is present in the same folder, then GitHub will display that `_sidebar.md` file as the sidebar for any Wiki page in that folder (in this case: `16 PracticalSeries Wiki conventions.md`).
+
+
+If there is no `_sidebar.md` file in the folder, it will display the `_sidebar.md` file that is in the root folder (where the `Home.md` page is)
+
+So that’s it, every page in the Wiki lives in its own folder (see <a href="03-a-wiki-folder-structure">section&nbsp;3</a> and <a href="pagennn#idxxx">section&nbsp;16.2</a> for full details) and each of these folders has an _sidebar.md file that is the sidebar for that particular page.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+### 16.6.2<!--  🟥H3🟥--><img width="068" height="1" src="https://psop.uk/wi-s" alt="Spacer">Sidebar title and location badge
+
+This is the first entry for every `_sidebar.md` file. The title is always the same for every sidebar:
+
+&emsp;&emsp;&nbsp;&nbsp; ${\large \color{#446FBD}\text{Wiki\ contents}}$ <!-- ⚪Indented⚪ -->
+
+Also on this line is a badge that has the folder name that contains the `_sidebar.md` file:
+
+<table name="f-16-18" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- Figure row --> <tr><td>
+<!-- LINK -->         <a href="./16-0000/02-images/figm-16-18.png" title="Use ctrl+click to open image in new tab">
+<!-- FIGURE -->         <img width="497" src="./16-0000/02-images/figm-16-18.png" alt="Sidebar title and badge">
+                    </a></td></tr>
+<!-- CAPTION -->    <tr><th align="center"><sup>
+<!-- CAPTION TEXT -->   Figure 16.18 &mdash; Sidebar title and badge
+                    </sup></th></tr>
+</table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
@@ -3705,3 +3750,5 @@ Each of these is examined in turn in the following sections.
       - [PS standard formulae     ](#ps-standard-formulae)
       - [PS alternate  formulae     ](#ps-alternate--formulae)
   - [16.6Sidebar](#166sidebar)
+    - [16.6.1Names and locations of the sidebar filesHeading\_level\_3](#1661names-and-locations-of-the-sidebar-filesheading_level_3)
+    - [16.6.2Sidebar title and location badge](#1662sidebar-title-and-location-badge)
