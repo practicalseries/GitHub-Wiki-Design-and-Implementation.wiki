@@ -4390,7 +4390,7 @@ The end of page link is identical on every sidebar:
 <table name="f-16-30" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
 <!-- LINK -->         <a href="./16-0000/02-images/figm-16-30.png" title="Use ctrl+click to open image in new tab">
-<!-- FIGURE -->         <img width="302" src="./16-0000/02-images/figm-16-30.png" alt="End of page link">
+<!-- FIGURE -->         <img width="305" src="./16-0000/02-images/figm-16-30.png" alt="End of page link">
                     </a></td></tr>
 <!-- CAPTION -->    <tr><th align="center"><sup>
 <!-- CAPTION TEXT -->   Figure 16.30 &mdash; End of page link
