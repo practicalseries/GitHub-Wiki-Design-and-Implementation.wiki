@@ -1175,6 +1175,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  8.2      --><a href="08-block-quotes,-lists-and-alerts#82unordered-unnumbered-lists">section&nbsp;8.2</a>
 <!--  9        --><a href="09-links">section&nbsp;9</a>
 <!--  9.2.1    --><a href="09-links#921rules-for-linking-to-a-wiki-page">section&9.2.1</a>
+<!--  9.3.1    --><a href="09-links#931rules-for-converting-a-heading-to-a-link">section&nbsp;9.3.1</a>
 <!--  9.5      --><a href="09.05-links#95linking-to-a-named-element">section&nbsp;9.5</a>
 <!--  9.6      --><a href="09.05-links#96downloading-a-file">section&nbsp;9.6</a>
 <!--  9.6.2    --><a href="09.05-links#962spaces-in-filenames">section&nbsp;9.6.2</a>

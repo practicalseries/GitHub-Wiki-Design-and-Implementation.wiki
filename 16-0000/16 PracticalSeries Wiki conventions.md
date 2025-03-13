@@ -3768,11 +3768,27 @@ In all these examples the following definitions are applied
 <!-- DATA ROW -->   <tr>
                         <td align="left">
 ${\large \color{#B00000}\text{page}}$
-                        <td align="left">Text</td>
+                        <td align="left">The Wiki page name in link format (<a href="09-links#921rules-for-linking-to-a-wiki-page">section&9.2.1</a>)</td>
                     </tr>
 <!-- DATA ROW -->   <tr>
-                        <td align="left">Text</td>
-                        <td align="left">Text</td>
+                        <td align="left">
+${\large \color{#4B0082}\text{Heading}}$
+                        <td align="left">The Wiki heading name in link format (<a href="09-links#931rules-for-converting-a-heading-to-a-link">section&nbsp;9.3.1</a>)</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">
+${\large \color{#1F883D}\text{0…}}$
+                        <td align="left">The heading number (displayed text)</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">
+${\large \color{#1F883D}\text{Heading…}}$
+                        <td align="left">The heading text in plain English (displayed text)</td>
+                    </tr>
+<!-- DATA ROW -->   <tr>
+                        <td align="left">
+${\large \color{#404030}\text{SECTION NAME}}$
+                        <td align="left">Comment field, should contain the section name or number</td>
                     </tr>
 <!-- CAPTION -->    <tr><th colspan="2" align="left"><sup>
 <!-- CAPTION TEXT -->Table 16.38 &mdash; TOC common elements
