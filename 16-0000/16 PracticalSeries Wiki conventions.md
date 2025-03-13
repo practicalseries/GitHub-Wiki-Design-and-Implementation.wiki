@@ -1520,7 +1520,7 @@ The code behind this is very similar to the table code:
 
 The figure table starts with the HTML `<table>` tag with various attributes:
 
-<table name="t-16-17a" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<table name="f-16-14" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown and GitHub output
 <!-- Header row --> <tr>
                         <th align="left">${\large \color{#0050C0}\text{M\ A\ R\ K\ D\ O\ W\ N}}$ 🔽</th>
@@ -1551,7 +1551,7 @@ The figure image itself occupies a single row of the table (first row) and for s
 
 ```md
 <!-- Figure row --> <tr><td>
-<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-15.png" alt="Matilda the saluki">
+<!-- FIGURE -->         <img width="600" src="./16-0000/02-images/figm-16-14.png" alt="Matilda the saluki">
                     </td></tr>
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
@@ -1575,7 +1575,7 @@ The figure row is followed by a caption row (this is the bit at the bottom of th
 
 ```md
 <!-- CAPTION -->    <tr><th align="center"><sup>
-<!-- CAPTION TEXT -->   Figure 16.15 &mdash; Matilda the saluki
+<!-- CAPTION TEXT -->   Figure 16.14 &mdash; Matilda the saluki
                     </sup></th></tr>
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
