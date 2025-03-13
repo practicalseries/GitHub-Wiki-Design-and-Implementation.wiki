@@ -262,7 +262,7 @@ Make sure that the folder has a <code>.git</code> directory within it (highlight
 <!-- LIST ROW 20  --><tr><td valign="top">&#x2473;<!-- 20 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
-<!-- LIST WIDTH -->         <th align="left" width="800"><sup>
+<!-- LIST WIDTH -->         <th align="left" width=844"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List 16.11 &mdash; PS index list with text wrap<
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
