@@ -476,6 +476,20 @@ licence
 &emsp;&ensp;&hairsp;[16.7.5&emsp;&ensp;&hairsp;Links and contacts](16.06-practicalseries-wiki-conventions#1675links-and-contacts)<br>
 </details><!--               🟩🟩🟩 -->
 
+<details><!-- [SECTION 17]   🟢🟢🟢 SECTION GENERAL DOUBLE DIGIT CHAPTER-->
+<summary><a href="./17-managing-a-wiki">17<!-- NUM -->&ensp;&thinsp;<!-- HEAD -->Managing a Wiki</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[17.1&emsp;&emsp;&thinsp;&hairsp;Revision control](17-managing-a-wiki#171revision-control)<br>
+&emsp;&ensp;&hairsp;[17.1.1&emsp;&ensp;&hairsp;Managing commits](17-managing-a-wiki#1711managing-commits)<br>
+&emsp;&ensp;&hairsp;[17.2&emsp;&emsp;&thinsp;&hairsp;Finding the first Wiki commit](17-managing-a-wiki#172finding-the-first-wiki-commit)<br>
+&emsp;&ensp;&hairsp;[17.3&emsp;&emsp;&thinsp;&hairsp;Rebasing the Wiki](17-managing-a-wiki#173rebasing-the-wiki)<br>
+&emsp;&ensp;&hairsp;[17.3.1&emsp;&ensp;&hairsp;Summarising the rebase process](17-managing-a-wiki#1731summarising-the-rebase-process)<br>
+&emsp;&ensp;&hairsp;[17.3.2&emsp;&ensp;&hairsp;Executing the rebase process](17-managing-a-wiki#1732executing-the-rebase-process)<br>
+&emsp;&ensp;&hairsp;[17.4&emsp;&emsp;&thinsp;&hairsp;Wikis and search engine visibility](17-managing-a-wiki#174wikis-and-search-engine-visibility)<br>
+</details><!--               🟩🟩🟩 -->
+
+
 <table align="center"><tr><!-- 🟣END OF PAG🟣E -->
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
 </tr></table>
