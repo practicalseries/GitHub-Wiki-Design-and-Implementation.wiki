@@ -81,7 +81,7 @@ The second option here determines who can modify the Wiki. By default this is re
 
 > [!TIP]<!-- TIP ALERT -->
 > *Disabling a Wiki does not delete it, it simply stops it being accessed. Re-enabling a disabled Wiki will put it back just as it was (it is even possible to push changes to a disabled Wiki from a local repository).*
-*Think of the Wiki as a document package (a set of pages) that accompany a particular repository**.
+*Think of the Wiki as a document package (a set of pages) that accompany a particular repository*.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
