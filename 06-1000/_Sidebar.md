@@ -46,6 +46,7 @@ licence
 16-practicalseries-wiki-conventions
 16.05-practicalseries-wiki-conventions
 16.06-practicalseries-wiki-conventions
+17-managing-a-wiki
 -->
 
 
