@@ -282,12 +282,21 @@ To make those changes permanent, the local Wiki must be pushed to GitHub overwri
 
 In the terminal, enter the command:
 
-${\large \color{#0050C0}\text{git\ push\ origin\ HEAD\ --force}}$    
+${\large \color{#0050C0}\text{git\ push\ origin\ HEAD\ --force}}$<br><br>
+<a href="./17-0000/02-images/figm-17-03i.png" title="Use ctrl+click to open image in new tab"><img src="./17-0000/02-images/figm-17-03i.png" alt="Git directory"></a>   
 </td></tr>
 <!-- LIST ROW 15  --><tr><td valign="top">&#x246E;<!-- 15 --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->After a short period, it comes back with a response, this was mine:<br><br>
+<a href="./17-0000/02-images/figm-17-03j.png" title="Use ctrl+click to open image in new tab"><img src="./17-0000/02-images/figm-17-03j.png" alt="Git directory"></a>
+</td></tr>
 <!-- LIST ROW 16  --><tr><td valign="top">&#x246F;<!-- 16 --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->Looking at the history, the Wiki now has (in my case):<br><br>
+<a href="./17-0000/02-images/figm-17-03k.png" title="Use ctrl+click to open image in new tab"><img src="./17-0000/02-images/figm-17-03k.png" alt="Git directory"></a><br><br>
+
+There are just two commits, the original commit (when the Wiki was created) and now the second commit with all the files back where they should be. 
+
+I.e. all the intervening commits are gone and the Wiki is back in the same state as it was at the final commit before all this started
+</td></tr>
 <!-- LIST ROW 17  --><tr><td valign="top">&#x2470;<!-- 17 --></td>
     <td><!-- TEXT -->MainPoint</td></tr>
 <!-- LIST ROW 18  --><tr><td valign="top">&#x2471;<!-- 18 --></td>
