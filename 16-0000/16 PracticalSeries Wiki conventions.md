@@ -4215,6 +4215,89 @@ There are some commonalities, the following letters are grouped in matching widt
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
+There are separate TOC groups for each of these.#
+
+The code for each group is as follows:
+
+
+<table name="t-16-46" align="center"><!-- 🔴🟢🔵TABLE START🔽🔽(BLANK LINE ABOVE) -->
+<!-- TOP & WIDTH --><tr><th width="850" align="right"><sup>Markdown
+                    </sup></th></tr>
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- Header row --> <tr>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                    </tr>
+<!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
+
+```md
+🔴🔴🔴MARKDOWN_CODE_RAW🔴🔴🔴
+```
+<p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
+<!-- CAPTION -->    <tr><th align="left"><sup>
+<!-- CAPTION TEXT -->Table 16.46 &mdash; Top level Appendices TOC collapsible block
+</table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
 
 
