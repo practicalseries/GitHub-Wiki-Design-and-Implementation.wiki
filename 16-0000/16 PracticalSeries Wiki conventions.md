@@ -4233,7 +4233,7 @@ The code for each group is as follows:
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
-                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ B,\ K,\ P,\ S,\ T,\ X,\ Y,\ Z}}$ 🔽</th>
                     </tr>
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
@@ -4242,7 +4242,7 @@ The code for each group is as follows:
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
-                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ D,\ G,\ H,\ N,\ O,\ Q,\ U}}$ 🔽</th>
                     </tr>
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
@@ -4251,7 +4251,7 @@ The code for each group is as follows:
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
-                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ E,\ F,\ L}}$ 🔽</th>
                     </tr>
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
@@ -4260,7 +4260,7 @@ The code for each group is as follows:
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
-                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ I}}$ 🔽</th>
                     </tr>
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
@@ -4269,7 +4269,7 @@ The code for each group is as follows:
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
-                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ J}}$ 🔽</th>
                     </tr>
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
@@ -4278,7 +4278,7 @@ The code for each group is as follows:
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
-                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ M}}$ 🔽</th>
                     </tr>
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
@@ -4287,7 +4287,7 @@ The code for each group is as follows:
 ```
 <p> </p></td></tr><!-- 🔴MARKDOWN END OF ROW🔴 -->
 <!-- Header row --> <tr>
-                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ A,\ C,\ V,\ R}}$ 🔽</th>
+                        <th align="left">${\large \color{#0050C0}\text{MARKDOWN\ FOR\ W}}$ 🔽</th>
                     </tr>
 <!-- MD row -->     <tr><td align="left"><br><!-- 🔴MARKDOWN BELOW🔴 -->
 
