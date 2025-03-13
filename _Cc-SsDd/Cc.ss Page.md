@@ -1165,6 +1165,8 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 
 ## 🟥 Configured link
 
+<!--  1.4      --><a href="01-introducing-the-github-wiki#14the-wiki-is-its-own-repository">section&nbsp;1.4</a>
+<!--  2        --><a href="02-cloning-a-wiki">section&nbsp;2</a>
 <!--  3        --><a href="03-a-wiki-folder-structure">section&nbsp;3</a>
 <!--  4        --><a href="04-different-sidebars-and-footers">section&nbsp;4</a>
 <!--  6.1.1    --><a href="06-basic-markdown-and-text-formatting#611body-text-responsive-design">section&nbsp;6.1.1</a>
@@ -1194,9 +1196,9 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  16.5.1   --><a href="16.05-practicalseries-wiki-conventions##1651common-page-elements">section&nbsp;16.5.1</a>
 
 
-
-
 <a href="https://shields.io/">Shields.IO</a>
+
+<a href="https://code.visualstudio.com/">VS Code</a>
 
 <br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
