@@ -20,10 +20,6 @@ All the data in this table is available as an Excel spread sheet *(for convenien
 
 <p align="center"><a href="./B-0000/04-data/emoji_data.xlsx"><img height="30" src="https://img.shields.io/badge/Download_the_Emoji data_spread_sheet-1F883D"></a></p>
 
-
-
-
-&emsp;&emsp;&emsp;<a href="../B-0000/04-data/emoji_data.xlsx">Emoji data spread sheet — click to download</a>
 <br><br>
 
 |Emoji<br>No.|Short&nbsp;Name (gitHub<br>Short Name (Unicode CDLR)|Esc code (Dec)<br>Esc Code (Hex)|
