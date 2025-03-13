@@ -196,15 +196,9 @@ To summarise, the process does the following *(I've included this so you know wh
 <!-- LIST ROW 05  --><tr><td valign="top">&#x277A;<!-- 5  --></td>
     <td><!-- TEXT -->VS Code will now be showing a whole load of files that need to be staged and committed (every file in the final version of the Wiki will now be showing as added or modified). Enter an appropriate commit message, stage and commit everything</td></tr>
 <!-- LIST ROW 06  --><tr><td valign="top">&#x277B;<!-- 6  --></td>
-    <td><!-- TEXT -->The Wiki now has two commits, the first when it was initially created in GitHub and the second, the finished article</td></tr>
+    <td><!-- TEXT -->Forcibly push the changes from VS Code to GitHub <em>(this overwrites everything in the GitHub Wiki without asking questions)</em></td></tr>
 <!-- LIST ROW 07  --><tr><td valign="top">&#x277C;<!-- 7  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 08  --><tr><td valign="top">&#x277D;<!-- 8  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 09  --><tr><td valign="top">&#x277E;<!-- 9  --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
-<!-- LIST ROW 10  --><tr><td valign="top">&#x277F;<!-- 10 --></td>
-    <td><!-- TEXT -->MainPoint</td></tr>
+    <td><!-- TEXT -->The Wiki now has two commits, the first when it was initially created in GitHub and the second, the finished article</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
 <!-- LIST WIDTH -->         <th align="left" width="798"><sup>
 <!-- CAPTION TEXT --><!-- TEXT -->List c.n &mdash; Reversed, indexed 2-column
