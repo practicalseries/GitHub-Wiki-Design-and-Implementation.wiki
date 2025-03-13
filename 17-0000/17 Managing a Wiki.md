@@ -47,7 +47,7 @@ So, while you have all the facilities to manage the Wiki as a full-blown reposit
 
 Don’t think of the Wiki as a development environment where you can create branches, assign them to different development teams and merge everything back together at some later date.
 
-<p align="center"> ${\HUGE \color{#C00000}\text{Think\ of\ a\ Wiki\ as\ a\ document\ that\ only\ one\ person\ can\ work\ on\ at\ a\ time.}}$ </p>
+<p align="center"> ${\huge \color{#C00000}\text{Think\ of\ a\ Wiki\ as\ a\ document\ that\ only\ one\ person\ can\ work\ on\ at\ a\ time.}}$ </p>
 
 **Each time the document is changed and reposted to GitHub, the document revision is updated.**
 
