@@ -3691,12 +3691,8 @@ Also on this line is a badge that has the folder name that contains the `_sideba
 <!-- CAPTION TEXT -->Table 16.37 &mdash; Sidebar title and location badge
 </table>                             <!-- 🟥🟩🟦TABLE END  🔼🔼(BLANK LINE BELOW) -->
 
-
-### Wiki contents<img width="107" height="1" src="https://psop.uk/wi-s" alt="Spacer">
-<!-- LOCATION BADGE --><img height="15px" src="https://img.shields.io/badge/loc-06--0700-808080">
-
-
-
+### Wiki contents<img width="107" height="1" src="https://psop.uk/wi-s" alt="Spacer"><!-- 
+LOCATION BADGE --><img height="15px" src="https://img.shields.io/badge/loc-06--0700-808080">
 
 
 
@@ -3771,4 +3767,4 @@ Also on this line is a badge that has the folder name that contains the `_sideba
   - [16.6Sidebar](#166sidebar)
     - [16.6.1Names and locations of the sidebar filesHeading\_level\_3](#1661names-and-locations-of-the-sidebar-filesheading_level_3)
     - [16.6.2Sidebar title and location badge](#1662sidebar-title-and-location-badge)
-    - [Wiki contents](#wiki-contents)
+    - [Wiki contents\<!--](#wiki-contents--)
