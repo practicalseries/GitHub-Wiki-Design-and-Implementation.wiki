@@ -140,6 +140,25 @@ Scroll to the bottom of the page and keep clicking Older until you get to the ol
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
+The first commit for this Wiki is `dd06e43`. 
+
+This is the easiest way to find the first commit number for the Wiki (the home page is the first page to be created when starting the Wiki).
+
+*You may be wondering why it important to know the first commit point?*
+
+The answer is: *it isn’t*, not unless you want to purge all the commits that have been made (apart from the first one) and reload the current state of the pages back in as the second commit point (I.e. to essentially reset the repository and remove all the many commits that have been made in the meantime).
+
+I discuss this process in the next section.
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## 17.2<!--     🟥H2🟥--><img width="077" height="1" src="https://psop.uk/wi-s" alt="Spacer">Rebasing the Wiki
+
+**Rebasing scares the shit out of most people, no one really understands it and if you get it wrong you can lose all your stuff.**
+
+**I have a golden rule about rebase:** ${\huge \color{#C00000}\text{Never\ use\ rebase.}}$ 
 
 
 
