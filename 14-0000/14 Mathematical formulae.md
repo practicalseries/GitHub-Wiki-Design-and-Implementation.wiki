@@ -4964,7 +4964,7 @@ x, & \text{if }x\geq 0 \\
 <br clear="all">
 <!--- 🟥EQU TABLE END🟥 -->
 
-The `\text{}` command is used to render the text between the braces literally (see <a href="pagennn#idxxx">Text formatting — the text command section</a> for details).
+The `\text{}` command is used to render the text between the braces literally (see <a href="#the-text-command">Text formatting — the text command section</a> for details).
 
 <br><br><br>
 
