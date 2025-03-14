@@ -5,7 +5,7 @@
 
 # 8<!--         🟥H1🟥--><img width="100" height="1" src="https://psop.uk/wi-s" alt="Spacer">Block quotes, lists and alerts
 
-Markdown can produce its own numbered and unnumbered lists, these can be mixed and nested as required. These lists are quite basic and don’t look very good (lists within the PracticalSeries Wikis use tables to give better structure and formatting, see <a href="pagennn#idxxx">section&nbsp;10</a> for details).
+Markdown can produce its own numbered and unnumbered lists, these can be mixed and nested as required. These lists are quite basic and don’t look very good (lists within the PracticalSeries Wikis use tables to give better structure and formatting, see <a href="10-tables">section&nbsp;10</a> for details).
 
 Block quotes and alerts are used to highlight particular text.
 
