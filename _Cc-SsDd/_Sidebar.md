@@ -606,7 +606,7 @@ app-e-template
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[FORMULAE](app-e-template#--------------formulae)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[LINKS](app-e-template#-----------------links)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[BUTTONS](app-e-template#---------------buttons)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[ALERTS](app-e-template#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[ALERTS](app-e-template#----------------alerts)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[COLOURED TEXT](app-e-template#---------coloured-text)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[INDEX NUMBERS](app-e-template#---------index-numbers)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[END OF SECTION](app-e-template#--------end-of-section)<br>
