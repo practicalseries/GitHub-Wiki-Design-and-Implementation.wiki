@@ -281,7 +281,7 @@ As before, the ${\large \color{#00B050}\langle\text{Edit message}\rangle}$ area 
 
 Although nothing suggests this, the Wiki pages are in fact a repository in their own right. It does not form part of the main project repository and it does not use the same terminology (it says *“Save”* instead of *“Commit”*), but it is, nonetheless, a fully-fledged repository.
 
-If the Wiki pages were cloned to a local machine (see <a href="pagennn#idxxx">section 2</a>), it would have a `.git` folder that stores all the commit information and respective versions. This is just like any other GitHub repository.
+If the Wiki pages were cloned to a local machine (see <a href="02-cloning-a-wiki">section&nbsp;2</a>), it would have a `.git` folder that stores all the commit information and respective versions. This is just like any other GitHub repository.
 
 Every time a Wiki page is modified and *“saved”*, it is just the same as modifying a file in a standard repository and *“committing”* the changes.
 
@@ -324,7 +324,7 @@ Ticking any two of the tick boxes and selecting ${\large \color{#00B050}\langle\
 > [!NOTE]<!-- NOTE ALERT -->
 > *Unlike a standard repository, it is not possible (from within GitHub) to see all the commits for all pages in one place. For a standard repository, clicking where it says* ${\large \color{#00B050}\langle\text{Commits}\rangle}$ *above the file list shows the full history of the repository and all files in it.*
 
-Once a Wiki is cloned to a local machine (see <a href="pagennn#idxxx">section&nbsp;2</a>) and opened in a text editor *([VS Code](https://code.visualstudio.com/) is the editor of choice)* it can be viewed like any other repository and all commits can be seen.
+Once a Wiki is cloned to a local machine (see <a href="02-cloning-a-wiki">section&nbsp;2</a>) and opened in a text editor *([VS Code](https://code.visualstudio.com/) is the editor of choice)* it can be viewed like any other repository and all commits can be seen.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
@@ -561,7 +561,7 @@ The sidebar is an optional component and is a common area to the top-right of al
 
 The sidebar is user configurable (you can put what you like in it), but is generally used to hold a user configured contents area. The sidebar is always narrow and uses a smaller text size than the main area of the Wiki page, it about a third of the width of the main text area.
 
-Sidebars created with GitHub are common to all pages, the same sidebar, once created will appear on every Wiki page. <a href="pagennn#idxxx">Section 4</a> explains how to have different sidebars for each page.
+Sidebars created with GitHub are common to all pages, the same sidebar, once created will appear on every Wiki page. <a href="04-different-sidebars-and-footers">section&nbsp;4</a> explains how to have different sidebars for each page.
 
 By default, there is no sidebar (see <a href="#161creating-a-sidebar-and-footer-in-github">section 1.6.1</a> for how to create a basic GitHub sidebar).
 
@@ -574,7 +574,7 @@ By default, there is no sidebar (see <a href="#161creating-a-sidebar-and-footer-
 The footer is another optional component and appears as a common area at the bottom of all Wiki document pages (point &#x2464; in <a href="#f-01-18">Figure&nbsp;1.18</a>). 
 
 The footer is user configurable (you can put what you like in it), but is generally used to hold copyright and colophonic information. The footer is the same width as the main text area.
-Footers created with GitHub are common to all pages, the same footer, once created will appear on every Wiki page. <a href="pagennn#idxxx">Section&nbsp;4</a> explains how to have different footers for each page.
+Footers created with GitHub are common to all pages, the same footer, once created will appear on every Wiki page. <a href="04-different-sidebars-and-footers">section&nbsp;4</a> explains how to have different footers for each page.
 
 By default, there is no footer (see <a href="#161creating-a-sidebar-and-footer-in-github">section&nbsp;1.6.1</a> for how to create a basic GitHub footer).
 
@@ -596,7 +596,7 @@ GitHub intends the sidebar and footer to be simple elements that are common to a
 
 This approach may be fine for GitHub, but the PAL Software Wiki needs something a bit more advanced. The navigation tables shown in <a href="#f-01-18">Figure&nbsp;1.18</a> above (with the arrows and home symbol) take the user to previous or next chapters and pages, consequently, these have to be adaptable from one page to the next and this requires each page to have unique *(ish)* sidebars and footers.
 
-It is possible to have separate sidebars and footers on each page, however GitHub does not explain how to do it. This document contains a full description of how to have different sidebars and footers for each Wiki page, it is explained fully in <a href="pagennn#idxxx">section&nbsp;4</a>.
+It is possible to have separate sidebars and footers on each page, however GitHub does not explain how to do it. This document contains a full description of how to have different sidebars and footers for each Wiki page, it is explained fully in <a href="04-different-sidebars-and-footers">section&nbsp;4</a>.
 
 First of all let’s examine what GitHub intended with a sidebar and a footer:
 
@@ -628,7 +628,7 @@ Sidebars and footers that already exist can be edited from any page by clicking 
 <!-- CAPTION TEXT -->   Figure 1.23 &mdash; Editing a sidebar or footer
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-Creating a sidebar or footer using this method creates common sidebars and footers that are visible on every page of the Wiki. <a href="pagennn#idxxx">Section&nbsp;4</a> explains how to create individual sidebar and footer areas for each page.
+Creating a sidebar or footer using this method creates common sidebars and footers that are visible on every page of the Wiki. <a href="04-different-sidebars-and-footers">section&nbsp;4</a> explains how to create individual sidebar and footer areas for each page.
 
 
 <hr><!-- FOOTNOTE SEPARATOR 🟡🟡🟡🟡🟡 -->
@@ -636,7 +636,7 @@ Creating a sidebar or footer using this method creates common sidebars and foote
 <br><br><br>
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
-> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->I’m not sure why there are differences, it seems a bit arbitrary. The main difference is that the `[^1]:` footnote format available in `README.md` files is not supported in Wikis. I document the differences I find in <a href="pagennn#idxxx">section 5.6</a>..<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->I’m not sure why there are differences, it seems a bit arbitrary. The main difference is that the `[^1]:` footnote format available in `README.md` files is not supported in Wikis. I document the differences I find in <a href="05-markdown,-github-markdown-and-html#56markdown-difference-between-files">section 5.6</a>.<!--  CONTENT TEXT END --><a href="#rn-01">↩</a>
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
