@@ -1222,6 +1222,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  12       --><a href="12-Contents,-collapsible-content-and-footnotes">Section&nbsp;12</a>
 <!--  12.6     --><a href="12-Contents,-collapsible-content-and-footnotes#126footnotes">section&nbsp;12.6</a>
 <!--  13       --><a href="13-code-fragments">section&nbsp;13</a>
+<!--  13.2     --><a href="13-code-fragments#1321preferred-mechanism-for-code-blocks">section&nbsp;13.2</a>
 <!--  13.3.1   --><a href="13-code-fragments#1331supported-languages">section&nbsp;13.3.1</a>
 <!--  14.6     --><a href="14-mathematical-formulae#146abusing-latex">section&nbsp;14.6</a>
 <!--  15.1     --><a href="15-navigation-bars,-badges-and-buttons#151navigation-bars">section&nbsp;15.1</a>
@@ -1237,9 +1238,9 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  16.6.2   --><a href="16.06-practicalseries-wiki-conventions#1662sidebar-title-and-location-badge">section&nbsp;16.6.2</a>
 <!--  16.7     --><a href="16.06-practicalseries-wiki-conventions#167footer">section&nbsp;16.7</a>
 <!--  A        --><a href="app-a-html-escape-characters">Appendix&nbsp;A</a>
-<!--  D        --><a href="app-b-emoji-list">Appendix&nbsp;B</a><!--  B.2      --><a href="app-b-emoji-list#b2full-list-of-emojis-by-category">Appendix&nbsp;B.2</a>
+<!--  B        --><a href="app-b-emoji-list">Appendix&nbsp;B</a><!--  B.2      --><a href="app-b-emoji-list#b2full-list-of-emojis-by-category">Appendix&nbsp;B.2</a>
 <!--  C        --><a href="app-c-segoe-character-set">Appendix&nbsp;C</a>
-
+<!--  D        --><a href="app-d-3d-model">Appendix&nbsp;D</a>
 
 
 
