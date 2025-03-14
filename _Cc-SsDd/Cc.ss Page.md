@@ -1201,6 +1201,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  6.10     --><a href="06.10-basic-markdown-and-text-formatting#610headings">section&nbsp;6.10</a>
 <!--  7.2      --><a href="07-special-characters-and-escaping-characters#72special-space-characters">section&nbsp;7.2</a>
 <!--  7.2.1    --><a href="07-special-characters-and-escaping-characters#721escape-sequence-restrictions-in-github-html">section&nbsp;7.2.1</a>
+<!--  8        --><a href="08-block-quotes,-lists-and-alerts">Section&nbsp;8</a>
 <!--  8.2      --><a href="08-block-quotes,-lists-and-alerts#82unordered-unnumbered-lists">section&nbsp;8.2</a>
 <!--  9        --><a href="09-links">section&nbsp;9</a>
 <!--  9.2.1    --><a href="09-links#921rules-for-linking-to-a-wiki-page">section&9.2.1</a>
@@ -1231,7 +1232,14 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  16.6.1   --><a href="16.06-practicalseries-wiki-conventions#1661names-and-locations-of-the-sidebar-files">section&nbsp;16.6.1</a>
 <!--  16.6.2   --><a href="16.06-practicalseries-wiki-conventions#1662sidebar-title-and-location-badge">section&nbsp;16.6.2</a>
 <!--  16.7     --><a href="16.06-practicalseries-wiki-conventions#167footer">section&nbsp;16.7</a>
-<!--  B.2      --><a href="app-b-emoji-list#b2full-list-of-emojis-by-category">Appendix&nbsp;B.2</a>
+<!--  A        --><a href="app-a-html-escape-characters">Appendix&nbsp;A</a>
+<!--  D        --><a href="app-b-emoji-list">Appendix&nbsp;B</a><!--  B.2      --><a href="app-b-emoji-list#b2full-list-of-emojis-by-category">Appendix&nbsp;B.2</a>
+<!--  C        --><a href="app-c-segoe-character-set">Appendix&nbsp;C</a>
+
+
+
+
+
 
 <a href="https://shields.io/">Shields.IO</a>
 
