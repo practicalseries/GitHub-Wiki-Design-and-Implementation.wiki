@@ -68,7 +68,7 @@ The header row is always in bold, and alternate table body rows are shaded light
 
 Markdown tables are always left aligned on the page.
 
-There is nothing that can be done about this with Markdown tables (however, there is with HTML tables, see <a href="#idxxx">section&nbsp;10.2</a>).
+There is nothing that can be done about this with Markdown tables (however, there is with HTML tables, see <a href="#102html-tables">section&nbsp;10.2</a>).
 
 ### 10.1.1<!--  🟥H3🟥--><img width="074" height="1" src="https://psop.uk/wi-s" alt="Spacer">Horizontal alignment
 
@@ -283,7 +283,7 @@ It is possible to add additional lines to a cell by using the <br> element (see 
 
 The `<br>` forces a line break within the cell.
 
-**The vertical alignment of cells in a Markdown table is always centred**, this can be seen in the alignment of text in the cells Row&nbsp;1b and Row&nbsp;1c. There is nothing that can be done about this alignment in Markdown (**vertical alignment can be changed in HTML tables**, see <a href="#idxxx">section&nbsp;10.2.7</a>).
+**The vertical alignment of cells in a Markdown table is always centred**, this can be seen in the alignment of text in the cells Row&nbsp;1b and Row&nbsp;1c. There is nothing that can be done about this alignment in Markdown (**vertical alignment can be changed in HTML tables**, see <a href="##1027vertical-alignment">section&nbsp;10.2.7</a>).
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
