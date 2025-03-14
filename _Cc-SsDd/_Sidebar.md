@@ -530,23 +530,6 @@ app-e-template
 &emsp;&ensp;&hairsp;[17.4&emsp;&emsp;&thinsp;&hairsp;Wikis and search engine visibility](17-managing-a-wiki#174wikis-and-search-engine-visibility)<br>
 </details><!--               🟩🟩🟩 -->
 
-
-app-c-segoe-character-set
-app-c.02-segoe-character-set
-app-c.03-segoe-character-set
-app-c.04-segoe-character-set
-app-c.05-segoe-character-set
-app-c.06-segoe-character-set
-app-c.07-segoe-character-set
-app-c.08-segoe-character-set
-app-c.09-segoe-character-set
-app-c.10-segoe-character-set
-app-c.11-segoe-character-set
-app-c.12-segoe-character-set
-app-c.13-segoe-character-set
-app-c.14-segoe-character-set
-
-
 <!-- APPENDICES -->
 <hr><!-- SEPARATOR -->
 <details><!-- APPENDICES TOP 🔴🔴🔴 LEVEL COLLAPSE -->
@@ -602,9 +585,42 @@ app-c.14-segoe-character-set
 </details><!--               🟨🟨🟨 -->
 
 
+<details><!-- [APP D]        🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./app-d-3d-model">D<!-- NUM -->&ensp;&nbsp;&nbsp;<!-- HEAD -->3D Model of a Sierpinski cube</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[3D Sierpinski cube](app-d-3d-model#3d-sierpinski-cube)<br>
+</details><!--               🟨🟨🟨 -->
+
+
+app-d-3d-model
+app-e-template
+
+
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./app-e-template">E<!-- NUM -->&ensp;&nbsp;&nbsp;&nbsp;<!-- HEAD -->Template</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[COMMENT FIELDS](app-e-template#--------comment-fields)<br>
+
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Heading](page#heading)<br>
 
 
 
+
+
+
+
+
+
+&emsp;&ensp;&hairsp;[E.0&emsp;&emsp;&nbsp;&nbsp;&thinsp;&thinsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[E.00&emsp;&emsp;&thinsp;&thinsp;HeadingSec](page#heading)<br>
+&emsp;&ensp;&hairsp;[E.0.0&emsp;&nbsp;&nbsp;&nbsp;&emsp13;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[E.00.0&emsp;&nbsp;&thinsp;&hairsp;HeadingDiv](page#heading)<br>
+&emsp;&ensp;&hairsp;[E.00.00&ensp;&nbsp;&nbsp;HeadingDiv](page#heading)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HeadingInln](page#heading)<br>
+</details><!--               🟨🟨🟨 -->
 
 
 

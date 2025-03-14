@@ -21,6 +21,10 @@ It is also available as a binary STL file here:
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
+- [C.3D Model of a Sierpinski cube](#c3d-model-of-a-sierpinski-cube)
+      - [3D Sierpinski cube     ](#3d-sierpinski-cube)
+
+
 <br><br>
 #### <!--       🟥H4🟥--><u>3D Sierpinski cube<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
