@@ -566,7 +566,7 @@ app-e-template
 <summary><a href="./app-d-3d-model">D<!-- NUM -->&ensp;&nbsp;&nbsp;<!-- HEAD -->3D Model of a Sierpinski cube</a>
 </summary><!-- BLANK LINE BELOW -->
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[3D Sierpinski cube](app-d-3d-model#3d-sierpinski-cube)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[3D Sierpinski cube](#3d-sierpinski-cube)<br>
 </details><!--               🟨🟨🟨 -->
 
 <details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->

@@ -537,7 +537,7 @@ app-e-template
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Objects](app-b-emoji-list#objects)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Symbols](app-b-emoji-list#symbols)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Flags](app-b-emoji-list#flags)<br>
-&emsp;&ensp;&hairsp;[B.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emoji characters by Unicode](app-b.03-emoji-list#b3full-list-of-all-emoji-characters-by-unicode-value)<br>
+&emsp;&ensp;&hairsp;[B.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emoji characters by Unicode](#b3full-list-of-all-emoji-characters-by-unicode-value)<br>
 </details><!--               🟨🟨🟨 -->
 
 <details><!-- [APP C]        🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
