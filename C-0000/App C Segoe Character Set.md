@@ -64,7 +64,6 @@ Decimal codes should be preceded by `&#` and followed by a semicolon (`;`).
 
 Although the tables show hexadecimal numbers with leading zeros, the leading zeros can be included or omitted in the escape code (it makes no difference).
 
-<br><br><!--END OF PAGE PADDING -->
-<hr><!-- BOTTOM LINE (END OF PAGE) -->
-<a name="idend"></a><!-- END OF PAGE IDENTIFIER -->
-
+<br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->

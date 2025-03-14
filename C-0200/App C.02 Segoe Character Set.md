@@ -1,9 +1,9 @@
 <a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
 
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
-<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-C02--eaq-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-C02--ecn-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
-## C.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Characters U+0000 to U+FFFF
+## C.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Characters U+0000 to U+0FFF
 
 | <br>Character | Unicode<br>Hex | Unicode<br>Dec | <br>Description |
 | :---: | :---: | :---: | :--- |
@@ -3378,8 +3378,6 @@
 | &#x0FD9; | 0FD9 | 4057 | TIBETAN MARK LEADING MCHAN RTAGS |
 | &#x0FDA; | 0FDA | 4058 | TIBETAN MARK TRAILING MCHAN RTAGS |
 
-
-<br><br><!--END OF PAGE PADDING -->
-<hr><!-- BOTTOM LINE (END OF PAGE) -->
-<a name="idend"></a><!-- END OF PAGE IDENTIFIER -->
-
+<br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
