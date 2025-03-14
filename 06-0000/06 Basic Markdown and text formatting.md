@@ -115,9 +115,9 @@ Both sidebars and footers can have body text within them. Body text in sidebars 
 <!-- LIST ROW 01  --><tr><td valign="top">&#x2776;<!-- 1  --></td>
     <td><!-- TEXT -->GitHub will ignore multiple consecutive spaces (it will treat them as a single space)</td></tr>
 <!-- LIST ROW 02  --><tr><td valign="top">&#x2777;<!-- 2  --></td>
-    <td><!-- TEXT -->Always leave a blank line between paragraphs (<a href="#idxxx">section&nbsp;6.2</a>)</td></tr>
+    <td><!-- TEXT -->Always leave a blank line between paragraphs (<a href="#62paragraphs-and-line-breaks">section&nbsp;6.2</a>)</td></tr>
 <!-- LIST ROW 03  --><tr><td valign="top">&#x2778;<!-- 3  --></td>
-    <td><!-- TEXT -->Multiple blank lines will be ignored (treated as a single blank line, see <a href="#idxxx">section&nbsp;6.2</a>)</td></tr>
+    <td><!-- TEXT -->Multiple blank lines will be ignored (treated as a single blank line, see <a href="#62paragraphs-and-line-breaks">section&nbsp;6.2</a>)</td></tr>
 <!-- LIST ROW 04  --><tr><td valign="top">&#x2779;<!-- 4  --></td>
     <td><!-- TEXT -->Never use the tab character</td></tr>
 <!-- CAPTION -->          <tr><th width="52"></th><!-- SPACER -->
@@ -126,9 +126,9 @@ Both sidebars and footers can have body text within them. Body text in sidebars 
                            </sup></th></tr>
 </table>                              <!-- LIST END    🔼🔼(BLANK LINE BELOW) -->
 
-GitHub always ignores multiple spaces (unless they’re at the end of a line in which case it can be treated as a line break, see <a href="#idxxx">section&nbsp;6.2.2</a>).
+GitHub always ignores multiple spaces (unless they’re at the end of a line in which case it can be treated as a line break, see <a href="#622blank-line-and-a-line-break">section&nbsp;6.2.2</a>).
 
-GitHub always ignores multiple blank lines (it acts as if there is only one blank line, <a href="#idxxx">section&nbsp;6.2</a>).
+GitHub always ignores multiple blank lines (it acts as if there is only one blank line, <a href="#idx62paragraphs-and-line-breaksxx">section&nbsp;6.2</a>).
 
 Tab characters are at best ignore and at worst convert text into a code fragment, see <a href="13-code-fragments">section&nbsp;13</a>.
 
