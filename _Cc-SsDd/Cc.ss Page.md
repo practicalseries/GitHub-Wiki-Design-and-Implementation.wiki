@@ -1220,6 +1220,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  11.2.5   --><a href="11-images#1125using-a-table-to-contain-an-image">section&nbsp;11.2.5</a>
 <!--  11.4     --><a href="11-images#114using-a-spacer-image">section&nbsp;11.4</a>
 <!--  12       --><a href="12-Contents,-collapsible-content-and-footnotes">Section&nbsp;12</a>
+<!--  12.4     --><a href="12-Contents,-collapsible-content-and-footnotes#124collapsible-toc">section&nbsp;12.4</a>
 <!--  12.6     --><a href="12-Contents,-collapsible-content-and-footnotes#126footnotes">section&nbsp;12.6</a>
 <!--  13       --><a href="13-code-fragments">section&nbsp;13</a>
 <!--  13.2     --><a href="13-code-fragments#132code-blocks">section&nbsp;13.2</a>

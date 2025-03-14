@@ -241,7 +241,7 @@ These are used to indent the links so that they all line up, the alignment is as
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-The general arrangement is that the chapter numbers all align on the left edge (with allowances for a collapsible area arrow, see <a href="pagennn#idxxx">section&nbsp;12.4</a>), this is shown by the solid pink line.
+The general arrangement is that the chapter numbers all align on the left edge (with allowances for a collapsible area arrow, see <a href="12-Contents,-collapsible-content-and-footnotes#124collapsible-toc">section&nbsp;12.4</a>), this is shown by the solid pink line.
 
 Section and subsection numbers are indented one numerical character (to align with a second digit of a chapter number), dotted pink line.
 
@@ -257,7 +257,7 @@ These spacings are created by the strings of special space characters, e.g.:
 
 These force a correctly spaced gap before the heading number and heading text in the table of contents. By being inserted before the opening bracket, they do not form part of the heading itself, indenting the underline bar that indicates a clickable link.
 
-These special space characters just make everything line up correctly and give a pleasing appearance. They are used extensively within the PracticalSeries Wikis and are discussed further in <a href="pagennn#idxxx">section&nbsp;16.6.4</a>.
+These special space characters just make everything line up correctly and give a pleasing appearance. They are used extensively within the PracticalSeries Wikis and are discussed further in <a href="16.06-practicalseries-wiki-conventions#166sidebar">section&nbsp;16.6</a>.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
