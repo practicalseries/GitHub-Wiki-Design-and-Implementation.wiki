@@ -3,7 +3,7 @@
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-C10--ecn-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
-## C.10<!--     🟥H2🟥--><img width="072" height="1" src="https://psop.uk/wi-s" alt="Spacer">Characters U+12000 to U+12FFF
+## C.10<!--     🟥H2🟥--><img width="075" height="1" src="https://psop.uk/wi-s" alt="Spacer">Characters U+12000 to U+12FFF
 
 | <br>Character | Unicode<br>Hex | Unicode<br>Dec | <br>Description |
 | :---: | :---: | :---: | :--- |
