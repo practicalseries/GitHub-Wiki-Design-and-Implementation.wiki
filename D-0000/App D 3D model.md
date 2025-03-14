@@ -17,17 +17,12 @@ It is also available as a binary STL file here:
 
 <p align="center"><a href="./D-0000/04-data/sierpinski cube_sample.stl"><img height="30" src="https://img.shields.io/badge/Download_the_binary_STL_Sierpinski_cube-1F883D"></a></p>
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-
-<hr>
-
-The raw Markdown is available as a (readable ASCII STL) text file here: <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/D-0000/04-data/sierpinski cube_sample.txt">ASCII STL Sierpinski cube</a>
-
-
-It is also available as a binary STL file here: <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/D-0000/04-data/sierpinski cube_sample.stl">binary Sierpinski cube</a>
-
-<hr>
-
+<br><br>
+#### <!--       🟥H4🟥--><u>3D Sierpinski cube<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 
 ```stl
@@ -16932,15 +16927,6 @@ endsolid AssimpScene
 ```
 
 
-
-
-<br><br>
-
-
-
-
-
-
-<br><br><!--END OF PAGE PADDING -->
-<hr><!-- BOTTOM LINE (END OF PAGE) -->
-<a name="idend"></a><!-- END OF PAGE IDENTIFIER -->
+<br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
+<hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
+<a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
