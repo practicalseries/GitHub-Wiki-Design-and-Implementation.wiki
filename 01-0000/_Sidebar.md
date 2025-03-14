@@ -47,6 +47,25 @@ licence
 16.05-practicalseries-wiki-conventions
 16.06-practicalseries-wiki-conventions
 17-managing-a-wiki
+app-a-html-escape-characters
+app-b-emoji-list
+app-b.03-emoji-list
+app-c-segoe-character-set
+app-c.02-segoe-character-set
+app-c.03-segoe-character-set
+app-c.04-segoe-character-set
+app-c.05-segoe-character-set
+app-c.06-segoe-character-set
+app-c.07-segoe-character-set
+app-c.08-segoe-character-set
+app-c.09-segoe-character-set
+app-c.10-segoe-character-set
+app-c.11-segoe-character-set
+app-c.12-segoe-character-set
+app-c.13-segoe-character-set
+app-c.14-segoe-character-set
+app-d-3d-model
+app-e-template
 -->
 
 <details ><!-- HOME          🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->
@@ -486,6 +505,94 @@ licence
 &emsp;&ensp;&hairsp;[17.3.2&emsp;&ensp;&hairsp;Executing the rebase process](17-managing-a-wiki#1732executing-the-rebase-process)<br>
 &emsp;&ensp;&hairsp;[17.4&emsp;&emsp;&thinsp;&hairsp;Wikis and search engine visibility](17-managing-a-wiki#174wikis-and-search-engine-visibility)<br>
 </details><!--               🟩🟩🟩 -->
+
+<!-- APPENDICES -->
+<hr><!-- SEPARATOR -->
+<details><!-- APPENDICES TOP 🔴🔴🔴 LEVEL COLLAPSE -->
+<summary><a href="./app-a-html-escape-characters"><!-- APP TOP LEVEL -->Appendices</a>
+</summary>
+<br><!-- BLANK LINE BELOW -->
+
+<!-- [APP A]                 🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<a href="./app-a-html-escape-characters">A<!-- NUM -->&ensp;&nbsp;&nbsp;&#8202;<!-- HEAD -->Unicode and HTML escape characters</a>
+
+<details><!-- [APP B]        🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./app-b-emoji-list">B<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Full list of all emoji characters</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&ensp;&hairsp;[B.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emojis, a brief explanation](app-b-emoji-list#b1emojis-a-brief-explanation)<br>
+&emsp;&ensp;&hairsp;[B.1.1&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Emoji short names](app-b-emoji-list#b11emoji-short-names)<br>
+&emsp;&ensp;&hairsp;[B.1.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Emoji escape codes](app-b-emoji-list#b12emoji-escape-codes)<br>
+&emsp;&ensp;&hairsp;[B.1.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Emoji variations](app-b-emoji-list#b13emoji-variations)<br>
+&emsp;&ensp;&hairsp;[B.1.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Emoji numbers](app-b-emoji-list#b14emoji-numbers)<br>
+&emsp;&ensp;&hairsp;[B.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emojis characters by category](app-b-emoji-list#b2full-list-of-emojis-by-category)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Smileys and emotion](app-b-emoji-list#smileys-and-emotion)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[People and body](app-b-emoji-list#people-and-body)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Component](app-b-emoji-list#component)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Animals and nature](app-b-emoji-list#animals-and-nature)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Food and drink](app-b-emoji-list#food-and-drink)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Travel and places](app-b-emoji-list#travel-and-places)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Activities](app-b-emoji-list#activities)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Objects](app-b-emoji-list#objects)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Symbols](app-b-emoji-list#symbols)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Flags](app-b-emoji-list#flags)<br>
+&emsp;&ensp;&hairsp;[B.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emoji characters by Unicode](app-b.03-emoji-list#b3full-list-of-all-emoji-characters-by-unicode-value)<br>
+</details><!--               🟨🟨🟨 -->
+
+<details><!-- [APP C]        🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./app-c-segoe-character-set">C<!-- NUM -->&ensp;&nbsp;&nbsp;&#8202;<!-- HEAD -->Segoe UI full character set</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author](app-c-segoe-character-set#a-note-by-the-author)<br>
+&emsp;&ensp;&hairsp;[C.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;Inserting Unicode characters](app-c-segoe-character-set#c1inserting-unicode-characters-in-a-markdown-file)<br>
+&emsp;&ensp;&hairsp;[C.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+00000 to U+00FFF](App-C.02-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+01000 to U+01FFF](App-C.03-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+02000 to U+02FFF](App-C.04-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+03000 to U+09FFF](App-C.05-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+0A000 to U+0AFFF](App-C.06-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.7&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+0B000 to U+0FFFF](App-C.07-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.8&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+10000 to U+10FFF](App-C.08-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.9&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+11000 to U+11FFF](App-C.09-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.10&emsp;&emsp;&thinsp;Characters U+12000 to U+12FFF](App-C.10-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.11&emsp;&emsp;&thinsp;Characters U+13000 to U+15FFF](App-C.11-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.12&emsp;&emsp;&thinsp;Characters U+16000 to U+1CFFF](App-C.12-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.13&emsp;&emsp;&thinsp;Characters U+1D000 to U+1EFFF](App-C.13-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.14&emsp;&emsp;&thinsp;Characters U+1F000 to U+3FFFF](App-C.14-Segoe-Character-Set)<br>
+</details><!--               🟨🟨🟨 -->
+
+
+<details><!-- [APP D]        🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./app-d-3d-model">D<!-- NUM -->&ensp;&nbsp;&nbsp;<!-- HEAD -->3D Model of a Sierpinski cube</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[3D Sierpinski cube](app-d-3d-model#3d-sierpinski-cube)<br>
+</details><!--               🟨🟨🟨 -->
+
+<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./app-e-template">E<!-- NUM -->&ensp;&nbsp;&nbsp;&nbsp;<!-- HEAD -->Template</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[COMMENT FIELDS](app-e-template#--------comment-fields)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HEADINGS](app-e-template#--------------headings)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[TABLES](app-e-template#----------------tables)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[FIGURES](app-e-template#---------------figures)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[LISTS](app-e-template#-----------------lists)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[TASK LISTS](app-e-template#------------task-lists)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[CODE FRAGMENT](app-e-template#---------code-fragment)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[FORMULAE](app-e-template#--------------formulae)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[LINKS](app-e-template#-----------------links)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[BUTTONS](app-e-template#---------------buttons)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[ALERTS](app-e-template#----------------alerts)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[COLOURED TEXT](app-e-template#---------coloured-text)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[INDEX NUMBERS](app-e-template#---------index-numbers)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[END OF SECTION](app-e-template#--------end-of-section)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[FOOTNOTE](app-e-template#--------------footnote)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[END OF PAGE](app-e-template#-----------end-of-page)<br>
+</details><!--               🟨🟨🟨 -->
+
+</details><!-- APPENDICES TOP🟥🟥🟥 LEVEL COLLAPSE -->
+
+
 
 
 <table align="center"><tr><!-- 🟣END OF PAG🟣E -->
