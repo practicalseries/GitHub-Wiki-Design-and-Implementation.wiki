@@ -562,7 +562,7 @@ app-e-template
 </details><!--               🟨🟨🟨 -->
 
 
-<details><!-- [APP D]        🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details open><!-- [APP D]        🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./app-d-3d-model">D<!-- NUM -->&ensp;&nbsp;&nbsp;<!-- HEAD -->3D Model of a Sierpinski cube</a>
 </summary><!-- BLANK LINE BELOW -->
 
