@@ -130,7 +130,7 @@ GitHub always ignores multiple spaces (unless they’re at the end of a line in 
 
 GitHub always ignores multiple blank lines (it acts as if there is only one blank line, <a href="#idxxx">section&nbsp;6.2</a>).
 
-Tab characters are at best ignore and at worst convert text into a code fragment, see <a href="pagennn#idxxx">section&nbsp;13</a>.
+Tab characters are at best ignore and at worst convert text into a code fragment, see <a href="13-code-fragments">section&nbsp;13</a>.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
@@ -733,7 +733,7 @@ Horizontal lines *(sometimes called “rules”)* are thick grey lines that span
 
 Horizontal lines are created using three or more asterisks `***`, dashes `---` or underscores `___`. That said, the best way to create a horizontal lines is to use the `<hr>` tag, this has become the standard.
 
-If using three dashes, make sure it is surrounded by blank lines, if there is any text on the line immediately above, it will be turned into a heading (see <a href="pagennn#idxxx">section&nbsp;6.10</a>)
+If using three dashes, make sure it is surrounded by blank lines, if there is any text on the line immediately above, it will be turned into a heading (see <a href="06.10-basic-markdown-and-text-formatting#610headings">section&nbsp;6.10</a>)
 
 The following are all horizontal lines:
 
