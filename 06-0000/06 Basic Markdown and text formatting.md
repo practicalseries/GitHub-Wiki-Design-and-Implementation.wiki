@@ -729,7 +729,7 @@ Consectetur
 
 ## 6.3<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Horizontal line
 
-Horizontal lines *(sometimes called “rules”)* are thick grey lines that span a Markdown page indicating some form of break. The also act as line breaks (see <a href="06-basic-markdown-and-text-formatting##621forced-line-break">section&nbsp;6.2.1</a>).
+Horizontal lines *(sometimes called “rules”)* are thick grey lines that span a Markdown page indicating some form of break. The also act as line breaks (see <a href="#621forced-line-break">section&nbsp;6.2.1</a>).
 
 Horizontal lines are created using three or more asterisks `***`, dashes `---` or underscores `___`. That said, the best way to create a horizontal lines is to use the `<hr>` tag, this has become the standard.
 
