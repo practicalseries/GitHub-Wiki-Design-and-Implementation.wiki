@@ -561,7 +561,7 @@ app-c-segoe-character-set
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Component](app-b-emoji-list#component)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Animals and nature](app-b-emoji-list#animals-and-nature)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Food and drink](app-b-emoji-list#food-and-drink)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Travel and places](papp-b-emoji-listage#travel-and-places)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Travel and places](app-b-emoji-listage#travel-and-places)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Activities](app-b-emoji-list#activities)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Objects](app-b-emoji-list#objects)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Symbols](app-b-emoji-list#symbols)<br>
