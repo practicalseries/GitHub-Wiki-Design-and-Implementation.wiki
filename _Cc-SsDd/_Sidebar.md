@@ -531,10 +531,20 @@ app-e-template
 </details><!--               🟩🟩🟩 -->
 
 
-app-a-html-escape-characters
-app-b-emoji-list
-app-b.03-emoji-list
 app-c-segoe-character-set
+app-c.02-segoe-character-set
+app-c.03-segoe-character-set
+app-c.04-segoe-character-set
+app-c.05-segoe-character-set
+app-c.06-segoe-character-set
+app-c.07-segoe-character-set
+app-c.08-segoe-character-set
+app-c.09-segoe-character-set
+app-c.10-segoe-character-set
+app-c.11-segoe-character-set
+app-c.12-segoe-character-set
+app-c.13-segoe-character-set
+app-c.14-segoe-character-set
 
 
 <!-- APPENDICES -->
@@ -544,9 +554,10 @@ app-c-segoe-character-set
 </summary>
 <br><!-- BLANK LINE BELOW -->
 
+<!-- [APP A]                 🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <a href="./app-a-html-escape-characters">A<!-- NUM -->&ensp;&nbsp;&nbsp;&#8202;<!-- HEAD -->Unicode and HTML escape characters</a>
 
-<details><!-- [APP_NAME]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details><!-- [APP B]        🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./app-b-emoji-list">B<!-- NUM -->&ensp;&nbsp;&nbsp;&thinsp;<!-- HEAD -->Full list of all emoji characters</a>
 </summary><!-- BLANK LINE BELOW -->
 
@@ -569,6 +580,26 @@ app-c-segoe-character-set
 &emsp;&ensp;&hairsp;[B.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emoji characters by Unicode](app-b.03-emoji-list#b3full-list-of-all-emoji-characters-by-unicode-value)<br>
 </details><!--               🟨🟨🟨 -->
 
+<details><!-- [APP C]        🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<summary><a href="./app-c-segoe-character-set">C<!-- NUM -->&ensp;&nbsp;&nbsp;&#8202;<!-- HEAD -->Segoe UI full character set</a>
+</summary><!-- BLANK LINE BELOW -->
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[A note by the Author](app-c-segoe-character-set#a-note-by-the-author)<br>
+&emsp;&ensp;&hairsp;[C.1&emsp;&emsp;&nbsp;&nbsp;&thinsp;Inserting Unicode characters](app-c-segoe-character-set#c1inserting-unicode-characters-in-a-markdown-file)<br>
+&emsp;&ensp;&hairsp;[C.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+00000 to U+00FFF](App-C.02-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.3&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+01000 to U+01FFF](App-C.03-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.4&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+02000 to U+02FFF](App-C.04-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.5&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+03000 to U+09FFF](App-C.05-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.6&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+0A000 to U+0AFFF](App-C.06-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.7&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+0B000 to U+0FFFF](App-C.07-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.8&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+10000 to U+10FFF](App-C.08-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.9&emsp;&emsp;&nbsp;&nbsp;&thinsp;Characters U+11000 to U+11FFF](App-C.09-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.10&emsp;&emsp;&thinsp;Characters U+12000 to U+12FFF](App-C.10-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.11&emsp;&emsp;&thinsp;Characters U+13000 to U+15FFF](App-C.11-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.12&emsp;&emsp;&thinsp;Characters U+16000 to U+1CFFF](App-C.12-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.13&emsp;&emsp;&thinsp;Characters U+1D000 to U+1EFFF](App-C.13-Segoe-Character-Set)<br>
+&emsp;&ensp;&hairsp;[C.14&emsp;&emsp;&thinsp;Characters U+1F000 to U+3FFFF](App-C.14-Segoe-Character-Set)<br>
+</details><!--               🟨🟨🟨 -->
 
 
 

@@ -3,7 +3,7 @@
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-C00--eaq-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
-# C.<!--         🟥H1🟥--><img width="097" height="1" src="https://psop.uk/wi-s" alt="Spacer">Segoe UI &mdash; ull Unicode character set
+# C.<!--         🟥H1🟥--><img width="097" height="1" src="https://psop.uk/wi-s" alt="Spacer">Segoe UI &mdash; Full Unicode character set
 
 The following is a full character set for the Segoe UI font. All characters are renderable on GitHub (with the exception of certain control characters, these function as control characters but have no renderable appearance, these are labelled N/A).
 
