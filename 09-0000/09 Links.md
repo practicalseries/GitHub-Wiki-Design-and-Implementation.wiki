@@ -543,7 +543,7 @@ Thus:
 
 ## 9.3<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Linking to headings on the current page
 
-GitHub can link to any Markdown heading on a page *(the ones constructed with leading hashes, see <a href="06.10-basic-markdown-and-text-formatting#6102heading-properties">section&nbsp;6.10</a> )*. In fact, GitHub highlights the links and allows them to be copied, these highlights are the small chains that appear when the mouse hovers over the link:
+GitHub can link to any Markdown heading on a page *(the ones constructed with leading hashes, see <a href="06.10-basic-markdown-and-text-formatting#610headings">section&nbsp;6.10</a> )*. In fact, GitHub highlights the links and allows them to be copied, these highlights are the small chains that appear when the mouse hovers over the link:
 
 <table name="f-09-03" align="center"><!-- FIGURE START🔽🔽(BLANK LINE ABOVE) -->
 <!-- Figure row --> <tr><td>
