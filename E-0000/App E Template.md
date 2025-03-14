@@ -1264,7 +1264,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 
 <br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
-#   🟥🟥🟥🟥🟥               COLOURS
+#   🟥🟥🟥🟥🟥         COLOURED TEXT
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
 ${\large \color{#1F883D}\text{Text}}$ <!-- ⚪inline colour⚪ --> 
@@ -1556,7 +1556,7 @@ Text with a footnote<a name="rn-01" href="#fn-01"><!-- 🟨FOOTNOTE LINK🟨--><
   - [🟥 Configured link](#-configured-link)
 - [🟥🟥🟥🟥🟥               BUTTONS](#---------------buttons)
 - [🟥🟥🟥🟥🟥                ALERTS](#----------------alerts)
-- [🟥🟥🟥🟥🟥               COLOURS](#---------------colours)
+- [🟥🟥🟥🟥🟥         COLOURED TEXT](#---------coloured-text)
 - [🟥🟥🟥🟥🟥         INDEX NUMBERS](#---------index-numbers)
 - [🟥🟥🟥🟥🟥        END OF SECTION](#--------end-of-section)
 - [🟥🟥🟥🟥🟥              FOOTNOTE](#--------------footnote)
