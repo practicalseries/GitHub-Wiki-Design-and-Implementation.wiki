@@ -20,6 +20,10 @@ The character set is split as follows:
 &emsp;&emsp;&emsp;[C.8.&emsp;Characters U+10000 to U+10FFF](App-C.08-Segoe-Character-Set)<br>
 &emsp;&emsp;&emsp;[C.9.&emsp;Characters U+11000 to U+11FFF](App-C.09-Segoe-Character-Set)<br>
 &emsp;&emsp;&emsp;[C.10.&ensp;Characters U+12000 to U+12FFF](App-C.10-Segoe-Character-Set)<br>
+&emsp;&emsp;&emsp;[C.11.&ensp;Characters U+13000 to U+15FFF](App-C.11-Segoe-Character-Set)<br>
+&emsp;&emsp;&emsp;[C.12.&ensp;Characters U+16000 to U+1CFFF](App-C.12-Segoe-Character-Set)<br>
+&emsp;&emsp;&emsp;[C.13.&ensp;Characters U+1D000 to U+1EFFF](App-C.13-Segoe-Character-Set)<br>
+&emsp;&emsp;&emsp;[C.14.&ensp;Characters U+1F000 to U+3FFFF](App-C.14-Segoe-Character-Set)<br>
 
 There is a spread sheet version of all this data here:
 
