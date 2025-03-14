@@ -11,10 +11,15 @@ The character set is very large (approximately 26,700 characters in total) and h
 
 The character set is split as follows:
 
-&emsp;&emsp;&emsp;[C.1.&emsp;Characters U+0000 to U+26FF](App-C-Segoe-Character-Set#c1characters-u0000-to-u26ff)<br>
-&emsp;&emsp;&emsp;[C.2.&emsp;Characters U+2700 to U+FFFF](App-C.02-Segoe-Character-Set#c2characters-u2700-to-uffff)<br>
-&emsp;&emsp;&emsp;[C.3.&emsp;Characters U+10000 to U+1EFFF](App-C.03-Segoe-Character-Set#c3characters-u10000-to-u1Efff)<br>
-&emsp;&emsp;&emsp;[C.4.&emsp;Characters U+1F000 to U+3FFFF](App-C.04-Segoe-Character-Set#c4characters-u1f000-to-u3ffff)<br>
+&emsp;&emsp;&emsp;[C.2.&emsp;Characters U+00000 to U+00FFF](App-C.02-Segoe-Character-Set)<br>
+&emsp;&emsp;&emsp;[C.3.&emsp;Characters U+01000 to U+01FFF](App-C.03-Segoe-Character-Set)<br>
+&emsp;&emsp;&emsp;[C.4.&emsp;Characters U+02000 to U+02FFF](App-C.04-Segoe-Character-Set)<br>
+&emsp;&emsp;&emsp;[C.5.&emsp;Characters U+03000 to U+09FFF](App-C.05-Segoe-Character-Set)<br>
+&emsp;&emsp;&emsp;[C.6.&emsp;Characters U+0A000 to U+0AFFF](App-C.06-Segoe-Character-Set)<br>
+&emsp;&emsp;&emsp;[C.7.&emsp;Characters U+0B000 to U+0FFFF](App-C.07-Segoe-Character-Set)<br>
+&emsp;&emsp;&emsp;[C.8.&emsp;Characters U+10000 to U+10FFF](App-C.08-Segoe-Character-Set)<br>
+&emsp;&emsp;&emsp;[C.9.&emsp;Characters U+11000 to U+11FFF](App-C.09-Segoe-Character-Set)<br>
+&emsp;&emsp;&emsp;[C.10.&emsp;Characters U+12000 to U+12FFF](App-C.10-Segoe-Character-Set)<br>
 
 There is a spread sheet version of all this data here:
 
