@@ -44,18 +44,6 @@ It's a bit brutal, just plain CSV without column headings.
 
 So here it all is, if you are looking for the full list, I suggest you use the downloadable spreadsheet, it just has all the information in one place.
 
-**[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
-<br><br>                    <!-- No blank line below -->           <!-- LINK TO TOP END -->
-
-
-
-
-
-
-
-
-
-
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
