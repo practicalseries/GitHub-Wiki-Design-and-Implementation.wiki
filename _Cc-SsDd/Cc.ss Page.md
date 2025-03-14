@@ -1244,7 +1244,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  B.2      --><a href="app-b-emoji-list#b2full-list-of-emojis-by-category">Appendix&nbsp;B.2</a>
 <!--  C        --><a href="app-c-segoe-character-set">Appendix&nbsp;C</a>
 <!--  D        --><a href="app-d-3d-model">Appendix&nbsp;D</a>
-
+<!--  E        --><a href="app-e-template">Appendix&nbsp;E Template</a>
 
 
 
