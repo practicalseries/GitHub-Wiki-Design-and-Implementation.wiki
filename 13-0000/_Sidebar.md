@@ -5,7 +5,7 @@
                 <a class="hlink" href="12-contents,-collapsible-content-and-footnotes">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center"><!-- PREVIOUS CHAPTER -->
-                <a class="hlink" href="13-code-fragments">
+                <a class="hlink" href="12-contents,-collapsible-content-and-footnotes">
                 <img height="30px" src="https://psop.uk/wi-u" alt="Previous chapter" title="Previous chapter"></a></td>
         <td align="center"><!-- HOME -->
                 <a class="hlink" href="home">
