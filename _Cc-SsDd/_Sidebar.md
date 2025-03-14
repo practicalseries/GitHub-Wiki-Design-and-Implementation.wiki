@@ -555,7 +555,7 @@ app-c-segoe-character-set
 &emsp;&ensp;&hairsp;[B.1.2&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Emoji escape codes](app-b-emoji-list#b12emoji-escape-codes)<br>
 &emsp;&ensp;&hairsp;[B.1.3&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Emoji variations](app-b-emoji-list#b13emoji-variations)<br>
 &emsp;&ensp;&hairsp;[B.1.4&emsp;&nbsp;&nbsp;&nbsp;&nbsp;Emoji numbers](app-b-emoji-list#b14emoji-numbers)<br>
-&emsp;&ensp;&hairsp;[B.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emojis by category](app-b-emoji-list#b2full-list-of-emojis-by-category)<br>
+&emsp;&ensp;&hairsp;[B.2&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Emojis characters by category](app-b-emoji-list#b2full-list-of-emojis-by-category)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Smileys and emotion](app-b-emoji-list#smileys-and-emotion)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[People and body](app-b-emoji-list#people-and-body)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Component](app-b-emoji-list#component)<br>
