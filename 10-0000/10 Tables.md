@@ -336,9 +336,9 @@ It has to be the special space characters, if the cell is padded with multiple s
 
 All the normal forms of emphasis (bold, italic &c.) can be used in tables. Block quotes and alerts however, cannot.
 
-All escape characters, emojis and escape sequences can also be used, as can code fragments (see <a href="pagennn#idxxx">section&nbsp;13</a>) and footnotes (see <a href="pagennn#idxxx">section&nbsp;12.6</a>).
+All escape characters, emojis and escape sequences can also be used, as can code fragments (see <a href="13-code-fragments">section&nbsp;13</a>) and footnotes (see <a href="12-Contents,-collapsible-content-and-footnotes#126footnotes">section&nbsp;12.6</a>).
 
-All types of links (see <a href="09-links">section&nbsp;9</a>) and figures (see <a href="pagennn#idxxx">section&nbsp;11</a>) can be used in tables.
+All types of links (see <a href="09-links">section&nbsp;9</a>) and figures (see <a href="11-image">section&nbsp;11</a>) can be used in tables.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
