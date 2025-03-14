@@ -143,11 +143,11 @@ USEFUL CHARACTERS ⛔🔼🔽⏹⏺✳✴*️⃣🔴🟠🟡🟢🔵⚪🟥🟧�
 ## C.7<!--      🟥H2🟥--><img width="085" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
 ## C.8<!--      🟥H2🟥--><img width="085" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
 ## C.9<!--      🟥H2🟥--><img width="085" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
-## C.10<!--     🟥H2🟥--><img width="072" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
-## C.11<!--     🟥H2🟥--><img width="072" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
-## C.12<!--     🟥H2🟥--><img width="072" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
-## C.13<!--     🟥H2🟥--><img width="072" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
-## C.14<!--     🟥H2🟥--><img width="072" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
+## C.10<!--     🟥H2🟥--><img width="075" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
+## C.11<!--     🟥H2🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
+## C.12<!--     🟥H2🟥--><img width="075" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
+## C.13<!--     🟥H2🟥--><img width="075" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
+## C.14<!--     🟥H2🟥--><img width="075" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_2
 
 ### A.1.1<!--   🟥H3🟥--><img width="080" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
 ### B.1.10<!--  🟥H3🟥--><img width="070" height="1" src="https://psop.uk/wi-s" alt="Spacer">Heading_level_3
