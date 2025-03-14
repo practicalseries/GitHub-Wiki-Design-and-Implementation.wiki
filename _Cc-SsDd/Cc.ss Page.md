@@ -1212,6 +1212,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  11.2.1   --><a href="11-images#1121a-basic-html-image">section&nbsp;11.2.1</a>
 <!--  11.2.4   --><a href="11-images#1124making-the-image-a-link">section&nbsp;11.2.4</a>
 <!--  11.4     --><a href="11-images#114using-a-spacer-image">section&nbsp;11.4</a>
+<!--  12       --><a href="12-Contents,-collapsible-content-and-footnotes">Section&nbsp;12</a>
 <!--  13.3.1   --><a href="13-code-fragments#1331supported-languages">section&nbsp;13.3.1</a>
 <!--  15.1     --><a href="15-navigation-bars,-badges-and-buttons#151navigation-bars">section&nbsp;15.1</a>
 <!--  15.2     --><a href="15-navigation-bars,-badges-and-buttons#152badges">section&nbsp;15.2</a>
@@ -1219,6 +1220,8 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  16.4.1   --><a href="16-practicalseries-wiki-conventions#1641top-of-page-marker">section&nbsp;16.4.1</a>
 <!--  16.5.1   --><a href="16.05-practicalseries-wiki-conventions##1651common-page-elements">section&nbsp;16.5.1</a>
 <!--  16.6     --><a href="16.06-practicalseries-wiki-conventions#166sidebar">section&nbsp;16.6</a>
+<!--  16.6.1   --><a href="16.06-practicalseries-wiki-conventions#1661names-and-locations-of-the-sidebar-files">section&nbsp;16.6.1</a>
+<!--  16.6.2   --><a href="06-practicalseries-wiki-conventions#1662sidebar-title-and-location-badge">section&nbsp;16.6.2</a>
 <!--  16.7     --><a href="16.06-practicalseries-wiki-conventions#167footer">section&nbsp;16.7</a>
 <!--  B.2      --><a href="app-b-emoji-list#b2full-list-of-emojis-by-category">Appendix&nbsp;B.2</a>
 

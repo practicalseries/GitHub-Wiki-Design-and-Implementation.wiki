@@ -88,7 +88,7 @@ The sidebar also provides a fairly simple navigation bar, both are highlighted b
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-Everything in the sidebar is user configurable *(by default, the sidebar is entirely empty)*. In the case of the PracticalSeries Wiki sidebar, the title (of every sidebar) is always ${\large \color{#1F883D}\text{Wiki\ contents}}$. The identifier shows the associated folder number in abbreviated form (see <a href="pagennn#idxxx">section&nbsp;15.2</a> and <a href="pagennn#idxxx">section&nbsp;16.6.2</a> for details of how to produce these images).
+Everything in the sidebar is user configurable *(by default, the sidebar is entirely empty)*. In the case of the PracticalSeries Wiki sidebar, the title (of every sidebar) is always ${\large \color{#1F883D}\text{Wiki\ contents}}$. The identifier shows the associated folder number in abbreviated form (see <a href="15-navigation-bars,-badges-and-buttons#152badges">section&nbsp;15.2</a> and <a href="06-practicalseries-wiki-conventions#1662sidebar-title-and-location-badge">section&nbsp;16.6.2</a> for details of how to produce these images).
 
 The navigation bar is a simple tool for navigating between previous and next pages, the home screen and previous and next chapters, the icons are as follows:
 
@@ -102,9 +102,9 @@ The navigation bar is a simple tool for navigating between previous and next pag
                     </sup></th></tr>
 </table>                             <!-- FIGURE END  🔼🔼(BLANK LINE BELOW) -->
 
-<a href="pagennn#idxxx">Section&nbsp;15.1</a> contains full detail of how this navigation bar is built.
+<a href="15-navigation-bars,-badges-and-buttons#151navigation-bars">Section&nbsp;15.1</a> contains full detail of how this navigation bar is built.
 
-Below the navigation bar is a table of contents, this shows the sections applicable to the current chapter expanded and all other chapters collapsed to just the chapter number. Any section can be expanded or collapsed by clicking the little black arrow next to the chapter number. <a href="pagennn#idxxx">Section&nbsp;12</a> explains how the table of contents is constructed and how the collapsing arrangement works.
+Below the navigation bar is a table of contents, this shows the sections applicable to the current chapter expanded and all other chapters collapsed to just the chapter number. Any section can be expanded or collapsed by clicking the little black arrow next to the chapter number. <a href="12-Contents,-collapsible-content-and-footnotes">Section&nbsp;12</a> explains how the table of contents is constructed and how the collapsing arrangement works.
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
@@ -136,11 +136,11 @@ Footers are generally used to provide copyright, licence and colophonic informat
 
 ### 4.2.1<!--   🟥H3🟥--><img width="079" height="1" src="https://psop.uk/wi-s" alt="Spacer">The PracticalSeries footer
 
-The PracticalSeries Wiki footer (see figure above) shows the same navigation bar that is used in the sidebar (see <a href="#41how-sidebars-work">section&nbsp;4.1</a>. Full detail of how this navigation bar is constructed is given in <a href="pagennn#idxxx">section&nbsp;15.1</a>).
+The PracticalSeries Wiki footer (see figure above) shows the same navigation bar that is used in the sidebar (see <a href="#41how-sidebars-work">section&nbsp;4.1</a>. Full detail of how this navigation bar is constructed is given in <a href="15-navigation-bars,-badges-and-buttons#151navigation-bars">section&nbsp;15.1</a>).
 
 The footer also contains copyright and contact details (these are common to all footers).
 
-Finally, like the sidebar, there is an identifier that shows the associated folder number in abbreviated form (see <a href="pagennn#idxxx">section&nbsp;15.2</a> and <a href="pagennn#idxxx">section&nbsp;16.6.1</a> for details of how to produce these imag-es).
+Finally, like the sidebar, there is an identifier that shows the associated folder number in abbreviated form (see <a href="15-navigation-bars,-badges-and-buttons#152badges">section&nbsp;15.2</a> and <a href="16.06-practicalseries-wiki-conventions#1661names-and-locations-of-the-sidebar-files">section&nbsp;16.6.1</a> for details of how to produce these imag-es).
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
