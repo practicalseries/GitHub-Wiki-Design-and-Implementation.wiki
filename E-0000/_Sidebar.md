@@ -507,7 +507,7 @@ app-e-template
 
 <!-- APPENDICES -->
 <hr><!-- SEPARATOR -->
-<details><!-- APPENDICES TOP 🔴🔴🔴 LEVEL COLLAPSE -->
+<details open><!-- APPENDICES TOP 🔴🔴🔴 LEVEL COLLAPSE -->
 <summary><a href="./app-a-html-escape-characters"><!-- APP TOP LEVEL -->Appendices</a>
 </summary>
 <br><!-- BLANK LINE BELOW -->
