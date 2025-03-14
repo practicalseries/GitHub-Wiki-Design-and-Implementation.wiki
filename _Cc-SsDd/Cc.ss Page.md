@@ -1209,6 +1209,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  9.5      --><a href="09.05-links#95linking-to-a-named-element">section&nbsp;9.5</a>
 <!--  9.6      --><a href="09.05-links#96downloading-a-file">section&nbsp;9.6</a>
 <!--  9.6.2    --><a href="09.05-links#962spaces-in-filenames">section&nbsp;9.6.2</a>
+<!--  9.7      --><a href="09.05-links#97reference-style-links">section&nbsp;9.7</a>
 <!--  9.8      --><a href="09.05-links#98relative-links">section&nbsp;9.8</a>
 <!--  10       --><a href="10-tables">section&nbsp;10</a>
 <!--  10.1     --><a href="10-tables#101markdown-tables">section&nbsp;10.1</a>

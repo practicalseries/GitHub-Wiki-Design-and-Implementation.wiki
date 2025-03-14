@@ -9,7 +9,7 @@ Links are used to jump to a particular page or heading within a Wiki, they can a
 
 Markdown links can be direct (normal type) links or can be reference-style links. Reference style links do exactly the same as direct links but make the Markdown easier to read (but in turn are more complicated to implement). 
 
-This section concerns itself with direct links (these are by far the most widely used) <a href="pagennn#idxxx">section&nbsp;9.7</a> covers reference-style links.
+This section concerns itself with direct links (these are by far the most widely used) <a href="09.05-links#97reference-style-links">section&nbsp;9.7</a> covers reference-style links.
 
 Direct links can do the following:
 
@@ -882,7 +882,7 @@ Thus the whole link become:
 <br><br><br>
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
-> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->A relative address, or relative file path, identifies the location of a file *relative* to the location of the current page. It is common practice for websites to use relative addressing (see <a href="pagennn#idxxx">section&nbsp;9.8</a> for details).<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->A relative address, or relative file path, identifies the location of a file *relative* to the location of the current page. It is common practice for websites to use relative addressing (see <a href="09.05-links#98relative-links">section&nbsp;9.8</a> for details).<!--  CONTENT TEXT END --><a href="#rn-01">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
 
 > [!NOTE]<!-- 🟡FOOTNOTE CONTENT -->
 > <a name="fn-02" href="#rn-02"><sup>💠2</sup></a>&emsp;<!-- FOOTNOTE CONTENT TEXT -->The relative link must not include the file extension, if the link in the example were `page01.md`, the link would not work, GitHub will not find the file (I think it adds `.md` to the filename and is now trying to find a file that ends `.md.md` and it can’t).<!--  CONTENT TEXT END --><a href="#rn-02">↩</a><!-- 🟡🟡🟡🟡🟡 FOOTNOTE END -->
