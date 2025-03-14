@@ -11,9 +11,11 @@
                 <a class="hlink" href="home">
                 <img height="30px" src="https://psop.uk/wi-h" alt="Home" title="Home"></a></td>
         <td align="center"><!-- NEXT CHAPTER -->
-                <img height="30px" src="https://psop.uk/wi-b"></td>
+                <a class="hlink" href="app-a-html-escape-characters">
+                <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center"><!-- NEXT PAGE -->
-                <img height="30px" src="https://psop.uk/wi-b"></td>
+                <a class="hlink" href="app-a-html-escape-characters">
+                <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 
 <!-- PAGE REFERENCES FOR LINKS
