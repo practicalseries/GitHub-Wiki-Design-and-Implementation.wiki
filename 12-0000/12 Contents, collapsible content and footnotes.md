@@ -677,7 +677,7 @@ Breaking it down it looks like this:
                     </sup></th></tr>
 </table>   
 
-This has a footnote reference (albeit with a diamond instead of the brackets), point &#x2460; above. The footnote itself, point &#x2461;, is a note type alert (see section 8.6); this contains the footnote reference, point &#x2462; and a return link, point &#x2463;, clicking either of these links back to the original footnote reference.
+This has a footnote reference (albeit with a diamond instead of the brackets), point &#x2460; above. The footnote itself, point &#x2461;, is a note type alert (see <a href="08-block-quotes,-lists-and-alerts#86alerts">section&nbsp;8.6</a>); this contains the footnote reference, point &#x2462; and a return link, point &#x2463;, clicking either of these links back to the original footnote reference.
 
 *So how does it work?*
 
