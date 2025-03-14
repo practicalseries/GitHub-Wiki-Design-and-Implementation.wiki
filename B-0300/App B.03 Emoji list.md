@@ -1937,5 +1937,3 @@ All the data in this table is available as an Excel spread sheet *(for convenien
 <br><br>            <!-- END OF PAGE - 🟥🟥🟥🟥🟥 PADDING🔽🔽(NO BLANK LINE ABOVE) -->
 <hr>                <!-- END OF PAGE - 🟥🟥🟥🟥🟥 SEPARATING LINE                   -->
 <a name="idend"></a><!-- END OF PAGE – 🟥🟥🟥🟥🟥 MARKER 🔼🔼                      -->
-
-- [B.3Full list of all emoji characters by Unicode value](#b3full-list-of-all-emoji-characters-by-unicode-value)
