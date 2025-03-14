@@ -1226,6 +1226,7 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  16.2     --><a href="16-practicalseries-wiki-conventions##162the-practicalseries-folder-structure">section&nbsp;16.2</a>
 <!--  16.4.1   --><a href="16-practicalseries-wiki-conventions#1641top-of-page-marker">section&nbsp;16.4.1</a>
 <!--  16.5.1   --><a href="16.05-practicalseries-wiki-conventions##1651common-page-elements">section&nbsp;16.5.1</a>
+<!--  16.5.2   --><a href="16.05-practicalseries-wiki-conventions#1652headings">section&nbsp;16.5.2</a>
 <!--  16.6     --><a href="16.06-practicalseries-wiki-conventions#166sidebar">section&nbsp;16.6</a>
 <!--  16.6.1   --><a href="16.06-practicalseries-wiki-conventions#1661names-and-locations-of-the-sidebar-files">section&nbsp;16.6.1</a>
 <!--  16.6.2   --><a href="16.06-practicalseries-wiki-conventions#1662sidebar-title-and-location-badge">section&nbsp;16.6.2</a>
