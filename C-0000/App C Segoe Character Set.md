@@ -25,7 +25,6 @@ There is a spread sheet version of all this data here:
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
 <br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-<br><br>
 #### <!--       🟥H4🟥--><u>A note by the Author<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 You may be wondering why I’ve bothered to include these tables of Unicode character sets.
