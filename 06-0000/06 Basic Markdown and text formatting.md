@@ -128,7 +128,7 @@ Both sidebars and footers can have body text within them. Body text in sidebars 
 
 GitHub always ignores multiple spaces (unless they’re at the end of a line in which case it can be treated as a line break, see <a href="#622blank-line-and-a-line-break">section&nbsp;6.2.2</a>).
 
-GitHub always ignores multiple blank lines (it acts as if there is only one blank line, <a href="#idx62paragraphs-and-line-breaksxx">section&nbsp;6.2</a>).
+GitHub always ignores multiple blank lines (it acts as if there is only one blank line, <a href="#62paragraphs-and-line-breaks">section&nbsp;6.2</a>).
 
 Tab characters are at best ignore and at worst convert text into a code fragment, see <a href="13-code-fragments">section&nbsp;13</a>.
 
