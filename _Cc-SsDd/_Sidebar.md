@@ -600,8 +600,8 @@ app-e-template
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[HEADINGS](app-e-template#--------------headings)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[TABLES](app-e-template#----------------tables)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[FIGURES](app-e-template#---------------figures)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[LISTS](pagapp-e-templatee#-----------------lists)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[TASK LISTS](app-e-template#-----------------lists)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[LISTS](pagapp-e-template#-----------------lists)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[TASK LISTS](app-e-template#------------task-lists)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[CODE FRAGMENT](app-e-template#---------code-fragment)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[FORMULAE](app-e-template#--------------formulae)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[LINKS](app-e-template#-----------------links)<br>
