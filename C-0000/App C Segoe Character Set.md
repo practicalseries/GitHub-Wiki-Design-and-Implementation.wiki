@@ -7,7 +7,7 @@
 
 The following is a full character set for the Segoe UI font. All characters are renderable on GitHub (with the exception of certain control characters, these function as control characters but have no renderable appearance, these are labelled N/A).
 
-The character set is very large (approximately 26,700 characters in total) and has been split across four pages (GitHub limits a Wiki page to a maximum of 484,000 characters). GitHub sometimes complains that the page takes too long to render *I may have broken GitHub.*
+The character set is very large (approximately 26,700 characters in total) and has been split across several pages (GitHub limits a Wiki page to a maximum of 484,000 characters). 
 
 The character set is split as follows:
 
@@ -19,38 +19,14 @@ The character set is split as follows:
 There is a spread sheet version of all this data here:
 
 
-<p align="center"><a href="./C-0000/04-data/segou_full_character_set.xlsx"><img height="30" src="https://img.shields.io/badge/Download_the_HTML_escape_code_data_spread_sheet-1F883D"></a></p>
+<p align="center"><a href="./C-0000/04-data/segou_full_character_set.xlsx"><img height="30" src="https://img.shields.io/badge/Download_the_full_Segoe_UI_character_spread_sheet-1F883D"></a></p>
 
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
 
-
-
-
-
-
-
-
-&emsp;&emsp;&emsp;<a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/C-0000/04-data/segou_full_character_set.xlsx" download>Segoe UI full character set spread sheet — click to download</a>
-
-<br><br>     
-#### <!-- H4 -->Inserting Unicode characters in a Markdown file
-
-Any character can be inserted into a Markdown file by incorporating its Unicode value (either decimal or hexadecimal) in an escape code.
-
-For example, the “A” character can be inserted using the hexadecimal Unicode value:
-
-&emsp;&emsp;&emsp;`&#x41;`
-
-Within any Markdown file. Hexadecimal codes should be preceded by `&#x` and followed by a semicolon (`;`).
-The decimal equivalent is:
-
-&emsp;&emsp;&emsp;`&#65;`
-
-Decimal codes should be preceded by `&#` and followed by a semicolon (`;`).
-
-Although the tables show hexadecimal numbers with leading zeros, the leading zeros can be included or omitted in the escape code (it makes no difference).
-
-<br><br>     
-#### <!-- H4 -->A note by the Author
+<br><br>
+#### <!--       🟥H4🟥--><u>A note by the Author<!-- Extended line -->&emsp;&emsp;&emsp;&emsp;&emsp;</u> 
 
 You may be wondering why I’ve bothered to include these tables of Unicode character sets.
 
@@ -75,6 +51,31 @@ So here it all is, if you are looking for the full list, I suggest you use the d
 
 
 
+
+
+
+
+
+**[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
+<HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
+<br>                        <!-- END OF SECTION - PADDING    🔼🔼(BLANK LINE BELOW) -->
+
+## C.1<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Inserting Unicode characters in a Markdown file
+
+Any character can be inserted into a Markdown file by incorporating its Unicode value (either decimal or hexadecimal) in an escape code.
+
+For example, the “A” character can be inserted using the hexadecimal Unicode value:
+
+&emsp;&emsp;&emsp;`&#x41;`
+
+Within any Markdown file. Hexadecimal codes should be preceded by `&#x` and followed by a semicolon (`;`).
+The decimal equivalent is:
+
+&emsp;&emsp;&emsp;`&#65;`
+
+Decimal codes should be preceded by `&#` and followed by a semicolon (`;`).
+
+Although the tables show hexadecimal numbers with leading zeros, the leading zeros can be included or omitted in the escape code (it makes no difference).
 
 <br><br><!--END OF PAGE PADDING -->
 <hr><!-- BOTTOM LINE (END OF PAGE) -->
