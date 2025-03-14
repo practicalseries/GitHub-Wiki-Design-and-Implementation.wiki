@@ -1,20 +1,33 @@
-<a name="idtop"></a><!-- TOP OF PAGE IDENTIFIER -->
+<a name="idtop"></a><!-- 🟢TOP OF PAGE - MARKER  (BLANK LINE BELOW)   -->
 
-<!-- PAL LOGO AND WEB ID START-->
-<img width="896px" src="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/ps-github-wiki-logo.svg?bxno=1436" alt="PAL Logo showing Wiki Documentation heading">
-<p align="right"><img height="18px" src="https://img.shields.io/badge/Web_ID-A--00--djd-blue.svg"></p>
-<!-- PAL LOGO AND WEB ID END-->
+<img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
+<p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-D00--ecn-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
-# D.&emsp;&emsp;&ensp;&nbsp;&hairsp;<!-- H1 -->3D Model of a Sierpinski cube
+# C.<!--         🟥H1🟥--><img width="097" height="1" src="https://psop.uk/wi-s" alt="Spacer">3D Model of a Sierpinski cube
 
 The following is the ASCII STL for a Sierpinski cube (a fractal regresion of a cube), best viewed in the wireframe mode.
 
 It is a complicated model, the ASCII STL is 16898 lines long. 
 
+The raw Markdown is available as a (readable ASCII STL) text file here:
+
+<p align="center"><a href="./D-0000/04-data/sierpinski cube_sample.txt"><img height="30" src="https://img.shields.io/badge/Download_the_ASCII_STL_Sierpinski_cube-1F883D"></a></p>
+
+It is also available as a binary STL file here: 
+
+<p align="center"><a href="./D-0000/04-data/sierpinski cube_sample.stl"><img height="30" src="https://img.shields.io/badge/Download_the_binary_STL_Sierpinski_cube-1F883D"></a></p>
+
+
+
+<hr>
+
 The raw Markdown is available as a (readable ASCII STL) text file here: <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/D-0000/04-data/sierpinski cube_sample.txt">ASCII STL Sierpinski cube</a>
 
 
 It is also available as a binary STL file here: <a href="https://github.com/practicalseries/GitHub-Wiki-Design-and-Implementation/wiki/D-0000/04-data/sierpinski cube_sample.stl">binary Sierpinski cube</a>
+
+<hr>
+
 
 
 ```stl
