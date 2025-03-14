@@ -104,7 +104,7 @@ The above code renders like this *(the bit you can see in the listing above is t
 
 Creating or changing these files within VS Code and pushing the changes to GitHub will change the common sidebar and footer used by all pages.
 
-A full discussion of sidebars and footers and their contents is given in <a href="16.06-practicalseries-wiki-conventions#1664table-of-contents">section&nbsp;16.6</a> and <a href="16.06-practicalseries-wiki-conventions#167footer">section&nbsp;16.7</a> (these relate to how they are constructed for the PracticalSeries Wiki pages).
+A full discussion of sidebars and footers and their contents is given in <a href="16.06-practicalseries-wiki-conventions#166sidebar">section&nbsp;16.6</a> and <a href="16.06-practicalseries-wiki-conventions#167footer">section&nbsp;16.7</a> (these relate to how they are constructed for the PracticalSeries Wiki pages).
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
