@@ -7,9 +7,9 @@
 
 It is perfectly possible to impose a folder structure on a GitHub Wiki, but it is not possible to do so from within GitHub itself. It must be done in a local repository (I use VS Code as my editor) and the folders then pushed back to GitHub.
 
-It should be noted that GitHub largely ignores any applied folder structure, it will list any markdown files (files ending `.md`) in its contents *(pages)* area and allow them to be accessed without referring to the folder structure (see <a href="pagennn#idxxx">section&nbsp;9.8</a>). Other files need to be referred to (as a minimum) with the full path from the root directory of the Wiki (I.e. all folders and subfolders that follow the ${\large \color{#446FBD}\text{/}\color{#c00000}\text{wiki}}$ directory).
+It should be noted that GitHub largely ignores any applied folder structure, it will list any markdown files (files ending `.md`) in its contents *(pages)* area and allow them to be accessed without referring to the folder structure (see <a href="09.05-links#98relative-links">section&nbsp;9.8</a>). Other files need to be referred to (as a minimum) with the full path from the root directory of the Wiki (I.e. all folders and subfolders that follow the ${\large \color{#446FBD}\text{/}\color{#c00000}\text{wiki}}$ directory).
 
-The big advantage to using a folder structure is that it allows different sidebars and footers for the pages in each subfolder (see <a href="pagennn#idxxx">section&nbsp;4</a>).
+The big advantage to using a folder structure is that it allows different sidebars and footers for the pages in each subfolder (see <a href="04-different-sidebars-and-footers">section&nbsp;4</a>).
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
@@ -104,7 +104,7 @@ The above code renders like this *(the bit you can see in the listing above is t
 
 Creating or changing these files within VS Code and pushing the changes to GitHub will change the common sidebar and footer used by all pages.
 
-A full discussion of sidebars and footers and their contents is given in <a href="pagennn#idxxx">section&nbsp;16.6</a> and <a href="pagennn#idxxx">section&nbsp;16.7</a> (these relate to how they are constructed for the PracticalSeries Wiki pages).
+A full discussion of sidebars and footers and their contents is given in <a href="16.06-practicalseries-wiki-conventions#1664table-of-contents">section&nbsp;16.6</a> and <a href="16.06-practicalseries-wiki-conventions#167footer">section&nbsp;16.7</a> (these relate to how they are constructed for the PracticalSeries Wiki pages).
 
 **[:arrow_up: Top](#idtop)**<!-- END OF SECTION - LINK TO TOP🔽🔽(BLANK LINE ABOVE) -->
 <HR>                        <!-- END OF SECTION - SEPARATING LINE                    -->
@@ -405,7 +405,7 @@ There are some absolute limits for the size of Wiki pages, generally, these are 
                     </sup></th></tr>
 </table>                             <!-- LIST END  🔼🔼(BLANK LINE BELOW) -->
 
-The largest files within the Wiki associated with this document are some of the character tables in the Appendices *(the largest is <a href="pagennn#idxxx">Appendix&nbsp;C.3</a> and the `.md` file is 501 kB, just less than the 512 kB or 0.5 MB limit)*. These all work, but occasionally, GitHub generates an error saying the page takes too long to render (reloading the page usually works).
+The largest files within the Wiki associated with this document are some of the character tables in the Appendices *(the largest is <a href="app-b-emoji-list#b2full-list-of-emojis-by-category">Appendix&nbsp;B.2</a> and the `.md` file is 501 kB, just less than the 512 kB or 0.5 MB limit)*. These all work, but occasionally, GitHub generates an error saying the page takes too long to render (reloading the page usually works).
 
 The above limits do not generally cause any problems with Wiki pages *(you are unlikely to hit any of them)*. With the PracticalSeries Wiki pages, other restrictions are imposed to manage page lengths and the splitting of text in to individual Wiki pages.
 
