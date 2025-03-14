@@ -1238,7 +1238,8 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 <!--  16.6.2   --><a href="16.06-practicalseries-wiki-conventions#1662sidebar-title-and-location-badge">section&nbsp;16.6.2</a>
 <!--  16.7     --><a href="16.06-practicalseries-wiki-conventions#167footer">section&nbsp;16.7</a>
 <!--  A        --><a href="app-a-html-escape-characters">Appendix&nbsp;A</a>
-<!--  B        --><a href="app-b-emoji-list">Appendix&nbsp;B</a><!--  B.2      --><a href="app-b-emoji-list#b2full-list-of-emojis-by-category">Appendix&nbsp;B.2</a>
+<!--  B        --><a href="app-b-emoji-list">Appendix&nbsp;B</a>
+<!--  B.2      --><a href="app-b-emoji-list#b2full-list-of-emojis-by-category">Appendix&nbsp;B.2</a>
 <!--  C        --><a href="app-c-segoe-character-set">Appendix&nbsp;C</a>
 <!--  D        --><a href="app-d-3d-model">Appendix&nbsp;D</a>
 
