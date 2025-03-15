@@ -1267,8 +1267,8 @@ x=\frac{-b\pm\sqrt{b^2—4ad}}{2a}
 #   🟥🟥🟥🟥🟥         COLOURED TEXT
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 
-${\large \color{#1F883D}\text{Text}}$ <!-- ⚪inline colour⚪ --> 
-
+ <!-- ⚪inline colour⚪ --> 
+${\large \color{#1F883D}\text{Text}}$
 ${\large \color{#00B050}\langle\text{menuCommand}\rangle}$ <!-- ⚪Menu command⚪ -->
 
 ${\large \color{#00B050}\text{Link}}$ <!-- ⚪Link⚪ -->

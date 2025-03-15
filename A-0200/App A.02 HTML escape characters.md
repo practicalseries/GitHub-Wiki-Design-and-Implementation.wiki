@@ -5,19 +5,15 @@
 
 
 
-${\large \color{#1F883D} \text{/&text}}$
-
-
-
 ## A.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Non-functional escape sequences
 
 For reasons that are not clear, some HTML escape sequences do not work with HTML tags in GitHub Wiki Markdown. This is a Wiki problem only; the same escape sequenc-es work perfectly well with HTML tags in repository Markdown files.
 
 This is a list of all affected escape sequences *(the replacement codes always work)*:
 
-|Unicode&nbsp;(dec)<br>Unicode (hex)|Symbol|HTML|Escape&nbsp;(dec)<br>Escape (hex)|Description|
+|Unicode&nbsp;(dec)<br>Unicode (hex)|Symbol| ${\large \color{#1F883D}\text{Text}}$ <br>HTML|Escape&nbsp;(dec)<br>Escape (hex)|Description|
 |:---|:---|:---|:---|:---|
-|0009<br>U+0009|Tab| ${ \color{B00000}\text{\&Tab;}}$|`&#0009;`<br>`&#x0009;`|Tab|
+|0009<br>U+0009|Tab|`&Tab;`|`&#0009;`<br>`&#x0009;`|Tab|
 |0010<br>U+000A|New Line|`&NewLine;`|`&#0010;`<br>`&#x000A;`|New Line|
 |0256<br>U+0100|█ █|`&Amacr;`|`&#0256;`<br>`&#x0100;`|Latin capital letter a with macron|
 |0257<br>U+0101|!|`&amacr;`|`&#0257;`<br>`&#x0101;`|Latin small letter a with macron|
