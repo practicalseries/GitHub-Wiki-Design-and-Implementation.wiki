@@ -13,6 +13,11 @@ All the data in this table is available as an Excel spread sheet *(for convenien
 
 <p align="center"><a href="./A-0000/04-data/html_escape_codes.xlsx"><img height="30" src="https://img.shields.io/badge/Download_the_HTML_escape_code_data_spread_sheet-1F883D"></a></p>
 
+There is also a list of the escape characters that do not function within GitHub Wiki HTML tags. 
+
+
+## A.1<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">HTML Escape codes, full list
+
 <br><br>
 |Unicode&nbsp;(dec)<br>Unicode (hex)|Symbol|HTML|Escape&nbsp;(dec)<br>Escape (hex)|Description|
 |:---|:---|:---|:---|:---|
