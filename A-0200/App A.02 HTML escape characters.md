@@ -4,6 +4,9 @@
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-A02--eaq-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
 
+${\large \color{#1F883D}\text{\&}}$
+
+
 
 ## A.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Non-functional escape sequences
 
