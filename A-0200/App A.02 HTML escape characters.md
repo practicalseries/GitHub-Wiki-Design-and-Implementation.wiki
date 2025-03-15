@@ -3,17 +3,11 @@
 <img width="896px" src="./ps-github-wiki-logo.svg" alt="PAL Logo showing Wiki Documentation heading"><!-- 🟢TOP OF PAGE - LOGO IMAGE -->
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-A02--eaq-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
-
-
 ## A.2<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">Non-functional escape sequences
 
 For reasons that are not clear, some HTML escape sequences do not work with HTML tags in GitHub Wiki Markdown. This is a Wiki problem only; the same escape sequenc-es work perfectly well with HTML tags in repository Markdown files.
 
 This is a list of all affected escape sequences *(the replacement codes always work)*:
-
-- [A.2Non-functional escape sequences](#a2non-functional-escape-sequences)
-
-
 
 |Unicode&nbsp;(dec)<br>Unicode (hex)|Symbol| ${\large \color{#B00000}\text{NON-FUNCTIONAL}}$ <br> ${\large \color{#B00000}\text{HTML\ CODE}}$ |Escape&nbsp;(dec)<br>Escape (hex)|Description|
 |:---|:---|:---|:---|:---|
