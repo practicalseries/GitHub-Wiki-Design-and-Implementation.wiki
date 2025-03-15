@@ -1470,6 +1470,11 @@ Mainly this affects some of the special space characters:
 </table>
 <br clear="all">                     <!-- TABLE END🔼🔼(BLANK LINE BELOW) -->
 
+> [!IMPORTANT]<!-- IMPORTANT ALERT -->
+> **This is only a partial list of the most common escape sequences, a full list is available in <a href="app-a.02-html-escape-characters#heading">Appendix&nbsp;A.2</a>**
+
+
+
 The alternate decimal and hexadecimal escape codes work everywhere.
 
 > [!NOTE]<!-- NOTE ALERT -->
