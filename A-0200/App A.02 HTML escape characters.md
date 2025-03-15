@@ -13,7 +13,7 @@ This is a list of all affected escape sequences *(the replacement codes always w
 
 |Unicode&nbsp;(dec)<br>Unicode (hex)|Symbol|HTML|Escape&nbsp;(dec)<br>Escape (hex)|Description|
 |:---|:---|:---|:---|:---|
-|0009<br>U+0009|Tab| $ \color{B00000}\text{&Tab;}}$|`&#0009;`<br>`&#x0009;`|Tab|
+|0009<br>U+0009|Tab| ${ \color{B00000}\text{&Tab;}}$|`&#0009;`<br>`&#x0009;`|Tab|
 |0010<br>U+000A|New Line|`&NewLine;`|`&#0010;`<br>`&#x000A;`|New Line|
 |0256<br>U+0100|█ █|`&Amacr;`|`&#0256;`<br>`&#x0100;`|Latin capital letter a with macron|
 |0257<br>U+0101|!|`&amacr;`|`&#0257;`<br>`&#x0101;`|Latin small letter a with macron|
