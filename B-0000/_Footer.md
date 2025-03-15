@@ -2,7 +2,7 @@
 
 <table align="center"><tr><!-- NAVIGATION BAR -->
         <td align="center"><!-- PREVIOUS PAGE -->
-                <a class="hlink" href="app-a-html-escape-characters">
+                <a class="hlink" href="app-a.02-html-escape-characters">
                 <img height="30px" src="https://psop.uk/wi-l" alt="Previous page" title="Previous page"></a></td>
         <td align="center"><!-- PREVIOUS CHAPTER -->
                 <a class="hlink" href="app-a-html-escape-characters">

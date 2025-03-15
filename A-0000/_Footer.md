@@ -14,7 +14,7 @@
                 <a class="hlink" href="app-b-emoji-list">
                 <img height="30px" src="https://psop.uk/wi-d" alt="Next chapter" title="Next chapter"></a></td>
         <td align="center"><!-- NEXT PAGE -->
-                <a class="hlink" href="app-b-emoji-list">
+                <a class="hlink" href="app-a.02-html-escape-characters">
                 <img height="30px" src="https://psop.uk/wi-r" alt="Next page" title="Next page"></a></td>
 </tr></table><!-- END OF NAVIGATION BAR -->
 

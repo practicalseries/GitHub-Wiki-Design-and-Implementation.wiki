@@ -48,6 +48,7 @@ licence
 16.06-practicalseries-wiki-conventions
 17-managing-a-wiki
 app-a-html-escape-characters
+app-a.02-html-escape-characters
 app-b-emoji-list
 app-b.03-emoji-list
 app-c-segoe-character-set
