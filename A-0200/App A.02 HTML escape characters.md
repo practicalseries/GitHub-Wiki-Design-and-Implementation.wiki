@@ -4,7 +4,8 @@
 <p align="right"><img height="18" src="https://img.shields.io/badge/Web_ID-A02--eaq-blue"></p>      <!-- 🟢TOP OF PAGE - WEB ID     --> 
 
 
-${\large \color{#1F883D}\text{\&}}$
+${\large \color{#1F883D} \text{text}}$
+${\large \color{#1F883D} \& \text{text}}$
 
 
 
