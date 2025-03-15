@@ -11,6 +11,10 @@ For reasons that are not clear, some HTML escape sequences do not work with HTML
 
 This is a list of all affected escape sequences *(the replacement codes always work)*:
 
+- [A.2Non-functional escape sequences](#a2non-functional-escape-sequences)
+
+
+
 |Unicode&nbsp;(dec)<br>Unicode (hex)|Symbol| ${\large \color{#B00000}\text{NON-FUNCTIONAL}}$ <br> ${\large \color{#B00000}\text{HTML\ CODE}}$ |Escape&nbsp;(dec)<br>Escape (hex)|Description|
 |:---|:---|:---|:---|:---|
 |0009<br>U+0009|Tab|`&Tab;`|`&#0009;`<br>`&#x0009;`|Tab|

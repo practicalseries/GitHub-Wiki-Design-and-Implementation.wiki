@@ -16,6 +16,11 @@ All the data in this table is available as an Excel spread sheet *(for convenien
 There is also a list of the escape characters that do not function within GitHub Wiki HTML tags. 
 
 
+- [AUnicode and HTML escape characters](#aunicode-and-html-escape-characters)
+  - [A.1HTML Escape codes, full list](#a1html-escape-codes-full-list)
+
+
+
 ## A.1<!--      🟥H2🟥--><img width="087" height="1" src="https://psop.uk/wi-s" alt="Spacer">HTML Escape codes, full list
 
 <br><br>
