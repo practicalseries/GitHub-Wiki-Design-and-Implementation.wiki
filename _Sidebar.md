@@ -37,6 +37,34 @@ licence
 10-tables
 11-images
 11.05-images
+12-contents,-collapsible-content-and-footnotes
+13-code-fragments
+14-mathematical-formulae
+15-navigation-bars,-badges-and-buttons
+16-practicalseries-wiki-conventions
+16.05-practicalseries-wiki-conventions
+16.06-practicalseries-wiki-conventions
+17-managing-a-wiki
+app-a-html-escape-characters
+app-a.02-html-escape-characters
+app-b-emoji-list
+app-b.03-emoji-list
+app-c-segoe-character-set
+app-c.02-segoe-character-set
+app-c.03-segoe-character-set
+app-c.04-segoe-character-set
+app-c.05-segoe-character-set
+app-c.06-segoe-character-set
+app-c.07-segoe-character-set
+app-c.08-segoe-character-set
+app-c.09-segoe-character-set
+app-c.10-segoe-character-set
+app-c.11-segoe-character-set
+app-c.12-segoe-character-set
+app-c.13-segoe-character-set
+app-c.14-segoe-character-set
+app-d-3d-model
+app-e-template
 -->
 
 <details open><!-- HOME      🟢🟢🟢 UNNUMBERED, COLLAPSIBLE -->

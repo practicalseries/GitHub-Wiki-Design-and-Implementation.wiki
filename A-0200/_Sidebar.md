@@ -515,7 +515,7 @@ app-e-template
 </summary>
 <br><!-- BLANK LINE BELOW -->
 
-<details><!-- [APP A   ]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
+<details open><!-- [APP A   ]     🟡🟡🟡 SECTION GENERAL SINGLE DIGIT CHAPTER-->
 <summary><a href="./app-a-html-escape-characters">A<!-- NUM -->&ensp;&nbsp;&nbsp;&#8202;<!-- HEAD -->Unicode and HTML escape </a>
 </summary><!-- BLANK LINE BELOW -->
 
