@@ -5,7 +5,7 @@
 
 
 
-${\large \color{#1F883D} "\&" \text{text}}$
+${\large \color{#1F883D} \text{text}}$
 
 
 
