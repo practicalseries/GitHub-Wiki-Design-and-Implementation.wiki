@@ -601,4 +601,4 @@ app-e-template
         <td><a href="#idend"><strong>⬇️ End of page</strong></a></td>
 </tr></table>
 
-# TEMPLATE SIDEBAR CONFIG
+# 🟥 TEMPLATE SIDEBAR 🟥
