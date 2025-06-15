@@ -1072,6 +1072,89 @@ This is a link to <a href="#f-cc-03">Figure cc.3</a>.
 </table>                             <!-- TASK LIST END  🔼🔼(BLANK LINE BELOW) -->
 
 
+
+## 🟥 Expanded task list
+
+<table name="l-cc-nn" align="center"><!-- EXPANDED TASK LIST START🔽🔽(BLANK LINE ABOVE) ⭕✅-->
+<tr><th width="52">CNo</th><th width="52">SNo</th><th align="left" width="52">DNo</th><th align="left" width="556"></th><th align="left" width="300">Obs</th></tr>
+<!-- CHAP No -->       <tr><th>
+1<br>
+2<br>
+3<br>
+4<br>
+5<br>
+<!-- END OF No -->       </th>
+<!-- CHAP LIST -->       <th colspan="3" align="left">
+⭕&emsp;&emsp;<!-- TEXT -->Chapter<br>
+✅&emsp;&emsp;<!-- TEXT -->Chapter<br>
+⭕&emsp;&emsp;<!-- TEXT -->Chapter<br>
+✅&emsp;&emsp;<!-- TEXT -->Chapter<br>
+⭕&emsp;&emsp;<!-- TEXT -->Chapter<br>
+<!-- END OF CHAP -->     </th>
+<!-- OBSERVATIONS -->    <td>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+<!-- END OF OBS -->      </td>
+<!-- END OF CHAPTER -->  </tr>
+<!-- SECTION No -->      <tr><td></td><th>
+.1<br>
+.2<br>
+.3<br>
+.4<br>
+.5<br>
+<!-- END OF No -->       </th>
+<!-- SECTION LIST -->    <td colspan="2" align="left">
+  ✅&emsp;&emsp;<!-- TEXT -->Section<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Section<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Section<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Section<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Section<br>
+<!-- END OF SECTION --></td></td>
+<!-- OBSERVATIONS -->  <td>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+<!-- END OF OBS -->    </td>
+<!-- END OF SECTION --></tr>
+<!-- SUBSEC No -->     <tr><td></td><td></td><th>
+.1<br>
+.2<br>
+.3<br>
+.4<br>
+.5<br>
+<!-- END OF No -->       </th>
+<!-- SUBSEC LIST -->     <td>
+  ✅&emsp;&emsp;<!-- TEXT -->Section<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Section<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Section<br>
+  ⭕&emsp;&emsp;<!-- TEXT -->Section<br>
+  ✅&emsp;&emsp;<!-- TEXT -->Section<br>
+<!-- END OF SUBSEC --> </td></td>
+<!-- OBSERVATIONS -->  <td>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+    Observation<br>
+<!-- END OF OBS -->    </td>
+<!-- END OF SUBSEC --> </tr>
+<!-- CAPTION -->       <tr><th></th><!-- SPACER -->
+                       <th align="left" colspan="4
+                       "><sup>&#8202;
+<!-- CAPTION TEXT -->List c.n &mdash; Enhanced task list
+                       </sup></th></tr>
+</table>                             <!-- TASK LIST END  🔼🔼(BLANK LINE BELOW) -->
+
+
+
+
+
+
 <br><br><br>
 <!--🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥🟥-->
 #   🟥🟥🟥🟥🟥         CODE FRAGMENT
