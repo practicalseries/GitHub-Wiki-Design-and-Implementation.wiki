@@ -25,7 +25,7 @@ There is also a pdf version of the Wiki that you can download and use. It’s av
 
 # <!--       🟥H1🟥-->What does this guide cover?
 
-This guide covers pretty much everything you need to know about creating and manag-ing a GitHub Wiki for a repository.
+This guide covers pretty much everything you need to know about creating and managing a GitHub Wiki for a repository.
 
 It goes from the very basics of creating a page from scratch to the more complicated arrangement of a folder structure, independent sidebars and footers for each page and on to the vagaries of Git Flavoured Markdown, the use of HTML and the various techniques and workarounds that are required to make Wiki pages look good and respond properly.
 It covers the following topics:
